@@ -2300,7 +2300,7 @@
     "href": "week3/slides.html#problem-of-the-unknown",
     "title": "Sampling and estimation",
     "section": "Problem of the unknown",
-    "text": "Problem of the unknown\n\n\n\nSo far ⏭️\nWith the sample mean \\bar{x} and SD s\n\nWe can answer: “What is the probability of sampling a particular range of means?”\n\n\n\nLet’s flip this logic around ⏮️\n\nCan we use probability to estimate how far our \\bar{x} might be from an unknown population mean \\mu?"
+    "text": "Problem of the unknown\n\n\n\nSo far ⏭️\nWith the population mean \\mu and SD \\sigma\n\nWe can answer: “What is the probability of sampling a particular range of means?” using the sampling distribution\n\n\n\nLet’s flip this logic around ⏮️\n\nCan we use probability to estimate how far our \\bar{x} might be from an unknown population mean \\mu?"
   },
   {
     "objectID": "week3/slides.html#sampling-distribution-and-se",
