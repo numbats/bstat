@@ -1236,7 +1236,35 @@
     "href": "week2/slides.html#todays-roadmap",
     "title": "Probability and distributions",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nProbability\n\nCoin flip\nDice roll\nHeart disease and Exercise level\nConditional probability\n\n10 MIN BREAK\nIndependent events\nProbability density functions\n\nNormal distribution\nStandard normal distibution\n\nIn class Exercise"
+    "text": "Today’s roadmap\n\nGood questions from W1\nProbability\n\nCoin flip\nDice roll\nHeart disease and Exercise level\nConditional probability\n\n10 MIN BREAK\nIndependent events\nProbability density functions\n\nNormal distribution\nStandard normal distibution\n\nIn class Exercise"
+  },
+  {
+    "objectID": "week2/slides.html#when-do-i-use-sd-and-when-do-i-use-variance",
+    "href": "week2/slides.html#when-do-i-use-sd-and-when-do-i-use-variance",
+    "title": "Probability and distributions",
+    "section": "When do I use SD and when do I use variance?",
+    "text": "When do I use SD and when do I use variance?\n\nHow much variation (or disperson) exists is the data?\n\n=STDEV.S(...)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ns = \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}}\n\n\nx_i: Each individual data point in the sample\n\\bar{x}: Sample mean\nn: Total number of observations in the sample\nUnit is the same as the original variable"
+  },
+  {
+    "objectID": "week2/slides.html#spread---sample-variance-s2",
+    "href": "week2/slides.html#spread---sample-variance-s2",
+    "title": "Probability and distributions",
+    "section": "Spread - sample variance s^2",
+    "text": "Spread - sample variance s^2\n=VAR.S(...)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\ns^2 &= \\left( \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}} \\right)^2 \\\\\n    &= \\left(s\\right)^2\n\\end{aligned}\n\n\nSquared units e.g. \\text{cm}^2"
+  },
+  {
+    "objectID": "week2/slides.html#when-do-i-use-a-pie-chart",
+    "href": "week2/slides.html#when-do-i-use-a-pie-chart",
+    "title": "Probability and distributions",
+    "section": "When do I use a pie chart?",
+    "text": "When do I use a pie chart?"
+  },
+  {
+    "objectID": "week2/slides.html#what-chart-type",
+    "href": "week2/slides.html#what-chart-type",
+    "title": "Probability and distributions",
+    "section": "What chart type?",
+    "text": "What chart type?\n\nYour data type determines your eventual data visualisation\n\n\n\n\n\n\n\n\n\nflowchart TB\n  categorical[\"Nominal & ordinal data\"] --- bar_cat[\"Bar chart\"]\n  categorical --- pie[\"Pie chart\"]\n\n\n\n\n\n\n\nBar chart: compare categories, especially ordered categories.\nPie chart: show portions of a whole.\n\n\n\n\n\n\n\n\nflowchart TB\n  numerical[\"Numerical data\"] --- discrete[\"Discrete data\"]\n  numerical --- continuous[\"Continuous data\"]\n  discrete --- bar_num[\"Bar chart\"]\n  continuous --- histogram[\"Histogram\"]\n  continuous --- box[\"Box plot\"]\n\n\n\n\n\n\n\nBar chart, histogram or box plot: show a distribution."
   },
   {
     "objectID": "week2/slides.html#what-is-probability",
@@ -1607,7 +1635,7 @@
     "href": "index.html#teaching-team",
     "title": "ETX1100/ETX5900 Business Statistics",
     "section": "Teaching team",
-    "text": "Teaching team\nDr Fonti Kar, Chief Examiner\nTutors\n\nSusama Mahnaz\nHannah Comiskey\nLu Wang\nAditya Sharma\nZheng Fan\n\n{{&lt; bi envelope &gt;}} Unit Email\n{{&lt; bi envelope &gt;}} Email Me"
+    "text": "Teaching team\nDr Fonti Kar, Chief Examiner\nTutors\n\nSusama Mahnaz\nHannah Comiskey\nLu Wang\nAditya Sharma\nZheng Fan\n\n Unit email: ETX5900.AllCampuses-x@monash.edu"
   },
   {
     "objectID": "index.html#weekly-schedule",
