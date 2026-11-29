@@ -1257,14 +1257,21 @@
     "href": "week2/slides.html#when-do-i-use-a-pie-chart",
     "title": "Probability and distributions",
     "section": "When do I use a pie chart?",
-    "text": "When do I use a pie chart?"
+    "text": "When do I use a pie chart?\n\n\n\n\n\n\nTip\n\n\n\nWhen you only have &lt;4 categories/groups and the segments look very different\nWhen don’t have tiny segments that you can’t label\nBar charts are way more superior\n\n\n\n\n\n\n\n\n\n\n\n\nflowchart TB\n  categorical[\"Categorical data\"] --- nominal_ordinal[\"Nominal and ordinal data\"]\n  nominal_ordinal --- bar_cat[\"Bar chart\"]\n  nominal_ordinal --- pie[\"Pie chart\"]\n\n\n\n\n\n\n\nBar chart: compare categories, especially ordered categories.\nPie chart: show portions of a whole.\n\n\n\n\n\n\n\n\nflowchart TB\n  numerical[\"Numerical data\"] --- discrete[\"Discrete data\"]\n  numerical --- continuous[\"Continuous data\"]\n  discrete --- bar_num[\"Bar chart\"]\n  continuous --- histogram[\"Histogram\"]\n  continuous --- box[\"Box plot\"]\n\n\n\n\n\n\n\nBar chart, histogram or box plot: show a distribution."
   },
   {
-    "objectID": "week2/slides.html#what-chart-type",
-    "href": "week2/slides.html#what-chart-type",
+    "objectID": "week2/slides.html#when-do-i-use-a-pie-chart-1",
+    "href": "week2/slides.html#when-do-i-use-a-pie-chart-1",
     "title": "Probability and distributions",
-    "section": "What chart type?",
-    "text": "What chart type?\n\nYour data type determines your eventual data visualisation\n\n\n\n\n\n\n\n\n\nflowchart TB\n  categorical[\"Nominal & ordinal data\"] --- bar_cat[\"Bar chart\"]\n  categorical --- pie[\"Pie chart\"]\n\n\n\n\n\n\n\nBar chart: compare categories, especially ordered categories.\nPie chart: show portions of a whole.\n\n\n\n\n\n\n\n\nflowchart TB\n  numerical[\"Numerical data\"] --- discrete[\"Discrete data\"]\n  numerical --- continuous[\"Continuous data\"]\n  discrete --- bar_num[\"Bar chart\"]\n  continuous --- histogram[\"Histogram\"]\n  continuous --- box[\"Box plot\"]\n\n\n\n\n\n\n\nBar chart, histogram or box plot: show a distribution."
+    "section": "When do I use a pie chart?",
+    "text": "When do I use a pie chart?\nThe Enrolment worksheet has 18 different course names among 95 students. Can you compare their sizes in a pie chart?\n\nMany small slices make course sizes hard to compare.\nData: Week 1 workbook, Enrolment worksheet"
+  },
+  {
+    "objectID": "week2/slides.html#when-do-i-use-a-pie-chart-compare-with-a-bar-chart",
+    "href": "week2/slides.html#when-do-i-use-a-pie-chart-compare-with-a-bar-chart",
+    "title": "Probability and distributions",
+    "section": "When do I use a pie chart? Compare with a bar chart",
+    "text": "When do I use a pie chart? Compare with a bar chart\nThe same 95 students and 18 course names are easier to compare in a bar chart.\n\nUse a bar chart when you need to compare many categories.\nData: Week 1 workbook, Enrolment worksheet"
   },
   {
     "objectID": "week2/slides.html#what-is-probability",
