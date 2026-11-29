@@ -385,18 +385,22 @@ s^2 &amp;= \left( \sqrt{\frac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n - 1}} \right)^
 <blockquote>
 <p>Probability is the mathematical measure of how <strong>likely</strong> an event is to happen</p>
 </blockquote>
+<div class="fragment">
 <ul>
 <li>Values range from 0 to 1</li>
 </ul>
 <svg viewbox="0 0 1000 195" width="100%" role="img" aria-label="Probability scale from zero, no chance, to one, certain. An arrow points right to show increasing likelihood." style="display: block; max-width: 900px; margin: 0.5em auto; font-family: 'Fira Sans', sans-serif;">
 <line x1="100" y1="105" x2="900" y2="105" stroke="#222" stroke-width="4"></line> <g stroke="#222" stroke-width="3"> <line x1="100" y1="92" x2="100" y2="118"></line> <line x1="300" y1="96" x2="300" y2="114"></line> <line x1="500" y1="92" x2="500" y2="118"></line> <line x1="700" y1="96" x2="700" y2="114"></line> <line x1="900" y1="92" x2="900" y2="118"></line> </g> <g fill="#222" font-size="30" text-anchor="middle"> <text x="100" y="150">0</text> <text x="300" y="150">0.25</text> <text x="500" y="150">0.5</text> <text x="700" y="150">0.75</text> <text x="900" y="150">1</text> </g> <g fill="#222" font-size="25" text-anchor="middle"> <text x="100" y="178">No chance</text> <text x="900" y="178">Certain</text> </g> <line x1="330" y1="40" x2="670" y2="40" stroke="#006DAE" stroke-width="4"></line> <path d="M 670 40 L 652 29 M 670 40 L 652 51" fill="none" stroke="#006DAE" stroke-width="4"></path> <text x="500" y="29" fill="#006DAE" font-size="27" text-anchor="middle">More likely</text>
 </svg>
+</div>
+<div class="fragment">
 <ul>
 <li>Expressed as a fraction, decimal or a percentage.</li>
 </ul>
 <p><span class="math display">
 P(\text{Event}) = \frac{\text{Number of ways the event can happen}}{\text{Total number of outcomes}}
 </span></p>
+</div>
 </section>
 <section id="coinflip" class="slide level2" style="font-size: 90%;">
 <h2>Coinflip 🪙</h2>
@@ -413,7 +417,9 @@ P(\text{H}) = \frac{1}{2} = 0.5
 P(\text{T}) = \frac{1}{2} = 0.5
 </span></p>
 </div></div>
+<div class="fragment">
 <p><strong>Marginal probability</strong> is the probability of one event happening, regardless of anything else.</p>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -430,18 +436,27 @@ P(\text{T}) = \frac{1}{2} = 0.5
 </section>
 <section id="mutually-exclusive-events" class="slide level2" style="font-size: 70%;">
 <h2>Mutually exclusive events 🎲</h2>
+<div class="fragment">
 <ul>
 <li>There are 6 only possible outcomes in a rolling a fair, 6-sided die.</li>
 <li>What is the probability of rolling a 1 <strong>OR</strong> a 6?</li>
+</ul>
+</div>
+<div class="fragment">
+<ul>
 <li>A single roll cannot produce both 1 and 6 = <strong>mutually exclusive</strong> event
 <ul>
 <li><span class="math inline">P(\text{roll 1}) = \frac{1}{6}</span></li>
-<li><span class="math inline">P(\text{roll 6}) = \frac{1}{6}</span></li>
+<li><span class="math inline">P(\text{roll 6}) = \frac{1}{6}</span><br>
+</li>
 </ul></li>
 </ul>
+</div>
+<div class="fragment">
 <p>The probability of A <em>OR</em> B is called the <strong>union</strong>, represented by <span class="math inline">\cup</span> <span class="math display">
 P(\text{roll 1} \cup \text{roll 6}) = \frac{1}{6} + \frac{1}{6}  = \frac{2}{6}
 </span></p>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -459,21 +474,27 @@ P(\text{roll 1} \cup \text{roll 6}) = \frac{1}{6} + \frac{1}{6}  = \frac{2}{6}
 <section id="non-mutually-exclusive-events" class="slide level2" style="font-size: 65%;">
 <h2>Non-mutually exclusive events 🎲</h2>
 <p>Now consider:</p>
+<div class="fragment">
 <ul>
 <li>Event A: Rolling a 1 OR a <strong>6</strong></li>
 <li>Event B: Rolling an even number 2, 4, <strong>6</strong></li>
 </ul>
+</div>
 <h4 id="what-is-the-probability-of-event-a-or-b-taking-place">What is the probability of Event A or B taking place?</h4>
+<div class="fragment">
 <p><span class="math display">
 P(\text{A}) = \frac{1}{6} + \mathbf{\frac{1}{6}}  = \frac{2}{6}
 </span></p>
 <p><span class="math display">
 P(\text{B}) = \frac{1}{6} + \frac{1}{6} + \mathbf{\frac{1}{6}}  = \frac{3}{6}
 </span></p>
+</div>
+<div class="fragment">
 <p>So we just add these two events together right? 😏    <strong>NO!</strong></p>
 <p><span class="math display">
 P(\text{A} \cup \text{B}) = \frac{2}{6} + \frac{3}{6} = \frac{5}{6}\quad🙅‍♀️
 </span></p>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -490,15 +511,29 @@ P(\text{A} \cup \text{B}) = \frac{2}{6} + \frac{3}{6} = \frac{5}{6}\quad🙅‍�
 </section>
 <section id="intersection" class="slide level2" style="font-size: 70%;">
 <h2>Intersection 🎲</h2>
+<div class="fragment">
 <ul>
 <li>Event A: Rolling a 1 OR a <strong>6</strong></li>
 <li>Event B: Rolling an even number 2, 4, <strong>6</strong></li>
 </ul>
+</div>
+<div class="fragment">
 <p>Rolling a 6 satisfies both event conditions. This shared outcome is called <strong>intersection</strong> <span class="math inline">\cap</span> <span class="math display">
 P(\text{A}\cap \text{B})
 </span></p>
-
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-7-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:75.0%" alt="Venn diagram of die-roll events: A contains 1 and 6, B contains 2, 4 and 6, and their intersection contains 6."><div class="callout callout-tip callout-titled callout-style-default">
+</div>
+<div class="fragment">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-7-1.png" class="quarto-figure quarto-figure-center" style="width:75.0%" alt="Venn diagram of die-roll events: A contains 1 and 6, B contains 2, 4 and 6, and their intersection contains 6."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
@@ -516,25 +551,26 @@ P(\text{A}\cap \text{B})
 <h2>Non-mutually exclusive events 🎲</h2>
 <h4 id="what-is-the-probability-of-event-a-or-b-taking-place-1">What is the probability of Event A or B taking place?</h4>
 <div class="columns" style="align-items: flex-start; gap: 1.5rem; margin-top: 1.2em; margin-bottom: 1em;">
-<div class="column" style="width: 31%; text-align: center;">
+<div class="column fragment" style="width: 31%; text-align: center;">
 <p><strong>Event A</strong><br>
 Roll a 1 or <strong>6</strong></p>
 <p><span class="math display">
 P(\text{A}) = \frac{2}{6}
 </span></p>
-</div><div class="column" style="width: 31%; text-align: center;">
+</div><div class="column fragment" style="width: 31%; text-align: center;">
 <p><strong>Event B</strong><br>
 Roll a 2, 4 or <strong>6</strong></p>
 <p><span class="math display">
 P(\text{B}) = \frac{3}{6}
 </span></p>
-</div><div class="column" style="width: 31%; text-align: center;">
+</div><div class="column fragment" style="width: 31%; text-align: center;">
 <p><strong>Shared outcome</strong><br>
 Roll a <strong>6</strong></p>
 <p><span class="math display">
 P(\text{A} \cap \text{B}) = \frac{1}{6}
 </span></p>
 </div></div>
+<div class="fragment">
 <p><span class="math display">
 \begin{aligned}
 P(\text{A} \cup \text{B})
@@ -543,6 +579,7 @@ P(\text{A} \cup \text{B})
   &amp;= \frac{4}{6}
 \end{aligned}
 </span></p>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -561,7 +598,7 @@ P(\text{A} \cup \text{B})
 <h2>Bringing it together</h2>
 <h4 id="what-is-the-probability-of-event-a-and-b-taking-place">What is the probability of Event A and B taking place?</h4>
 <div class="columns" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; margin-top: 0.5em;">
-<div class="column" style="width: auto; min-width: 0; text-align: center;">
+<div class="column fragment" style="width: auto; min-width: 0; text-align: center;">
 <p><span class="math display">
 \underbrace{P(A \cup B)}_{\text{Union}}
 </span></p>
@@ -574,7 +611,7 @@ P(\text{A} \cup \text{B})
 </div>
 </div>
 </div>
-</div><div class="column" style="width: auto; min-width: 0; text-align: center;">
+</div><div class="column fragment" style="width: auto; min-width: 0; text-align: center;">
 <p><span class="math display">
 =\underbrace{P(A) + P(B)}_{\text{Marginal probabilities}}
 </span></p>
@@ -587,7 +624,7 @@ P(\text{A} \cup \text{B})
 </div>
 </div>
 </div>
-</div><div class="column" style="width: auto; min-width: 0; text-align: center;">
+</div><div class="column fragment" style="width: auto; min-width: 0; text-align: center;">
 <p><span class="math display">
 -\underbrace{P(A \cap B)}_{\text{Joint probability}}
 </span></p>
@@ -1433,7 +1470,7 @@ f(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
 </blockquote>
 <div class="columns">
 <div class="column" style="width:50%;">
-<div style="font-size: 0.75em;">
+<div style="font-size: 0.90em;">
 <ul>
 <li><strong>Notations</strong> are used to represent a PDF’s <strong>features</strong>
 <ul>
@@ -1467,7 +1504,6 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 </div>
 <div class="callout-content">
 <ul>
-<li><strong>Population</strong> refers to all members of a group that you want to draw a conclusion upon.</li>
 <li><strong>Mean</strong> <span class="math inline">\mu</span> describes the central tendency or typical value</li>
 <li><strong>Standard deviation</strong> <span class="math inline">\sigma</span> describes the spread in the values</li>
 </ul>
@@ -1482,7 +1518,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div style="font-size: 70%;">
 <p>Continuous values have <strong>infinite</strong> number of possible values</p>
 <ul>
-<li>Not feasible to assign an exact probability for any single exact value e.g.&nbsp;165.210123 cm tall</li>
+<li>We can’t assign an exact probability for any single exact value e.g.&nbsp;165.210123 cm tall</li>
 <li>“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫</li>
 </ul>
 <p><strong>PDF</strong> reframes to:</p>
@@ -1500,12 +1536,12 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 </div>
 </div>
 </div>
-<div style="font-size: 60%;">
+<div style="font-size: 70%; text-align: center;">
 <p>PDFs in this unit:</p>
 <ul>
 <li>Normal (<span class="math inline">\mathcal{N}</span>)</li>
 <li>Standard Normal (<span class="math inline">Z</span>)</li>
-<li>Student’s <span class="math inline">t</span> (Week 4)</li>
+<li>Student’s <span class="math inline">t</span> (Week 3)</li>
 </ul>
 </div>
 </div></div>

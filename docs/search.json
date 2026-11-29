@@ -1278,42 +1278,42 @@
     "href": "week2/slides.html#what-is-probability",
     "title": "Probability and distributions",
     "section": "What is probability?",
-    "text": "What is probability?\n\nProbability is the mathematical measure of how likely an event is to happen\n\n\nValues range from 0 to 1\n\n\n         0 0.25 0.5 0.75 1   No chance Certain    More likely\n\n\nExpressed as a fraction, decimal or a percentage.\n\n\nP(\\text{Event}) = \\frac{\\text{Number of ways the event can happen}}{\\text{Total number of outcomes}}"
+    "text": "What is probability?\n\nProbability is the mathematical measure of how likely an event is to happen\n\n\n\nValues range from 0 to 1\n\n\n         0 0.25 0.5 0.75 1   No chance Certain    More likely\n\n\n\n\nExpressed as a fraction, decimal or a percentage.\n\n\nP(\\text{Event}) = \\frac{\\text{Number of ways the event can happen}}{\\text{Total number of outcomes}}"
   },
   {
     "objectID": "week2/slides.html#coinflip",
     "href": "week2/slides.html#coinflip",
     "title": "Probability and distributions",
     "section": "Coinflip 🪙",
-    "text": "Coinflip 🪙\nThere are two possible outcomes when flipping a fair coin:\n\n\nHeads (\\text{H})\n\nP(\\text{H}) = \\frac{1}{2} = 0.5\n\n\nTails (\\text{T})\n\nP(\\text{T}) = \\frac{1}{2} = 0.5\n\n\nMarginal probability is the probability of one event happening, regardless of anything else.\n\n\n\n\n\n\nTip\n\n\nAdding the marginal probabilities will always total to 1"
+    "text": "Coinflip 🪙\nThere are two possible outcomes when flipping a fair coin:\n\n\nHeads (\\text{H})\n\nP(\\text{H}) = \\frac{1}{2} = 0.5\n\n\nTails (\\text{T})\n\nP(\\text{T}) = \\frac{1}{2} = 0.5\n\n\n\nMarginal probability is the probability of one event happening, regardless of anything else.\n\n\n\n\n\n\n\nTip\n\n\nAdding the marginal probabilities will always total to 1"
   },
   {
     "objectID": "week2/slides.html#mutually-exclusive-events",
     "href": "week2/slides.html#mutually-exclusive-events",
     "title": "Probability and distributions",
     "section": "Mutually exclusive events 🎲",
-    "text": "Mutually exclusive events 🎲\n\nThere are 6 only possible outcomes in a rolling a fair, 6-sided die.\nWhat is the probability of rolling a 1 OR a 6?\nA single roll cannot produce both 1 and 6 = mutually exclusive event\n\nP(\\text{roll 1}) = \\frac{1}{6}\nP(\\text{roll 6}) = \\frac{1}{6}\n\n\nThe probability of A OR B is called the union, represented by \\cup \nP(\\text{roll 1} \\cup \\text{roll 6}) = \\frac{1}{6} + \\frac{1}{6}  = \\frac{2}{6}\n\n\n\n\n\n\n\nTip\n\n\nWhen two events are mutually exclusive (cannot happen together), add their probabilities to calculate the probability of either event occurring."
+    "text": "Mutually exclusive events 🎲\n\n\nThere are 6 only possible outcomes in a rolling a fair, 6-sided die.\nWhat is the probability of rolling a 1 OR a 6?\n\n\n\n\nA single roll cannot produce both 1 and 6 = mutually exclusive event\n\nP(\\text{roll 1}) = \\frac{1}{6}\nP(\\text{roll 6}) = \\frac{1}{6}\n\n\n\n\n\nThe probability of A OR B is called the union, represented by \\cup \nP(\\text{roll 1} \\cup \\text{roll 6}) = \\frac{1}{6} + \\frac{1}{6}  = \\frac{2}{6}\n\n\n\n\n\n\n\n\nTip\n\n\nWhen two events are mutually exclusive (cannot happen together), add their probabilities to calculate the probability of either event occurring."
   },
   {
     "objectID": "week2/slides.html#non-mutually-exclusive-events",
     "href": "week2/slides.html#non-mutually-exclusive-events",
     "title": "Probability and distributions",
     "section": "Non-mutually exclusive events 🎲",
-    "text": "Non-mutually exclusive events 🎲\nNow consider:\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\nWhat is the probability of Event A or B taking place?\n\nP(\\text{A}) = \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{2}{6}\n\n\nP(\\text{B}) = \\frac{1}{6} + \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{3}{6}\n\nSo we just add these two events together right? 😏    NO!\n\nP(\\text{A} \\cup \\text{B}) = \\frac{2}{6} + \\frac{3}{6} = \\frac{5}{6}\\quad🙅‍♀️\n\n\n\n\n\n\n\nTip\n\n\nThese events are not mutually exclusive , because rolling 6 satisfies both event conditions. Adding them will double count rolling 6!"
+    "text": "Non-mutually exclusive events 🎲\nNow consider:\n\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\n\nWhat is the probability of Event A or B taking place?\n\n\nP(\\text{A}) = \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{2}{6}\n\n\nP(\\text{B}) = \\frac{1}{6} + \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{3}{6}\n\n\n\nSo we just add these two events together right? 😏    NO!\n\nP(\\text{A} \\cup \\text{B}) = \\frac{2}{6} + \\frac{3}{6} = \\frac{5}{6}\\quad🙅‍♀️\n\n\n\n\n\n\n\n\nTip\n\n\nThese events are not mutually exclusive , because rolling 6 satisfies both event conditions. Adding them will double count rolling 6!"
   },
   {
     "objectID": "week2/slides.html#intersection",
     "href": "week2/slides.html#intersection",
     "title": "Probability and distributions",
     "section": "Intersection 🎲",
-    "text": "Intersection 🎲\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\nRolling a 6 satisfies both event conditions. This shared outcome is called intersection \\cap \nP(\\text{A}\\cap \\text{B})\n\n\n\n\n\n\n\n\nTip\n\n\nThe probability of Event A AND Event B taking place is called the joint probability"
+    "text": "Intersection 🎲\n\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\n\n\nRolling a 6 satisfies both event conditions. This shared outcome is called intersection \\cap \nP(\\text{A}\\cap \\text{B})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe probability of Event A AND Event B taking place is called the joint probability"
   },
   {
     "objectID": "week2/slides.html#non-mutually-exclusive-events-1",
     "href": "week2/slides.html#non-mutually-exclusive-events-1",
     "title": "Probability and distributions",
     "section": "Non-mutually exclusive events 🎲",
-    "text": "Non-mutually exclusive events 🎲\nWhat is the probability of Event A or B taking place?\n\n\nEvent A\nRoll a 1 or 6\n\nP(\\text{A}) = \\frac{2}{6}\n\n\nEvent B\nRoll a 2, 4 or 6\n\nP(\\text{B}) = \\frac{3}{6}\n\n\nShared outcome\nRoll a 6\n\nP(\\text{A} \\cap \\text{B}) = \\frac{1}{6}\n\n\n\n\\begin{aligned}\nP(\\text{A} \\cup \\text{B})\n  &= P(\\text{A}) + P(\\text{B}) - P(\\text{A} \\cap \\text{B}) \\\\\n  &= \\frac{2}{6} + \\frac{3}{6} - \\frac{1}{6} \\\\\n  &= \\frac{4}{6}\n\\end{aligned}\n\n\n\n\n\n\n\nSolution\n\n\nWe need to subtract the intersection from the calculation to avoid double counting."
+    "text": "Non-mutually exclusive events 🎲\nWhat is the probability of Event A or B taking place?\n\n\nEvent A\nRoll a 1 or 6\n\nP(\\text{A}) = \\frac{2}{6}\n\n\nEvent B\nRoll a 2, 4 or 6\n\nP(\\text{B}) = \\frac{3}{6}\n\n\nShared outcome\nRoll a 6\n\nP(\\text{A} \\cap \\text{B}) = \\frac{1}{6}\n\n\n\n\n\\begin{aligned}\nP(\\text{A} \\cup \\text{B})\n  &= P(\\text{A}) + P(\\text{B}) - P(\\text{A} \\cap \\text{B}) \\\\\n  &= \\frac{2}{6} + \\frac{3}{6} - \\frac{1}{6} \\\\\n  &= \\frac{4}{6}\n\\end{aligned}\n\n\n\n\n\n\n\n\nSolution\n\n\nWe need to subtract the intersection from the calculation to avoid double counting."
   },
   {
     "objectID": "week2/slides.html#bringing-it-together",
@@ -1460,14 +1460,14 @@
     "href": "week2/slides.html#probability-density-function",
     "title": "Probability and distributions",
     "section": "Probability density function",
-    "text": "Probability density function\n\nA probability density function describes how likely a continuous variable is to fall within a specific range of values\n\n\n\n\n\nNotations are used to represent a PDF’s features\n\n\\mathcal{N} is a family of distributions\n\\mu mean; \\sigma SD encode the shape of the distribution\n\n\n\nX \\sim \\overbrace{\\mathcal{N}}^{\\text{family}}(\\underbrace{\\mu, \\sigma}_{\\text{features}})\n\n\n\n\n\n\n\n\n\n\n\n\nThe area under the probability curve sums to 1\n\n\n\n\n\n\n\nRecall\n\n\n\nPopulation refers to all members of a group that you want to draw a conclusion upon.\nMean \\mu describes the central tendency or typical value\nStandard deviation \\sigma describes the spread in the values"
+    "text": "Probability density function\n\nA probability density function describes how likely a continuous variable is to fall within a specific range of values\n\n\n\n\n\nNotations are used to represent a PDF’s features\n\n\\mathcal{N} is a family of distributions\n\\mu mean; \\sigma SD encode the shape of the distribution\n\n\n\nX \\sim \\overbrace{\\mathcal{N}}^{\\text{family}}(\\underbrace{\\mu, \\sigma}_{\\text{features}})\n\n\n\n\n\n\n\n\n\n\n\n\nThe area under the probability curve sums to 1\n\n\n\n\n\n\n\nRecall\n\n\n\nMean \\mu describes the central tendency or typical value\nStandard deviation \\sigma describes the spread in the values"
   },
   {
     "objectID": "week2/slides.html#probability-density-function---why",
     "href": "week2/slides.html#probability-density-function---why",
     "title": "Probability and distributions",
     "section": "Probability density function - why?",
-    "text": "Probability density function - why?\n\n\n\nContinuous values have infinite number of possible values\n\nNot feasible to assign an exact probability for any single exact value e.g. 165.210123 cm tall\n“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫\n\nPDF reframes to:\n\n“What is the probability a person is between 160 cm and 170 cm tall?”\n\n\n\n\n\n\n\n\n\n\n\n\n\nPDFs in this unit:\n\nNormal (\\mathcal{N})\nStandard Normal (Z)\nStudent’s t (Week 4)"
+    "text": "Probability density function - why?\n\n\n\nContinuous values have infinite number of possible values\n\nWe can’t assign an exact probability for any single exact value e.g. 165.210123 cm tall\n“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫\n\nPDF reframes to:\n\n“What is the probability a person is between 160 cm and 170 cm tall?”\n\n\n\n\n\n\n\n\n\n\n\n\n\nPDFs in this unit:\n\nNormal (\\mathcal{N})\nStandard Normal (Z)\nStudent’s t (Week 3)"
   },
   {
     "objectID": "week2/slides.html#normal-distribution",
