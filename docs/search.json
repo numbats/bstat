@@ -1291,15 +1291,15 @@
     "objectID": "week2/slides.html#mutually-exclusive-events",
     "href": "week2/slides.html#mutually-exclusive-events",
     "title": "Probability and distributions",
-    "section": "Mutually exclusive events 🎲",
-    "text": "Mutually exclusive events 🎲\n\n\nThere are 6 only possible outcomes in a rolling a fair, 6-sided die.\nWhat is the probability of rolling a 1 OR a 6?\n\n\n\n\nA single roll cannot produce both 1 and 6 = mutually exclusive event\n\nP(\\text{roll 1}) = \\frac{1}{6}\nP(\\text{roll 6}) = \\frac{1}{6}\n\n\n\n\n\nThe probability of A OR B is called the union, represented by \\cup \nP(\\text{roll 1} \\cup \\text{roll 6}) = \\frac{1}{6} + \\frac{1}{6}  = \\frac{2}{6}\n\n\n\n\n\n\n\n\nTip\n\n\nWhen two events are mutually exclusive (cannot happen together), add their probabilities to calculate the probability of either event occurring."
+    "section": "Mutually exclusive events 🎲 📝",
+    "text": "Mutually exclusive events 🎲 📝\n\n\nThere are 6 only possible outcomes in a rolling a fair, 6-sided die.\nWhat is the probability of rolling a 1 OR a 6?\n\n\n\n\nA single roll cannot produce both 1 and 6 = mutually exclusive event\n\nP(\\text{roll 1}) = \\frac{1}{6}\nP(\\text{roll 6}) = \\frac{1}{6}\n\n\n\n\n\nThe probability of A OR B is called the union, represented by \\cup \nP(\\text{roll 1} \\cup \\text{roll 6}) = \\frac{1}{6} + \\frac{1}{6}  = \\frac{2}{6}\n\n\n\n\n\n\n\n\nTip\n\n\nWhen two events are mutually exclusive (cannot happen together), add their probabilities to calculate the probability of either event occurring."
   },
   {
     "objectID": "week2/slides.html#non-mutually-exclusive-events",
     "href": "week2/slides.html#non-mutually-exclusive-events",
     "title": "Probability and distributions",
-    "section": "Non-mutually exclusive events 🎲",
-    "text": "Non-mutually exclusive events 🎲\nNow consider:\n\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\n\nWhat is the probability of Event A or B taking place?\n\n\nP(\\text{A}) = \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{2}{6}\n\n\nP(\\text{B}) = \\frac{1}{6} + \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{3}{6}\n\n\n\nSo we just add these two events together right? 😏    NO!\n\nP(\\text{A} \\cup \\text{B}) = \\frac{2}{6} + \\frac{3}{6} = \\frac{5}{6}\\quad🙅‍♀️\n\n\n\n\n\n\n\n\nTip\n\n\nThese events are not mutually exclusive , because rolling 6 satisfies both event conditions. Adding them will double count rolling 6!"
+    "section": "Non-mutually exclusive events 🎲 📝",
+    "text": "Non-mutually exclusive events 🎲 📝\nNow consider:\n\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\n\nWhat is the probability of Event A or B taking place?\n\n\nP(\\text{A}) = \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{2}{6}\n\n\nP(\\text{B}) = \\frac{1}{6} + \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{3}{6}\n\n\n\nSo we just add these two events together right? 😏    NO!\n\nP(\\text{A} \\cup \\text{B}) = \\frac{2}{6} + \\frac{3}{6} = \\frac{5}{6}\\quad🙅‍♀️\n\n\n\n\n\n\n\n\nTip\n\n\nThese events are not mutually exclusive , because rolling 6 satisfies both event conditions. Adding them will double count rolling 6!"
   },
   {
     "objectID": "week2/slides.html#intersection",
@@ -1382,8 +1382,8 @@
     "objectID": "week2/slides.html#conditional-probability",
     "href": "week2/slides.html#conditional-probability",
     "title": "Probability and distributions",
-    "section": "Conditional probability",
-    "text": "Conditional probability\n\nProbability of an event occuring given that another event has already happened\n\n\n\nE: Does moderate exercise\nH: Has heart disease.\nExpressed as:\n\nP(\\text{E} \\mid \\text{H}) = \\frac{\\overbrace{P(\\text{E} \\cap \\text{H})}^{\\text{Intersection}}}{P(\\text{H})}\n\n\n\n       E H E ∩ H  Intersection: both events occur\n\n\n\n\n\n\n\n\nTip\n\n\n\nRecall that the intersection is the joint probability of Event E and H occuring\nEvent E is conditional on Event H"
+    "section": "Conditional probability 📝",
+    "text": "Conditional probability 📝\n\nProbability of an event occuring given that another event has already happened\n\n\n\nE: Does moderate exercise\nH: Has heart disease.\nExpressed as:\n\nP(\\text{E} \\mid \\text{H}) = \\frac{\\overbrace{P(\\text{E} \\cap \\text{H})}^{\\text{Intersection}}}{P(\\text{H})}\n\n\n\n       E H E ∩ H  Intersection: both events occur\n\n\n\n\n\n\n\n\nTip\n\n\n\nRecall that the intersection is the joint probability of Event E and H occuring\nEvent E is conditional on Event H"
   },
   {
     "objectID": "week2/slides.html#conditional-probability-1",
@@ -1424,8 +1424,8 @@
     "objectID": "week2/slides.html#independent-events-x",
     "href": "week2/slides.html#independent-events-x",
     "title": "Probability and distributions",
-    "section": "Independent events 🎲 x 🎲",
-    "text": "Independent events 🎲 x 🎲\n\nTwo events are independent if knowing that one event occurred does not change the probability of the other.\n\n\n\n\nIf Heart disease and Exercise are independent (i.e. they don’t affect each other) then: \n\nE: moderate exercise; H: has heart disease.\n\nP(\\text{E} \\mid \\text{H}) = P(\\text{E})"
+    "section": "Independent events 🎲 x 🎲 📝",
+    "text": "Independent events 🎲 x 🎲 📝\n\nTwo events are independent if knowing that one event occurred does not change the probability of the other.\n\n\n\n\nIf Heart disease and Exercise are independent (i.e. they don’t affect each other) then: \n\nE: moderate exercise; H: has heart disease.\n\nP(\\text{E} \\mid \\text{H}) = P(\\text{E})"
   },
   {
     "objectID": "week2/slides.html#independent-events-x-1",
