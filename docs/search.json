@@ -2394,25 +2394,39 @@
     "text": "Anatomy of a CI\n\n\\bar x\\pm z^* \\times \\text{SE}\n\n\n\n\n\nCalculate the z^* threshold (inverse) values at your confidence level\n\n\nz^* = NORM.S.INV(0.95/2) =1.96\n\\bar x\\pm 1.96 \\times \\text{SE}\n\n\nSubstitute your \\bar x and SE \nInterpret your CI\n\n\nWe are 95% confident that the true population value \\mu lies between \\bar x -1.96 \\times SE and \\bar x  +1.96 \\times SE"
   },
   {
-    "objectID": "week3/slides.html#an-concrete-example-of-ci",
-    "href": "week3/slides.html#an-concrete-example-of-ci",
+    "objectID": "week3/slides.html#calculating-a-ci---watch-me",
+    "href": "week3/slides.html#calculating-a-ci---watch-me",
     "title": "Sampling and estimation",
-    "section": "An concrete example of CI",
-    "text": "An concrete example of CI\nOur sample mean for price of a cup of boba = $10.95 Our sample size n = 5 Our SD s = $1.20\nWhat is our 95% confidence interval for the average r"
+    "section": "Calculating a CI - Watch me 👀",
+    "text": "Calculating a CI - Watch me 👀\nOur sample mean \\bar x for price of a cup of boba = $10.95\nOur sample size n = 5\nOur SD s = $1.20\n\nWhat is our 95% confidence interval for the average price of a cup of boba 🧋\n\nDenisty plot with 95% shaded\nGive excel instructions\nSolution in callout-tip"
   },
   {
     "objectID": "week3/slides.html#different-levels-of-confidence",
     "href": "week3/slides.html#different-levels-of-confidence",
     "title": "Sampling and estimation",
     "section": "Different levels of confidence",
-    "text": "Different levels of confidence"
+    "text": "Different levels of confidence\nWhy don’t researchers simply use 99.9% confidence intervals for everything?\n\nPlot to compare 90%, 95%, 99%\n\n\n\n\n\n\n\nTip\n\n\nBecause the higher the confidence level, the wider the interval becomes, making estimates less precise and potentially less useful for decision-making."
   },
   {
-    "objectID": "week3/slides.html#what-if-dont-have-a-sd",
-    "href": "week3/slides.html#what-if-dont-have-a-sd",
+    "objectID": "week3/slides.html#calculating-a-ci---you-try",
+    "href": "week3/slides.html#calculating-a-ci---you-try",
     "title": "Sampling and estimation",
-    "section": "What if don’t have a SD?",
-    "text": "What if don’t have a SD?"
+    "section": "Calculating a CI - You try ✏️",
+    "text": "Calculating a CI - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nSuppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: (n=10) - Sample mean: ({x}=$184.40) - Sample standard deviation: (s=$79.98)\nConstruct a 90% confidence interval for the population mean resale price of a GA concert ticket."
+  },
+  {
+    "objectID": "week3/slides.html#what-if-dont-have-a-population-sd",
+    "href": "week3/slides.html#what-if-dont-have-a-population-sd",
+    "title": "Sampling and estimation",
+    "section": "What if don’t have a population SD?",
+    "text": "What if don’t have a population SD?\n\nMermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
+  },
+  {
+    "objectID": "week3/slides.html#z-vs-t-distribution",
+    "href": "week3/slides.html#z-vs-t-distribution",
+    "title": "Sampling and estimation",
+    "section": "Z vs t distribution",
+    "text": "Z vs t distribution"
   },
   {
     "objectID": "week3/slides.html#source-page-045",
