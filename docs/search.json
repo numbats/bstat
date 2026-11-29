@@ -1397,28 +1397,28 @@
     "href": "week2/slides.html#two-way-table-probability---row-total---watch-me",
     "title": "Probability and distributions",
     "section": "Two-way table (probability) - % Row total - Watch me 👀",
-    "text": "Two-way table (probability) - % Row total - Watch me 👀\nOf those with heart disease, what is the probability that someone exercises moderately? P(E_{\\text{Mod}} \\mid H_{\\text{Yes}})\n\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Row Total. Format the values as percentages with two decimal places."
+    "text": "Two-way table (probability) - % Row total - Watch me 👀\nOf those with heart disease, what is the probability that someone exercises moderately? P(E_{\\text{Mod}} \\mid H_{\\text{Yes}})\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Row Total. Format the values as percentages with two decimal places."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability",
     "href": "week2/slides.html#two-way-table-probability",
     "title": "Probability and distributions",
     "section": "Two-way table (probability)",
-    "text": "Two-way table (probability)\n\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n63.25%\n36.75%\n100.00%\n\n\nYes\n83.65%\n16.35%\n100.00%\n\n\nTotal\n64.32%\n35.68%\n100.00%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people with heart disease, 43 of 263 exercise moderately: P(E_{\\text{Mod}} \\mid H_{\\text{Yes}}) = 43/263 = \\mathbf{16.35\\%}. Use the Yes row total as the denominator."
+    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n63.25%\n36.75%\n100.00%\n\n\nYes\n83.65%\n16.35%\n100.00%\n\n\nTotal\n64.32%\n35.68%\n100.00%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people with heart disease, 43 of 263 exercise moderately: P(E_{\\text{Mod}} \\mid H_{\\text{Yes}}) = 43/263 = \\mathbf{16.35\\%}. Use the Yes row total as the denominator."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability---column-total---you-try",
     "href": "week2/slides.html#two-way-table-probability---column-total---you-try",
     "title": "Probability and distributions",
     "section": "Two-way table (probability) - % Column Total - You try ✏️",
-    "text": "Two-way table (probability) - % Column Total - You try ✏️\n\n \nWhat is the probability that someone does not have heart disease, given that they do minimal exercise? P(H_{\\text{No}} \\mid E_{\\text{Min}})\n\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Column Total. Format the values as percentages with two decimal places."
+    "text": "Two-way table (probability) - % Column Total - You try ✏️\n\n \nWhat is the probability that someone does not have heart disease, given that they do minimal exercise? P(H_{\\text{No}} \\mid E_{\\text{Min}})\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Column Total. Format the values as percentages with two decimal places."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability-1",
     "href": "week2/slides.html#two-way-table-probability-1",
     "title": "Probability and distributions",
     "section": "Two-way table (probability)",
-    "text": "Two-way table (probability)\n\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n93.16%\n97.59%\n94.74%\n\n\nYes\n6.84%\n2.41%\n5.26%\n\n\nTotal\n100.00%\n100.00%\n100.00%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people who do minimal exercise, 2,996 of 3,216 do not have heart disease: P(H_{\\text{No}} \\mid E_{\\text{Min}}) = 2{,}996/3{,}216 = \\mathbf{93.16\\%}. Use the Minimal column total as the denominator."
+    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n93.16%\n97.59%\n94.74%\n\n\nYes\n6.84%\n2.41%\n5.26%\n\n\nTotal\n100.00%\n100.00%\n100.00%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people who do minimal exercise, 2,996 of 3,216 do not have heart disease: P(H_{\\text{No}} \\mid E_{\\text{Min}}) = 2{,}996/3{,}216 = \\mathbf{93.16\\%}. Use the Minimal column total as the denominator."
   },
   {
     "objectID": "week2/slides.html#independent-events-x",
@@ -1467,7 +1467,7 @@
     "href": "week2/slides.html#probability-density-function---why",
     "title": "Probability and distributions",
     "section": "Probability density function - why?",
-    "text": "Probability density function - why?\n\n\n\nContinuous values have infinite number of possible values\n\n\nWe can’t assign an exact probability for any single exact value e.g. 165.210123 cm tall\n“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫\n\n\nPDF reframes to:\n\n“What is the probability a person is between 160 cm and 170 cm tall?”\n\n\n\n\n\n\n\n\n\n\n\n\n\nPDFs in this unit:\n\nNormal (\\mathcal{N})\nStandard Normal (Z)\nStudent’s t (Week 3)"
+    "text": "Probability density function - why?\n\n\n\nContinuous values have infinite number of possible values\n\n\nWe can’t assign an exact probability for any single exact value e.g. 165.210123 cm tall\n“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫\n\n\n\nPDF reframes to:\n\n“What is the probability a person is between 160 cm and 170 cm tall?”\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPDFs in this unit:\n\nNormal (\\mathcal{N})\nStandard Normal (Z)\nStudent’s t (Week 3)"
   },
   {
     "objectID": "week2/slides.html#normal-distribution",
@@ -1481,7 +1481,7 @@
     "href": "week2/slides.html#standard-normal-distribution",
     "title": "Probability and distributions",
     "section": "Standard Normal distribution",
-    "text": "Standard Normal distribution\n\n\n\n\n\n\n\n\n\n\n\n\nNotation: Z \\sim \\mathcal{N}(\\overbrace{0}^{\\text{Mean}},\\overbrace{1}^{\\text{SD}})\n\\mu = 0 ; \\sigma = 1\n\n\n\n=NORM.S.DIST(z, cumulative)\n\nz: the cutoff on the horizontal axis. z = 0\ncumulative\n\nTRUE gives the shaded area to the left of z\nFALSE gives the curve’s height at z = 0\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nAlso known as the** Z distribution** and the values as z-scores\nStandard normal is exactly the same as Normal only with fixed mean = 0 and SD = 1"
+    "text": "Standard Normal distribution\n\n\n\n\n\n\n\n\n\n\n\n\nNotation: Z \\sim \\mathcal{N}(\\overbrace{0}^{\\text{Mean}},\\overbrace{1}^{\\text{SD}})\n\\mu = 0 ; \\sigma = 1\n\n\n\n=NORM.S.DIST(z, cumulative)\n\nz: the cutoff on the horizontal axis. z = 0\ncumulative\n\nTRUE gives the shaded area to the left of z\nFALSE gives the curve’s height at z = 0\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nAlso known as the Z distribution and the values as z-scores\nStandard normal is exactly the same as Normal only with fixed mean = 0 and SD = 1"
   },
   {
     "objectID": "week2/slides.html#finding-the-shaded-region",
@@ -1530,7 +1530,7 @@
     "href": "week2/slides.html#finding-the-inverse-z---you-try",
     "title": "Probability and distributions",
     "section": "Finding the inverse (Z) - You try ✏️",
-    "text": "Finding the inverse (Z) - You try ✏️\n\n \n\nWhich z score has 95% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(0.95) gives z\\approx1.645."
+    "text": "Finding the inverse (Z) - You try ✏️\n\n \nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value\n\nWhich z score has 95% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(0.95) gives z\\approx1.645."
   },
   {
     "objectID": "week2/slides.html#finding-the-inverse-z---trick-question",
