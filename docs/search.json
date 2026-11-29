@@ -2275,39 +2275,11 @@
     "text": "Central Limit Theorem (CLT)\n\n\nThe CLT states that the sample distribution approximates a Normal distribution as the sample size grows large, regardless of the original population’s shape1\n\n\n\n\n\nWhy do we care? 🤷🏻‍♀️\n\nIt allows us to use Normal-based techniques even when raw data is skewed\nBUT we need a sufficiently large sample size (n &gt; 30)\n\n\n\n\n\n\n\n\n\nBunnies, Dragons and the ‘Normal’ World: Central Limit Theorem | The New York Times"
   },
   {
-    "objectID": "week3/slides.html#source-page-045",
-    "href": "week3/slides.html#source-page-045",
+    "objectID": "week3/slides.html#clt-in-practice",
+    "href": "week3/slides.html#clt-in-practice",
     "title": "Sampling and estimation",
-    "section": "",
-    "text": "Task 3: Call Centre Performance Analysis (in your own time) A telecommunications company closely monitors its call-centre operations to maintain high service standards. According to company reports, the average call handling time is 6.5 minutes, with a standard deviation of 1.2 minutes. To verify whether daily performance aligns with expectations, a team leader reviews a random sample of 16 customer calls from the previous shift. Assuming the company’s claim is accurate and call handling times are normally distributed, the probability that the sample mean of the 16 calls falls between 6.0 and 7.0 minutes is 0.9044. Is this probability calculation valid given the small sample size (n = 16)?Support your explanation with a discussion of population distribution, sample size, and whether the Central Limit Theorem is required in this case.\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 14"
-  },
-  {
-    "objectID": "week3/slides.html#source-page-015",
-    "href": "week3/slides.html#source-page-015",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "15\nSolutions for Task 3: Call Centre Performance Analysis (in your own time) A telecommunications company closely monitors its call-centre operations to maintain high service standards. According to company reports, the average call handling time is 6.5 minutes, with a standard deviation of 1.2 minutes. To verify whether daily performance aligns with expectations, a team leader reviews a random sample of 16 customer calls from the previous shift. Assuming the company’s claim is accurate and call handling times are normally distributed, the probability that the sample mean of the 16 calls falls between 6.0 and 7.0 minutes is 0.9044. Is this probability calculation valid given the small sample size (n = 16)?Support your explanation with a discussion of population distribution, sample size, and whether the Central Limit Theorem is required in this case. Yes the answer is valid. Although the sample size is only 16, the parent population is normally distributed. We can assume that the mean of the random sample is also normally distributed. Therefore, CLT is not required. In other words, since X ~ Nμ,σ2 then X ~ Nμ,σ2n\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 15\n\nVisual from source page 15."
-  },
-  {
-    "objectID": "week3/slides.html#source-page-022",
-    "href": "week3/slides.html#source-page-022",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 22"
-  },
-  {
-    "objectID": "week3/slides.html#source-page-023",
-    "href": "week3/slides.html#source-page-023",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 23\n\nVisual from source page 23."
-  },
-  {
-    "objectID": "week3/slides.html#source-page-024",
-    "href": "week3/slides.html#source-page-024",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "X-t79, 0.025sn &lt; μ&lt; X+t79, 0.025sn\n\nCritical Value: t79, 0.025=t.inv.2t(0.05,79)\n \n= 1.99045\n Task 4: Estimating the Average Outstanding Balance\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 24\n\n\n\n\n\nVisual from source page 24.\n\n\n\n\n\n\nVisual from source page 24.\n\n\n\n\n\n\n\n\nVisual from source page 24."
+    "section": "CLT in practice",
+    "text": "CLT in practice\nTask 3: Call Centre Performance Analysis (in your own time) A telecommunications company closely monitors its call-centre operations to maintain high service standards. According to company reports, the average call handling time is 6.5 minutes, with a standard deviation of 1.2 minutes. To verify whether daily performance aligns with expectations, a team leader reviews a random sample of 16 customer calls from the previous shift. Assuming the company’s claim is accurate and call handling times are normally distributed, the probability that the sample mean of the 16 calls falls between 6.0 and 7.0 minutes is 0.9044. Is this probability calculation valid given the small sample size (n = 16)?Support your explanation with a discussion of population distribution, sample size, and whether the Central Limit Theorem is required in this case.\nSupport your explanation with a discussion of population distribution, sample size, and whether the Central Limit Theorem is required in this case. Yes the answer is valid. Although the sample size is only 16, the parent population is normally distributed. We can assume that the mean of the random sample is also normally distributed. Therefore, CLT is not required. In other words, since X ~ Nμ,σ2 then X ~ Nμ,σ2n"
   },
   {
     "objectID": "week3/slides.html#putting-theory-to-practice",
@@ -2464,6 +2436,27 @@
     "text": "Z vs t distribution"
   },
   {
+    "objectID": "week3/slides.html#what-if-i-dont-know-if-the-population-is-normal-or-not",
+    "href": "week3/slides.html#what-if-i-dont-know-if-the-population-is-normal-or-not",
+    "title": "Sampling and estimation",
+    "section": "What if I don’t know if the population is normal or not?",
+    "text": "What if I don’t know if the population is normal or not?"
+  },
+  {
+    "objectID": "week3/slides.html#source-page-022",
+    "href": "week3/slides.html#source-page-022",
+    "title": "Sampling and estimation",
+    "section": "",
+    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 22"
+  },
+  {
+    "objectID": "week3/slides.html#source-page-023",
+    "href": "week3/slides.html#source-page-023",
+    "title": "Sampling and estimation",
+    "section": "",
+    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance\n\n\n\n\n\nVisual from source page 25.\n\n\n\n\n\n\nVisual from source page 25."
+  },
+  {
     "objectID": "week3/slides.html#proportion-data",
     "href": "week3/slides.html#proportion-data",
     "title": "Sampling and estimation",
@@ -2511,13 +2504,6 @@
     "title": "Sampling and estimation",
     "section": "",
     "text": "21\nIf the standard deviation (σ) ↑, spread of the distribution is larger (assuming all other factors remain unchanged) standard error std deviationn ↑, width ↑, estimate is less precise If the sample size (n) ↑, standard error std deviationn ↓, width ↓, estimate is more precise (assuming all other factors remain unchanged) The bigger the sample, the more information we have to increase the precision of the interval estimate of the sample mean, the narrower the interval. Factors that affect the width of a Confidence Interval Estimate \nx\\pm{}Z\\alpha{}/2\\sigma{}n\n \nIf the level of confidence (1-\\alpha{}) ↑,\n critical value changes, width ↑ , the estimate is less precise (assuming all other factors remain unchanged) The more confident we are, the more values we need to include in our confidence interval, the wider the interval.\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 21\n\n\n\n\n\nVisual from source page 21.\n\n\n\n\n\n\nVisual from source page 21.\n\n\n\n\n\n\n\n\nVisual from source page 21.\n\n\n\n\n\n\nVisual from source page 21."
-  },
-  {
-    "objectID": "week3/slides.html#source-page-025",
-    "href": "week3/slides.html#source-page-025",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "X-t79, 0.025sn &lt; μ&lt; X+t79, 0.025sn\nTask 4: Estimating the Average Outstanding Balance 86.05-1.99022.3880 &lt; μ&lt; 86.05+1.99022.3880 (81.06957 &lt; μ&lt; 91.03043) We are 95% confident that the true mean outstanding account balance is estimated, on average, to lie between $81.07 - $91.03 X Bar 86.05 Std deviation 22.38 Sample size 80 Std Error 2.502160067 Critical Value (t) 1.99045021 LL 81.06957497 UL 91.03042503\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 25\n\n\n\n\n\nVisual from source page 25.\n\n\n\n\n\n\nVisual from source page 25."
   },
   {
     "objectID": "week3/slides.html#source-page-026",
