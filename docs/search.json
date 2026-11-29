@@ -1376,7 +1376,7 @@
     "href": "week2/slides.html#does-knowing-something-change-the-probability",
     "title": "Probability and distributions",
     "section": "Does knowing something change the probability?",
-    "text": "Does knowing something change the probability?\nWhat is the probability that a randomly selected person exercises moderately?  \nP(E_{\\text{Mod}}) = 35.68\\%\n Well… what if this person already has heart disease?\n\n\n\nHeart disease\nMinimal exercise\nModerate exercise\nTotal\n\n\n\n\nNo\n59.92%\n34.82%\n94.74%\n\n\nYes\n4.40%\n0.86%\n5.26%\n\n\nTotal\n64.32%\n35.68%\n100%\n\n\n\n\n\n\n\n\n\nTip\n\n\nKnowing the randomly selection person has heart disease changes the pool of possible outcomes or denominator for our probability calculations"
+    "text": "Does knowing something change the probability?\nWhat is the probability that a randomly selected person exercises moderately?  \nP(E_{\\text{Mod}}) = 35.68\\%\n\n\nWell… what if this person already has heart disease?\n\n\n\nHeart disease\nMinimal exercise\nModerate exercise\nTotal\n\n\n\n\nNo\n59.92%\n34.82%\n94.74%\n\n\nYes\n4.40%\n0.86%\n5.26%\n\n\nTotal\n64.32%\n35.68%\n100%\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nKnowing the randomly selection person has heart disease changes the pool of possible outcomes or denominator for our probability calculations"
   },
   {
     "objectID": "week2/slides.html#conditional-probability",
@@ -1397,35 +1397,35 @@
     "href": "week2/slides.html#two-way-table-probability---row-total---watch-me",
     "title": "Probability and distributions",
     "section": "Two-way table (probability) - % Row total - Watch me 👀",
-    "text": "Two-way table (probability) - % Row total - Watch me 👀\nOf those with heart disease, what is the probability that someone exercises moderately? P(E_{\\text{Mod}} \\mid H_{\\text{Yes}})\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Row Total. Format the values as percentages with two decimal places."
+    "text": "Two-way table (probability) - % Row total - Watch me 👀\nOf those with heart disease, what is the probability that someone exercises moderately? P(E_{\\text{Mod}} \\mid H_{\\text{Yes}})\n\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Row Total. Format the values as percentages with two decimal places."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability",
     "href": "week2/slides.html#two-way-table-probability",
     "title": "Probability and distributions",
     "section": "Two-way table (probability)",
-    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n63.25%\n36.75%\n100.00%\n\n\nYes\n83.65%\n16.35%\n100.00%\n\n\nTotal\n64.32%\n35.68%\n100.00%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people with heart disease, 43 of 263 exercise moderately: P(E_{\\text{Mod}} \\mid H_{\\text{Yes}}) = 43/263 = \\mathbf{16.35\\%}. Use the Yes row total as the denominator."
+    "text": "Two-way table (probability)\n\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n63.25%\n36.75%\n100.00%\n\n\nYes\n83.65%\n16.35%\n100.00%\n\n\nTotal\n64.32%\n35.68%\n100.00%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people with heart disease, 43 of 263 exercise moderately: P(E_{\\text{Mod}} \\mid H_{\\text{Yes}}) = 43/263 = \\mathbf{16.35\\%}. Use the Yes row total as the denominator."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability---column-total---you-try",
     "href": "week2/slides.html#two-way-table-probability---column-total---you-try",
     "title": "Probability and distributions",
     "section": "Two-way table (probability) - % Column Total - You try ✏️",
-    "text": "Two-way table (probability) - % Column Total - You try ✏️\n\n \nWhat is the probability that someone does not have heart disease, given that they do minimal exercise? P(H_{\\text{No}} \\mid E_{\\text{Min}})\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Column Total. Format the values as percentages with two decimal places."
+    "text": "Two-way table (probability) - % Column Total - You try ✏️\n\n \nWhat is the probability that someone does not have heart disease, given that they do minimal exercise? P(H_{\\text{No}} \\mid E_{\\text{Min}})\n\n\nOpen the Heart Disease worksheet, click any cell in the data, and choose Insert &gt; PivotTable.\nSelect the entire dataset, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Heart Disease to Rows and Exercise to Columns.\nDrag Heart Disease to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\nRight-click any count and choose Show Values As &gt; % of Column Total. Format the values as percentages with two decimal places."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability-1",
     "href": "week2/slides.html#two-way-table-probability-1",
     "title": "Probability and distributions",
     "section": "Two-way table (probability)",
-    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n93.16%\n97.59%\n94.74%\n\n\nYes\n6.84%\n2.41%\n5.26%\n\n\nTotal\n100.00%\n100.00%\n100.00%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people who do minimal exercise, 2,996 of 3,216 do not have heart disease: P(H_{\\text{No}} \\mid E_{\\text{Min}}) = 2{,}996/3{,}216 = \\mathbf{93.16\\%}. Use the Minimal column total as the denominator."
+    "text": "Two-way table (probability)\n\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n93.16%\n97.59%\n94.74%\n\n\nYes\n6.84%\n2.41%\n5.26%\n\n\nTotal\n100.00%\n100.00%\n100.00%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people who do minimal exercise, 2,996 of 3,216 do not have heart disease: P(H_{\\text{No}} \\mid E_{\\text{Min}}) = 2{,}996/3{,}216 = \\mathbf{93.16\\%}. Use the Minimal column total as the denominator."
   },
   {
     "objectID": "week2/slides.html#independent-events-x",
     "href": "week2/slides.html#independent-events-x",
     "title": "Probability and distributions",
     "section": "Independent events 🎲 x 🎲",
-    "text": "Independent events 🎲 x 🎲\n\nTwo events are independent if knowing that one event occurred does not change the probability of the other.\n\n\n\nIf Heart disease and Exercise are independent (i.e. they don’t affect each other) then: \n\nE: moderate exercise; H: has heart disease.\n\nP(\\text{E} \\mid \\text{H}) = P(\\text{E})"
+    "text": "Independent events 🎲 x 🎲\n\nTwo events are independent if knowing that one event occurred does not change the probability of the other.\n\n\n\n\nIf Heart disease and Exercise are independent (i.e. they don’t affect each other) then: \n\nE: moderate exercise; H: has heart disease.\n\nP(\\text{E} \\mid \\text{H}) = P(\\text{E})"
   },
   {
     "objectID": "week2/slides.html#independent-events-x-1",
@@ -1453,7 +1453,7 @@
     "href": "week2/slides.html#probability-as-a-density-function-pdf",
     "title": "Probability and distributions",
     "section": "Probability as a density function (PDF)",
-    "text": "Probability as a density function (PDF)\n\n\n\n\n\n\nRecall\n\n\n\nA histogram shows the shape of numerical data\n\n\n\n\nWe can represent the same data as “smoothed curve” using a mathematical function. f(x)\n\n\nHistogram\n\n\n\n\n\n\n\n\n\n\nProbability density function\n\n\n\n\n\n\n\n\n\n\n\nf(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\!\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)\n\n\n\n\n\n\n\n\nWarning\n\n\nYou do NOT need to know this formula!"
+    "text": "Probability as a density function (PDF)\n\n\n\n\n\n\nRecall\n\n\n\nA histogram shows the shape of numerical data\n\n\n\n\nWe can represent the same data as “smoothed curve” using a mathematical function. f(x)\n\n\nHistogram\n\n\n\n\n\n\n\n\n\n\n\nProbability density function\n\n\n\n\n\n\n\n\n\n\n\nf(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\!\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)\n\n\n\n\n\n\n\n\n\nWarning\n\n\nYou do NOT need to know this formula!"
   },
   {
     "objectID": "week2/slides.html#probability-density-function",
@@ -1467,7 +1467,7 @@
     "href": "week2/slides.html#probability-density-function---why",
     "title": "Probability and distributions",
     "section": "Probability density function - why?",
-    "text": "Probability density function - why?\n\n\n\nContinuous values have infinite number of possible values\n\nWe can’t assign an exact probability for any single exact value e.g. 165.210123 cm tall\n“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫\n\nPDF reframes to:\n\n“What is the probability a person is between 160 cm and 170 cm tall?”\n\n\n\n\n\n\n\n\n\n\n\n\n\nPDFs in this unit:\n\nNormal (\\mathcal{N})\nStandard Normal (Z)\nStudent’s t (Week 3)"
+    "text": "Probability density function - why?\n\n\n\nContinuous values have infinite number of possible values\n\n\nWe can’t assign an exact probability for any single exact value e.g. 165.210123 cm tall\n“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫\n\n\nPDF reframes to:\n\n“What is the probability a person is between 160 cm and 170 cm tall?”\n\n\n\n\n\n\n\n\n\n\n\n\n\nPDFs in this unit:\n\nNormal (\\mathcal{N})\nStandard Normal (Z)\nStudent’s t (Week 3)"
   },
   {
     "objectID": "week2/slides.html#normal-distribution",

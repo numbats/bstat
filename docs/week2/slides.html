@@ -965,7 +965,9 @@ Total
 <h2>Does knowing <em>something</em> change the probability?</h2>
 <p><strong>What is the probability that a randomly selected person exercises moderately? </strong> <span class="math display">
 P(E_{\text{Mod}}) = 35.68\%
-</span> Well… what if this person already has heart disease?</p>
+</span></p>
+<div class="fragment">
+<p>Well… what if this person already has heart disease?</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -996,6 +998,7 @@ P(E_{\text{Mod}}) = 35.68\%
 </tr>
 </tbody>
 </table>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1016,14 +1019,14 @@ P(E_{\text{Mod}}) = 35.68\%
 <p>Probability of an event occuring <strong>given that</strong> another event has already happened</p>
 </blockquote>
 <div class="columns" style="align-items: center; gap: 1.5rem; margin: 0.4em 0;">
-<div class="column" style="width: 54%;">
+<div class="column fragment" style="width: 54%;">
 <p><span class="math inline">E</span>: Does moderate exercise<br>
 <span class="math inline">H</span>: Has heart disease.</p>
 <p>Expressed as:</p>
 <p><span class="math display">
 P(\text{E} \mid \text{H}) = \frac{\overbrace{P(\text{E} \cap \text{H})}^{\text{Intersection}}}{P(\text{H})}
 </span></p>
-</div><div class="column" style="width: 44%; text-align: center;">
+</div><div class="column fragment" style="width: 44%; text-align: center;">
 <svg viewbox="0 0 400 280" width="100%" role="img" aria-label="Venn diagram of moderate exercise E and heart disease H. Their shared region, E intersection H, is highlighted." style="display: block; max-width: 400px; margin: auto; font-family: 'Fira Sans', sans-serif;">
 <defs> <clippath id="week2-conditional-h-circle"><circle cx="250" cy="130" r="100"></circle></clippath> </defs> <circle cx="150" cy="130" r="100" fill="#4682B4" fill-opacity="0.25" stroke="#737373" stroke-width="3"></circle> <circle cx="250" cy="130" r="100" fill="#F08080" fill-opacity="0.25" stroke="#737373" stroke-width="3"></circle> <circle cx="150" cy="130" r="100" fill="#CA95A1" clip-path="url(#week2-conditional-h-circle)"></circle> <g fill="#222" font-size="26" font-weight="bold" text-anchor="middle"> <text x="95" y="138">E</text> <text x="305" y="138">H</text> <text x="200" y="138">E ∩ H</text> </g> <text x="200" y="265" fill="#222" font-size="21" text-anchor="middle">Intersection: both events occur</text>
 </svg>
@@ -1049,7 +1052,7 @@ P(\text{E} \mid \text{H}) = \frac{\overbrace{P(\text{E} \cap \text{H})}^{\text{I
 <h2>Conditional probability</h2>
 <p><strong>Of those with heart disease, what percentage exercise moderately?</strong></p>
 <div class="columns" style="align-items: center; gap: 1.5rem; margin-top: 1em;">
-<div class="column" style="width: 48%;">
+<div class="column fragment" style="width: 48%;">
 <p><span class="math inline">E</span>: Does moderate exercise<br>
 <span class="math inline">H</span>: Has heart disease.</p>
 <p><span class="math display">
@@ -1060,7 +1063,7 @@ P(E \mid H)
 &amp;= \mathbf{16.35\%}
 \end{aligned}
 </span></p>
-</div><div class="column" style="width: 50%;">
+</div><div class="column fragment" style="width: 50%;">
 <p><strong>People (count)</strong></p>
 <table class="caption-top">
 <thead>
@@ -1097,6 +1100,7 @@ P(E \mid H)
 <section id="two-way-table-probability---row-total---watch-me" class="slide level2" style="font-size: 80%;">
 <h2>Two-way table (probability) - <code>% Row total</code> - Watch me 👀</h2>
 <p><strong>Of those with heart disease</strong>, what is the probability that someone exercises moderately? <span class="math inline">P(E_{\text{Mod}} \mid H_{\text{Yes}})</span></p>
+<div class="fragment">
 <ol type="1">
 <li>Open the <a href="week2-data.xlsx"><code>Heart Disease</code> worksheet</a>, click any cell in the data, and choose <strong>Insert &gt; PivotTable</strong>.</li>
 <li>Select the entire dataset, choose <strong>New Worksheet</strong>, then click <strong>OK</strong>.</li>
@@ -1104,9 +1108,11 @@ P(E \mid H)
 <li>Drag <code>Heart Disease</code> to <strong>Values</strong>. In <strong>Value Field Settings</strong>, choose <strong>Summarize Values By &gt; Count</strong>.</li>
 <li>Right-click any count and choose <strong>Show Values As &gt; % of Row Total</strong>. Format the values as percentages with two decimal places.</li>
 </ol>
+</div>
 </section>
 <section id="two-way-table-probability" class="slide level2">
 <h2>Two-way table (probability)</h2>
+<div class="fragment">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1137,6 +1143,7 @@ P(E \mid H)
 </tr>
 </tbody>
 </table>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1156,6 +1163,7 @@ P(E \mid H)
 <countdown-timer id="week2-break" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
 <p>What is the probability that someone does not have heart disease, <strong>given that</strong> they do minimal exercise? <span class="math inline">P(H_{\text{No}} \mid E_{\text{Min}})</span></p>
+<div class="fragment">
 <ol type="1">
 <li>Open the <a href="week2-data.xlsx"><code>Heart Disease</code> worksheet</a>, click any cell in the data, and choose <strong>Insert &gt; PivotTable</strong>.</li>
 <li>Select the entire dataset, choose <strong>New Worksheet</strong>, then click <strong>OK</strong>.</li>
@@ -1163,9 +1171,11 @@ P(E \mid H)
 <li>Drag <code>Heart Disease</code> to <strong>Values</strong>. In <strong>Value Field Settings</strong>, choose <strong>Summarize Values By &gt; Count</strong>.</li>
 <li>Right-click any count and choose <strong>Show Values As &gt; % of Column Total</strong>. Format the values as percentages with two decimal places.</li>
 </ol>
+</div>
 </section>
 <section id="two-way-table-probability-1" class="slide level2">
 <h2>Two-way table (probability)</h2>
+<div class="fragment">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1196,6 +1206,7 @@ P(E \mid H)
 </tr>
 </tbody>
 </table>
+</div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1222,6 +1233,7 @@ P(E \mid H)
 <p>Two events are independent if knowing that one event occurred does not change the probability of the other.</p>
 </blockquote>
 <!-- ::: {style="font-size: 0.8em; white-space: nowrap;"} -->
+<div class="fragment">
 <ul>
 <li>If Heart disease and Exercise are <strong>independent</strong> (i.e.&nbsp;they don’t affect each other) then: <!-- ::: --></li>
 </ul>
@@ -1229,12 +1241,13 @@ P(E \mid H)
 <p><span class="math display">
 P(\text{E} \mid \text{H}) = P(\text{E})
 </span></p>
+</div>
 </section>
 <section id="independent-events-x-1" class="slide level2 smaller">
 <h2>Independent events 🎲 x 🎲</h2>
 <p><span class="math inline">E</span>: moderate exercise; <span class="math inline">H</span>: has heart disease.</p>
 <div class="columns" style="gap: 1.5rem; align-items: flex-start;">
-<div class="column" style="width: 50%;">
+<div class="column fragment" style="width: 50%;">
 <p><strong>People (count)</strong></p>
 <table class="caption-top">
 <thead>
@@ -1266,7 +1279,7 @@ P(\text{E} \mid \text{H}) = P(\text{E})
 </tr>
 </tbody>
 </table>
-</div><div class="column" style="width: 48%;">
+</div><div class="column fragment" style="width: 48%;">
 <p><strong>Conditional: among those with heart disease</strong></p>
 <p><span class="math display">
 \begin{aligned}
@@ -1421,7 +1434,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 </div>
 <p>We can represent the same data as “smoothed curve” using a <strong>mathematical function</strong>. <span class="math inline">f(x)</span></p>
 <div class="columns">
-<div class="column" style="width:50%;">
+<div class="column fragment" style="width:50%;">
 <p><strong>Histogram</strong></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1433,6 +1446,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 </div>
 </div>
 </div><div class="column" style="width:50%;">
+<div class="fragment">
 <p><strong>Probability density function</strong></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1447,6 +1461,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 <p><span class="math display">
 f(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
 </span></p>
+</div>
 </div>
 <div class="callout callout-warning callout-titled callout-style-default">
 <div class="callout-body">
@@ -1469,7 +1484,7 @@ f(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
 <p>A <strong>probability density function</strong> describes how <em>likely</em> a continuous variable is to fall within a specific range of values</p>
 </blockquote>
 <div class="columns">
-<div class="column" style="width:50%;">
+<div class="column fragment" style="width:50%;">
 <div style="font-size: 0.90em;">
 <ul>
 <li><strong>Notations</strong> are used to represent a PDF’s <strong>features</strong>
@@ -1482,7 +1497,7 @@ f(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
 X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{features}})
 </span></p>
 </div>
-</div><div class="column" style="width:50%;">
+</div><div class="column fragment" style="width:50%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1517,16 +1532,18 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="column" style="width:50%;">
 <div style="font-size: 70%;">
 <p>Continuous values have <strong>infinite</strong> number of possible values</p>
+<div class="fragment">
 <ul>
 <li>We can’t assign an exact probability for any single exact value e.g.&nbsp;165.210123 cm tall</li>
 <li>“What is the exact probability a person is 165.210123… cm tall?” 😵‍💫</li>
 </ul>
+</div>
 <p><strong>PDF</strong> reframes to:</p>
 <blockquote>
 <p>“What is the probability a person is <strong>between</strong> 160 cm and 170 cm tall?”</p>
 </blockquote>
 </div>
-</div><div class="column" style="width:50%;">
+</div><div class="column fragment" style="width:50%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1549,7 +1566,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <section id="normal-distribution" class="slide level2">
 <h2>Normal distribution</h2>
 <div class="columns" style="align-items: flex-start; gap: 1.2rem; margin-top: 0.35em;">
-<div class="column" style="width: 41%; text-align: center;">
+<div class="column fragment" style="width: 41%; text-align: center;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1564,7 +1581,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <p><span class="math inline">\mu = 8</span> ; <span class="math inline">\sigma = 2</span></p>
 </div>
 </div><div class="column" style="width: 55%; min-width: 0;">
-<div style="font-size: 70%;">
+<div class="fragment" style="font-size: 70%;">
 <p><code>=NORM.DIST(x, mean, standard_dev, cumulative)</code></p>
 <ul>
 <li><code>x</code>: the cutoff on the horizontal axis. <code>x</code>= 8</li>
@@ -1599,7 +1616,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <section id="standard-normal-distribution" class="slide level2">
 <h2>Standard Normal distribution</h2>
 <div class="columns" style="align-items: flex-start; gap: 1.2rem; margin-top: 0.35em;">
-<div class="column" style="width: 41%; text-align: center;">
+<div class="column fragment" style="width: 41%; text-align: center;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1614,7 +1631,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <p><span class="math inline">\mu = 0</span> ; <span class="math inline">\sigma = 1</span></p>
 </div>
 </div><div class="column" style="width: 55%; min-width: 0;">
-<div style="font-size: 70%;">
+<div class="fragment" style="font-size: 70%;">
 <p><code>=NORM.S.DIST(z, cumulative)</code></p>
 <ul>
 <li><code>z</code>: the cutoff on the horizontal axis. <code>z</code> = 0</li>
@@ -1647,7 +1664,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <h2>Finding the shaded region</h2>
 <p><strong>Which part of the curve do you want?</strong></p>
 <div class="columns">
-<div class="column" style="width:50%;">
+<div class="column fragment" style="width:50%;">
 <p><strong><code>TRUE</code>: cumulative area</strong></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1659,7 +1676,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 </div>
 </div>
 <p><code>=NORM.S.DIST(0,TRUE)</code> gives <strong>0.5</strong>.</p>
-</div><div class="column" style="width:50%;">
+</div><div class="column fragment" style="width:50%;">
 <p><strong>Right area: <code>1 -</code> cumulative area</strong></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1922,12 +1939,12 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="columns" style="align-items: flex-start; gap: 1.2rem; margin-top: 0.4em;">
 <div class="column" style="width: 48%; font-size: 72%;">
 <ul>
-<li>A PDF shows how probability is spread across numerical values; <strong>area</strong> under the full curve is 1.</li>
-<li><code>NORM.DIST</code> uses a chosen mean and SD; <code>NORM.S.DIST</code> uses mean 0 and SD 1.</li>
-<li>With <code>TRUE</code>, Excel returns the <strong>area to the left</strong>.</li>
-<li>Subtract from 1 for a <strong>right tail area</strong>.</li>
-<li>Subtract <strong>two cumulative areas</strong> for a region between cutoffs.</li>
-<li><code>NORM.INV</code> and <code>NORM.S.INV</code> turn a <strong>left-area probability</strong> into a cutoff value.</li>
+<li class="fragment">A PDF shows how probability is spread across numerical values; <strong>area</strong> under the full curve is 1.</li>
+<li class="fragment"><code>NORM.DIST</code> uses a chosen mean and SD; <code>NORM.S.DIST</code> uses mean 0 and SD 1.</li>
+<li class="fragment">With <code>TRUE</code>, Excel returns the <strong>area to the left</strong>.</li>
+<li class="fragment">Subtract from 1 for a <strong>right tail area</strong>.</li>
+<li class="fragment">Subtract <strong>two cumulative areas</strong> for a region between cutoffs.</li>
+<li class="fragment"><code>NORM.INV</code> and <code>NORM.S.INV</code> turn a <strong>left-area probability</strong> into a cutoff value.</li>
 </ul>
 </div><div class="column" style="width: 50%; text-align: center; font-size: 75%;">
 <p><strong>Normal — mean 8, SD 2</strong></p>
