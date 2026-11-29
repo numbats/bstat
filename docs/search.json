@@ -1243,14 +1243,14 @@
     "href": "week2/slides.html#when-do-i-use-sd-and-when-do-i-use-variance",
     "title": "Probability and distributions",
     "section": "When do I use SD and when do I use variance?",
-    "text": "When do I use SD and when do I use variance?\n\nHow much variation (or disperson) exists is the data?\n\n=STDEV.S(...)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ns = \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}}\n\n\nx_i: Each individual data point in the sample\n\\bar{x}: Sample mean\nn: Total number of observations in the sample\nUnit is the same as the original variable"
+    "text": "When do I use SD and when do I use variance?\n\n\n\n\n\n\nRecall\n\n\n\nSD and VAR are ways to describe how much variation (or disperson) exists is the data\n=STDEV.S(...); =VAR.S(...)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ns = \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}}\n\n\nIn original data units \n\\begin{aligned}\ns^2 &= \\left( \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}} \\right)^2 \\\\\n\\end{aligned}\n\nSquaring s cancels the square root.\nIn squared units e.g. \\text{cm}^2"
   },
   {
-    "objectID": "week2/slides.html#spread---sample-variance-s2",
-    "href": "week2/slides.html#spread---sample-variance-s2",
+    "objectID": "week2/slides.html#when-do-i-use-sd-and-when-do-i-use-variance-1",
+    "href": "week2/slides.html#when-do-i-use-sd-and-when-do-i-use-variance-1",
     "title": "Probability and distributions",
-    "section": "Spread - sample variance s^2",
-    "text": "Spread - sample variance s^2\n=VAR.S(...)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\ns^2 &= \\left( \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}} \\right)^2 \\\\\n    &= \\left(s\\right)^2\n\\end{aligned}\n\n\nSquared units e.g. \\text{cm}^2"
+    "section": "When do I use SD and when do I use variance?",
+    "text": "When do I use SD and when do I use variance?\n\n\n\n\n\n\nTip\n\n\n\nIn ETX1100/5900 we use SD a lot, and because Excel functions refer to SD, we will primarily use SD\nIf you have one, it is straightforward to derive the other\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ns = \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}}\n\n\nIn original data units \n\\begin{aligned}\ns^2 &= \\left( \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}} \\right)^2 \\\\\n\\end{aligned}\n\nSquaring s cancels the square root.\nIn squared units e.g. \\text{cm}^2"
   },
   {
     "objectID": "week2/slides.html#when-do-i-use-a-pie-chart",

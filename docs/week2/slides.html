@@ -200,65 +200,98 @@
 </ul>
 </section>
 <section>
-<section id="good-questions-from-w1" class="title-slide slide level1 section-slide center">
+<section id="good-questions-from-w1" class="title-slide slide level1 section-slide center" style="font-size: 0.8em">
 <h1>Good questions from W1</h1>
 
 </section>
-<section id="when-do-i-use-sd-and-when-do-i-use-variance" class="slide level2">
+<section id="when-do-i-use-sd-and-when-do-i-use-variance" class="slide level2 smaller">
 <h2>When do I use SD and when do I use variance?</h2>
-<blockquote>
-<p>How much <strong><em>variation</em></strong> (or disperson) exists is the data?</p>
-</blockquote>
-<p><code>=STDEV.S(...)</code></p>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>SD and VAR are ways to describe how much <strong><em>variation</em></strong> (or disperson) exists is the data</li>
+<li><code>=STDEV.S(...)</code>; <code>=VAR.S(...)</code></li>
+</ul>
+</div>
+</div>
+</div>
 <div class="columns">
 <div class="column" style="width:70%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-1-1.png" class="quarto-figure quarto-figure-center" width="960"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-1-1.png" class="quarto-figure quarto-figure-center" style="width:90.0%"></p>
 </figure>
 </div>
 </div>
 </div>
 </div><div class="column" style="width:30%;">
-<div style="font-size: 60%;">
+<div style="font-size: 80%;">
 <p><span class="math display">
 s = \sqrt{\frac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n - 1}}
 </span></p>
 <ul>
-<li class="fragment"><strong><span class="math inline">x_i</span></strong>: Each individual data point in the sample</li>
-<li class="fragment"><strong><span class="math inline">\bar{x}</span></strong>: Sample mean</li>
-<li class="fragment"><strong><span class="math inline">n</span></strong>: Total number of observations in the sample</li>
-<li class="fragment">Unit is the same as the original variable</li>
+<li><p>In original data units <span class="math display">
+\begin{aligned}
+s^2 &amp;= \left( \sqrt{\frac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n - 1}} \right)^2 \\
+\end{aligned}
+</span></p></li>
+<li><p>Squaring <span class="math inline">s</span> cancels the square root.</p></li>
+<li><p>In squared units e.g.&nbsp;<span class="math inline">\text{cm}^2</span></p></li>
 </ul>
 </div>
 </div></div>
 </section>
-<section id="spread---sample-variance-s2" class="slide level2">
-<h2>Spread - sample variance <span class="math inline">s^2</span></h2>
-<p><code>=VAR.S(...)</code></p>
+<section id="when-do-i-use-sd-and-when-do-i-use-variance-1" class="slide level2 smaller">
+<h2>When do I use SD and when do I use variance?</h2>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>In ETX1100/5900 we use SD a lot, and because Excel functions refer to SD, <strong>we will primarily use SD</strong></li>
+<li>If you have one, it is straightforward to derive the other</li>
+</ul>
+</div>
+</div>
+</div>
 <div class="columns">
 <div class="column" style="width:70%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-2-1.png" class="quarto-figure quarto-figure-center" width="960"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-2-1.png" class="quarto-figure quarto-figure-center" style="width:90.0%"></p>
 </figure>
 </div>
 </div>
 </div>
 </div><div class="column" style="width:30%;">
-<div style="font-size: 70%;">
+<div style="font-size: 80%;">
 <p><span class="math display">
-\begin{aligned}
-s^2 &amp;= \left( \sqrt{\frac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n - 1}} \right)^2 \\
-    &amp;= \left(s\right)^2
-\end{aligned}
+s = \sqrt{\frac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n - 1}}
 </span></p>
 <ul>
-<li>Squared units e.g.&nbsp;<span class="math inline">\text{cm}^2</span></li>
+<li><p>In original data units <span class="math display">
+\begin{aligned}
+s^2 &amp;= \left( \sqrt{\frac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n - 1}} \right)^2 \\
+\end{aligned}
+</span></p></li>
+<li><p>Squaring <span class="math inline">s</span> cancels the square root.</p></li>
+<li><p>In squared units e.g.&nbsp;<span class="math inline">\text{cm}^2</span></p></li>
 </ul>
 </div>
 </div></div>
