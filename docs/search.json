@@ -2440,14 +2440,14 @@
     "href": "week3/slides.html#unknown-population-sd",
     "title": "Sampling and estimation",
     "section": "Unknown population SD",
-    "text": "Unknown population SD\n\n\nWe rarely know the population SD \\sigma…\n\n\\bar x\\pm z^* \\times \\frac{\\sigma}{\\sqrt{n}}\\\\\n\nSo we need to estimate it using the sample SD s\n\n\\bar x\\pm t^* \\times \\frac{s}{\\sqrt{n}} \\qquad \\widehat{SE}=\\frac{s}{\\sqrt n}\n\n\nEstimating s adds more uncertainty\nThe t-distribution accounts for this\nJust like before, we transform our values into t-statistics\n\n\n\\mathcal{T} = \\frac{\\bar X - \\mu}{S / \\sqrt{n}}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou don’t need to know this formula, I’m just trying to help you connect the dots!\n\n\n\n\n\n\\mathcal{T} \\sim t_{n-1}\n\n\nThe t-distribution has heavier tails than the Z-distribution.\nAs n grows, the t-distribution approaches the Z-distribution.\n\nFor our boba sample, \\bar{x}=\\$10.95, n=5, and s=\\$1.20. The estimated standard error is s/\\sqrt{n}\\approx\\$0.54.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nZ and t confidence intervals follow the same logic: mean ± critical value × SE. The difference is whether the population standard deviation \\sigma is known or estimated."
+    "text": "Unknown population SD\n\n\nIf the population SD \\sigma is known, use Z:\n\n\\bar x\\pm z^*\\frac{\\sigma}{\\sqrt{n}}\n\nWhen \\sigma is unknown, estimate it with the sample SD s and use t:\n\n\\bar x\\pm t^*\\frac{s}{\\sqrt{n}}\n\nEstimating s adds uncertainty. The t-distribution accounts for it when we standardise:\n\n\\mathcal{T}=\\frac{\\bar X-\\mu}{S/\\sqrt n}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou do not need to memorise the t-statistic formula.\n\n\n\n\n\nBoba sample: \\bar{x}=\\$10.95, n=5, s=\\$1.20.\n\\widehat{SE}=s/\\sqrt{n}\\approx\\$0.54 and \\mathcal{T}\\sim t_4.\n\n\n\n\n\n\n\n\n\nBeyond \\pm2, the golden orange t_4 curve has 11.6% in its tails; Z has 4.6%.\n\n\n\n\n\n\n\nTip\n\n\nBoth intervals use mean ± critical value × SE. Use s and t when \\sigma is unknown."
   },
   {
     "objectID": "week3/slides.html#z-vs-t-distribution-ci",
     "href": "week3/slides.html#z-vs-t-distribution-ci",
     "title": "Sampling and estimation",
     "section": "Z vs t distribution CI",
-    "text": "Z vs t distribution CI"
+    "text": "Z vs t distribution CI\n\nAs n grows, the t-distribution approaches the Z-distribution."
   },
   {
     "objectID": "week3/slides.html#section",
