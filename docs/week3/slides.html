@@ -730,7 +730,7 @@ Let’s flip this logic around ⏮️</p>
 </div>
 </div></div>
 </section>
-<section id="sampling-distribution-and-z-distribution" class="slide level2">
+<section id="sampling-distribution-and-z-distribution" class="slide level2 smaller">
 <h2>Sampling distribution and Z distribution</h2>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -741,20 +741,25 @@ Let’s flip this logic around ⏮️</p>
 <p><strong>Recall</strong></p>
 </div>
 <div class="callout-content">
-<p>The Standard normal distribution, aka <strong>Z distribution</strong> has a mean <span class="math inline">\mu</span> = 0 and SD <span class="math inline">\sigma</span> = 1</p>
+<p>The standard normal distribution, a.k.a <strong>Z distribution</strong> has a mean <span class="math inline">\mu</span> = 0 and SD <span class="math inline">\sigma</span> = 1</p>
 </div>
 </div>
 </div>
+<div class="columns">
+<div class="column">
 <p><span class="math display">
-\bar{X} \sim \mathcal{N}\left(1,0\right)
+\bar{X} \sim \mathcal{N}\left(\mu,\frac{\sigma}{\sqrt{n}}\right) \implies \mathcal{N}\left(8,\frac{3}{\sqrt{5}}\right)
 </span></p>
-<p>We can tranform our sample distribution of sample means into a Z distribution:</p>
+<p>For boba prices, <span class="math inline">\mu=8</span>, <span class="math inline">\sigma=3</span> and <span class="math inline">n=5</span>.<br>
+<br>
+We can transform the sampling distribution into a Z distribution:</p>
 <p><span class="math display">
 \begin{aligned}
-Z = \frac{\text{value} -\mu}{SD}
-&amp;= \frac{\bar X -\mu}{SE}
+Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
+  \implies \frac{\bar X - \mu}{\text{SE}}
 \end{aligned}
 </span></p>
+<div class="compact-z-warning" style="font-size: 0.7em; margin: 0.25em 0 0;">
 <div class="callout callout-warning callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -764,15 +769,42 @@ Z = \frac{\text{value} -\mu}{SD}
 <p><strong>Warning</strong></p>
 </div>
 <div class="callout-content">
-<p>You don’t need to know this formula, I’m just trying to help you see the connections between the dots!</p>
+<p>You don’t need to know this formula, I’m just trying to help you connect the dots!</p>
 </div>
 </div>
 </div>
-<ul>
-<li>pop mean = 8 and pop sd = 3</li>
-<li>Create a density plot of sampling distribution with prices on the x axis</li>
-<li>Create a density plot of the Z distribution below</li>
-</ul>
+</div>
+</div><div class="column compact-density-plots">
+<style>
+.compact-z-warning .callout-title { display: none; }
+.compact-z-warning .callout-body { padding: 0.25em 0.5em; }
+.compact-z-warning .callout-content p { margin: 0; }
+.compact-density-plots > p { margin: 0.08em 0; }
+.compact-density-plots .cell,
+.compact-density-plots figure,
+.compact-density-plots figure p { margin: 0; }
+</style>
+<p><span style="font-size: 0.7em;"><strong>Sample means (<span class="math inline">\bar X</span>), in dollars</strong></span></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-14-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal sampling distribution of mean boba price for samples of five, centred at eight dollars with standard error three divided by square root of five."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span style="font-size: 0.7em;"><strong>Standardised sample means (<span class="math inline">Z</span>)</strong></span></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-15-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard Normal density with the same shape as the sample-mean curve above, centred at zero standard errors."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section>
 <section id="sampling-distribution-and-se" class="slide level2">
 <h2>Sampling distribution and SE</h2>
@@ -782,7 +814,7 @@ Z = \frac{\text{value} -\mu}{SD}
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-14-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% between the mean minus 1.96 standard errors and the mean plus 1.96 standard errors is shaded dark blue."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-16-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% between the mean minus 1.96 standard errors and the mean plus 1.96 standard errors is shaded dark blue."></p>
 </figure>
 </div>
 </div>
@@ -832,7 +864,7 @@ P(\mu-1.96SE\leq\bar X\leq\mu+1.96SE) = 0.95 🔍
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-15-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, with 2.5% labelled in each tail."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-17-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, with 2.5% labelled in each tail."></p>
 </figure>
 </div>
 </div>
@@ -908,7 +940,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-16-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -943,7 +975,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-17-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
 </figure>
 </div>
 </div>
