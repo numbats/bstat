@@ -2286,14 +2286,14 @@
     "href": "week3/slides.html#putting-theory-to-practice",
     "title": "Sampling and estimation",
     "section": "Putting theory to practice",
-    "text": "Putting theory to practice\nA boba store tracks how much customers spend to plan staffing, ingredients and promotions. Transactions from the last quarter, show that purchases are normally distributed with a mean of $25 and a standard deviation of $8\n\nA purchase between $24 and $26 is considered moderate. What is the probability that a sample of 10 customers makes a moderate purchase?\nThe shop wants to offer a reward to its top 25% of customers by spending. If I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of customers spend no more than this amount?\nOn one weekend, the shop samples 8 customers. What is the probability that their mean purchase is no more than $30?\n\n\n\n\n\n\n\nTip\n\n\n\n“Transactions from the last quarter…” is a hint at the a population distribution 😉\n“…a sample of”, “samples”, implies using SE instead of SD in calculations"
+    "text": "Putting theory to practice\nA boba store tracks how much customers spend to plan staffing, ingredients and promotions. Transactions from the last quarter, show that purchases are normally distributed with a mean of $25 and a standard deviation of $8\n\nSampling distribution density plot with mean of $25 and a standard deviation of $8\nNotation for $X = $ using sigma over sqrt n (SE)\n\n\n\n\n\n\n\nTip\n\n\n\n“Transactions from the last quarter…” is a hint at the a population distribution 😉"
   },
   {
     "objectID": "week3/slides.html#moderate-purchase---watch-me",
     "href": "week3/slides.html#moderate-purchase---watch-me",
     "title": "Sampling and estimation",
     "section": "Moderate purchase - Watch me 👀",
-    "text": "Moderate purchase - Watch me 👀\nWhat is the probability that a sample of 10 customers makes a purchase between $24 and $26?\nFind P(24&lt;\\bar X&lt;26)\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.DIST(x, mean, standard_dev, cumulative) to find the shaded regions of a Normal distribution\nSubtract cumulative areas from each other to get their range"
+    "text": "Moderate purchase - Watch me 👀\nWhat is the probability that a sample of 10 customers makes a purchase between $24 and $26?\nFind P(24&lt;\\bar X&lt;26)\n\n\n\n\n\n\nTip\n\n\n\n“…a sample of”, “samples”, implies using SE instead of SD in notation and in calculations in Excel\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.DIST(x, mean, standard_dev, cumulative) to find the shaded regions of a Normal distribution\nSubtract cumulative areas from each other to get their range"
   },
   {
     "objectID": "week3/slides.html#moderate-purchase---watch-me-1",
@@ -2352,6 +2352,13 @@
     "text": "Problem of the unknown\n\n\n\nSo far ⏭️\nWith the population mean \\mu and SD \\sigma\n\nWe can answer: “What is the probability of sampling a particular range of means?” using the sampling distribution\n\n\n\nLet’s flip this logic around ⏮️\n\nCan we use probability to estimate how far our \\bar{x} might be from an unknown population mean \\mu?"
   },
   {
+    "objectID": "week3/slides.html#sampling-distribution-and-z-distribution",
+    "href": "week3/slides.html#sampling-distribution-and-z-distribution",
+    "title": "Sampling and estimation",
+    "section": "Sampling distribution and Z distribution",
+    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\nRecall\n\n\nThe Standard normal distribution, aka Z distribution has a mean \\mu = 0 and SD \\sigma = 1\n\n\n\n\n\\bar{X} \\sim \\mathcal{N}\\left(1,0\\right)\n\nWe can tranform our sample distribution of sample means into a Z distribution:\n\n\\begin{aligned}\nZ = \\frac{\\text{value} -\\mu}{SD}\n&= \\frac{\\bar X -\\mu}{SE}\n\\end{aligned}\n\n\n\n\n\n\n\nWarning\n\n\nYou don’t need to know this formula, I’m just trying to help you see the connections between the dots!\n\n\n\n\npop mean = 8 and pop sd = 3\nCreate a density plot of sampling distribution with prices on the x axis\nCreate a density plot of the Z distribution below"
+  },
+  {
     "objectID": "week3/slides.html#sampling-distribution-and-se",
     "href": "week3/slides.html#sampling-distribution-and-se",
     "title": "Sampling and estimation",
@@ -2391,7 +2398,7 @@
     "href": "week3/slides.html#anatomy-of-a-ci",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\\bar x\\pm z^* \\times \\text{SE}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
+    "text": "Anatomy of a CI\n\n\\begin{gathered}\n\\bar x\\pm z^* \\times \\frac{\\sigma}{\\sqrt{n}}\\\\\n\\\\\n\\bar x\\pm z^* \\times \\text{SE}\n\\end{gathered}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",
@@ -2422,11 +2429,18 @@
     "text": "Calculating a CI - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nSuppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: (n=10) - Sample mean: ({x}=$184.40) - Sample standard deviation: (s=$79.98)\nConstruct a 90% confidence interval for the population mean resale price of a GA concert ticket."
   },
   {
-    "objectID": "week3/slides.html#what-if-dont-have-a-population-sd",
-    "href": "week3/slides.html#what-if-dont-have-a-population-sd",
+    "objectID": "week3/slides.html#we-have-a-problem-though",
+    "href": "week3/slides.html#we-have-a-problem-though",
     "title": "Sampling and estimation",
-    "section": "What if don’t have a population SD?",
-    "text": "What if don’t have a population SD?\n\nMermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
+    "section": "We have a problem though…",
+    "text": "We have a problem though…"
+  },
+  {
+    "objectID": "week3/slides.html#unkown-population-sd",
+    "href": "week3/slides.html#unkown-population-sd",
+    "title": "Sampling and estimation",
+    "section": "Unkown population SD",
+    "text": "Unkown population SD\n\n\nWe rarely know the population SD \\sigma…\n\n\\bar x\\pm z^* \\times \\frac{\\sigma}{\\sqrt{n}}\\\\\n\n\nZ distribution\n\n\nSo we need to estimate it using the sample SD s\n\n\\bar x\\pm z^* \\times \\frac{s}{\\sqrt{n}}\n\n\n\nMermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
   },
   {
     "objectID": "week3/slides.html#z-vs-t-distribution",
@@ -2434,13 +2448,6 @@
     "title": "Sampling and estimation",
     "section": "Z vs t distribution",
     "text": "Z vs t distribution"
-  },
-  {
-    "objectID": "week3/slides.html#what-if-i-dont-know-if-the-population-is-normal-or-not",
-    "href": "week3/slides.html#what-if-i-dont-know-if-the-population-is-normal-or-not",
-    "title": "Sampling and estimation",
-    "section": "What if I don’t know if the population is normal or not?",
-    "text": "What if I don’t know if the population is normal or not?"
   },
   {
     "objectID": "week3/slides.html#source-page-022",

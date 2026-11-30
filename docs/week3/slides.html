@@ -527,11 +527,10 @@ The <strong>total area</strong> under the curve is 1.</p>
 <section id="putting-theory-to-practice" class="slide level2 smaller">
 <h2>Putting theory to practice</h2>
 <p>A boba store tracks how much customers spend to plan staffing, ingredients and promotions. Transactions from the last quarter, show that purchases are <strong>normally distributed</strong> with a <strong>mean of $25 and a standard deviation of $8</strong></p>
-<ol type="1">
-<li class="fragment">A purchase between $24 and $26 is considered moderate. What is the probability that a <strong>sample of 10</strong> customers makes a moderate purchase?</li>
-<li class="fragment">The shop wants to offer a reward to its top 25% of customers by spending. If I take a <strong>sample of 15 customers</strong>, what is the <strong>average purchase amount</strong> that marks the threshold, so that 75% of customers spend no more than this amount?</li>
-<li class="fragment">On one weekend, the shop <strong>samples 8 customers</strong>. What is the probability that their mean purchase is no more than $30?</li>
-</ol>
+<ul>
+<li>Sampling distribution density plot with <strong>mean of $25 and a standard deviation of $8</strong></li>
+<li>Notation for $X = $ using sigma over sqrt n (SE)</li>
+</ul>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -543,7 +542,6 @@ The <strong>total area</strong> under the curve is 1.</p>
 <div class="callout-content">
 <ul>
 <li>“Transactions from the last quarter…” is a hint at the a <strong>population distribution</strong> 😉</li>
-<li>“…a sample of”, “samples”, implies <strong>using SE</strong> instead of SD in calculations</li>
 </ul>
 </div>
 </div>
@@ -553,6 +551,21 @@ The <strong>total area</strong> under the curve is 1.</p>
 <h2>Moderate purchase - Watch me 👀</h2>
 <p>What is the probability that a <strong>sample of 10</strong> customers makes a purchase between <strong>$24 and $26</strong>?<br>
 Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>“…a sample of”, “samples”, implies <strong>using SE</strong> instead of SD in notation and in calculations in Excel</li>
+</ul>
+</div>
+</div>
+</div>
 
 <img data-src="slides_files/figure-revealjs/unnamed-chunk-7-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25 with standard error 8 divided by the square root of 10. The area between 24 and 26 is shaded dark blue." width="768"><div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -717,6 +730,50 @@ Let’s flip this logic around ⏮️</p>
 </div>
 </div></div>
 </section>
+<section id="sampling-distribution-and-z-distribution" class="slide level2">
+<h2>Sampling distribution and Z distribution</h2>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p>The Standard normal distribution, aka <strong>Z distribution</strong> has a mean <span class="math inline">\mu</span> = 0 and SD <span class="math inline">\sigma</span> = 1</p>
+</div>
+</div>
+</div>
+<p><span class="math display">
+\bar{X} \sim \mathcal{N}\left(1,0\right)
+</span></p>
+<p>We can tranform our sample distribution of sample means into a Z distribution:</p>
+<p><span class="math display">
+\begin{aligned}
+Z = \frac{\text{value} -\mu}{SD}
+&amp;= \frac{\bar X -\mu}{SE}
+\end{aligned}
+</span></p>
+<div class="callout callout-warning callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Warning</strong></p>
+</div>
+<div class="callout-content">
+<p>You don’t need to know this formula, I’m just trying to help you see the connections between the dots!</p>
+</div>
+</div>
+</div>
+<ul>
+<li>pop mean = 8 and pop sd = 3</li>
+<li>Create a density plot of sampling distribution with prices on the x axis</li>
+<li>Create a density plot of the Z distribution below</li>
+</ul>
+</section>
 <section id="sampling-distribution-and-se" class="slide level2">
 <h2>Sampling distribution and SE</h2>
 <div class="columns">
@@ -823,7 +880,11 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <section id="anatomy-of-a-ci" class="slide level2">
 <h2>Anatomy of a CI</h2>
 <p><span class="math display">
+\begin{gathered}
+\bar x\pm z^* \times \frac{\sigma}{\sqrt{n}}\\
+\\
 \bar x\pm z^* \times \text{SE}
+\end{gathered}
 </span></p>
 <div class="columns">
 <div class="column" style="width:55%;">
@@ -931,8 +992,26 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 <p><strong>Construct a 90% confidence interval for the population mean resale price of a GA concert ticket.</strong></p>
 
 <img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=10.png" class="r-stretch"></section>
-<section id="what-if-dont-have-a-population-sd" class="slide level2">
-<h2>What if don’t have a population SD?</h2>
+<section id="we-have-a-problem-though" class="slide level2 section-slide">
+<h2>We have a problem though…</h2>
+</section>
+<section id="unkown-population-sd" class="slide level2">
+<h2>Unkown population SD</h2>
+<div class="columns">
+<div class="column">
+<p>We rarely know the <strong>population SD</strong> <span class="math inline">\sigma</span>…</p>
+<p><span class="math display">
+\bar x\pm z^* \times \frac{\sigma}{\sqrt{n}}\\
+</span></p>
+<ul>
+<li>Z distribution</li>
+</ul>
+</div><div class="column">
+<p>So we need to estimate it using the <strong>sample SD</strong> <span class="math inline">s</span></p>
+<p><span class="math display">
+\bar x\pm z^* \times \frac{s}{\sqrt{n}}
+</span></p>
+</div></div>
 <ul>
 <li>Mermaid flow diagram</li>
 <li>What is sample mean</li>
@@ -946,9 +1025,6 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </section>
 <section id="z-vs-t-distribution" class="slide level2">
 <h2>Z vs t distribution</h2>
-</section>
-<section id="what-if-i-dont-know-if-the-population-is-normal-or-not" class="slide level2">
-<h2>What if I don’t know if the population is normal or not?</h2>
 </section>
 <section id="source-page-022" class="slide level2">
 <h2></h2>
