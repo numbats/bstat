@@ -2440,7 +2440,14 @@
     "href": "week3/slides.html#unkown-population-sd",
     "title": "Sampling and estimation",
     "section": "Unkown population SD",
-    "text": "Unkown population SD\n\n\nWe rarely know the population SD \\sigma…\n\n\\bar x\\pm z^* \\times \\frac{\\sigma}{\\sqrt{n}}\\\\\n\n\nZ distribution\n\n\nSo we need to estimate it using the sample SD s\n\n\\bar x\\pm z^* \\times \\frac{s}{\\sqrt{n}}\n\n\n\nMermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
+    "text": "Unkown population SD\n\n\nWe rarely know the population SD \\sigma…\n\n\\bar x\\pm z^* \\times \\frac{\\sigma}{\\sqrt{n}}\\\\\n\nSo we need to estimate it using the sample SD s\n\n\\bar x\\pm t^* \\times \\frac{s}{\\sqrt{n}}\n\n\nEstimating sample SD s adds more uncertainty\nThe t-distribution accounts for this\nJust like before, we transform our values into t-statistics\n\n\n\\mathcal{T} = \\frac{\\bar X - \\mu}{S \\ \\sqrt{n}}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou don’t need to know this formula, I’m just trying to help you connect the dots!\n\n\n\n\n\n\\mathcal{T} \\sim t_{n-1}\n\n\nNote t distributions are very similar, just have taller tails\nAt large n, \\mathcal{T} and Z\n\n\n\n\n\n\n\nTip\n\n\nZ and t confidence intervals follow the same logic: mean ± critical value × SE. The difference is whether the population standard deviation \\sigma is known or estimated."
+  },
+  {
+    "objectID": "week3/slides.html#section",
+    "href": "week3/slides.html#section",
+    "title": "Sampling and estimation",
+    "section": "",
+    "text": "Mermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
   },
   {
     "objectID": "week3/slides.html#z-vs-t-distribution",
