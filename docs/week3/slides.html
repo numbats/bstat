@@ -1034,13 +1034,13 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 <h2>Unknown population SD</h2>
 <div class="columns" style="font-size: 0.76em;">
 <div class="column">
-<p>If the <strong>population SD</strong> <span class="math inline">\sigma</span> is known, use <span class="math inline">Z</span>:</p>
+<p>If the <strong>population SD</strong> <span class="math inline">\sigma</span> is <strong>known</strong>, we use <span class="math inline">Z</span>:</p>
 <p><span class="math display">
 \bar x\pm z^*\frac{\sigma}{\sqrt{n}}
 </span></p>
-<p>When <span class="math inline">\sigma</span> is unknown, estimate it with the <strong>sample SD</strong> <span class="math inline">s</span> and use <span class="math inline">t</span>:</p>
+<p>But when <span class="math inline">\sigma</span> is <strong>unknown</strong>, estimate it with the <strong>sample SD</strong> <span class="math inline">s</span> and use <span class="math inline">t</span>:</p>
 <p><span class="math display">
-\bar x\pm t^*\frac{s}{\sqrt{n}}
+\bar x\pm t^*_{n-1}\frac{s}{\sqrt{n}}
 </span></p>
 <p>Estimating <span class="math inline">s</span> adds uncertainty. The <strong>t-distribution</strong> accounts for it when we standardise:</p>
 <p><span class="math display">
@@ -1062,8 +1062,9 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </div>
 </div>
 </div><div class="column">
-<p><strong>Boba sample:</strong> <span class="math inline">\bar{x}=\$10.95</span>, <span class="math inline">n=5</span>, <span class="math inline">s=\$1.20</span>.</p>
-<p><span class="math inline">\widehat{SE}=s/\sqrt{n}\approx\$0.54</span> and <span class="math inline">\mathcal{T}\sim t_4</span>.</p>
+<p><span class="math display">
+\mathcal{T} \sim t_{n-1} \implies t_{df}
+</span></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1073,8 +1074,11 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </div>
 </div>
 </div>
-<p>Beyond <span class="math inline">\pm2</span>, the golden orange <span class="math inline">t_4</span> curve has <strong>11.6%</strong> in its tails; <span class="math inline">Z</span> has <strong>4.6%</strong>.</p>
-<div style="font-size: 1em;">
+<div style="text-align: center;">
+<p><strong>Boba sample:</strong> <span class="math inline">\bar{x}=\$10.95</span>, <span class="math inline">n=5</span>, <span class="math inline">s=\$1.20</span>.</p>
+<p><span class="math inline">\widehat{SE}=s/\sqrt{n}\approx\$0.54</span> and <span class="math inline">\mathcal{T}\sim t_4</span>.</p>
+</div>
+</div><div style="font-size: 1em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1089,13 +1093,32 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </div>
 </div>
 </div>
-</div></div>
+</div>
 </section>
 <section id="z-vs-t-distribution-ci" class="slide level2">
 <h2>Z vs t distribution CI</h2>
 <ul>
-<li>As <span class="math inline">n</span> grows, the <span class="math inline">t</span>-distribution approaches the <span class="math inline">Z</span>-distribution.</li>
+<li>Table comparing Z and t In the table:</li>
+<li>SD used is the $1.20</li>
+<li>Margin of error (crit SE or widehat SE</li>
+<li>CI Below table:</li>
+<li>Interval plots of sample mean of $10.95</li>
 </ul>
+<div style="font-size: 1em;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<p>As <span class="math inline">n</span> grows, the <span class="math inline">t</span>-distribution approaches the <span class="math inline">Z</span>-distribution.</p>
+</div>
+</div>
+</div>
+</div>
 </section>
 <section id="section" class="slide level2">
 <h2></h2>

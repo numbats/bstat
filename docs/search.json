@@ -2440,14 +2440,14 @@
     "href": "week3/slides.html#unknown-population-sd",
     "title": "Sampling and estimation",
     "section": "Unknown population SD",
-    "text": "Unknown population SD\n\n\nIf the population SD \\sigma is known, use Z:\n\n\\bar x\\pm z^*\\frac{\\sigma}{\\sqrt{n}}\n\nWhen \\sigma is unknown, estimate it with the sample SD s and use t:\n\n\\bar x\\pm t^*\\frac{s}{\\sqrt{n}}\n\nEstimating s adds uncertainty. The t-distribution accounts for it when we standardise:\n\n\\mathcal{T}=\\frac{\\bar X-\\mu}{S/\\sqrt n}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou do not need to memorise the t-statistic formula.\n\n\n\n\n\nBoba sample: \\bar{x}=\\$10.95, n=5, s=\\$1.20.\n\\widehat{SE}=s/\\sqrt{n}\\approx\\$0.54 and \\mathcal{T}\\sim t_4.\n\n\n\n\n\n\n\n\n\nBeyond \\pm2, the golden orange t_4 curve has 11.6% in its tails; Z has 4.6%.\n\n\n\n\n\n\n\nTip\n\n\nBoth intervals use mean ± critical value × SE. Use s and t when \\sigma is unknown."
+    "text": "Unknown population SD\n\n\nIf the population SD \\sigma is known, we use Z:\n\n\\bar x\\pm z^*\\frac{\\sigma}{\\sqrt{n}}\n\nBut when \\sigma is unknown, estimate it with the sample SD s and use t:\n\n\\bar x\\pm t^*_{n-1}\\frac{s}{\\sqrt{n}}\n\nEstimating s adds uncertainty. The t-distribution accounts for it when we standardise:\n\n\\mathcal{T}=\\frac{\\bar X-\\mu}{S/\\sqrt n}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou do not need to memorise the t-statistic formula.\n\n\n\n\n\n\n\\mathcal{T} \\sim t_{n-1} \\implies t_{df}\n\n\n\n\n\n\n\n\n\n\n\nBoba sample: \\bar{x}=\\$10.95, n=5, s=\\$1.20.\n\\widehat{SE}=s/\\sqrt{n}\\approx\\$0.54 and \\mathcal{T}\\sim t_4.\n\n\n\n\n\n\n\n\nTip\n\n\nBoth intervals use mean ± critical value × SE. Use s and t when \\sigma is unknown."
   },
   {
     "objectID": "week3/slides.html#z-vs-t-distribution-ci",
     "href": "week3/slides.html#z-vs-t-distribution-ci",
     "title": "Sampling and estimation",
     "section": "Z vs t distribution CI",
-    "text": "Z vs t distribution CI\n\nAs n grows, the t-distribution approaches the Z-distribution."
+    "text": "Z vs t distribution CI\n\nTable comparing Z and t In the table:\nSD used is the $1.20\nMargin of error (crit SE or widehat SE\nCI Below table:\nInterval plots of sample mean of $10.95\n\n\n\n\n\n\n\n\nTip\n\n\nAs n grows, the t-distribution approaches the Z-distribution."
   },
   {
     "objectID": "week3/slides.html#section",
