@@ -806,8 +806,8 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 </div>
 </div></div>
 </section>
-<section id="sampling-distribution-and-se" class="slide level2">
-<h2>Sampling distribution and SE</h2>
+<section id="sampling-distribution-and-z-distribution-1" class="slide level2">
+<h2>Sampling distribution and Z distribution</h2>
 <div class="columns">
 <div class="column" style="width:60%;">
 <div class="cell" data-layout-align="center">
@@ -826,25 +826,28 @@ P(\mu-1.96SE\leq\bar X\leq\mu+1.96SE) = 0.95 🔍
 </div>
 </div><div class="column" style="width:40%;">
 <p><span class="math display">
-\bar{X} \sim \mathcal{N}\left(\mu,\frac{\sigma}{\sqrt{n}}\right)
+\begin{gathered}
+\bar{X} \sim \mathcal{N}\left(\mu,\frac{\sigma}{\sqrt{n}}\right) \\
+\bar{X} \sim \mathcal{N}\left(0,1\right)
+\end{gathered}
 </span></p>
 <div style="font-size: 0.7em;">
 <ul>
-<li>Sample distributions have and SD of SE <span class="math inline">\frac{\sigma}{\sqrt{n}}</span> 🔍</li>
-<li>It measures how far a sample mean <span class="math inline">\bar{x}</span> is from the true population mean <span class="math inline">\mu</span> in SEs units.</li>
+<li>Sample distributions have SD = SE <span class="math inline">\frac{\sigma}{\sqrt{n}}</span> 🔍</li>
+<li>Z distributions have a SD = 1 = SE!</li>
 </ul>
 </div>
-<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Recall</strong></p>
+<p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<div style="font-size: 0.7em;">
-<p>A sampling distribution represents <strong>all possible values of <span class="math inline">\bar{x}</span></strong> and how <em>likely</em> each value is</p>
+<div style="font-size: 0.8em;">
+<p>Now transformed, we can use <strong>probabilty to calculate the Z scores (inverse values)</strong> for 95%!!</p>
 </div>
 </div>
 </div>
