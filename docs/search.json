@@ -2377,7 +2377,7 @@
     "href": "week3/slides.html#anatomy-of-a-ci",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\\begin{gathered}\n\\bar x\\pm z^* \\times \\frac{\\sigma}{\\sqrt{n}}\\\\\n\\\\\n\\bar x\\pm z^* \\times \\text{SE}\n\\end{gathered}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
+    "text": "Anatomy of a CI\n\n\\begin{gathered}\n\\bar{x} \\pm \\overbrace{z^* \\times \\text{SE}}^{\\text{Margin of Error}} \\\\\n\\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\\end{gathered}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",
@@ -2391,14 +2391,14 @@
     "href": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - Z distribution - Watch me 👀",
-    "text": "Calculating a CI - Z distribution - Watch me 👀\nOur sample mean \\bar x for price of a cup of boba = $10.95\nOur sample size n = 5\nOur population SD \\sigma = $3\n\nWhat is our 95% confidence interval for the average price of a cup of boba 🧋\n\nDenisty plot with 95% shaded\nGive excel instructions\nSolution in callout-tip"
+    "text": "Calculating a CI - Z distribution - Watch me 👀\nOur sample mean \\bar x for price of a cup of boba = $10.95\nOur sample size n = 5\nOur population SD \\sigma = $3\n\nWhat is our 95% confidence interval for the average price of a cup of boba 🧋\n\n\n\nIn Excel\n\nEnter 10.95, 3 and 5 as the sample mean, population SD and sample size.\nCalculate the standard error: =3/SQRT(5).\nFind the 95% critical value: =NORM.S.INV(0.975).\nCalculate the limits: =10.95-NORM.S.INV(0.975)*3/SQRT(5) and =10.95+NORM.S.INV(0.975)*3/SQRT(5).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\\text{SE}=3/\\sqrt{5}\\approx 1.34 and z^*\\approx 1.96, so the 95% CI is 10.95\\pm 1.96(3/\\sqrt{5})=\\boxed{(\\$8.32,\\ \\$13.58)}. We are 95% confident that the population mean boba price lies in this interval."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---you-try",
     "href": "week3/slides.html#calculating-a-ci---z-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - Z distribution - You try ✏️",
-    "text": "Calculating a CI - Z distribution - You try ✏️\nAre you being short-changed on your fries? A fast-food chain targets an average serving weight of 115 g for its medium fries.\nAssume the population standard deviation is known from manufacturing and quality control records to be 8 g.\nA random sample of 40 servings has a mean weight of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\nDenisty plot with 95% shaded\nGive excel instructions\nSolution in callout-tip"
+    "text": "Calculating a CI - Z distribution - You try ✏️\nAre you being short-changed on your fries? A fast-food chain targets an average serving weight of 115 g for its medium fries.\nAssume the population standard deviation is known from manufacturing and quality control records to be 8 g.\nA random sample of 40 servings has a mean weight of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\n\n\nIn Excel\n\nEnter the sample mean 112, population SD 8 and sample size 40.\nCalculate the standard error with =8/SQRT(40).\nFind z^* with =NORM.S.INV(0.975).\nUse =112-NORM.S.INV(0.975)*8/SQRT(40) and =112+NORM.S.INV(0.975)*8/SQRT(40) for the limits.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\\text{SE}=8/\\sqrt{40}\\approx 1.26 and z^*\\approx 1.96, so the 95% CI is 112\\pm 1.96(8/\\sqrt{40})=\\boxed{(109.52,\\ 114.48)\\text{ g}}. The 115 g target is outside this interval, suggesting the mean serving weight is below target."
   },
   {
     "objectID": "week3/slides.html#different-levels-of-confidence",
