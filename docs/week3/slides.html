@@ -1030,8 +1030,8 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 <section id="we-have-a-problem-though" class="slide level2 section-slide">
 <h2>We have a problem though…</h2>
 </section>
-<section id="unkown-population-sd" class="slide level2 smaller">
-<h2>Unkown population SD</h2>
+<section id="unknown-population-sd" class="slide level2 smaller">
+<h2>Unknown population SD</h2>
 <div class="columns">
 <div class="column">
 <p>We rarely know the <strong>population SD</strong> <span class="math inline">\sigma</span>…</p>
@@ -1040,15 +1040,15 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </span></p>
 <p>So we need to estimate it using the <strong>sample SD</strong> <span class="math inline">s</span></p>
 <p><span class="math display">
-\bar x\pm t^* \times \frac{s}{\sqrt{n}}
+\bar x\pm t^* \times \frac{s}{\sqrt{n}} \qquad \widehat{SE}=\frac{s}{\sqrt n}
 </span></p>
 <ul>
-<li>Estimating sample SD <span class="math inline">s</span> adds more uncertainty</li>
+<li>Estimating <span class="math inline">s</span> adds more uncertainty</li>
 <li>The <strong>t-distribution</strong> accounts for this</li>
 <li>Just like before, we transform our values into t-statistics</li>
 </ul>
 <p><span class="math display">
-\mathcal{T} = \frac{\bar X - \mu}{S \ \sqrt{n}}
+\mathcal{T} = \frac{\bar X - \mu}{S / \sqrt{n}}
 </span></p>
 </div><div class="compact-z-warning" style="font-size: 0.7em; margin: 0.25em 0 0;">
 <div class="callout callout-warning callout-titled callout-style-default">
@@ -1069,9 +1069,19 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 \mathcal{T} \sim t_{n-1}
 </span></p>
 <ul>
-<li>Note t distributions are very similar, just have taller tails</li>
-<li>At large <span class="math inline">n</span>, <span class="math inline">\mathcal{T}</span> and <span class="math inline">Z</span></li>
+<li>The <span class="math inline">t</span>-distribution has heavier tails than the <span class="math inline">Z</span>-distribution.</li>
+<li>As <span class="math inline">n</span> grows, the <span class="math inline">t</span>-distribution approaches the <span class="math inline">Z</span>-distribution.</li>
 </ul>
+<p>For our boba sample, <span class="math inline">\bar{x}=\$10.95</span>, <span class="math inline">n=5</span>, and <span class="math inline">s=\$1.20</span>. The estimated standard error is <span class="math inline">s/\sqrt{n}\approx\$0.54</span>.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal and t distributions on the same standardised axis. For the boba sample of five, the t distribution has four degrees of freedom and heavier tails than the normal reference curve."></p>
+</figure>
+</div>
+</div>
+</div>
 </div><div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1087,6 +1097,9 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </div>
 </div>
 </section>
+<section id="z-vs-t-distribution-ci" class="slide level2">
+<h2>Z vs t distribution CI</h2>
+</section>
 <section id="section" class="slide level2">
 <h2></h2>
 <ul>
@@ -1099,9 +1112,6 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 <li>No - t distribution =T.INV.2T(probability, deg_freedom)</li>
 </ul></li>
 </ul>
-</section>
-<section id="z-vs-t-distribution" class="slide level2">
-<h2>Z vs t distribution</h2>
 </section>
 <section id="source-page-022" class="slide level2">
 <h2></h2>
