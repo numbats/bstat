@@ -2447,7 +2447,7 @@
     "href": "week3/slides.html#z-vs-t-distribution-ci",
     "title": "Sampling and estimation",
     "section": "Z vs t distribution CI",
-    "text": "Z vs t distribution CI\n\nTable comparing Z and t In the table:\nSD used is the $1.20\nMargin of error (crit SE or widehat SE\nCI Below table:\nInterval plots of sample mean of $10.95\n\n\n\n\n\n\n\n\nTip\n\n\nAs n grows, the t-distribution approaches the Z-distribution."
+    "text": "Z vs t distribution CI\nFor comparison, \\bar{x}=\\$10.95 and n=5.\n\n\n\n\nZ (known \\sigma)\nt_4 (unknown \\sigma)\n\n\n\n\nSD used\n\\sigma=\\$1.20\ns=\\$1.20\n\n\nSE\nSE=\\sigma/\\sqrt{5}=\\$0.54\n\\widehat{SE}=s/\\sqrt{5}=\\$0.54\n\n\nCritical value\nz^*=1.960\nt^*=2.776\n\n\nMargin of error\n1.960\\,SE=\\$1.05\n2.776\\,\\widehat{SE}=\\$1.49\n\n\n95% CI\n\\$9.90 to \\$12.00\n\\$9.46 to \\$12.44\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nWith a small sample, t gives a wider interval. As n grows, the t-distribution approaches the Z-distribution."
   },
   {
     "objectID": "week3/slides.html#section",

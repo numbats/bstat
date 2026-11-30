@@ -1095,16 +1095,47 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 </div>
 </div>
 </section>
-<section id="z-vs-t-distribution-ci" class="slide level2">
+<section id="z-vs-t-distribution-ci" class="slide level2 smaller">
 <h2>Z vs t distribution CI</h2>
-<ul>
-<li>Table comparing Z and t In the table:</li>
-<li>SD used is the $1.20</li>
-<li>Margin of error (crit SE or widehat SE</li>
-<li>CI Below table:</li>
-<li>Interval plots of sample mean of $10.95</li>
-</ul>
-<div style="font-size: 1em;">
+<p>For comparison, <span class="math inline">\bar{x}=\$10.95</span> and <span class="math inline">n=5</span>.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;"><span class="math inline">Z</span> (known <span class="math inline">\sigma</span>)</th>
+<th style="text-align: left;"><span class="math inline">t_4</span> (unknown <span class="math inline">\sigma</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">SD used</td>
+<td style="text-align: left;"><span class="math inline">\sigma=\$1.20</span></td>
+<td style="text-align: left;"><span class="math inline">s=\$1.20</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SE</td>
+<td style="text-align: left;"><span class="math inline">SE=\sigma/\sqrt{5}=\$0.54</span></td>
+<td style="text-align: left;"><span class="math inline">\widehat{SE}=s/\sqrt{5}=\$0.54</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Critical value</td>
+<td style="text-align: left;"><span class="math inline">z^*=1.960</span></td>
+<td style="text-align: left;"><span class="math inline">t^*=2.776</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Margin of error</td>
+<td style="text-align: left;"><span class="math inline">1.960\,SE=\$1.05</span></td>
+<td style="text-align: left;"><span class="math inline">2.776\,\widehat{SE}=\$1.49</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">95% CI</td>
+<td style="text-align: left;"><span class="math inline">\$9.90</span> to <span class="math inline">\$12.00</span></td>
+<td style="text-align: left;"><span class="math inline">\$9.46</span> to <span class="math inline">\$12.44</span></td>
+</tr>
+</tbody>
+</table>
+
+<img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:90.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."><div style="font-size: 0.9em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1114,7 +1145,7 @@ Our SD <span class="math inline">s</span> = $1.20<br>
 <p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<p>As <span class="math inline">n</span> grows, the <span class="math inline">t</span>-distribution approaches the <span class="math inline">Z</span>-distribution.</p>
+<p>With a small sample, <span class="math inline">t</span> gives a wider interval. As <span class="math inline">n</span> grows, the <span class="math inline">t</span>-distribution approaches the <span class="math inline">Z</span>-distribution.</p>
 </div>
 </div>
 </div>
