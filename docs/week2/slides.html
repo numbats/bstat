@@ -7,6 +7,7 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-contrib/qrcodejs-v1.0.0/qrcode.js"></script>
 <script src="../site_libs/quarto-contrib/countdown-0.6.0/countdown.js"></script>
 <link href="../site_libs/quarto-contrib/countdown-0.6.0/countdown.css" rel="stylesheet"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.11.9">
@@ -208,10 +209,17 @@
 <div class="column" style="display: flex; align-items: center; justify-content: center; text-align: center;">
 <p><a href="https://www.ed-ie.com/spaces/bstat/week2">https://www.ed-ie.com/spaces/bstat/week2</a></p>
 </div><div class="column">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/edie.png" class="quarto-figure quarto-figure-center" style="width:70.0%"></p>
-</figure>
+<div style="display: flex; justify-content: center;">
+<div id="" class="qrcode"></div>
+<script type="text/javascript">
+(function() {
+  var script = document.currentScript;
+  var qrcode = script.previousElementSibling;
+  qrcode.qrcode = new QRCode(qrcode, {"colorDark":"#000000","colorLight":"#ffffff","height":"450","text":"https://www.ed-ie.com/spaces/bstat/week2","width":"450"});
+  script.remove();
+})();
+</script>
+    
 </div>
 </div></div>
 </section>
@@ -452,6 +460,8 @@ P(\text{T}) = \frac{1}{2} = 0.5
 </section>
 <section id="mutually-exclusive-events" class="slide level2" style="font-size: 70%;">
 <h2>Mutually exclusive events 🎲 📝</h2>
+<div class="columns" style="align-items: center; gap: 1rem;">
+<div class="column" style="width: 68%;">
 <div class="fragment">
 <ul>
 <li>There are 6 only possible outcomes in a rolling a fair, 6-sided die.</li>
@@ -486,9 +496,22 @@ P(\text{roll 1} \cup \text{roll 6}) = \frac{1}{6} + \frac{1}{6}  = \frac{2}{6}
 </div>
 </div>
 </div>
+</div><div class="column" style="width: 30%; text-align: center;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-7-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Venn diagram with separate circles C and D, representing die rolls 1 and 6."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section>
 <section id="non-mutually-exclusive-events" class="slide level2" style="font-size: 65%;">
 <h2>Non-mutually exclusive events 🎲 📝</h2>
+<div class="columns" style="align-items: center; gap: 1rem;">
+<div class="column" style="width: 68%;">
 <p>Now consider:</p>
 <div class="fragment">
 <ul>
@@ -524,6 +547,17 @@ P(\text{A} \cup \text{B}) = \frac{2}{6} + \frac{3}{6} = \frac{5}{6}\quad🙅‍�
 </div>
 </div>
 </div>
+</div><div class="column" style="width: 30%; text-align: center;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-8-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Overlapping Venn circles A and B: A-only is die roll 1, B-only is 2 or 4, and the intersection is 6."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section>
 <section id="intersection" class="slide level2" style="font-size: 70%;">
 <h2>Intersection 🎲</h2>
@@ -543,7 +577,7 @@ P(\text{A}\cap \text{B})
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-7-1.png" class="quarto-figure quarto-figure-center" style="width:75.0%" alt="Venn diagram of die-roll events: A contains 1 and 6, B contains 2, 4 and 6, and their intersection contains 6."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-9-1.png" class="quarto-figure quarto-figure-center" style="width:75.0%" alt="Venn diagram of die-roll events: A contains 1 and 6, B contains 2, 4 and 6, and their intersection contains 6."></p>
 </figure>
 </div>
 </div>
@@ -622,7 +656,7 @@ P(\text{A} \cup \text{B})
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-9-1.png" class="quarto-figure quarto-figure-center" style="width:92.0%" alt="Venn diagram shading all outcomes in A or B."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-11-1.png" class="quarto-figure quarto-figure-center" style="width:92.0%" alt="Venn diagram shading all outcomes in A or B."></p>
 </figure>
 </div>
 </div>
@@ -635,7 +669,7 @@ P(\text{A} \cup \text{B})
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-10-1.png" class="quarto-figure quarto-figure-center" style="width:92.0%" alt="Venn diagram shading A blue and B coral; their overlap shows the shade made by both fills."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-12-1.png" class="quarto-figure quarto-figure-center" style="width:92.0%" alt="Venn diagram shading A blue and B coral; their overlap shows the shade made by both fills."></p>
 </figure>
 </div>
 </div>
@@ -648,7 +682,7 @@ P(\text{A} \cup \text{B})
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-11-1.png" class="quarto-figure quarto-figure-center" style="width:92.0%" alt="Venn diagram shading only the shared outcome in A and B with the marginal overlap colour."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-13-1.png" class="quarto-figure quarto-figure-center" style="width:92.0%" alt="Venn diagram shading only the shared outcome in A and B with the marginal overlap colour."></p>
 </figure>
 </div>
 </div>
@@ -1368,7 +1402,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-12-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Venn diagram with separate circles C and D, representing die rolls 1 and 6."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-14-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Venn diagram with separate circles C and D, representing die rolls 1 and 6."></p>
 </figure>
 </div>
 </div>
@@ -1378,7 +1412,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-13-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Overlapping Venn circles A and B: A-only is die roll 1, B-only is 2 or 4, and the intersection is 6."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-15-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Overlapping Venn circles A and B: A-only is die roll 1, B-only is 2 or 4, and the intersection is 6."></p>
 </figure>
 </div>
 </div>
@@ -1448,7 +1482,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-14-1.png" class="quarto-figure quarto-figure-center" alt="Upright histogram of a symmetric distribution, with the tallest bars in the centre and similar tails on both sides." width="432"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-16-1.png" class="quarto-figure quarto-figure-center" alt="Upright histogram of a symmetric distribution, with the tallest bars in the centre and similar tails on both sides." width="432"></p>
 </figure>
 </div>
 </div>
@@ -1460,7 +1494,7 @@ P(E) = \frac{1{,}784}{5{,}000} = 35.68\%
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-15-1.png" class="quarto-figure quarto-figure-center" alt="Normal probability density curve with mean 4.75 and standard deviation 1.25, matching the distribution shown in the histogram." width="432"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-17-1.png" class="quarto-figure quarto-figure-center" alt="Normal probability density curve with mean 4.75 and standard deviation 1.25, matching the distribution shown in the histogram." width="432"></p>
 </figure>
 </div>
 </div>
@@ -1510,7 +1544,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-16-1.png" class="quarto-figure quarto-figure-center" width="432"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" width="432"></p>
 </figure>
 </div>
 </div>
@@ -1558,7 +1592,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-17-1.png" class="quarto-figure quarto-figure-center" width="432"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" width="432"></p>
 </figure>
 </div>
 </div>
@@ -1581,7 +1615,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with mean 8 and standard deviation 2. The area left of x equals 8 is shaded dark blue for cumulative TRUE. A red dot at the peak marks the density height returned by cumulative FALSE." width="624"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with mean 8 and standard deviation 2. The area left of x equals 8 is shaded dark blue for cumulative TRUE. A red dot at the peak marks the density height returned by cumulative FALSE." width="624"></p>
 </figure>
 </div>
 </div>
@@ -1631,7 +1665,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density from minus four to plus four, centred on zero. The area left of z equals zero is shaded dark blue for cumulative TRUE. A red dot at the peak marks the density height returned by cumulative FALSE." width="624"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density from minus four to plus four, centred on zero. The area left of z equals zero is shaded dark blue for cumulative TRUE. A red dot at the peak marks the density height returned by cumulative FALSE." width="624"></p>
 </figure>
 </div>
 </div>
@@ -1680,7 +1714,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal curve with the area to the left of zero shaded." width="412"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-22-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal curve with the area to the left of zero shaded." width="412"></p>
 </figure>
 </div>
 </div>
@@ -1692,7 +1726,7 @@ X \sim \overbrace{\mathcal{N}}^{\text{family}}(\underbrace{\mu, \sigma}_{\text{f
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal curve with the area to the right of zero shaded, representing one minus the cumulative left area." width="412"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-23-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal curve with the area to the right of zero shaded, representing one minus the cumulative left area." width="412"></p>
 </figure>
 </div>
 </div>
@@ -1724,7 +1758,7 @@ P(X&gt;4.75)=1-P(X\leq 4.75)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-22-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with mean 4.75 and standard deviation 1.25. The area to the right of 4.75 is shaded dark blue." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-24-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with mean 4.75 and standard deviation 1.25. The area to the right of 4.75 is shaded dark blue." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1757,7 +1791,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-23-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with the area to the right of zero shaded dark blue." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-25-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with the area to the right of zero shaded dark blue." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1790,7 +1824,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-24-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with only the region from 6 to 8 shaded dark blue." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-26-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with only the region from 6 to 8 shaded dark blue." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1826,7 +1860,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-25-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with the middle region from minus one to one shaded dark blue." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-27-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with the middle region from minus one to one shaded dark blue." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1861,7 +1895,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-26-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with 90 percent shaded to the left of an unknown cutoff x and 10 percent to the right; no x axis is shown." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-28-1.png" class="quarto-figure quarto-figure-center" alt="Normal density with 90 percent shaded to the left of an unknown cutoff x and 10 percent to the right; no x axis is shown." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1896,7 +1930,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-27-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with 95 percent shaded to the left of an unknown positive cutoff z and 5 percent to the right; no x axis is shown." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-29-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with 95 percent shaded to the left of an unknown positive cutoff z and 5 percent to the right; no x axis is shown." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1924,7 +1958,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-28-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with 5 percent shaded in the left tail of an unknown negative cutoff z and 95 percent to the right; no x axis is shown." width="768"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-30-1.png" class="quarto-figure quarto-figure-center" alt="Standard normal density with 5 percent shaded in the left tail of an unknown negative cutoff z and 95 percent to the right; no x axis is shown." width="768"></p>
 </figure>
 </div>
 </div>
@@ -1963,7 +1997,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-29-1.png" class="quarto-figure quarto-figure-center" style="width:95.0%" alt="Normal density curve centred at 8 with standard deviation 2."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:95.0%" alt="Normal density curve centred at 8 with standard deviation 2."></p>
 </figure>
 </div>
 </div>
@@ -1973,7 +2007,7 @@ P(Z&gt;0)=1-P(Z\leq 0)=0.5
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-30-1.png" class="quarto-figure quarto-figure-center" style="width:95.0%" alt="Standard normal density curve centred at zero with standard deviation one."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-32-1.png" class="quarto-figure quarto-figure-center" style="width:95.0%" alt="Standard normal density curve centred at zero with standard deviation one."></p>
 </figure>
 </div>
 </div>
