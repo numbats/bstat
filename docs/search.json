@@ -2324,20 +2324,6 @@
     "text": "Weekend spenders - You try ✏️\n\n \nOn one weekend, the shop samples 8 customers. What is the probability that their mean purchase is no more than $30?\n\nBecause individual purchases are Normal, \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{8}) even for n=8. Find P(\\bar X\\leq30).\n\n\n\n\n\n\n\nSolution\n\n\n\nExcel: =NORM.DIST(30,25,8/SQRT(8),TRUE) gives 0.9615, or about 96.15%."
   },
   {
-    "objectID": "week3/slides.html#break",
-    "href": "week3/slides.html#break",
-    "title": "Sampling and estimation",
-    "section": "Break",
-    "text": "Break"
-  },
-  {
-    "objectID": "week3/slides.html#how-do-we-communicate-uncertainty",
-    "href": "week3/slides.html#how-do-we-communicate-uncertainty",
-    "title": "Sampling and estimation",
-    "section": "How do we communicate uncertainty?",
-    "text": "How do we communicate uncertainty?"
-  },
-  {
     "objectID": "week3/slides.html#boba-sales-1",
     "href": "week3/slides.html#boba-sales-1",
     "title": "Sampling and estimation",
@@ -2380,13 +2366,6 @@
     "text": "Boba sales + CI 🧋"
   },
   {
-    "objectID": "week3/slides.html#break-1",
-    "href": "week3/slides.html#break-1",
-    "title": "Sampling and estimation",
-    "section": "Break",
-    "text": "Break"
-  },
-  {
     "objectID": "week3/slides.html#boba-sales-ci-1",
     "href": "week3/slides.html#boba-sales-ci-1",
     "title": "Sampling and estimation",
@@ -2408,32 +2387,25 @@
     "text": "Anatomy of a CI\n\n\\bar x\\pm z^* \\times \\text{SE}\n\n\n\n\n\nCalculate the z^* threshold (inverse) values at your confidence level\n\n\nz^* = NORM.S.INV(0.95/2) =1.96\n\\bar x\\pm 1.96 \\times \\text{SE}\n\n\nSubstitute your \\bar x and SE \nInterpret your CI\n\n\nWe are 95% confident that the true population value \\mu lies between \\bar x -1.96 \\times SE and \\bar x  +1.96 \\times SE"
   },
   {
-    "objectID": "week3/slides.html#calculating-a-ci---watch-me",
-    "href": "week3/slides.html#calculating-a-ci---watch-me",
+    "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
+    "href": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
     "title": "Sampling and estimation",
-    "section": "Calculating a CI - Watch me 👀",
-    "text": "Calculating a CI - Watch me 👀\nOur sample mean \\bar x for price of a cup of boba = $10.95\nOur sample size n = 5\nOur SD s = $1.20\n\nWhat is our 95% confidence interval for the average price of a cup of boba 🧋\n\nDenisty plot with 95% shaded\nGive excel instructions\nSolution in callout-tip"
+    "section": "Calculating a CI - Z distribution - Watch me 👀",
+    "text": "Calculating a CI - Z distribution - Watch me 👀\nOur sample mean \\bar x for price of a cup of boba = $10.95\nOur sample size n = 5\nOur population SD \\sigma = $3\n\nWhat is our 95% confidence interval for the average price of a cup of boba 🧋\n\nDenisty plot with 95% shaded\nGive excel instructions\nSolution in callout-tip"
+  },
+  {
+    "objectID": "week3/slides.html#calculating-a-ci---z-distribution---you-try",
+    "href": "week3/slides.html#calculating-a-ci---z-distribution---you-try",
+    "title": "Sampling and estimation",
+    "section": "Calculating a CI - Z distribution - You try ✏️",
+    "text": "Calculating a CI - Z distribution - You try ✏️\nAre you being short-changed on your fries? A fast-food chain targets an average serving weight of 115 g for its medium fries.\nAssume the population standard deviation is known from manufacturing and quality control records to be 8 g.\nA random sample of 40 servings has a mean weight of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\nDenisty plot with 95% shaded\nGive excel instructions\nSolution in callout-tip"
   },
   {
     "objectID": "week3/slides.html#different-levels-of-confidence",
     "href": "week3/slides.html#different-levels-of-confidence",
     "title": "Sampling and estimation",
     "section": "Different levels of confidence",
-    "text": "Different levels of confidence\nWhy don’t researchers simply use 99.9% confidence intervals for everything?\n\nPlot to compare 90%, 95%, 99%\n\n\n\n\n\n\n\nTip\n\n\nBecause the higher the confidence level, the wider the interval becomes, making estimates less precise and potentially less useful for decision-making."
-  },
-  {
-    "objectID": "week3/slides.html#calculating-a-ci---you-try",
-    "href": "week3/slides.html#calculating-a-ci---you-try",
-    "title": "Sampling and estimation",
-    "section": "Calculating a CI - You try ✏️",
-    "text": "Calculating a CI - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nSuppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: (n=10) - Sample mean: ({x}=$184.40) - Sample standard deviation: (s=$79.98)\nConstruct a 90% confidence interval for the population mean resale price of a GA concert ticket."
-  },
-  {
-    "objectID": "week3/slides.html#we-have-a-problem-though",
-    "href": "week3/slides.html#we-have-a-problem-though",
-    "title": "Sampling and estimation",
-    "section": "We have a problem though…",
-    "text": "We have a problem though…"
+    "text": "Different levels of confidence\nWhy don’t anaylsts use 99.9% confidence intervals for everything?\n\nInterval plot to compare 90%, 95%, 99%\nAssume saming size stays the same\n\n\n\n\n\n\n\nTip\n\n\nBecause the higher the confidence level, the wider the interval becomes, making estimates less precise and potentially less useful for decision-making."
   },
   {
     "objectID": "week3/slides.html#unknown-population-sd",
@@ -2447,14 +2419,28 @@
     "href": "week3/slides.html#z-vs-t-distribution-ci",
     "title": "Sampling and estimation",
     "section": "Z vs t distribution CI",
-    "text": "Z vs t distribution CI\nFor comparison, \\bar{x}=\\$10.95 and n=5.\n\n\n\n\nZ (known \\sigma)\nt_4 (unknown \\sigma)\n\n\n\n\nSD used\n\\sigma=\\$1.20\ns=\\$1.20\n\n\nSE\nSE=\\sigma/\\sqrt{5}=\\$0.54\n\\widehat{SE}=s/\\sqrt{5}=\\$0.54\n\n\nCritical value\nz^*=1.960\nt^*=2.776\n\n\nMargin of error\n1.960\\,SE=\\$1.05\n2.776\\,\\widehat{SE}=\\$1.49\n\n\n95% CI\n\\$9.90 to \\$12.00\n\\$9.46 to \\$12.44\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nWith a small sample, t gives a wider interval. As n grows, the t-distribution approaches the Z-distribution."
+    "text": "Z vs t distribution CI\nFor comparison, \\bar{x}=\\$10.95 and n=5.\n\n\n\n\n\n\n\nZ (known \\sigma)\nt_4 (unknown \\sigma)\n\n\n\n\nSD used\n\\sigma=\\$1.20\ns=\\$1.20\n\n\nSE\nSE=\\sigma/\\sqrt{5}=\\$0.54\n\\widehat{SE}=s/\\sqrt{5}=\\$0.54\n\n\nCritical value\nz^*=1.960\nt^*=2.776\n\n\nMargin of error\n1.960\\,SE=\\$1.05\n2.776\\,\\widehat{SE}=\\$1.49\n\n\n95% CI\n\\$9.90 to \\$12.00\n\\$9.46 to \\$12.44\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nWith a small sample, t gives a wider interval. As n grows, the t-distribution approaches the Z-distribution."
   },
   {
-    "objectID": "week3/slides.html#section",
-    "href": "week3/slides.html#section",
+    "objectID": "week3/slides.html#calculating-a-ci---t-distribution---watch-me",
+    "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me",
     "title": "Sampling and estimation",
-    "section": "",
-    "text": "Mermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
+    "section": "Calculating a CI - t distribution - Watch me 👀",
+    "text": "Calculating a CI - t distribution - Watch me 👀"
+  },
+  {
+    "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
+    "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
+    "title": "Sampling and estimation",
+    "section": "Calculating a CI - t distribution - You try ✏️",
+    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nSuppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: (n=10) - Sample mean: ({x}=$184.40) - Sample standard deviation: (s=$79.98)\nConstruct a 95% confidence interval for the population mean resale price of a GA concert ticket."
+  },
+  {
+    "objectID": "week3/slides.html#z-and-t-and-sample-size",
+    "href": "week3/slides.html#z-and-t-and-sample-size",
+    "title": "Sampling and estimation",
+    "section": "Z and t and sample size",
+    "text": "Z and t and sample size\n\nMermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
   },
   {
     "objectID": "week3/slides.html#source-page-022",
@@ -2469,13 +2455,6 @@
     "title": "Sampling and estimation",
     "section": "",
     "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance\n\n\n\n\n\nVisual from source page 25.\n\n\n\n\n\n\nVisual from source page 25."
-  },
-  {
-    "objectID": "week3/slides.html#proportion-data",
-    "href": "week3/slides.html#proportion-data",
-    "title": "Sampling and estimation",
-    "section": "Proportion data",
-    "text": "Proportion data"
   },
   {
     "objectID": "week3/slides.html#source-page-016",
