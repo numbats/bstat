@@ -2453,15 +2453,22 @@
     "objectID": "week3/slides.html#z-vs-t-distribution-ci",
     "href": "week3/slides.html#z-vs-t-distribution-ci",
     "title": "Sampling and estimation",
-    "section": "Z vs t distribution CI",
-    "text": "Z vs t distribution CI\nFor comparison, \\bar{x}=\\$10.95 and n=5.\n\n\n\n\n\n\n\nZ (known \\sigma)\nt_4 (unknown \\sigma)\n\n\n\n\nSD used\n\\sigma=\\$1.20\ns=\\$1.20\n\n\nSE\nSE=\\sigma/\\sqrt{5}=\\$0.54\n\\widehat{SE}=s/\\sqrt{5}=\\$0.54\n\n\nCritical value\nz^*=1.960\nt^*=2.776\n\n\nMargin of error\n1.960\\,SE=\\$1.05\n2.776\\,\\widehat{SE}=\\$1.49\n\n\n95% CI\n\\$9.90 to \\$12.00\n\\$9.46 to \\$12.44\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nWith a small sample, t gives a wider interval. As n grows, the t-distribution approaches the Z-distribution."
+    "section": "Z vs t-distribution CI",
+    "text": "Z vs t-distribution CI\nFor comparison, \\bar{x}=\\$10.95 and n=5.\n\n\n\n\n\n\n\nZ (known \\sigma)\nt_4 (unknown \\sigma)\n\n\n\n\nSD used\n\\sigma=\\$1.20\ns=\\$1.20\n\n\nSE\nSE=\\sigma/\\sqrt{5}=\\$0.54\n\\widehat{SE}=s/\\sqrt{5}=\\$0.54\n\n\nCritical value\nz^*=1.960\nt^*=2.776\n\n\nMargin of error\n1.960\\,SE=\\$1.05\n2.776\\,\\widehat{SE}=\\$1.49\n\n\n95% CI\n\\$9.90 to \\$12.00\n\\$9.46 to \\$12.44\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nWith a small sample, t gives a wider interval. As n grows, the t-distribution approaches the Z-distribution."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---watch-me",
     "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - Watch me 👀",
-    "text": "Calculating a CI - t distribution - Watch me 👀"
+    "text": "Calculating a CI - t distribution - Watch me 👀\nA boba store near a university has received complaints about long waiting times during lunchtime. The store manager wants to estimate the average customer waiting time to determine whether additional staff are needed.\nThe manager randomly samples 16 customer orders and records the time between placing an order and receiving their drink.\nSample size ((n)) 16 Sample mean (({x})) 7.5 minutes Sample standard deviation ((s)) 2.4 minutes Population standard deviation (()) Unknown Confidence level 90%\nAssume that individual customer waiting times are approximately normally distributed and observations are independent.\nConstruct and interpret a 90% confidence interval for the population mean customer waiting time."
+  },
+  {
+    "objectID": "week3/slides.html#calculating-a-ci---t-distribution---watch-me-1",
+    "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me-1",
+    "title": "Sampling and estimation",
+    "section": "Calculating a CI - t distribution - Watch me 👀",
+    "text": "Calculating a CI - t distribution - Watch me 👀\n\nDetermine which distribution to use\nCalculate the standard error\nCalculate the critical value (t^*)\n\n\n=T.INV(0.95,15)\n\n\nConstruct the confidence interval\nInterpret the confidence interval We are 90% confident that the population mean customer waiting time during lunchtime is between 6.45 and 8.55 minutes. [ CI={x}t^*SE ]\n\n[ =7.5 ]\n[ =7.5 ]\n\nDensity plot of t distrubiotn of 90% and 5% tails shaded\nSolution in call out tip box"
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
@@ -2471,25 +2478,11 @@
     "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nSuppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: (n=10) - Sample mean: ({x}=$184.40) - Sample standard deviation: (s=$79.98)\nConstruct a 95% confidence interval for the population mean resale price of a GA concert ticket."
   },
   {
-    "objectID": "week3/slides.html#z-and-t-and-sample-size",
-    "href": "week3/slides.html#z-and-t-and-sample-size",
+    "objectID": "week3/slides.html#sampling-and-ci-recap",
+    "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
-    "section": "Z and t and sample size",
-    "text": "Z and t and sample size\n\nMermaid flow diagram\nWhat is sample mean\nWhat is my confidence level?\nDo I know the population SD, split\n\nYes - Z distribution =NORM.S.INV(probability)\nNo - t distribution =T.INV.2T(probability, deg_freedom)"
-  },
-  {
-    "objectID": "week3/slides.html#source-page-022",
-    "href": "week3/slides.html#source-page-022",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 22"
-  },
-  {
-    "objectID": "week3/slides.html#source-page-023",
-    "href": "week3/slides.html#source-page-023",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance\n\n\n\n\n\nVisual from source page 25.\n\n\n\n\n\n\nVisual from source page 25."
+    "section": "Sampling and CI recap",
+    "text": "Sampling and CI recap\n\nsample size + SE\nSampling distribution\nCLT\nCI, confidence\n\nKnown and unknown Z and t\nMermaid flow diagram"
   },
   {
     "objectID": "week3/slides.html#source-page-016",
@@ -2532,6 +2525,20 @@
     "title": "Sampling and estimation",
     "section": "",
     "text": "21\nIf the standard deviation (σ) ↑, spread of the distribution is larger (assuming all other factors remain unchanged) standard error std deviationn ↑, width ↑, estimate is less precise If the sample size (n) ↑, standard error std deviationn ↓, width ↓, estimate is more precise (assuming all other factors remain unchanged) The bigger the sample, the more information we have to increase the precision of the interval estimate of the sample mean, the narrower the interval. Factors that affect the width of a Confidence Interval Estimate \nx\\pm{}Z\\alpha{}/2\\sigma{}n\n \nIf the level of confidence (1-\\alpha{}) ↑,\n critical value changes, width ↑ , the estimate is less precise (assuming all other factors remain unchanged) The more confident we are, the more values we need to include in our confidence interval, the wider the interval.\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 21\n\n\n\n\n\nVisual from source page 21.\n\n\n\n\n\n\nVisual from source page 21.\n\n\n\n\n\n\n\n\nVisual from source page 21.\n\n\n\n\n\n\nVisual from source page 21."
+  },
+  {
+    "objectID": "week3/slides.html#source-page-022",
+    "href": "week3/slides.html#source-page-022",
+    "title": "Sampling and estimation",
+    "section": "",
+    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance\nSource: Workshop_slides_Week_3_with_solutions.pdf, page 22"
+  },
+  {
+    "objectID": "week3/slides.html#source-page-023",
+    "href": "week3/slides.html#source-page-023",
+    "title": "Sampling and estimation",
+    "section": "",
+    "text": "An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.\nCalculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance\n\n\n\n\n\nVisual from source page 25.\n\n\n\n\n\n\nVisual from source page 25."
   },
   {
     "objectID": "week3/slides.html#source-page-026",

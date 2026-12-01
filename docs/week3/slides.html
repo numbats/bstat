@@ -746,7 +746,11 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <p>The <strong>individual amounts</strong> are skewed. With <span class="math inline">n=65</span>, the CLT lets us approximate the <strong>sample mean</strong> by <span class="math inline">\bar X\sim\mathcal{N}(9,3/\sqrt{65})</span>.</p>
 </div>
 </div>
-</div>
+</div><!-- - Why can we use the normal distribution when the original population is not normally distributed?
+- Does the CLT make the population distribution normal?
+- What happens to the shaded region if we increase the sample size to 100?
+- Does the population standard deviation change when we increase the sample size?
+- Would an observed sample mean of $8 be surprising? -->
 </div>
 </section>
 <section id="clt-in-practice---watch-me-1" class="slide level2 smaller">
@@ -1412,7 +1416,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </section>
 <section id="z-vs-t-distribution-ci" class="slide level2 smaller">
-<h2>Z vs t distribution CI</h2>
+<h2>Z vs t-distribution CI</h2>
 <p>For comparison, <span class="math inline">\bar{x}=\$10.95</span> and <span class="math inline">n=5</span>.</p>
 <div class="columns">
 <div class="column" style="width:58%;">
@@ -1481,8 +1485,39 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </section>
-<section id="calculating-a-ci---t-distribution---watch-me" class="slide level2">
+<section id="calculating-a-ci---t-distribution---watch-me" class="slide level2 smaller">
 <h2>Calculating a CI - t distribution - Watch me 👀</h2>
+<p>A boba store near a university has received complaints about long waiting times during lunchtime. The store manager wants to estimate the average customer waiting time to determine whether additional staff are needed.</p>
+<p>The manager randomly samples 16 customer orders and records the time between placing an order and receiving their drink.</p>
+<p>Sample size ((n)) 16 Sample mean (({x})) 7.5 minutes Sample standard deviation ((s)) 2.4 minutes Population standard deviation (()) Unknown Confidence level 90%</p>
+<p>Assume that individual customer waiting times are approximately normally distributed and observations are independent.</p>
+<p>Construct and interpret a 90% confidence interval for the population mean customer waiting time.</p>
+</section>
+<section id="calculating-a-ci---t-distribution---watch-me-1" class="slide level2 smaller">
+<h2>Calculating a CI - t distribution - Watch me 👀</h2>
+<ol type="1">
+<li>Determine which distribution to use</li>
+<li>Calculate the standard error</li>
+<li>Calculate the critical value (t^*)</li>
+</ol>
+<ul>
+<li>=T.INV(0.95,15)</li>
+</ul>
+<ol start="4" type="1">
+<li>Construct the confidence interval</li>
+<li>Interpret the confidence interval We are 90% confident that the population mean customer waiting time during lunchtime is between 6.45 and 8.55 minutes. [ CI={x}t^*SE ]</li>
+</ol>
+<p>[ =7.5 ]</p>
+<p>[ =7.5 ]</p>
+<ul>
+<li>Density plot of t distrubiotn of 90% and 5% tails shaded</li>
+<li>Solution in call out tip box</li>
+</ul>
+<!-- Suppose the boba store aims to keep its population mean customer waiting time below 5 minutes.
+- Has the store achieved its service target?
+- Can we conclude that 90% of customers wait between 6.45 and 8.55 minutes?
+- What would happen to the confidence interval if we collected 100 observations instead of 16, assuming the same sample mean and standard deviation?
+- What would happen if management demanded 99% confidence instead? -->
 </section>
 <section id="calculating-a-ci---t-distribution---you-try" class="slide level2">
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
@@ -1493,30 +1528,18 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p><strong>Construct a 95% confidence interval for the population mean resale price of a GA concert ticket.</strong></p>
 
 <img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=10.png" class="r-stretch"></section>
-<section id="z-and-t-and-sample-size" class="slide level2">
-<h2>Z and t and sample size</h2>
+<section id="sampling-and-ci-recap" class="slide level2">
+<h2>Sampling and CI recap</h2>
 <ul>
+<li>sample size + SE</li>
+<li>Sampling distribution</li>
+<li>CLT</li>
+<li>CI, confidence
+<ul>
+<li>Known and unknown Z and t</li>
 <li>Mermaid flow diagram</li>
-<li>What is sample mean</li>
-<li>What is my confidence level?</li>
-<li>Do I know the population SD, split
-<ul>
-<li>Yes - Z distribution =NORM.S.INV(probability)</li>
-<li>No - t distribution =T.INV.2T(probability, deg_freedom)</li>
 </ul></li>
 </ul>
-</section>
-<section id="source-page-022" class="slide level2">
-<h2></h2>
-<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
-<p>Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=22">Workshop_slides_Week_3_with_solutions.pdf, page 22</a></em></p>
-</section>
-<section id="source-page-023" class="slide level2">
-<h2></h2>
-<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.-1">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
-<p>Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=23">Workshop_slides_Week_3_with_solutions.pdf, page 23</a></em></p>
 </section></section>
 <section>
 <section id="proportion-data" class="title-slide slide level1 section center">
@@ -1728,13 +1751,13 @@ If the level of confidence (1-\alpha{}) ↑,
 </section>
 <section id="source-page-022" class="slide level2">
 <h2></h2>
-<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.-2">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
+<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
 <p>Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance</p>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=22">Workshop_slides_Week_3_with_solutions.pdf, page 22</a></em></p>
 </section>
 <section id="source-page-023" class="slide level2">
 <h2></h2>
-<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.-3">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
+<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.-1">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
 <p>Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance</p>
 <div class="columns">
 <div class="column" style="width:50%;">
