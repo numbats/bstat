@@ -680,35 +680,55 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 </div>
 </div>
 </section>
-<section id="clt-in-practice---watch-me" class="slide level2">
+<section id="clt-in-practice---watch-me" class="slide level2 smaller">
 <h2>CLT in practice - Watch me 👀</h2>
-<p><strong>Is our boba store meeting its revenue target?</strong><br>
-- A boba store near a university wants to monitor its average customer spending. - Most students purchase a single bubble tea, but some purchase toppings, snacks or multiple drinks for friends. - Consequently, the distribution of individual transaction amounts is <strong>right-skewed</strong>, rather than normally distributed.</p>
-<p>Past store transactions show:&nbsp; - Mean transaction amount (<span class="math inline">\mu</span>) = <span class="math inline">9.00
-- Population standard deviation (</span>$) = <span class="math inline">3.00
-- Our sample size (</span>n$) = 50 customers</p>
-<p>The store manager considers an average transaction amount below $8.00 a poor sales outcome.</p>
-<p><strong>What is the probability that a random sample of 36 transactions has a mean transaction amount below $8.00?</strong></p>
-<ul>
-<li>A right skewed smpling distribution with mu indicated</li>
-<li>A normal sampling distribution with mu indicated</li>
-</ul>
+<!--
+- A density plot right skewed of sampling distribution with mu indicated
+- A density plot normal sampling distribution with mu indicated (CLT invoked)
+- Plots in a column, skewed then normal on top of each other
+- Fit all the slide content in one slide.
+-->
+<div class="columns">
+<div class="column" style="width:48%;">
+<div style="font-size: 0.85em;">
+<p><strong>Is our boba store meeting its revenue target?</strong></p>
+<p>Most customers buy one bubble tea; some add toppings, snacks or drinks for friends. <strong>Individual transaction amounts are right-skewed.</strong></p>
+<p>Past transactions have mean <span class="math inline">\mu=\$9</span> and SD <span class="math inline">\sigma=\$3</span>. We take a random sample of <strong><span class="math inline">n=36</span></strong> transactions.</p>
+<p>The manager considers a <strong>sample mean below <span class="math inline">\$8</span></strong> a poor sales outcome. What is <span class="math inline">P(\bar X&lt;8)</span>?</p>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Logic / Solution</strong></p>
+<p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<ul>
-<li>We can’t use the <strong>Z distribution</strong> to calculate probabilities for individual transactions because the population distribution is <strong>right-skewed</strong></li>
-<li>By <strong>invoking (borrowing from)</strong> the Central Limit Theorem, with a <strong>sufficiently large sample size</strong>, we can <strong>approximate</strong> the sampling distribution of the sample mean using a normal distribution</li>
-</ul>
+<p>The <strong>individual amounts</strong> are skewed. With <span class="math inline">n=36</span>, the CLT lets us approximate the <strong>sample mean</strong> by <span class="math inline">\bar X\sim\mathcal{N}(9,3/\sqrt{36})</span>.</p>
 </div>
 </div>
 </div>
+</div>
+</div><div class="column" style="width:52%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-13-1.png" class="quarto-figure quarto-figure-center" alt="Illustrative right-skewed density for individual boba transactions, with the population mean marked at $9." width="489"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-14-1.png" class="quarto-figure quarto-figure-center" alt="Approximate Normal density for the sample mean of 36 boba transactions, centred at $9 with standard error $0.50." width="489"></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section>
 <section id="clt-in-practice---watch-me-1" class="slide level2">
 <h2>CLT in practice - Watch me 👀</h2>
@@ -768,7 +788,7 @@ Let’s flip this logic around ⏮️</p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-13-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution centred on 25. The area between 24 and 26 is shaded blue and marked with a question mark."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-15-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution centred on 25. The area between 24 and 26 is shaded blue and marked with a question mark."></p>
 </figure>
 </div>
 </div>
@@ -777,7 +797,7 @@ Let’s flip this logic around ⏮️</p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-14-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution centred on the population mean mu. The middle 90 percent is shaded and labelled Known: 90%. A sample mean x bar is marked to the right of mu."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-16-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution centred on the population mean mu. The middle 90 percent is shaded and labelled Known: 90%. A sample mean x bar is marked to the right of mu."></p>
 </figure>
 </div>
 </div>
@@ -848,7 +868,7 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-15-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal sampling distribution of mean boba price for samples of five, centred at eight dollars with standard error three divided by square root of five."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-17-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal sampling distribution of mean boba price for samples of five, centred at eight dollars with standard error three divided by square root of five."></p>
 </figure>
 </div>
 </div>
@@ -858,7 +878,7 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-16-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard Normal density with the same shape as the sample-mean curve above, centred at zero standard errors."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard Normal density with the same shape as the sample-mean curve above, centred at zero standard errors."></p>
 </figure>
 </div>
 </div>
@@ -873,7 +893,7 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-17-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% between the mean minus 1.96 standard errors and the mean plus 1.96 standard errors is shaded dark blue."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% between the mean minus 1.96 standard errors and the mean plus 1.96 standard errors is shaded dark blue."></p>
 </figure>
 </div>
 </div>
@@ -926,7 +946,7 @@ P(\mu-1.96SE\leq\bar X\leq\mu+1.96SE) = 0.95 🔍
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, with 2.5% labelled in each tail."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, with 2.5% labelled in each tail."></p>
 </figure>
 </div>
 </div>
@@ -1003,7 +1023,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -1059,7 +1079,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-22-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -1068,7 +1088,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-23-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -1098,7 +1118,7 @@ Our population SD <span class="math inline">\sigma</span> = $3<br>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-22-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at $10.95. The 95% interval from $8.32 to $13.58 is shaded blue."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-24-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at $10.95. The 95% interval from $8.32 to $13.58 is shaded blue."></p>
 </figure>
 </div>
 </div>
@@ -1142,7 +1162,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-23-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at 112 grams. The 95% interval from 109.52 to 114.48 grams is shaded blue; the 115-gram target is marked outside it."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-25-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at 112 grams. The 95% interval from 109.52 to 114.48 grams is shaded blue; the 115-gram target is marked outside it."></p>
 </figure>
 </div>
 </div>
@@ -1230,7 +1250,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-24-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-26-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
 </figure>
 </div>
 </div>
@@ -1304,7 +1324,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-25-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-27-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
 </figure>
 </div>
 </div>
