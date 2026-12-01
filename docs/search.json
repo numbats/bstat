@@ -2384,7 +2384,7 @@
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left.\n\n\n\n\nThe upper critical value = 0.95 + 0.025 = 0.975\n=NORM.S.INV(0.975)\nz^* = 1.96\n\n\nCalculate your margin of error z^* \\times \\text{SE} \n\n\n\n\nTherefore:"
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left.\n\n\n\n\nThe upper critical value = 0.95 + 0.025 = 0.975\n=NORM.S.INV(0.975)\nz^* = 1.96\n\n\nCalculate your margin of error\n\n\nz^* \\times \\text{SE}\n1.96 \\ times \\text{SE}\n\nTherefore:\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}"
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
