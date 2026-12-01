@@ -1537,7 +1537,7 @@
     "href": "week2/slides.html#finding-the-inverse-z---you-try",
     "title": "Probability and distributions",
     "section": "Finding the inverse (Z) - You try ✏️",
-    "text": "Finding the inverse (Z) - You try ✏️\n\n \nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value\n\nWhich z score has 95% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(0.95) gives z\\approx1.645."
+    "text": "Finding the inverse (Z) - You try ✏️\n\n \nUse =NORM.S.INV(probablility) to find the threshold value\n\nWhich z score has 95% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(0.95) gives z\\approx1.645."
   },
   {
     "objectID": "week2/slides.html#finding-the-inverse-z---trick-question",
