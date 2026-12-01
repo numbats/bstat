@@ -1320,7 +1320,7 @@
     "href": "week2/slides.html#non-mutually-exclusive-events-1",
     "title": "Probability and distributions",
     "section": "Non-mutually exclusive events 🎲",
-    "text": "Non-mutually exclusive events 🎲\nWhat is the probability of Event A or B taking place?\n\n\nEvent A\nRoll a 1 or 6\n\nP(\\text{A}) = \\frac{2}{6}\n\n\nEvent B\nRoll a 2, 4 or 6\n\nP(\\text{B}) = \\frac{3}{6}\n\n\nShared outcome\nRoll a 6\n\nP(\\text{A} \\cap \\text{B}) = \\frac{1}{6}\n\n\n\n\n\\begin{aligned}\nP(\\text{A} \\cup \\text{B})\n  &= P(\\text{A}) + P(\\text{B}) - P(\\text{A} \\cap \\text{B}) \\\\\n  &= \\frac{2}{6} + \\frac{3}{6} - \\frac{1}{6} \\\\\n  &= \\frac{4}{6}\n\\end{aligned}\n\n\n\n\n\n\n\n\nSolution\n\n\nWe need to subtract the intersection from the calculation to avoid double counting."
+    "text": "Non-mutually exclusive events 🎲\nWhat is the probability of Event A or B taking place?\n\n\nEvent A\nRoll a 1 or 6\n\nP(\\text{A}) = \\frac{2}{6}\n\n\nEvent B\nRoll a 2, 4 or 6\n\nP(\\text{B}) = \\frac{3}{6}\n\n\nShared outcome\nRoll a 6\n\nP(\\text{A} \\cap \\text{B}) = \\frac{1}{6}\n\n\n\n\n\\begin{aligned}\nP(\\text{A} \\cup \\text{B})\n  &= P(\\text{A}) + P(\\text{B}) - P(\\text{A} \\cap \\text{B}) \\\\\n  &= \\frac{2}{6} + \\frac{3}{6} - \\frac{1}{6} \\\\\n  &= \\frac{4}{6}\n\\end{aligned}\n\n\n\n\n\n\n\n\n\nSolution\n\n\nWe need to subtract the intersection from the calculation to avoid double counting."
   },
   {
     "objectID": "week2/slides.html#bringing-it-together",
@@ -1369,14 +1369,14 @@
     "href": "week2/slides.html#two-way-table-probabilities",
     "title": "Probability and distributions",
     "section": "Two-way table (probabilities)",
-    "text": "Two-way table (probabilities)\n\n\n\nHeart disease\nMinimal exercise\nModerate exercise\nTotal\n\n\n\n\nNo\n59.92%\n34.82%\n94.74%\n\n\nYes\n4.40%\n0.86%\n5.26%\n\n\nTotal\n64.32%\n35.68%\n100%\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nP(H_{\\text{No}})=4{,}737/5{,}000=94.74\\%.\nP(E_{\\text{Mod}})=1{,}784/5{,}000=35.68\\%.\nP(H_{\\text{No}}\\cap E_{\\text{Mod}})=1{,}741/5{,}000=34.82\\%.\nP(H_{\\text{No}}\\cup E_{\\text{Mod}})=P(H_{\\text{No}})+P(E_{\\text{Mod}})-P(H_{\\text{No}}\\cap E_{\\text{Mod}})=95.60\\%."
+    "text": "Two-way table (probabilities)\n\n\n\nHeart disease\nMinimal exercise\nModerate exercise\nTotal\n\n\n\n\nNo\n59.92%\n34.82%\n94.74%\n\n\nYes\n4.40%\n0.86%\n5.26%\n\n\nTotal\n64.32%\n35.68%\n100%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nP(H_{\\text{No}})=4{,}737/5{,}000=94.74\\%.\nP(E_{\\text{Mod}})=1{,}784/5{,}000=35.68\\%.\nP(H_{\\text{No}}\\cap E_{\\text{Mod}})=1{,}741/5{,}000=34.82\\%.\nP(H_{\\text{No}}\\cup E_{\\text{Mod}})=P(H_{\\text{No}})+P(E_{\\text{Mod}})-P(H_{\\text{No}}\\cap E_{\\text{Mod}})=95.60\\%."
   },
   {
     "objectID": "week2/slides.html#are-heart-disease-and-exercise-levels-mutually-exclusive-events",
     "href": "week2/slides.html#are-heart-disease-and-exercise-levels-mutually-exclusive-events",
     "title": "Probability and distributions",
     "section": "Are Heart Disease and Exercise levels mutually exclusive events?",
-    "text": "Are Heart Disease and Exercise levels mutually exclusive events?\nAsk, can these two events happen at the same time?\n\nRecall that for mutually exclusive events e.g. P(H_\\text{yes} \\cap E_\\text{minimal}) = 0\n\n\n\n\n\n\n\nSolution\n\n\n\nOur table shows P(H_\\text{yes} \\cap E_\\text{minimal}) = 4.4%\nWe can conclude Heart Disease and Exercise levels are NOT mutually exclusive events.\n\n\n\n\n\n\n\nHeart disease\nMinimal exercise\nModerate exercise\nTotal\n\n\n\n\nNo\n59.92%\n34.82%\n94.74%\n\n\nYes\n4.40%\n0.86%\n5.26%\n\n\nTotal\n64.32%\n35.68%\n100%"
+    "text": "Are Heart Disease and Exercise levels mutually exclusive events?\nAsk, can these two events happen at the same time?\n\nRecall that for mutually exclusive events e.g. P(H_\\text{yes} \\cap E_\\text{minimal}) = 0\n\n\n\n\n\n\n\n\nSolution\n\n\n\nOur table shows P(H_\\text{yes} \\cap E_\\text{minimal}) = 4.4%\nWe can conclude Heart Disease and Exercise levels are NOT mutually exclusive events.\n\n\n\n\n\n\n\n\nHeart disease\nMinimal exercise\nModerate exercise\nTotal\n\n\n\n\nNo\n59.92%\n34.82%\n94.74%\n\n\nYes\n4.40%\n0.86%\n5.26%\n\n\nTotal\n64.32%\n35.68%\n100%"
   },
   {
     "objectID": "week2/slides.html#does-knowing-something-change-the-probability",
@@ -1411,7 +1411,7 @@
     "href": "week2/slides.html#two-way-table-probability",
     "title": "Probability and distributions",
     "section": "Two-way table (probability)",
-    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n63.25%\n36.75%\n100.00%\n\n\nYes\n83.65%\n16.35%\n100.00%\n\n\nTotal\n64.32%\n35.68%\n100.00%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people with heart disease, 43 of 263 exercise moderately: P(E_{\\text{Mod}} \\mid H_{\\text{Yes}}) = 43/263 = \\mathbf{16.35\\%}. Use the Yes row total as the denominator."
+    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n63.25%\n36.75%\n100.00%\n\n\nYes\n83.65%\n16.35%\n100.00%\n\n\nTotal\n64.32%\n35.68%\n100.00%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people with heart disease, 43 of 263 exercise moderately: P(E_{\\text{Mod}} \\mid H_{\\text{Yes}}) = 43/263 = \\mathbf{16.35\\%}. Use the Yes row total as the denominator."
   },
   {
     "objectID": "week2/slides.html#two-way-table-probability---column-total---you-try",
@@ -1425,7 +1425,7 @@
     "href": "week2/slides.html#two-way-table-probability-1",
     "title": "Probability and distributions",
     "section": "Two-way table (probability)",
-    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n93.16%\n97.59%\n94.74%\n\n\nYes\n6.84%\n2.41%\n5.26%\n\n\nTotal\n100.00%\n100.00%\n100.00%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people who do minimal exercise, 2,996 of 3,216 do not have heart disease: P(H_{\\text{No}} \\mid E_{\\text{Min}}) = 2{,}996/3{,}216 = \\mathbf{93.16\\%}. Use the Minimal column total as the denominator."
+    "text": "Two-way table (probability)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n93.16%\n97.59%\n94.74%\n\n\nYes\n6.84%\n2.41%\n5.26%\n\n\nTotal\n100.00%\n100.00%\n100.00%\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAmong people who do minimal exercise, 2,996 of 3,216 do not have heart disease: P(H_{\\text{No}} \\mid E_{\\text{Min}}) = 2{,}996/3{,}216 = \\mathbf{93.16\\%}. Use the Minimal column total as the denominator."
   },
   {
     "objectID": "week2/slides.html#independent-events-x",
@@ -1439,7 +1439,7 @@
     "href": "week2/slides.html#independent-events-x-1",
     "title": "Probability and distributions",
     "section": "Independent events 🎲 x 🎲",
-    "text": "Independent events 🎲 x 🎲\nE: moderate exercise; H: has heart disease.\n\n\nPeople (count)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n2,996\n1,741\n4,737\n\n\nYes\n220\n43\n263\n\n\nTotal\n3,216\n1,784\n5,000\n\n\n\n\nConditional: among those with heart disease\n\n\\begin{aligned}\nP(E \\mid H) &= \\frac{P(E \\cap H)}{P(H)} \\\\\n&= \\frac{43}{263} \\approx 16.35\\%\n\\end{aligned}\n\nMarginal: among everyone\n\nP(E) = \\frac{1{,}784}{5{,}000} = 35.68\\%\n\n\n\n\n\n\n\n\nSolution\n\n\nP(E \\mid H) \\ne P(E): 16.35% ≠ 35.68%. Heart disease and exercise are not independent."
+    "text": "Independent events 🎲 x 🎲\nE: moderate exercise; H: has heart disease.\n\n\nPeople (count)\n\n\n\nHeart disease\nMinimal\nModerate\nTotal\n\n\n\n\nNo\n2,996\n1,741\n4,737\n\n\nYes\n220\n43\n263\n\n\nTotal\n3,216\n1,784\n5,000\n\n\n\n\nConditional: among those with heart disease\n\n\\begin{aligned}\nP(E \\mid H) &= \\frac{P(E \\cap H)}{P(H)} \\\\\n&= \\frac{43}{263} \\approx 16.35\\%\n\\end{aligned}\n\nMarginal: among everyone\n\nP(E) = \\frac{1{,}784}{5{,}000} = 35.68\\%\n\n\n\n\n\n\n\n\n\nSolution\n\n\nP(E \\mid H) \\ne P(E): 16.35% ≠ 35.68%. Heart disease and exercise are not independent."
   },
   {
     "objectID": "week2/slides.html#probability-recap",
@@ -1502,49 +1502,49 @@
     "href": "week2/slides.html#finding-the-shaded-region-normal---watch-me",
     "title": "Probability and distributions",
     "section": "Finding the shaded region (normal) - Watch me 👀",
-    "text": "Finding the shaded region (normal) - Watch me 👀\nFor the shaded half of the normal curve, X&gt;\\mu with \\mu=4.75 and \\sigma=1.25:\n\nP(X&gt;4.75)=1-P(X\\leq 4.75)=0.5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =1-NORM.DIST(4.75,4.75,1.25,TRUE)"
+    "text": "Finding the shaded region (normal) - Watch me 👀\nFor the shaded half of the normal curve, X&gt;\\mu with \\mu=4.75 and \\sigma=1.25:\n\nP(X&gt;4.75)=1-P(X\\leq 4.75)=0.5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =1-NORM.DIST(4.75,4.75,1.25,TRUE)"
   },
   {
     "objectID": "week2/slides.html#finding-the-shaded-region-z---you-try",
     "href": "week2/slides.html#finding-the-shaded-region-z---you-try",
     "title": "Probability and distributions",
     "section": "Finding the shaded region (Z) - You try ✏️",
-    "text": "Finding the shaded region (Z) - You try ✏️\n\n \nFor the shaded half of the standard normal curve, Z&gt;0:\n\nP(Z&gt;0)=1-P(Z\\leq 0)=0.5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =1-NORM.S.DIST(0,TRUE)"
+    "text": "Finding the shaded region (Z) - You try ✏️\n\n \nFor the shaded half of the standard normal curve, Z&gt;0:\n\nP(Z&gt;0)=1-P(Z\\leq 0)=0.5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =1-NORM.S.DIST(0,TRUE)"
   },
   {
     "objectID": "week2/slides.html#finding-a-region-from-6-to-8-normal---watch-me",
     "href": "week2/slides.html#finding-a-region-from-6-to-8-normal---watch-me",
     "title": "Probability and distributions",
     "section": "Finding a region from 6 to 8 (normal) - Watch me 👀",
-    "text": "Finding a region from 6 to 8 (normal) - Watch me 👀\n\nFor X\\sim\\mathcal{N}(4.75,1.25), find the shaded probability P(6&lt;X&lt;8).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.DIST(8,4.75,1.25,TRUE)-NORM.DIST(6,4.75,1.25,TRUE)\nThe area between 6 and 8 is 0.154 (about 15.4%)."
+    "text": "Finding a region from 6 to 8 (normal) - Watch me 👀\n\nFor X\\sim\\mathcal{N}(4.75,1.25), find the shaded probability P(6&lt;X&lt;8).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.DIST(8,4.75,1.25,TRUE)-NORM.DIST(6,4.75,1.25,TRUE)\nThe area between 6 and 8 is 0.154 (about 15.4%)."
   },
   {
     "objectID": "week2/slides.html#finding-the-middle-region-z---you-try",
     "href": "week2/slides.html#finding-the-middle-region-z---you-try",
     "title": "Probability and distributions",
     "section": "Finding the middle region (Z) - You try ✏️",
-    "text": "Finding the middle region (Z) - You try ✏️\n\n \n\nFor Z\\sim\\mathcal{N}(0,1), find P(-1&lt;Z&lt;1) in Excel.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.DIST(1,TRUE)-NORM.S.DIST(-1,TRUE)\nThe shaded area is 0.6827 (about 68.3%)."
+    "text": "Finding the middle region (Z) - You try ✏️\n\n \n\nFor Z\\sim\\mathcal{N}(0,1), find P(-1&lt;Z&lt;1) in Excel.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.DIST(1,TRUE)-NORM.S.DIST(-1,TRUE)\nThe shaded area is 0.6827 (about 68.3%)."
   },
   {
     "objectID": "week2/slides.html#finding-the-inverse-normal---watch-me",
     "href": "week2/slides.html#finding-the-inverse-normal---watch-me",
     "title": "Probability and distributions",
     "section": "Finding the inverse (normal) - Watch me 👀",
-    "text": "Finding the inverse (normal) - Watch me 👀\n\nWhich value x has 90% of the normal distribution to its left? Here X\\sim\\mathcal{N}(4.75,1.25).\n\nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.INV(0.90,4.75,1.25) gives x\\approx6.35."
+    "text": "Finding the inverse (normal) - Watch me 👀\n\nWhich value x has 90% of the normal distribution to its left? Here X\\sim\\mathcal{N}(4.75,1.25).\n\nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.INV(0.90,4.75,1.25) gives x\\approx6.35."
   },
   {
     "objectID": "week2/slides.html#finding-the-inverse-z---you-try",
     "href": "week2/slides.html#finding-the-inverse-z---you-try",
     "title": "Probability and distributions",
     "section": "Finding the inverse (Z) - You try ✏️",
-    "text": "Finding the inverse (Z) - You try ✏️\n\n \nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value\n\nWhich z score has 95% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(0.95) gives z\\approx1.645."
+    "text": "Finding the inverse (Z) - You try ✏️\n\n \nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value\n\nWhich z score has 95% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(0.95) gives z\\approx1.645."
   },
   {
     "objectID": "week2/slides.html#finding-the-inverse-z---trick-question",
     "href": "week2/slides.html#finding-the-inverse-z---trick-question",
     "title": "Probability and distributions",
     "section": "Finding the inverse (Z) - Trick question 🥸",
-    "text": "Finding the inverse (Z) - Trick question 🥸\nWhich z score has 5% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(1-0.95) gives z\\approx-1.645.\nThis is the mirror image of the 5% left-tail cutoff: the magnitude is the same, but the sign is negative."
+    "text": "Finding the inverse (Z) - Trick question 🥸\nWhich z score has 5% of the standard normal distribution to its left?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.S.INV(1-0.95) gives z\\approx-1.645.\nThis is the mirror image of the 5% left-tail cutoff: the magnitude is the same, but the sign is negative."
   },
   {
     "objectID": "week2/slides.html#pdf-recap",
