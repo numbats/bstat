@@ -2377,7 +2377,7 @@
     "href": "week3/slides.html#anatomy-of-a-ci",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\\bar{x} \\pm \\overbrace{z^* \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
+    "text": "Anatomy of a CI\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",

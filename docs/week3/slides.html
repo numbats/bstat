@@ -918,7 +918,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <section id="anatomy-of-a-ci" class="slide level2">
 <h2>Anatomy of a CI</h2>
 <p><span class="math display">
-\bar{x} \pm \overbrace{z^* \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \frac{\sigma}{\sqrt{n}}
+\bar{x} \pm \overbrace{\underbrace{z^*}_{\text{Critical Value}} \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \frac{\sigma}{\sqrt{n}}
 </span></p>
 <div class="columns">
 <div class="column" style="width:55%;">
@@ -968,15 +968,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <p>[ ]</p>
 </div>
 </div><div class="column" style="width:45%;">
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution of the sample mean. The middle 95% is shaded dark blue, and each unshaded tail is labelled 2.5%."></p>
-</figure>
-</div>
-</div>
-</div>
+
 </div></div>
 </section>
 <section id="calculating-a-ci---z-distribution---watch-me" class="slide level2 smaller ci-calculation">
@@ -1002,7 +994,7 @@ Our population SD <span class="math inline">\sigma</span> = $3<br>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at $10.95. The 95% interval from $8.32 to $13.58 is shaded blue."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-19-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at $10.95. The 95% interval from $8.32 to $13.58 is shaded blue."></p>
 </figure>
 </div>
 </div>
@@ -1046,7 +1038,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at 112 grams. The 95% interval from 109.52 to 114.48 grams is shaded blue; the 115-gram target is marked outside it."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at 112 grams. The 95% interval from 109.52 to 114.48 grams is shaded blue; the 115-gram target is marked outside it."></p>
 </figure>
 </div>
 </div>
@@ -1134,7 +1126,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-22-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-21-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
 </figure>
 </div>
 </div>
@@ -1208,7 +1200,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-23-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-22-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
 </figure>
 </div>
 </div>
