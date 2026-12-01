@@ -2335,7 +2335,7 @@
     "href": "week3/slides.html#clt-in-practice---watch-me-1",
     "title": "Sampling and estimation",
     "section": "CLT in practice - Watch me 👀",
-    "text": "CLT in practice - Watch me 👀\n\nDensity plot\nShow working out of x to Z\nShow formula P(X&lt;8)=P(Z&lt;-2)\nExcel Solution in call out tip =NORM.DIST(8, 9, 3/SQRT(36), TRUE)"
+    "text": "CLT in practice - Watch me 👀\n\n\n\nWhat is the chance that 36 transactions average below $8?\nThe CLT gives \\bar X\\approx\\mathcal{N}(9,0.5) because\n\\mathrm{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}=\\frac{3}{\\sqrt{36}}=0.5.\nStandardise the cutoff: z=(8-9)/0.5=-2.\nP(\\bar X&lt;8)\\approx P(Z&lt;-2)=0.0228.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.DIST(8,9,3/SQRT(36),TRUE) gives 0.0228. By the CLT approximation, about 2.28% of random samples of 36 transactions would average below $8."
   },
   {
     "objectID": "week3/slides.html#clt-in-practice---you-try",
