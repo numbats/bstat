@@ -2202,7 +2202,14 @@
     "href": "week3/slides.html#todays-roadmap",
     "title": "Sampling and estimation",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nRecap\nSample distribution\n\nBoba sales\n\nSampling variability\nSample distribution\n\n\nHow to reduce sampling variability?\n\nIncrease sample size\nCLT\n\n10 MIN BREAK\nHow to we communicate uncertainty?\n\nCI\n\nDo you know the population SD?\n\nYes use Z\nNo use t\n\nProportion\n\nBoba membership sign ups\nFormula\nUse Z distribution\nActivity\n\nExercise"
+    "text": "Today’s roadmap\n\nAssignment\nGood questions\nRecap\nSample distribution\n\nBoba sales\n\nSampling variability\nSample distribution\n\n\nHow to reduce sampling variability?\n\nIncrease sample size\nCLT\n\n10 MIN BREAK\nHow to we communicate uncertainty?\n\nCI\n\nDo you know the population SD?\n\nYes use Z\nNo use t\n\nProportion\n\nBoba membership sign ups\nFormula\nUse Z distribution\nActivity\n\nExercise"
+  },
+  {
+    "objectID": "week3/slides.html#boxplot-improvement",
+    "href": "week3/slides.html#boxplot-improvement",
+    "title": "Sampling and estimation",
+    "section": "Boxplot improvement",
+    "text": "Boxplot improvement\nShow the Mean Marker or Line\n\nSelect your data and go to Insert &gt; Insert Statistic Chart &gt; Box and Whisker.\nRight-click a box in the chart and choose Format Data Series.\nUnder Series Options, check Show mean markers (displays an ×) or Show mean line.\n\nShow the Exact Mean Value\n• Data labels: Select the chart, click the + icon (Chart Elements), and check Data Labels. You can click individual labels to select and delete non-mean labels if you only want the mean value visible. • Formula cell: Calculate =AVERAGE(range) in a cell beside or below your table to read the exact number directly."
   },
   {
     "objectID": "week3/slides.html#population-and-sampling",
