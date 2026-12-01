@@ -2282,25 +2282,18 @@
     "text": "Central Limit Theorem (CLT)\n\n\nThe CLT states that the sample distribution approximates a Normal distribution as the sample size grows large, regardless of the original population’s shape1\n\n\n\n\n\nWhy do we care? 🤷🏻‍♀️\n\nIt allows us to use Normal-based techniques even when raw data is skewed\nBUT we need a sufficiently large sample size (n &gt; 30)\n\n\n\n\n\n\n\n\n\nBunnies, Dragons and the ‘Normal’ World: Central Limit Theorem | The New York Times"
   },
   {
-    "objectID": "week3/slides.html#clt-in-practice",
-    "href": "week3/slides.html#clt-in-practice",
-    "title": "Sampling and estimation",
-    "section": "CLT in practice",
-    "text": "CLT in practice\nTask 3: Call Centre Performance Analysis (in your own time) A telecommunications company closely monitors its call-centre operations to maintain high service standards. According to company reports, the average call handling time is 6.5 minutes, with a standard deviation of 1.2 minutes. To verify whether daily performance aligns with expectations, a team leader reviews a random sample of 16 customer calls from the previous shift. Assuming the company’s claim is accurate and call handling times are normally distributed, the probability that the sample mean of the 16 calls falls between 6.0 and 7.0 minutes is 0.9044. Is this probability calculation valid given the small sample size (n = 16)?Support your explanation with a discussion of population distribution, sample size, and whether the Central Limit Theorem is required in this case.\nSupport your explanation with a discussion of population distribution, sample size, and whether the Central Limit Theorem is required in this case. Yes the answer is valid. Although the sample size is only 16, the parent population is normally distributed. We can assume that the mean of the random sample is also normally distributed. Therefore, CLT is not required. In other words, since X ~ Nμ,σ2 then X ~ Nμ,σ2n"
-  },
-  {
     "objectID": "week3/slides.html#putting-theory-to-practice",
     "href": "week3/slides.html#putting-theory-to-practice",
     "title": "Sampling and estimation",
     "section": "Putting theory to practice",
-    "text": "Putting theory to practice\nA boba store tracks how much customers spend to plan staffing, ingredients and promotions. Transactions from the last quarter, show that purchases are normally distributed with a mean of $25 and a standard deviation of $8\n\nSampling distribution density plot with mean of $25 and a standard deviation of $8\nNotation for $X = $ using sigma over sqrt n (SE)\n\n\n\n\n\n\n\nTip\n\n\n\n“Transactions from the last quarter…” is a hint at the a population distribution 😉"
+    "text": "Putting theory to practice\nA boba store tracks how much customers spend to plan staffing, ingredients and promotions. Transactions from the last quarter show that purchases are normally distributed with a mean of $25 and a standard deviation of $8.\n\n\nThe distribution of individual purchases is\nX\\sim\\mathcal{N}(25,8).\nFor a random sample of n customers, the sample mean is\n\\bar X\\sim\\mathcal{N}\\!\\left(25,\\frac{8}{\\sqrt n}\\right)\n\\mathrm{SE}(\\bar X)=\\frac{8}{\\sqrt n}.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\n“Transactions from the last quarter…” tells us about the population distribution 😉"
   },
   {
     "objectID": "week3/slides.html#moderate-purchase---watch-me",
     "href": "week3/slides.html#moderate-purchase---watch-me",
     "title": "Sampling and estimation",
     "section": "Moderate purchase - Watch me 👀",
-    "text": "Moderate purchase - Watch me 👀\nWhat is the probability that a sample of 10 customers makes a purchase between $24 and $26?\nFind P(24&lt;\\bar X&lt;26)\n\n\n\n\n\n\nTip\n\n\n\n“…a sample of”, “samples”, implies using SE instead of SD in notation and in calculations in Excel\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.DIST(x, mean, standard_dev, cumulative) to find the shaded regions of a Normal distribution\nSubtract cumulative areas from each other to get their range"
+    "text": "Moderate purchase - Watch me 👀\nWhat is the probability that a sample of 10 customers makes a purchase between $24 and $26?\nFind P(24&lt;\\bar X&lt;26)\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.DIST(x, mean, standard_dev, cumulative) to find the shaded regions of a Normal distribution\nSubtract cumulative areas from each other to get their range"
   },
   {
     "objectID": "week3/slides.html#moderate-purchase---watch-me-1",
@@ -2329,6 +2322,27 @@
     "title": "Sampling and estimation",
     "section": "Weekend spenders - You try ✏️",
     "text": "Weekend spenders - You try ✏️\n\n \nOn one weekend, the shop samples 8 customers. What is the probability that their mean purchase is no more than $30?\n\nBecause individual purchases are Normal, \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{8}) even for n=8. Find P(\\bar X\\leq30).\n\n\n\n\n\n\n\nSolution\n\n\n\nExcel: =NORM.DIST(30,25,8/SQRT(8),TRUE) gives 0.9615, or about 96.15%."
+  },
+  {
+    "objectID": "week3/slides.html#clt-in-practice---watch-me",
+    "href": "week3/slides.html#clt-in-practice---watch-me",
+    "title": "Sampling and estimation",
+    "section": "CLT in practice - Watch me 👀",
+    "text": "CLT in practice - Watch me 👀\nIs our boba store meeting its revenue target?\n- A boba store near a university wants to monitor its average customer spending. - Most students purchase a single bubble tea, but some purchase toppings, snacks or multiple drinks for friends. - Consequently, the distribution of individual transaction amounts is right-skewed, rather than normally distributed.\nPast store transactions show:  - Mean transaction amount (\\mu) = 9.00\n- Population standard deviation ($) = 3.00\n- Our sample size (n$) = 50 customers\nThe store manager considers an average transaction amount below $8.00 a poor sales outcome.\nWhat is the probability that a random sample of 36 transactions has a mean transaction amount below $8.00?\n\nA right skewed smpling distribution with mu indicated\nA normal sampling distribution with mu indicated\n\n\n\n\n\n\n\nLogic / Solution\n\n\n\nWe can’t use the Z distribution to calculate probabilities for individual transactions because the population distribution is right-skewed\nBy invoking (borrowing from) the Central Limit Theorem, with a sufficiently large sample size, we can approximate the sampling distribution of the sample mean using a normal distribution"
+  },
+  {
+    "objectID": "week3/slides.html#clt-in-practice---watch-me-1",
+    "href": "week3/slides.html#clt-in-practice---watch-me-1",
+    "title": "Sampling and estimation",
+    "section": "CLT in practice - Watch me 👀",
+    "text": "CLT in practice - Watch me 👀\n\nDensity plot\nShow working out of x to Z\nShow formula P(X&lt;8)=P(Z&lt;-2)\nExcel Solution in call out tip =NORM.DIST(8, 9, 3/SQRT(36), TRUE)"
+  },
+  {
+    "objectID": "week3/slides.html#clt-in-practice---you-try",
+    "href": "week3/slides.html#clt-in-practice---you-try",
+    "title": "Sampling and estimation",
+    "section": "CLT in practice - You try ✏️",
+    "text": "CLT in practice - You try ✏️\nCustomer satisfaction at a boba store\n\nA boba store collects customer satisfaction ratings through its loyalty app. Customers rate their experience on a scale of 0 to 10.\nMost customers are satisfied and give high ratings, but occasionally customers report poor experiences due to long waiting times, incorrect orders or inconsistent drink quality.\nThe population distribution of customer satisfaction ratings is left-skewed\n\nPast survey data show:  - Population mean (\\mu) = 8.5 rating - Population standard deviation (\\sigma) = 1.5 rating - Our sample size (n) = 100 customers\nThe marketing team wants to achieve an average customer satisfaction rating above 9 before launching a promotional campaign.\nWhat is the probability that a random sample of 36 customers has an average satisfaction rating above 9?"
   },
   {
     "objectID": "week3/slides.html#boba-sales-1",
