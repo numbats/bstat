@@ -780,6 +780,11 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 .compact-density-plots .cell,
 .compact-density-plots figure,
 .compact-density-plots figure p { margin: 0; }
+.reveal .slides section.ci-calculation > h2 {
+  font-size: 1.5em;
+  line-height: 1.05;
+  margin-bottom: 0.2em;
+}
 </style>
 <p><span style="font-size: 0.7em;"><strong>Sample means (<span class="math inline">\bar X</span>), in dollars</strong></span></p>
 <div class="cell" data-layout-align="center">
@@ -913,10 +918,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <section id="anatomy-of-a-ci" class="slide level2">
 <h2>Anatomy of a CI</h2>
 <p><span class="math display">
-\begin{gathered}
-\bar{x} \pm \overbrace{z^* \times \text{SE}}^{\text{Margin of Error}} \\
-\text{SE} = \frac{\sigma}{\sqrt{n}}
-\end{gathered}
+\bar{x} \pm \overbrace{z^* \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \frac{\sigma}{\sqrt{n}}
 </span></p>
 <div class="columns">
 <div class="column" style="width:55%;">
@@ -956,19 +958,14 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="column" style="width:55%;">
 <div style="font-size: 0.72em;">
 <ol start="3" type="1">
-<li><strong>Calculate the <span class="math inline">z^*</span> threshold (inverse) values at your confidence level</strong></li>
+<li>Calculate the critical value (z^*) for your confidence level</li>
 </ol>
 <ul>
-<li><span class="math inline">z^* =</span> <code>NORM.S.INV(0.95/2)</code> <span class="math inline">=1.96</span></li>
-<li><span class="math inline">\bar x\pm 1.96 \times \text{SE}</span></li>
+<li>For a 95% confidence interval, 5% lies outside the interval.</li>
+<li>Each tail contains 2.5%.</li>
+<li>The upper critical value therefore has 97.5% of the distribution to its left. [ z^*=(0.975)=1.96 ]</li>
 </ul>
-<ol start="4" type="1">
-<li><p><strong>Substitute your <span class="math inline">\bar x</span> and <span class="math inline">SE</span> </strong></p></li>
-<li><p><strong>Interpret your CI</strong></p></li>
-</ol>
-<ul>
-<li>We are 95% confident that the true population value <span class="math inline">\mu</span> lies between <span class="math inline">\bar x -1.96 \times SE</span> and <span class="math inline">\bar x  +1.96 \times SE</span></li>
-</ul>
+<p>[ ]</p>
 </div>
 </div><div class="column" style="width:45%;">
 <div class="cell" data-layout-align="center">
@@ -982,18 +979,15 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </div>
 </div></div>
 </section>
-<section id="calculating-a-ci---z-distribution---watch-me" class="slide level2 smaller">
+<section id="calculating-a-ci---z-distribution---watch-me" class="slide level2 smaller ci-calculation">
 <h2>Calculating a CI - Z distribution - Watch me 👀</h2>
+<p><strong>What is our 95% confidence interval for the average price of a cup of boba</strong> 🧋</p>
+<div style="font-size: 0.80em;">
 <p>Our sample mean <span class="math inline">\bar x</span> for price of a cup of boba = $10.95<br>
 Our sample size <span class="math inline">n = 5</span><br>
 Our population SD <span class="math inline">\sigma</span> = $3<br>
 </p>
-<p><strong>What is our 95% confidence interval for the average price of a cup of boba</strong> 🧋</p>
-<!--
-- Denisty plot with 95% shaded
-- Give excel instructions
-- Solution in callout-tip
--->
+</div>
 <div class="columns" style="font-size: 0.76em;">
 <div class="column" style="width:50%;">
 <p><strong>In Excel</strong></p>
@@ -1001,7 +995,7 @@ Our population SD <span class="math inline">\sigma</span> = $3<br>
 <li>Enter <code>10.95</code>, <code>3</code> and <code>5</code> as the sample mean, population SD and sample size.</li>
 <li>Calculate the standard error: <code>=3/SQRT(5)</code>.</li>
 <li>Find the 95% critical value: <code>=NORM.S.INV(0.975)</code>.</li>
-<li>Calculate the limits: <code>=10.95-NORM.S.INV(0.975)*3/SQRT(5)</code> and <code>=10.95+NORM.S.INV(0.975)*3/SQRT(5)</code>.</li>
+<li>Calculate the lower and upper limits: <code>=10.95-NORM.S.INV(0.975)*3/SQRT(5)</code> and <code>=10.95+NORM.S.INV(0.975)*3/SQRT(5)</code>.</li>
 </ol>
 </div><div class="column" style="width:50%;">
 <div class="cell" data-layout-align="center">
@@ -1030,17 +1024,14 @@ Our population SD <span class="math inline">\sigma</span> = $3<br>
 </div>
 </div>
 </section>
-<section id="calculating-a-ci---z-distribution---you-try" class="slide level2 smaller">
+<section id="calculating-a-ci---z-distribution---you-try" class="slide level2 smaller ci-calculation">
 <h2>Calculating a CI - Z distribution - You try ✏️</h2>
-<p>Are you being short-changed on your fries? A fast-food chain targets an average serving weight of 115 g for its medium fries.<br>
-Assume the population standard deviation is known from manufacturing and quality control records to be 8 g.</p>
-<p>A random sample of 40 servings has a mean weight of 112 g.</p>
-<p>Construct a 95% confidence interval for the population mean serving weight of medium fries.</p>
-<!--
-- Denisty plot with 95% shaded
-- Give excel instructions
-- Solution in callout-tip
--->
+<div style="font-size: 0.80em;">
+<p><strong>Are you being short-changed on your fries?</strong><br> A fast-food chain claims an average serving weight of 115 g for its medium fries.<br>
+Assume the population SD is known from quality control records to be <strong>8 g.</strong><br>
+A random sample of <span class="math inline">n=40</span> servings has a mean weight <span class="math inline">\bar x</span> of 112 g.</p>
+<p><strong>Construct a 95% confidence interval for the population mean serving weight of medium fries.</strong></p>
+</div>
 <div class="columns" style="font-size: 0.72em;">
 <div class="column" style="width:52%;">
 <p><strong>In Excel</strong></p>
