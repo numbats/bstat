@@ -2377,14 +2377,14 @@
     "href": "week3/slides.html#anatomy-of-a-ci",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\nHow much probability do we want to capture? \n\n\nFor 95%, we accept that \\alpha = 5% of the time, we miss the population mean\n1 - \\alpha =  95\\% confidence level\n\n\nSplit your \\alpha into the two tails\n\n\n\\alpha/2 = 2.5\\% per tail"
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nChoose our confidence level\n\n\nHow much probability do we want to capture?\n1 - \\alpha =  95\\% confidence level\n\n\nIdentify how much probability is outside of interval\n\n\nThis is our \\alpha\nOur interval is two-sided so we split this in two\n\\alpha/2 = 2.5\\% per tail"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\\bar x\\pm z^* \\times \\text{SE}\n\n\n\n\n\nCalculate the critical value (z^*) for your confidence level\n\n\nFor a 95% confidence interval, 5% lies outside the interval.\nEach tail contains 2.5%.\nThe upper critical value therefore has 97.5% of the distribution to its left. [ z^*=(0.975)=1.96 ]\n\n[ ]"
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left.\n\n\n\n\nThe upper critical value = 0.95 + 0.025 = 0.975\n=NORM.S.INV(0.975)\nz^* = 1.96\n\n\nCalculate your margin of error z^* \\times \\text{SE} \n\n\n\n\nTherefore:\n\n\n\n97.5% to the left of 1.96 density plot"
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",

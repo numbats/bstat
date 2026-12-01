@@ -917,23 +917,27 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </section>
 <section id="anatomy-of-a-ci" class="slide level2">
 <h2>Anatomy of a CI</h2>
+<div style="font-size: 0.72em;">
 <p><span class="math display">
 \bar{x} \pm \overbrace{\underbrace{z^*}_{\text{Critical Value}} \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \frac{\sigma}{\sqrt{n}}
 </span></p>
+</div>
 <div class="columns">
 <div class="column" style="width:55%;">
 <div style="font-size: 0.72em;">
 <ol type="1">
-<li><strong>How much probability do we want to capture? </strong></li>
+<li><strong>Choose our confidence level</strong></li>
 </ol>
 <ul>
-<li>For 95%, we accept that <span class="math inline">\alpha</span> = 5% of the time, we miss the population mean</li>
+<li>How much probability do we want to capture?</li>
 <li><span class="math inline">1 - \alpha =  95\%</span> confidence level</li>
 </ul>
 <ol start="2" type="1">
-<li><strong>Split your <span class="math inline">\alpha</span> into the two tails</strong></li>
+<li><strong>Identify how much probability is outside of interval</strong></li>
 </ol>
 <ul>
+<li>This is our <span class="math inline">\alpha</span></li>
+<li>Our interval is two-sided so we split this in two</li>
 <li><span class="math inline">\alpha/2 = 2.5\%</span> per tail</li>
 </ul>
 </div>
@@ -951,24 +955,47 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </section>
 <section id="anatomy-of-a-ci-1" class="slide level2">
 <h2>Anatomy of a CI</h2>
+<div style="font-size: 0.72em;">
 <p><span class="math display">
-\bar x\pm z^* \times \text{SE}
+\bar{x} \pm \overbrace{\underbrace{z^*}_{\text{Critical Value}} \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \frac{\sigma}{\sqrt{n}}
 </span></p>
+</div>
 <div class="columns">
 <div class="column" style="width:55%;">
 <div style="font-size: 0.72em;">
 <ol start="3" type="1">
-<li>Calculate the critical value (z^*) for your confidence level</li>
+<li><strong>Find our critical value <span class="math inline">z^*</span></strong></li>
+</ol>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
+</div>
+</div>
+</div>
+<ul>
+<li>The upper critical value = 0.95 + 0.025 = 0.975</li>
+<li><code>=NORM.S.INV(0.975)</code></li>
+<li><span class="math inline">z^* = 1.96</span></li>
+</ul>
+<ol start="4" type="1">
+<li><strong>Calculate your margin of error <span class="math inline">z^* \times \text{SE}</span> </strong></li>
 </ol>
 <ul>
-<li>For a 95% confidence interval, 5% lies outside the interval.</li>
-<li>Each tail contains 2.5%.</li>
-<li>The upper critical value therefore has 97.5% of the distribution to its left. [ z^*=(0.975)=1.96 ]</li>
+<li></li>
 </ul>
-<p>[ ]</p>
+<p>Therefore:</p>
 </div>
 </div><div class="column" style="width:45%;">
-
+<ul>
+<li>97.5% to the left of 1.96 density plot</li>
+</ul>
 </div></div>
 </section>
 <section id="calculating-a-ci---z-distribution---watch-me" class="slide level2 smaller ci-calculation">
