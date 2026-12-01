@@ -1316,11 +1316,12 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </section>
 <section id="different-levels-of-confidence" class="slide level2">
 <h2>Different levels of confidence</h2>
-<p>Why don’t anaylsts use 99.9% confidence intervals for everything?</p>
-<ul>
-<li>Interval plot to compare 90%, 95%, 99%</li>
-<li>Assume saming size stays the same</li>
-</ul>
+<p>Why don’t analysts use 99.9% confidence intervals for everything?</p>
+<!-- - Interval plot to compare 90%, 95%, 99% -->
+<!-- - Assume saming size stays the same -->
+<p>For the <strong>same fries sample</strong> (<span class="math inline">\bar{x}=112</span> g, <span class="math inline">\sigma=8</span> g, <span class="math inline">n=40</span>), the standard error stays at <span class="math inline">8/\sqrt{40}\approx1.26</span> g. Only the critical value changes.</p>
+
+<img data-src="slides_files/figure-revealjs/unnamed-chunk-30-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="Three confidence intervals centred at 112 grams for the same sample of 40 servings. The 90% interval runs from 109.92 to 114.08 grams, the 95% interval from 109.52 to 114.48 grams, and the 99% interval from 108.74 to 115.26 grams."><div style="font-size: 0.78em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1330,7 +1331,12 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<p>Because the higher the confidence level, the wider the interval becomes, making estimates less precise and potentially less useful for decision-making.</p>
+<ul>
+<li>There is a tradeoff between confidence and precision</li>
+<li>The higher the confidence level, the wider the interval becomes.</li>
+<li>This makes estimates less precise and potentially less useful for decision-making.</li>
+</ul>
+</div>
 </div>
 </div>
 </div>
@@ -1379,7 +1385,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-30-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
 </figure>
 </div>
 </div>
@@ -1453,7 +1459,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-32-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
 </figure>
 </div>
 </div>
