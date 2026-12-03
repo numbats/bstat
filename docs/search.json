@@ -2426,21 +2426,28 @@
     "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - You try ✏️",
-    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nt=0 corresponds to \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
+    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nt=0 corresponds to \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try-1",
     "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try-1",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - You try ✏️",
-    "text": "Calculating a CI - t distribution - You try ✏️\n\nDetermine which distribution to use\nCalculate the standard error\nCalculate the critical value (t^*)\n\n\n=T.INV(0.95,??)\n\n\nConstruct the confidence interval\n\n\nDensity plot of t distrubiotn of 90% and 5% tails shaded under 1.\nSolution in call out tip box, include excel using t dist at the bottom"
+    "text": "Calculating a CI - t distribution - You try ✏️\nFor the 10 GA listings, \\bar{x}=\\text{AUD }184.40 and s=\\text{AUD }79.98.\n\n\n\nUse t: \\sigma is unknown and prices are assumed approximately normal. Degrees of freedom: n-1=9.\nStandard error: \\widehat{SE}=s/\\sqrt n=79.98/\\sqrt{10}\\approx25.29.\nCritical value: For a 95% CI, leave 2.5% in each tail. t^*=t_{0.975,9}\\approx2.262.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=184.40\\pm2.262(25.29).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nUsing the unrounded values, the 95% CI is AUD 127.19 to AUD 241.61. We are 95% confident that the population mean resale price of a GA ticket lies in this interval.\nIn Excel: =T.INV(0.975,9) gives t^*; use =184.4-T.INV(0.975,9)*79.98/SQRT(10) and =184.4+T.INV(0.975,9)*79.98/SQRT(10) for the limits."
   },
   {
     "objectID": "week3/slides.html#sampling-and-ci-recap",
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\n\nMap design\nsample size + SE\nSampling distribution\nCLT\nCI, confidence\n\nKnown SD Z and unknown SD t\n\nMermaid flow diagram\nSeen cases where we know both population \\mu and SD \\sigma, or\nSee cases where where we don’t know the population SD \\sigma"
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\n\n\n\nflowchart LR\n  A[\"Choose confidence level C&lt;br/&gt;α = 1 − C\"] --&gt; B{\"Population SD σ known?\"}\n  B -- Yes --&gt; K[\"Use Z&lt;br/&gt;SE = σ / √n&lt;br/&gt;z* = NORM.S.INV(1 − α/2)&lt;br/&gt;CI: x̄ ± z* × SE\"]\n  B -- No --&gt; U[\"Use t&lt;br/&gt;SE = s / √n; df = n − 1&lt;br/&gt;t* = T.INV(1 − α/2, df)&lt;br/&gt;CI: x̄ ± t* × SE\"]\n  K --&gt; I[\"Interpret the interval&lt;br/&gt;for population mean μ\"]\n  U --&gt; I\n\n  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000,font-size:18px;\n  classDef step fill:#EAF4FB,stroke:#006DAE,color:#000,font-size:18px;\n  classDef neutral fill:#F7F7F7,stroke:#737373,color:#000,font-size:18px;\n  class B choice;\n  class K,U step;\n  class A,I neutral;\n\n\n\n\n\n\n\nFor a small sample, check that the population is approximately normal. For larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
+  },
+  {
+    "objectID": "week3/slides.html#sampling-and-ci-recap-1",
+    "href": "week3/slides.html#sampling-and-ci-recap-1",
+    "title": "Sampling and estimation",
+    "section": "Sampling and CI recap",
+    "text": "Sampling and CI recap\n\nMap design\nsample size + SE\nSampling distribution\nCLT\nCI, confidence\n\nKnown SD Z and unknown SD t\n\nSeen cases where we know both population \\mu and SD \\sigma, or\nSee cases where where we don’t know the population SD \\sigma"
   },
   {
     "objectID": "week3/slides.html#proportion-data",

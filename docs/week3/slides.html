@@ -147,6 +147,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -1598,7 +1601,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <countdown-timer id="week3-top-quarter" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
 <p><strong>How much should you pay for a Harry Styles concert ticket?</strong></p>
-<p>You randomly sample 10 resale listings for individual general admission (GA) tickets.</p>
+<p>You randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.</p>
 <div class="columns" style="font-size: 0.77em;">
 <div class="column" style="width:52%;">
 <div style="height: 105px; text-align: center; margin-bottom: 0.2em;">
@@ -1659,25 +1662,99 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - Follow slide 24 as guide
 -->
 </section>
-<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2">
+<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2 smaller">
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
+<p>For the 10 GA listings, <span class="math inline">\bar{x}=\text{AUD }184.40</span> and <span class="math inline">s=\text{AUD }79.98</span>.</p>
+<div class="columns" style="font-size: 0.75em;">
+<div class="column" style="width:52%;">
 <ol type="1">
-<li>Determine which distribution to use</li>
-<li>Calculate the standard error</li>
-<li>Calculate the critical value <span class="math inline">(t^*)</span></li>
+<li><strong>Use <span class="math inline">t</span>:</strong> <span class="math inline">\sigma</span> is unknown and prices are assumed approximately normal. Degrees of freedom: <span class="math inline">n-1=9</span>.</li>
+<li><strong>Standard error:</strong> <span class="math inline">\widehat{SE}=s/\sqrt n=79.98/\sqrt{10}\approx25.29</span>.</li>
+<li><strong>Critical value:</strong> For a 95% CI, leave 2.5% in each tail. <span class="math inline">t^*=t_{0.975,9}\approx2.262</span>.</li>
+<li><strong>Interval:</strong> <span class="math inline">\bar{x}\pm t^*\widehat{SE}=184.40\pm2.262(25.29)</span>.</li>
 </ol>
-<ul>
-<li>=T.INV(0.95,??)</li>
-</ul>
-<ol start="4" type="1">
-<li>Construct the confidence interval</li>
-</ol>
-<ul>
-<li>Density plot of t distrubiotn of 90% and 5% tails shaded under 1.</li>
-<li>Solution in call out tip box, include excel using t dist at the bottom</li>
-</ul>
+</div><div class="column" style="width:48%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-36-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t density with nine degrees of freedom. The middle 95% between minus and plus 2.262 is blue; each coral tail contains 2.5%."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<div style="font-size: 0.73em;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<p>Using the unrounded values, the <strong>95% CI is AUD 127.19 to AUD 241.61</strong>. We are 95% confident that the population mean resale price of a GA ticket lies in this interval.</p>
+<p><strong>In Excel:</strong> <code>=T.INV(0.975,9)</code> gives <span class="math inline">t^*</span>; use <code>=184.4-T.INV(0.975,9)*79.98/SQRT(10)</code> and <code>=184.4+T.INV(0.975,9)*79.98/SQRT(10)</code> for the limits.</p>
+</div>
+</div>
+</div>
+</div>
+<!--
+- Density plot of t distrubiotn of 90% and 5% tails shaded under 1.
+- Solution in call out tip box, include excel using t dist at the bottom
+- Follow 49 as a guide
+-->
 </section>
-<section id="sampling-and-ci-recap" class="slide level2">
+<section id="sampling-and-ci-recap" class="slide level2 smaller">
+<h2>Sampling and CI recap</h2>
+<p><strong>Which confidence interval should we use for a population mean?</strong></p>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+  A["Choose confidence level C&lt;br/&gt;α = 1 − C"] --&gt; B{"Population SD σ known?"}
+  B -- Yes --&gt; K["Use Z&lt;br/&gt;SE = σ / √n&lt;br/&gt;z* = NORM.S.INV(1 − α/2)&lt;br/&gt;CI: x̄ ± z* × SE"]
+  B -- No --&gt; U["Use t&lt;br/&gt;SE = s / √n; df = n − 1&lt;br/&gt;t* = T.INV(1 − α/2, df)&lt;br/&gt;CI: x̄ ± t* × SE"]
+  K --&gt; I["Interpret the interval&lt;br/&gt;for population mean μ"]
+  U --&gt; I
+
+  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000,font-size:18px;
+  classDef step fill:#EAF4FB,stroke:#006DAE,color:#000,font-size:18px;
+  classDef neutral fill:#F7F7F7,stroke:#737373,color:#000,font-size:18px;
+  class B choice;
+  class K,U step;
+  class A,I neutral;
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div style="font-size: 0.72em;">
+<p>For a small sample, check that the population is approximately normal. For larger samples, the central limit theorem supports an approximately normal sampling distribution of <span class="math inline">\bar X</span>.</p>
+</div>
+<!--
+ - Mermaid diagram for calculating CI
+ - Known pop SD,
+  - compute SE using population SD,
+  - Z distribution
+  - Choose confidence
+  - Use Z to find crit value + Excel functio
+  - mean +/- crit * SE
+ - Unknown pop SD
+  - compute SE using sample SD,
+  - compute df
+  - t distribution
+  - Choose confidence
+  - Use t to find crit value + Excel function
+  - mean +/- crit * SE
+-->
+</section>
+<section id="sampling-and-ci-recap-1" class="slide level2">
 <h2>Sampling and CI recap</h2>
 <ul>
 <li>Map design</li>
@@ -1688,7 +1765,6 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <ul>
 <li>Known SD Z and unknown SD t</li>
 </ul></li>
-<li>Mermaid flow diagram</li>
 <li>Seen cases where we know both population <span class="math inline">\mu</span> and SD <span class="math inline">\sigma</span>, or</li>
 <li>See cases where where we don’t know the population SD <span class="math inline">\sigma</span></li>
 </ul>
