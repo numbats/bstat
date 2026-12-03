@@ -2419,7 +2419,7 @@
     "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me-1",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - Watch me 👀",
-    "text": "Calculating a CI - t distribution - Watch me 👀\n\nDetermine which distribution to use\nCalculate the standard error\nCalculate the critical value (t^*)\n\n\n=T.INV(0.95,15)\n\n\nConstruct the confidence interval\n\n\n\\begin{aligned}\nCI=\\bar{x}\\pm t^*\\times SE\n  &=7.5\\pm1.753\\times0.6\n\\end{aligned}\n\n\nInterpret the confidence interval We are 90% confident that the population mean customer waiting time during lunchtime is between 6.45 and 8.55 minutes.\n\n\nDensity plot of t distrubiotn of 90% and 5% tails shaded under 1.\nSolution in call out tip box, include excel using t dist at the bottom"
+    "text": "Calculating a CI - t distribution - Watch me 👀\nFor the 16 lunchtime orders, \\bar{x}=7.5 minutes and s=2.4 minutes.\n\n\n\nUse t: \\sigma is unknown, and the waiting times are approximately normal. Degrees of freedom: n-1=15.\nStandard error: \\widehat{SE}=s/\\sqrt{n}=2.4/\\sqrt{16}=0.6 minutes.\nCritical value: For a 90% CI, leave 5% in each tail. t^*=t_{0.95,15}\\approx1.753.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=7.5\\pm1.753(0.6).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nThe 90% CI is 7.5\\pm1.753(0.6)=\\boxed{(6.45,\\ 8.55)\\text{ minutes}}. We are 90% confident that the population mean lunchtime wait is between 6.45 and 8.55 minutes.\nIn Excel: =T.INV(0.95,15) gives t^*; use =7.5-T.INV(0.95,15)*2.4/SQRT(16) and =7.5+T.INV(0.95,15)*2.4/SQRT(16) for the limits."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try",

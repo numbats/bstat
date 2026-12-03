@@ -1540,35 +1540,53 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - Place sample statistics and CI in a table, right col
 - A density plot of t distribution with mu indicated in left col
 - Try fit all content on this slide in one slide
-- Follow slide 24 as guide
+- Follow slide  as guide
 -->
 </section>
 <section id="calculating-a-ci---t-distribution---watch-me-1" class="slide level2 smaller">
 <h2>Calculating a CI - t distribution - Watch me 👀</h2>
+<p>For the 16 lunchtime orders, <span class="math inline">\bar{x}=7.5</span> minutes and <span class="math inline">s=2.4</span> minutes.</p>
+<div class="columns" style="font-size: 0.75em;">
+<div class="column" style="width:52%;">
 <ol type="1">
-<li>Determine which distribution to use</li>
-<li>Calculate the standard error</li>
-<li>Calculate the critical value <span class="math inline">(t^*)</span></li>
+<li><strong>Use <span class="math inline">t</span>:</strong> <span class="math inline">\sigma</span> is unknown, and the waiting times are approximately normal. Degrees of freedom: <span class="math inline">n-1=15</span>.</li>
+<li><strong>Standard error:</strong> <span class="math inline">\widehat{SE}=s/\sqrt{n}=2.4/\sqrt{16}=0.6</span> minutes.</li>
+<li><strong>Critical value:</strong> For a 90% CI, leave 5% in each tail. <span class="math inline">t^*=t_{0.95,15}\approx1.753</span>.</li>
+<li><strong>Interval:</strong> <span class="math inline">\bar{x}\pm t^*\widehat{SE}=7.5\pm1.753(0.6)</span>.</li>
 </ol>
-<ul>
-<li>=T.INV(0.95,15)</li>
-</ul>
-<ol start="4" type="1">
-<li>Construct the confidence interval</li>
-</ol>
-<p><span class="math display">
-\begin{aligned}
-CI=\bar{x}\pm t^*\times SE
-  &amp;=7.5\pm1.753\times0.6
-\end{aligned}
-</span></p>
-<ol start="5" type="1">
-<li>Interpret the confidence interval We are 90% confident that the population mean customer waiting time during lunchtime is between 6.45 and 8.55 minutes.</li>
-</ol>
-<ul>
-<li>Density plot of t distrubiotn of 90% and 5% tails shaded under 1.</li>
-<li>Solution in call out tip box, include excel using t dist at the bottom</li>
-</ul>
+</div><div class="column" style="width:48%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-34-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t density with 15 degrees of freedom. The middle 90% between minus and plus 1.753 is blue; the two 5% tails are coral."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<div style="font-size: 0.73em;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<p>The 90% CI is <span class="math inline">7.5\pm1.753(0.6)=\boxed{(6.45,\ 8.55)\text{ minutes}}</span>. We are <strong>90% confident</strong> that the population mean lunchtime wait is between <strong>6.45 and 8.55 minutes</strong>.</p>
+<p><strong>In Excel:</strong> <code>=T.INV(0.95,15)</code> gives <span class="math inline">t^*</span>; use <code>=7.5-T.INV(0.95,15)*2.4/SQRT(16)</code> and <code>=7.5+T.INV(0.95,15)*2.4/SQRT(16)</code> for the limits.</p>
+</div>
+</div>
+</div>
+</div>
+<!--
+- Two columns, instructions/steps in one, density plot in the other
+- widehat SE formula and values
+- Density plot of t distrubiotn of 90% and 5% tails shaded under 1.
+- Solution in call out tip box, include excel using t dist at the bottom
+-->
 <!-- Suppose the boba store aims to keep its population mean customer waiting time below 5 minutes.
 - Has the store achieved its service target?
 - Can we conclude that 90% of customers wait between 6.45 and 8.55 minutes?
