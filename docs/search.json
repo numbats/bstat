@@ -2426,7 +2426,7 @@
     "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - You try ✏️",
-    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nSuppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: \\$n=10 - Sample mean: \\bar{x}=\\$184.40 - Sample standard deviation: s=\\$79.98\nConstruct a 95% confidence interval for the population mean resale price of a GA concert ticket.\n\n\nPlace sample statistics and CI in a table, right col\nPhoto above the plot\nA density plot of t distribution with mu indicated in left col\nTry fit all content on this slide in one slide\nFollow slide 24 as guide"
+    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nt=0 corresponds to \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try-1",

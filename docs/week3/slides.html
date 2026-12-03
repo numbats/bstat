@@ -1593,21 +1593,71 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - What would happen to the confidence interval if we collected 100 observations instead of 16, assuming the same sample mean and standard deviation?
 - What would happen if management demanded 99% confidence instead? -->
 </section>
-<section id="calculating-a-ci---t-distribution---you-try" class="slide level2">
+<section id="calculating-a-ci---t-distribution---you-try" class="slide level2 smaller">
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
 <countdown-timer id="week3-top-quarter" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
 <p><strong>How much should you pay for a Harry Styles concert ticket?</strong></p>
-<p>Suppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: <span class="math inline">\$n=10</span> - Sample mean: <span class="math inline">\bar{x}=\$184.40</span> - Sample standard deviation: <span class="math inline">s=\$79.98</span></p>
-<p><strong>Construct a 95% confidence interval for the population mean resale price of a GA concert ticket.</strong></p>
-
-<img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=10.png" class="r-stretch"><ul>
-<li>Place sample statistics and CI in a table, right col</li>
-<li>Photo above the plot</li>
-<li>A density plot of t distribution with mu indicated in left col</li>
-<li>Try fit all content on this slide in one slide</li>
-<li>Follow slide 24 as guide</li>
-</ul>
+<p>You randomly sample 10 resale listings for individual general admission (GA) tickets.</p>
+<div class="columns" style="font-size: 0.77em;">
+<div class="column" style="width:52%;">
+<div style="height: 105px; text-align: center; margin-bottom: 0.2em;">
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=300" alt="Harry Styles concert photograph" style="height: 100%; max-width: 100%; object-fit: contain;"></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-35-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t distribution with nine degrees of freedom. The central 95% between minus and plus 2.262 is shaded blue. At t equals zero, the sample mean equals the unknown population mean."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math inline">t=0</span> corresponds to <span class="math inline">\bar{x}=\mu</span>; the population mean <span class="math inline">\mu</span> is <strong>unknown</strong>.</p>
+</div><div class="column" style="width:48%;">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Sample statistic</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Size, <span class="math inline">n</span></td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mean, <span class="math inline">\bar{x}</span></td>
+<td style="text-align: right;">AUD 184.40</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sample SD, <span class="math inline">s</span></td>
+<td style="text-align: right;">AUD 79.98</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Population SD, <span class="math inline">\sigma</span></td>
+<td style="text-align: right;"><strong>Unknown</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Confidence level</td>
+<td style="text-align: right;">95%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CI to construct</td>
+<td style="text-align: right;"><span class="math inline">\bar{x}\pm t^*\dfrac{s}{\sqrt n}</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Construct a 95% confidence interval for the population mean resale price of a GA ticket.</strong></p>
+</div></div>
+<!--
+- Place sample statistics and CI in a table, right col
+- Photo above the plot, resize and center if needed
+- A density plot of t distribution with mu indicated in left col,
+- Try fit all content on this slide in one slide
+- Follow slide 24 as guide
+-->
 </section>
 <section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2">
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
