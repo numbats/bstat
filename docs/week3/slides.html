@@ -1486,31 +1486,88 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </section>
 <section id="calculating-a-ci---t-distribution---watch-me" class="slide level2 smaller">
 <h2>Calculating a CI - t distribution - Watch me 👀</h2>
-<p>A boba store near a university has received complaints about long waiting times during lunchtime. The store manager wants to estimate the average customer waiting time to determine whether additional staff are needed.</p>
-<p>The manager randomly samples 16 customer orders and records the time between placing an order and receiving their drink.</p>
-<p>Sample size ((n)) 16 Sample mean (({x})) 7.5 minutes Sample standard deviation ((s)) 2.4 minutes Population standard deviation (()) Unknown Confidence level 90%</p>
-<p>Assume that individual customer waiting times are approximately normally distributed and observations are independent.</p>
-<p>Construct and interpret a 90% confidence interval for the population mean customer waiting time.</p>
+<p>A boba store manager wants to estimate the <strong>average lunchtime wait</strong> after receiving customer complaints. They randomly sample 16 orders and record the time from ordering to receiving a drink. Assume individual waiting times are approximately <strong>normally distributed</strong>.</p>
+<div class="columns" style="font-size: 0.78em;">
+<div class="column" style="width:52%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-33-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t distribution with 15 degrees of freedom. The central 90% is shaded blue, with 5% in each tail. The centre, t equals zero, corresponds to a sample mean equal to the unknown population mean."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math inline">t=0</span> means <span class="math inline">\bar{x}=\mu</span>; the population mean <span class="math inline">\mu</span> is <strong>unknown</strong>.</p>
+</div><div class="column" style="width:48%;">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Sample statistic</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Size, <span class="math inline">n</span></td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mean, <span class="math inline">\bar{x}</span></td>
+<td style="text-align: right;">7.5 minutes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sample SD, <span class="math inline">s</span></td>
+<td style="text-align: right;">2.4 minutes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Population SD, <span class="math inline">\sigma</span></td>
+<td style="text-align: right;"><strong>Unknown</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Confidence level</td>
+<td style="text-align: right;">90%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CI to construct</td>
+<td style="text-align: right;"><span class="math inline">\bar{x}\pm t^*\dfrac{s}{\sqrt n}</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Construct and interpret a 90% confidence interval for the population mean customer waiting time.</strong></p>
+</div></div>
+<!--
+- Place sample statistics and CI in a table, right col
+- A density plot of t distribution with mu indicated in left col
+- Try fit all content on this slide in one slide
+- Follow slide 24 as guide
+-->
 </section>
 <section id="calculating-a-ci---t-distribution---watch-me-1" class="slide level2 smaller">
 <h2>Calculating a CI - t distribution - Watch me 👀</h2>
 <ol type="1">
 <li>Determine which distribution to use</li>
 <li>Calculate the standard error</li>
-<li>Calculate the critical value (t^*)</li>
+<li>Calculate the critical value <span class="math inline">(t^*)</span></li>
 </ol>
 <ul>
 <li>=T.INV(0.95,15)</li>
 </ul>
 <ol start="4" type="1">
 <li>Construct the confidence interval</li>
-<li>Interpret the confidence interval We are 90% confident that the population mean customer waiting time during lunchtime is between 6.45 and 8.55 minutes. [ CI={x}t^*SE ]</li>
 </ol>
-<p>[ =7.5 ]</p>
-<p>[ =7.5 ]</p>
+<p><span class="math display">
+\begin{aligned}
+CI=\bar{x}\pm t^*\times SE
+  &amp;=7.5\pm1.753\times0.6
+\end{aligned}
+</span></p>
+<ol start="5" type="1">
+<li>Interpret the confidence interval We are 90% confident that the population mean customer waiting time during lunchtime is between 6.45 and 8.55 minutes.</li>
+</ol>
 <ul>
-<li>Density plot of t distrubiotn of 90% and 5% tails shaded</li>
-<li>Solution in call out tip box</li>
+<li>Density plot of t distrubiotn of 90% and 5% tails shaded under 1.</li>
+<li>Solution in call out tip box, include excel using t dist at the bottom</li>
 </ul>
 <!-- Suppose the boba store aims to keep its population mean customer waiting time below 5 minutes.
 - Has the store achieved its service target?
@@ -1522,355 +1579,166 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
 <countdown-timer id="week3-top-quarter" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
-<p>How much should you pay for a Harry Styles concert ticket?</p>
-<p>Suppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: (n=10) - Sample mean: ({x}=$184.40) - Sample standard deviation: (s=$79.98)</p>
+<p><strong>How much should you pay for a Harry Styles concert ticket?</strong></p>
+<p>Suppose you randomly sampled 10 resale listings for individual general admission (GA) tickets to a Harry Styles concert and obtained the following summary statistics: - Sample size: <span class="math inline">\$n=10</span> - Sample mean: <span class="math inline">\bar{x}=\$184.40</span> - Sample standard deviation: <span class="math inline">s=\$79.98</span></p>
 <p><strong>Construct a 95% confidence interval for the population mean resale price of a GA concert ticket.</strong></p>
 
-<img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=10.png" class="r-stretch"></section>
+<img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=10.png" class="r-stretch"><ul>
+<li>Place sample statistics and CI in a table, right col</li>
+<li>Photo above the plot</li>
+<li>A density plot of t distribution with mu indicated in left col</li>
+<li>Try fit all content on this slide in one slide</li>
+<li>Follow slide 24 as guide</li>
+</ul>
+</section>
+<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2">
+<h2>Calculating a CI - t distribution - You try ✏️</h2>
+<ol type="1">
+<li>Determine which distribution to use</li>
+<li>Calculate the standard error</li>
+<li>Calculate the critical value <span class="math inline">(t^*)</span></li>
+</ol>
+<ul>
+<li>=T.INV(0.95,??)</li>
+</ul>
+<ol start="4" type="1">
+<li>Construct the confidence interval</li>
+</ol>
+<ul>
+<li>Density plot of t distrubiotn of 90% and 5% tails shaded under 1.</li>
+<li>Solution in call out tip box, include excel using t dist at the bottom</li>
+</ul>
+</section>
 <section id="sampling-and-ci-recap" class="slide level2">
 <h2>Sampling and CI recap</h2>
 <ul>
+<li>Map design</li>
 <li>sample size + SE</li>
 <li>Sampling distribution</li>
 <li>CLT</li>
 <li>CI, confidence
 <ul>
-<li>Known and unknown Z and t</li>
-<li>Mermaid flow diagram</li>
+<li>Known SD Z and unknown SD t</li>
 </ul></li>
+<li>Mermaid flow diagram</li>
+<li>Seen cases where we know both population <span class="math inline">\mu</span> and SD <span class="math inline">\sigma</span>, or</li>
+<li>See cases where where we don’t know the population SD <span class="math inline">\sigma</span></li>
 </ul>
 </section></section>
 <section>
-<section id="proportion-data" class="title-slide slide level1 section center">
-<h1>Proportion data</h1>
+<section id="final-boss-proportion-data" class="title-slide slide level1 section center">
+<h1>Final boss: Proportion data</h1>
 
 </section>
-<section id="source-page-016" class="slide level2">
-<h2></h2>
-<h3 id="there-are-two-types-of-estimates">There are two types of estimates:</h3>
-<p>Point Estimate A single value that estimates a population parameter Interval Estimate A range of values within which the population parameter probably lies. This range is known as a confidence interval estimate Point estimates alone do not show the uncertainty caused by sampling error. Better approach: give a range of values within which the unknown population parameter is thought likely to lie. We refer to this range of plausible values as a confidence interval Confidence interval = plausible range of the unknown population mean given some level of confidence, based on our sample Part 2: Estimation of the true population mean (μ)</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=16">Workshop_slides_Week_3_with_solutions.pdf, page 16</a></em></p>
+<section id="proportion-data" class="slide level2">
+<h2>Proportion data</h2>
+<blockquote>
+<p>Proportion data represents the share or division of an entity, ranging from 0 - 1.</p>
+</blockquote>
+<p>So far:</p>
+<ul>
+<li>Working with means <span class="math inline">\mu</span> or <span class="math inline">\bar x</span> e.g.&nbsp;price, time, rating</li>
+<li>Worked with percentages/proportions/fractions in probability</li>
+</ul>
+<p><strong>What if we are interested in estimating the mean and uncertainty of a proportion?</strong></p>
+<p>e.g.&nbsp;Proportion of female CEOs, proportion of the customers that churn</p>
 </section>
-<section id="source-page-017" class="slide level2">
-<h2></h2>
-<h3 id="barx-pm-margin-of-error"><span class="math inline">\bar{X}</span> <span class="math inline">\pm</span> Margin of error</h3>
-<p>Point Estimate / sample mean (<span class="math inline">\bar{X}</span>) is only an estimate of the true population (<span class="math inline">\mu</span>) Critical Value: A value that embodies the desired level of confidence <span class="math inline">(1-\alpha)</span>. Typical levels of confidence are 90%, 95% or 99%. Standard error: A measure of the error associated with the point estimate. Basic Format of an Interval Estimate (of the Population Mean): <span class="math inline">\bar{X} \pm \text{Critical Value} \times \text{Standard Error}</span>. <span class="math display">
-x\pm{}Crit Value∗Std Devn
-</span> OR</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=17">Workshop_slides_Week_3_with_solutions.pdf, page 17</a></em></p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image20.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 17.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image30.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 17.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image40.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 17.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image50.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 17.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image36.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 17.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image60.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 17.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="etf-proportion-page-006" class="slide level2">
+<h2>Proportions: notation</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=6">ETF1100 Week 7 seminar, page 6</a></em></p>
+<p>A <strong>proportion</strong> is the relative frequency of a characteristic, so it lies between <span class="math inline">0</span> and <span class="math inline">1</span>.</p>
+<ul>
+<li>Population proportion: <span class="math inline">\pi</span>.</li>
+<li>Sample proportion: <span class="math inline">\hat p=X/n</span>, where <span class="math inline">X</span> observations have the characteristic among <span class="math inline">n</span> observations.</li>
+</ul>
+<p><strong>Grocery-store example:</strong> 47 of 80 shoppers used a trolley, so <span class="math inline">\hat p=47/80=0.5875</span>. The others used a basket (28) or carried items by hand (5).</p>
 </section>
-<section id="source-page-018" class="slide level2">
-<h2></h2>
-<h3 id="business-examples-confidence-interval-estimation">Business Examples: Confidence Interval Estimation</h3>
-<ol type="1">
-<li>A retail company wants to understand how much their customers typically spend per visit in their stores. They take a random sample of 80 customers and find that the average spend is $52, with a standard deviation of $10. Calculate a 95% confidence interval for the average customer spend. Can be used to forecast revenue, plan marketing strategies</li>
-<li>An investment analyst is evaluating the performance of a new mutual fund. They randomly select 36 months of past performance data and find that the average monthly return is 1.8%, with a standard deviation of 0.7%. Calculate a 95% confidence interval to estimate the fund’s true average monthly return. Can be used to compare with other investment options, determine if the return justifies the risk</li>
-<li>A company wants to estimate the proportion of people in their target market who recognise their new logo. They randomly survey 150 people, and 96 of them say they recognise the logo. Calculate a 95% confidence interval to estimate the true proportion of the population that recognises the logo. Can be used to guide decisions such as increasing awareness campaigns or refining their branding strategy.</li>
-</ol>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=18">Workshop_slides_Week_3_with_solutions.pdf, page 18</a></em></p>
+<section id="etf-proportion-page-007" class="slide level2">
+<h2>Proportions and confidence intervals in practice</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=7">ETF1100 Week 7 seminar, page 7</a></em></p>
+<p>A study of adolescent smoking prevalence in Australia reports an estimated <strong>13.2%</strong> prevalence of ever smoking in 2022–2023, with a <strong>95% confidence interval of 12.7% to 13.6%</strong>. It compares this with a projected background trend of <strong>5.8%</strong>, with a <strong>95% interval of 5.6% to 6.0%</strong>.</p>
+<p>The intervals express uncertainty around the estimates. Source example: Egger <em>et al.</em>, <em>Medical Journal of Australia</em> (2025), DOI: 10.5694/mja2.70000.</p>
 </section>
-<section id="source-page-019" class="slide level2">
-<h2></h2>
-<h3 id="confidence-intervals---in-repeated-sampling-context">Confidence Intervals - in Repeated Sampling Context</h3>
-<p>E.g. 95% Confidence Level We select a sample of n observations repeatedly and and for each sample we construct a 95% confidence interval for the population mean. (Source: Lind, Marchal and Wathen, Statistical Techniques in Business Economics, 2021, 18th edition) We could expect 95% of intervals to contain the population mean. While 5% of the intervals would not contain the population mean.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=19">Workshop_slides_Week_3_with_solutions.pdf, page 19</a></em></p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image70.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 19.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image15.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 19.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="etf-proportion-page-008" class="slide level2">
+<h2>Sampling distribution of a sample proportion</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=8">ETF1100 Week 7 seminar, page 8</a></em></p>
+<p>We use the sample proportion <span class="math inline">\hat p</span> to estimate the population proportion <span class="math inline">\pi</span>. The value of <span class="math inline">\hat p</span> changes from sample to sample.</p>
+<p><span class="math display">\operatorname{SE}(\hat p)=\sqrt{\frac{\pi(1-\pi)}{n}}.</span></p>
+<p>For a sufficiently large sample, <span class="math inline">\hat p</span> is approximately normal with mean <span class="math inline">\pi</span> and this standard error. The source checks <span class="math inline">n\pi\geq5</span> and <span class="math inline">n(1-\pi)\geq5</span>.</p>
 </section>
-<section id="source-page-020" class="slide level2">
-<h2></h2>
-<h3 id="x-zα2σn-μ-xzα2σn">X-Zα/2σn&lt; μ &lt;X+Zα/2σn</h3>
-<p><span class="math display">
-X-tn-1, \alpha{}/2Sn&lt;\mu{}&lt;X+tn-1, \alpha{}/2Sn
-</span> <span class="math display">
-p-Z\alpha{}/2p1-pn&lt;\pi{}&lt;p+Z\alpha{}/2p1-pn
-</span> Confidence Interval Estimation Formulas Estimate the true mean <span class="math display">
-\mu{}=population mean
-</span> <span class="math display">
-X = sample mean
-</span> <span class="math display">
-Z\alpha{}/2 and tn-1, \alpha{}/2 = critical value
-</span> <span class="math display">
-\sigma{}n  and Sn  = std error
-</span> Estimate the true proportion <span class="math display">
-\pi{}=population proportion
-</span> <span class="math display">
-p= sample proportion
-</span> <span class="math display">
-Z\alpha{}/2 = critical value
-</span> <span class="math display">
-p1-pn   = std error
-</span></p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=20">Workshop_slides_Week_3_with_solutions.pdf, page 20</a></em></p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image90.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 20.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image100.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 20.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image110.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 20.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image120.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 20.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image130.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 20.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="etf-proportion-page-009" class="slide level2">
+<h2>Which proportion goes into the standard error?</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=9">ETF1100 Week 7 seminar, page 9</a></em></p>
+<p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
+<p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
+<p><strong>For a confidence interval</strong>, <span class="math inline">\pi</span> is unknown, so estimate the standard error with <span class="math inline">\hat p</span>:</p>
+<p><span class="math display">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad n\hat p\geq5,\quad n(1-\hat p)\geq5.</span></p>
 </section>
-<section id="source-page-021" class="slide level2">
-<h2></h2>
-<h3 id="section">21</h3>
-<p>If the standard deviation (σ) ↑, spread of the distribution is larger (assuming all other factors remain unchanged) standard error std deviationn ↑, width ↑, estimate is less precise If the sample size (n) ↑, standard error std deviationn ↓, width ↓, estimate is more precise (assuming all other factors remain unchanged) The bigger the sample, the more information we have to increase the precision of the interval estimate of the sample mean, the narrower the interval. Factors that affect the width of a Confidence Interval Estimate <span class="math display">
-x\pm{}Z\alpha{}/2\sigma{}n
-</span> <span class="math display">
-If the level of confidence (1-\alpha{}) ↑,
-</span> critical value changes, width ↑ , the estimate is less precise (assuming all other factors remain unchanged) The more confident we are, the more values we need to include in our confidence interval, the wider the interval.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=21">Workshop_slides_Week_3_with_solutions.pdf, page 21</a></em></p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image16.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 21.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image17.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 21.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image18.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 21.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image170.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 21.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="etf-proportion-page-010" class="slide level2">
+<h2>Why use a confidence interval?</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=10">ETF1100 Week 7 seminar, page 10</a></em></p>
+<p>One sample gives one <strong>point estimate</strong>, <span class="math inline">\hat p</span>, for the unknown population proportion <span class="math inline">\pi</span>.</p>
+<p>Because samples vary, <span class="math inline">\hat p</span> will not always equal <span class="math inline">\pi</span>. A <strong>confidence interval</strong> gives a range of plausible values for <span class="math inline">\pi</span> rather than only the single estimate.</p>
 </section>
-<section id="source-page-022" class="slide level2">
-<h2></h2>
-<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
-<p>Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 4: Estimating the Average Outstanding Balance</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=22">Workshop_slides_Week_3_with_solutions.pdf, page 22</a></em></p>
+<section id="etf-proportion-page-011" class="slide level2">
+<h2>Confidence interval for a proportion</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=11">ETF1100 Week 7 seminar, page 11</a></em></p>
+<p>The confidence level is <span class="math inline">1-\alpha</span>. For example, a 95% confidence level has <span class="math inline">\alpha=0.05</span>; a 90% confidence level has <span class="math inline">\alpha=0.10</span>.</p>
+<p>When <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>, the approximate interval is</p>
+<p><span class="math display">\hat p\;\pm\;z^*\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad z^*=\Phi^{-1}(1-\alpha/2).</span></p>
+<p>In Excel: <code>=NORM.S.INV(1-alpha/2)</code>. At 95% confidence, <span class="math inline">z^*\approx1.96</span>.</p>
 </section>
-<section id="source-page-023" class="slide level2">
+<section id="source-page-004" class="slide level2">
 <h2></h2>
-<h3 id="an-audit-company-has-been-engaged-to-review-the-outstanding-customer-account-balances-for-a-mid-sized-retail-company.-as-part-of-the-review-an-analyst-wants-to-estimate-the-average-mean-outstanding-balance-per-customer-account.-a-random-sample-of-80-accounts-was-selected-from-the-companys-database-finding-a-mean-value-of-86.05-and-a-standard-deviation-of-22.38.-1">An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05 and a standard deviation of $22.38.</h3>
-<p>Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280 Task 4: Estimating the Average Outstanding Balance</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image24.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 25.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image25.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 25.</figcaption>
-</figure>
-</div>
-</div></div>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=4">Workshop5_Hypothesis_Testing_II.pdf, page 4</a></em></p>
 </section>
-<section id="source-page-026" class="slide level2">
-<h2></h2>
-<h3 id="during-an-audit-of-a-company-the-auditor-wishes-to-estimate-the-mean-outstanding-account-balance-using-a-sample.-it-is-known-that-standard-deviation-is-22.38.-the-sample-of-80-accounts-have-a-mean-value-of-86.05.">During an audit of a company, the auditor wishes to estimate the mean outstanding account balance using a sample. It is known that standard deviation is $22.38. The sample of 80 accounts have a mean value of $86.05.</h3>
-<p>An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. It is known that standard deviation is $22.38. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05. Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 5: Estimating the Average Outstanding Balance _revised (Own time)</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=26">Workshop_slides_Week_3_with_solutions.pdf, page 26</a></em></p>
+<section id="proportion-data-1" class="slide level2">
+<h2>Proportion data</h2>
+<ul>
+<li>Notation population and sample p</li>
+<li>Formulae for SE</li>
+<li>Sample distribution to Z</li>
+<li>Sample size?</li>
+<li>CLT?</li>
+</ul>
 </section>
-<section id="source-page-027" class="slide level2">
-<h2></h2>
-<h3 id="during-an-audit-of-a-company-the-auditor-wishes-to-estimate-the-mean-outstanding-account-balance-using-a-sample.-it-is-known-that-standard-deviation-is-22.38.-the-sample-of-80-accounts-have-a-mean-value-of-86.05.-1">During an audit of a company, the auditor wishes to estimate the mean outstanding account balance using a sample. It is known that standard deviation is $22.38. The sample of 80 accounts have a mean value of $86.05.</h3>
-<p>An audit company has been engaged to review the outstanding customer account balances for a mid-sized retail company. As part of the review, an analyst wants to estimate the average (mean) outstanding balance per customer account. It is known that standard deviation is $22.38. A random sample of 80 accounts was selected from the company’s database, finding a mean value of $86.05. Calculate a 95% confidence interval estimate of the mean outstanding account balance. Show your working and interpret your result. Task 5: Estimating the Average Outstanding Balance _revised Let X = outstanding account balance ($) Since n=80, we can invoke CLT and assume that X~ Nμ, σ280</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=27">Workshop_slides_Week_3_with_solutions.pdf, page 27</a></em></p>
-
-<img data-src="figures/etx5900/components/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 27.</p></section>
-<section id="source-page-028" class="slide level2">
-<h2></h2>
-<h3 id="x-zα2σn-μ-xzα2σn-1">X-zα2σn &lt; μ&lt; X+zα2σn</h3>
-<p><span class="math display">
-z\alpha{}2 = z0.052  = z0.025
-</span> Norm.s.inv(0.025) = -1.95996 (add a negative sign and change this to an absolute value for the purpose of substituting in the formula) Task 5: Estimating the Average Outstanding Balance _revised 86.05-1.9599622.3880 &lt; μ&lt; 86.05+1.99022.3880 81.1459&lt; μ&lt; 90.9541 We are 95% confident that the true mean outstanding account balance is estimated, on average, to lie between $81.15 - $90.95 X Bar 86.05 Std deviation 22.38 Sample size 80 Std Error 2.50216007 Critical Value (Z) 1.95996398 LL 81.1458564 UL 90.9541436</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=28">Workshop_slides_Week_3_with_solutions.pdf, page 28</a></em></p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image28.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 28.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image35.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 28.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/etx5900/components/image37.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 28.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="proportion-data-2" class="slide level2">
+<h2>Proportion data</h2>
+<ul>
+<li>Density plot</li>
+<li>CI formula/logic</li>
+</ul>
 </section>
-<section id="source-page-029" class="slide level2">
-<h2></h2>
-<h3 id="task-6-confidence-interval-for-proportions-marketing-survey">Task 6: Confidence Interval for proportions– Marketing Survey</h3>
-<p>Refer to the data set on Moodle More than half of our potential market have tried our frozen food product Let’s use the concepts of confidence interval for proportions to validate/invalidate this claim Have Tried Count of Have Tried No 42.17% Yes 57.83% Grand Total 100.00%</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=29">Workshop_slides_Week_3_with_solutions.pdf, page 29</a></em></p>
+<section id="boba-upsize-offer-ci---watch-me" class="slide level2">
+<h2>Boba upsize offer CI - Watch me 👀</h2>
 </section>
-<section id="source-page-030" class="slide level2">
-<h2></h2>
-<h3 id="task-6-confidence-interval-for-proportions-marketing-survey-1">Task 6: Confidence Interval for proportions– Marketing Survey</h3>
-<p>More than half of our potential market have tried our frozen food product Let’s use the concepts of confidence interval to validate/invalidate this claim We are 95% confident that the true proportion of customers who tried the product is estimated, on average, to lie between 54.52% and 61.14% This range is well above half. 95% Confidence Interval for True Proportion alpha 0.05 p 0.5783 SE(p) 0.016878798 Z crit 1.968591669 Lower Limit 0.545072539 Upper Limit 0.611527461</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=30">Workshop_slides_Week_3_with_solutions.pdf, page 30</a></em></p>
+<section id="customer-takeaway-ci---you-try" class="slide level2">
+<h2>Customer takeaway CI - You try ✏️</h2>
 </section>
-<section id="source-page-031" class="slide level2">
-<h2></h2>
-<h3 id="task-6-marketing-survey">Task 6: Marketing Survey</h3>
-<p>Let X = number of customer who have tried the product Checks for normality: <span class="math display">
-np, n(1-p) \geq{}5
-</span> <span class="math display">
-856*0.5783 and 856*(1-0.5783) \geq{}5
-</span> Since both values are greater than 5, the assumption of normality is valid. 0.578271-1.9599640.578271∗1-0.578271856 &lt; π&lt;0.578271-1.9599640.578271∗(1-0.578271)856 (0.578271-1.959964∗0.016879 &lt;π&lt; 0.578271+1.959964∗0.016879 ) 0.545189&lt;π&lt;0.611353 We are 95% confident that the true proportion of customers who tried the product is estimated, on average, to lie between 54.52% and 61.14%</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=31">Workshop_slides_Week_3_with_solutions.pdf, page 31</a></em></p>
-
-<img data-src="figures/etx5900/components/image280.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 31.</p></section>
-<section id="source-page-032" class="slide level2">
-<h2></h2>
-<h3 id="task-7-recruitment-service_in-your-own-time">Task 7: Recruitment Service_in your own time</h3>
-<p>Suppose that, in a survey of 600 employers, 126 indicate that they have used a recruitment service within the past two months to find new staff. Construct and interpret a 95% confidence interval for the population proportion of employers who have used a recruitment service within the past two months to find new staff. Discuss the effect on the confidence interval estimate when you increase the level of confidence, assuming all other factors remain unchanged.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=32">Workshop_slides_Week_3_with_solutions.pdf, page 32</a></em></p>
+<section id="boba-membership-program-ci---watch-me" class="slide level2">
+<h2>Boba membership program CI - Watch me 👀</h2>
 </section>
-<section id="source-page-033" class="slide level2">
-<h2></h2>
-<h3 id="task-7-recruitment-service-_in-your-own-time">Task 7: Recruitment Service _in your own time</h3>
-<p>Let X = number of employers who have used a recruitment service within the past 2 months to find new staff <span class="math display">
-n=600; x = 126; \alpha{} = 0.05; p = 126/600 = 0.21
-</span> Check for normality: <span class="math display">
-np, n(1-p) \geq{}5
-</span> <span class="math display">
-600*0.21 =126 and 600*(1-0.21) = 474
-</span> Since both values are greater than 5, the assumption of normality is valid. 0.21-1.9599640.21∗1-0.21600 &lt; π&lt;0.21-1.9599640.21∗(1-0.21)600 (0.177409 &lt; π&lt;0.242591) We are 95% confident that the true proportion of of employers who have used a recruitment service within the past 2 months to find new staff is estimated, on average, to lie between 17.74% and 24.26%</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=33">Workshop_slides_Week_3_with_solutions.pdf, page 33</a></em></p>
-
-<img data-src="figures/etx5900/components/image290.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 33.</p></section>
-<section id="source-page-034" class="slide level2">
-<h2></h2>
-<h3 id="task-7-recruitment-service-_in-your-own-time-1">Task 7: Recruitment Service _in your own time</h3>
-<p>Suppose that, in a survey of 600 employers, 126 indicate that they have used a recruitment service within the past two months to find new staff. b. Discuss the effect on the confidence interval estimate when you increase the level of confidence, assuming all other factors remain unchanged. When the level of confidence increases, the confidence interval becomes wider. This results in a loss of precision, which is the price you have to pay to achieve a higher level of confidence.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_3_with_solutions.pdf#page=34">Workshop_slides_Week_3_with_solutions.pdf, page 34</a></em></p>
+<section id="customer-churn-ci---you-try" class="slide level2">
+<h2>Customer churn CI - You try ✏️</h2>
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
+<ul>
+<li>Map design</li>
+<li>sample size + SE</li>
+<li>Sampling distribution</li>
+<li>CLT</li>
+<li>CI, confidence
+<ul>
+<li>Known SD Z and unknown SD t</li>
+</ul></li>
+<li>Mermaid flow diagram</li>
+<li>Seen cases where we know both population <span class="math inline">\mu</span> and SD <span class="math inline">\sigma</span>, or</li>
+<li>See cases where where we don’t know the population SD <span class="math inline">\sigma</span></li>
+<li>Sampling logic and SE</li>
+<li>Proportion and means</li>
+<li>CI structure</li>
+</ul>
 </section>
 <section id="assignment-work-that-can-now-be-completed" class="slide level2">
 <h2><strong>Assignment work that can now be completed</strong> 🤳</h2>

@@ -208,55 +208,6 @@
 </figure>
 </div>
 </div></div>
-</section>
-<section id="etf-proportion-page-006" class="slide level2">
-<h2>Proportions: notation</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=6">ETF1100 Week 7 seminar, page 6</a></em></p>
-<p>A <strong>proportion</strong> is the relative frequency of a characteristic, so it lies between <span class="math inline">0</span> and <span class="math inline">1</span>.</p>
-<ul>
-<li>Population proportion: <span class="math inline">\pi</span>.</li>
-<li>Sample proportion: <span class="math inline">\hat p=X/n</span>, where <span class="math inline">X</span> observations have the characteristic among <span class="math inline">n</span> observations.</li>
-</ul>
-<p><strong>Grocery-store example:</strong> 47 of 80 shoppers used a trolley, so <span class="math inline">\hat p=47/80=0.5875</span>. The others used a basket (28) or carried items by hand (5).</p>
-</section>
-<section id="etf-proportion-page-007" class="slide level2">
-<h2>Proportions and confidence intervals in practice</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=7">ETF1100 Week 7 seminar, page 7</a></em></p>
-<p>A study of adolescent smoking prevalence in Australia reports an estimated <strong>13.2%</strong> prevalence of ever smoking in 2022–2023, with a <strong>95% confidence interval of 12.7% to 13.6%</strong>. It compares this with a projected background trend of <strong>5.8%</strong>, with a <strong>95% interval of 5.6% to 6.0%</strong>.</p>
-<p>The intervals express uncertainty around the estimates. Source example: Egger <em>et al.</em>, <em>Medical Journal of Australia</em> (2025), DOI: 10.5694/mja2.70000.</p>
-</section>
-<section id="etf-proportion-page-008" class="slide level2">
-<h2>Sampling distribution of a sample proportion</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=8">ETF1100 Week 7 seminar, page 8</a></em></p>
-<p>We use the sample proportion <span class="math inline">\hat p</span> to estimate the population proportion <span class="math inline">\pi</span>. The value of <span class="math inline">\hat p</span> changes from sample to sample.</p>
-<p><span class="math display">\operatorname{SE}(\hat p)=\sqrt{\frac{\pi(1-\pi)}{n}}.</span></p>
-<p>For a sufficiently large sample, <span class="math inline">\hat p</span> is approximately normal with mean <span class="math inline">\pi</span> and this standard error. The source checks <span class="math inline">n\pi\geq5</span> and <span class="math inline">n(1-\pi)\geq5</span>.</p>
-</section>
-<section id="etf-proportion-page-009" class="slide level2">
-<h2>Which proportion goes into the standard error?</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=9">ETF1100 Week 7 seminar, page 9</a></em></p>
-<p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
-<p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
-<p><strong>For a confidence interval</strong>, <span class="math inline">\pi</span> is unknown, so estimate the standard error with <span class="math inline">\hat p</span>:</p>
-<p><span class="math display">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad n\hat p\geq5,\quad n(1-\hat p)\geq5.</span></p>
-</section>
-<section id="etf-proportion-page-010" class="slide level2">
-<h2>Why use a confidence interval?</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=10">ETF1100 Week 7 seminar, page 10</a></em></p>
-<p>One sample gives one <strong>point estimate</strong>, <span class="math inline">\hat p</span>, for the unknown population proportion <span class="math inline">\pi</span>.</p>
-<p>Because samples vary, <span class="math inline">\hat p</span> will not always equal <span class="math inline">\pi</span>. A <strong>confidence interval</strong> gives a range of plausible values for <span class="math inline">\pi</span> rather than only the single estimate.</p>
-</section>
-<section id="etf-proportion-page-011" class="slide level2">
-<h2>Confidence interval for a proportion</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=11">ETF1100 Week 7 seminar, page 11</a></em></p>
-<p>The confidence level is <span class="math inline">1-\alpha</span>. For example, a 95% confidence level has <span class="math inline">\alpha=0.05</span>; a 90% confidence level has <span class="math inline">\alpha=0.10</span>.</p>
-<p>When <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>, the approximate interval is</p>
-<p><span class="math display">\hat p\;\pm\;z^*\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad z^*=\Phi^{-1}(1-\alpha/2).</span></p>
-<p>In Excel: <code>=NORM.S.INV(1-alpha/2)</code>. At 95% confidence, <span class="math inline">z^*\approx1.96</span>.</p>
-</section>
-<section id="source-page-004" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=4">Workshop5_Hypothesis_Testing_II.pdf, page 4</a></em></p>
 <h3 id="lesson-outcomes">Lesson outcomes:</h3>
 <p>Identify a business problem Formulate a hypothesis using variables relevant to the problem Establish the degree of evidence for the hypotheses Interpret results in the context of the business problem Identify potential errors in hypothesis testing Explain the implications of these errors for business decision-making Textbook references: Berenson et al Basic Business Statistics 5th edition, Chapter 9, Sections 9.1-9.7 4</p>
 </section>
