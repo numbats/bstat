@@ -1851,23 +1851,22 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <h2>Sampling and proportions</h2>
 <div class="columns" style="font-size: 0.82em;">
 <div class="column" style="width:49%;">
-<p><strong>Suppose 60% of all customers would recommend our boba shop:</strong><br>
+<p><strong>Suppose our 60% of all customers recommend our boba shop:</strong><br>
 <br>
-<span class="math inline">\pi=0.60</span> is fixed.</p>
-<p>Our sample of <span class="math inline">n=30</span> customers: 18 recommend us, so <span class="math inline">\hat p=18/30=0.60</span>.</p>
+Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
+<p>Our sample of <span class="math inline">n=30</span> customers: 20 recommend us, so <span class="math inline">\hat p=20/30\approx0.67</span>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-37-1.png" class="quarto-figure quarto-figure-center" alt="Thirty sampled customers in three rows; 18 green dots recommend the business and 12 grey dots do not." width="489"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-37-1.png" class="quarto-figure quarto-figure-center" alt="Thirty sampled customers in three rows; 20 green dots recommend the business and 10 grey dots do not." width="489"></p>
 </figure>
 </div>
 </div>
 </div>
 <p><strong>We survey on different days, and those samples give different <span class="math inline">\hat p</span> values.</strong></p>
 </div><div class="column" style="width:51%;">
-<p>We estimate the spread of the sample proportion <span class="math inline">\hat p</span> from population <span class="math inline">\pi</span> with:<br>
-<span class="math inline">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\hat p(1-\hat p)/n}</span>.</p>
+<p>We estimate the <span class="math inline">\text{SE}</span> or spread of the sample proportion <span class="math inline">\hat p</span> from population <span class="math inline">\pi</span></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1896,26 +1895,15 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - Show sampling distribution as a density plot - bottom in right col
 -->
 </section>
-<section id="proportions-and-confidence-intervals-in-practice" class="slide level2">
-<h2>Proportions and confidence intervals in practice</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=7">ETF1100 Week 7 seminar, page 7</a></em></p>
-<p>A study of adolescent smoking prevalence in Australia reports an estimated <strong>13.2%</strong> prevalence of ever smoking in 2022–2023, with a <strong>95% confidence interval of 12.7% to 13.6%</strong>. It compares this with a projected background trend of <strong>5.8%</strong>, with a <strong>95% interval of 5.6% to 6.0%</strong>.</p>
-<p>The intervals express uncertainty around the estimates. Source example: Egger <em>et al.</em>, <em>Medical Journal of Australia</em> (2025), DOI: 10.5694/mja2.70000.</p>
+<section id="do-we-know-the-population-parameter" class="slide level2">
+<h2>Do we know the population parameter?</h2>
 </section>
 <section id="etf-proportion-page-008" class="slide level2">
 <h2>Sampling distribution of a sample proportion</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=8">ETF1100 Week 7 seminar, page 8</a></em></p>
-<p>We use the sample proportion <span class="math inline">\hat p</span> to estimate the population proportion <span class="math inline">\pi</span>. The value of <span class="math inline">\hat p</span> changes from sample to sample.</p>
 <p><span class="math display">\operatorname{SE}(\hat p)=\sqrt{\frac{\pi(1-\pi)}{n}}.</span></p>
 <p>For a sufficiently large sample, <span class="math inline">\hat p</span> is approximately normal with mean <span class="math inline">\pi</span> and this standard error. The source checks <span class="math inline">n\pi\geq5</span> and <span class="math inline">n(1-\pi)\geq5</span>.</p>
 <p><strong>For a confidence interval</strong>, <span class="math inline">\pi</span> is unknown, so estimate the standard error with <span class="math inline">\hat p</span>:</p>
 <p><span class="math display">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad n\hat p\geq5,\quad n(1-\hat p)\geq5.</span></p>
-</section>
-<section id="etf-proportion-page-010" class="slide level2">
-<h2>Why use a confidence interval?</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=10">ETF1100 Week 7 seminar, page 10</a></em></p>
-<p>One sample gives one <strong>point estimate</strong>, <span class="math inline">\hat p</span>, for the unknown population proportion <span class="math inline">\pi</span>.</p>
-<p>Because samples vary, <span class="math inline">\hat p</span> will not always equal <span class="math inline">\pi</span>. A <strong>confidence interval</strong> gives a range of plausible values for <span class="math inline">\pi</span> rather than only the single estimate.</p>
 </section>
 <section id="etf-proportion-page-011" class="slide level2">
 <h2>Confidence interval for a proportion</h2>
@@ -1946,17 +1934,17 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <li>CI formula/logic</li>
 </ul>
 </section>
-<section id="boba-upsize-offer-ci---watch-me" class="slide level2">
-<h2>Boba upsize offer CI - Watch me 👀</h2>
+<section id="fries-add-on-offer-ci---known-pi---watch-me" class="slide level2">
+<h2>Fries add on offer CI - known <span class="math inline">\pi</span> - Watch me 👀</h2>
 </section>
-<section id="customer-takeaway-ci---you-try" class="slide level2">
-<h2>Customer takeaway CI - You try ✏️</h2>
+<section id="customer-takeaway-ci---known-pi---you-try" class="slide level2">
+<h2>Customer takeaway CI - known <span class="math inline">\pi</span> - You try ✏️</h2>
 </section>
-<section id="boba-membership-program-ci---watch-me" class="slide level2">
-<h2>Boba membership program CI - Watch me 👀</h2>
+<section id="boba-membership-program-ci---unknown-pi---watch-me" class="slide level2">
+<h2>Boba membership program CI - unknown <span class="math inline">\pi</span> - Watch me 👀</h2>
 </section>
-<section id="customer-churn-ci---you-try" class="slide level2">
-<h2>Customer churn CI - You try ✏️</h2>
+<section id="customer-churn-ci-pi---you-try" class="slide level2">
+<h2>Customer churn CI <span class="math inline">\pi</span> - You try ✏️</h2>
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>

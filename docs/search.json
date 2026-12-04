@@ -2461,28 +2461,21 @@
     "href": "week3/slides.html#sampling-and-proportions",
     "title": "Sampling and estimation",
     "section": "Sampling and proportions",
-    "text": "Sampling and proportions\n\n\nSuppose 60% of all customers would recommend our boba shop:\n\n\\pi=0.60 is fixed.\nOur sample of n=30 customers: 18 recommend us, so \\hat p=18/30=0.60.\n\n\n\n\n\n\n\n\n\nWe survey on different days, and those samples give different \\hat p values.\n\nWe estimate the spread of the sample proportion \\hat p from population \\pi with:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\hat p(1-\\hat p)/n}."
+    "text": "Sampling and proportions\n\n\nSuppose our 60% of all customers recommend our boba shop:\n\nPopulation proportion \\pi=0.60 is fixed.\nOur sample of n=30 customers: 20 recommend us, so \\hat p=20/30\\approx0.67.\n\n\n\n\n\n\n\n\n\nWe survey on different days, and those samples give different \\hat p values.\n\nWe estimate the \\text{SE} or spread of the sample proportion \\hat p from population \\pi"
   },
   {
-    "objectID": "week3/slides.html#proportions-and-confidence-intervals-in-practice",
-    "href": "week3/slides.html#proportions-and-confidence-intervals-in-practice",
+    "objectID": "week3/slides.html#do-we-know-the-population-parameter",
+    "href": "week3/slides.html#do-we-know-the-population-parameter",
     "title": "Sampling and estimation",
-    "section": "Proportions and confidence intervals in practice",
-    "text": "Proportions and confidence intervals in practice\nSource: ETF1100 Week 7 seminar, page 7\nA study of adolescent smoking prevalence in Australia reports an estimated 13.2% prevalence of ever smoking in 2022–2023, with a 95% confidence interval of 12.7% to 13.6%. It compares this with a projected background trend of 5.8%, with a 95% interval of 5.6% to 6.0%.\nThe intervals express uncertainty around the estimates. Source example: Egger et al., Medical Journal of Australia (2025), DOI: 10.5694/mja2.70000."
+    "section": "Do we know the population parameter?",
+    "text": "Do we know the population parameter?"
   },
   {
     "objectID": "week3/slides.html#etf-proportion-page-008",
     "href": "week3/slides.html#etf-proportion-page-008",
     "title": "Sampling and estimation",
     "section": "Sampling distribution of a sample proportion",
-    "text": "Sampling distribution of a sample proportion\nSource: ETF1100 Week 7 seminar, page 8\nWe use the sample proportion \\hat p to estimate the population proportion \\pi. The value of \\hat p changes from sample to sample.\n\\operatorname{SE}(\\hat p)=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}.\nFor a sufficiently large sample, \\hat p is approximately normal with mean \\pi and this standard error. The source checks n\\pi\\geq5 and n(1-\\pi)\\geq5.\nFor a confidence interval, \\pi is unknown, so estimate the standard error with \\hat p:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad n\\hat p\\geq5,\\quad n(1-\\hat p)\\geq5."
-  },
-  {
-    "objectID": "week3/slides.html#etf-proportion-page-010",
-    "href": "week3/slides.html#etf-proportion-page-010",
-    "title": "Sampling and estimation",
-    "section": "Why use a confidence interval?",
-    "text": "Why use a confidence interval?\nSource: ETF1100 Week 7 seminar, page 10\nOne sample gives one point estimate, \\hat p, for the unknown population proportion \\pi.\nBecause samples vary, \\hat p will not always equal \\pi. A confidence interval gives a range of plausible values for \\pi rather than only the single estimate."
+    "text": "Sampling distribution of a sample proportion\n\\operatorname{SE}(\\hat p)=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}.\nFor a sufficiently large sample, \\hat p is approximately normal with mean \\pi and this standard error. The source checks n\\pi\\geq5 and n(1-\\pi)\\geq5.\nFor a confidence interval, \\pi is unknown, so estimate the standard error with \\hat p:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad n\\hat p\\geq5,\\quad n(1-\\hat p)\\geq5."
   },
   {
     "objectID": "week3/slides.html#etf-proportion-page-011",
@@ -2513,32 +2506,32 @@
     "text": "Proportion data\n\nDensity plot\nCI formula/logic"
   },
   {
-    "objectID": "week3/slides.html#boba-upsize-offer-ci---watch-me",
-    "href": "week3/slides.html#boba-upsize-offer-ci---watch-me",
+    "objectID": "week3/slides.html#fries-add-on-offer-ci---known-pi---watch-me",
+    "href": "week3/slides.html#fries-add-on-offer-ci---known-pi---watch-me",
     "title": "Sampling and estimation",
-    "section": "Boba upsize offer CI - Watch me 👀",
-    "text": "Boba upsize offer CI - Watch me 👀"
+    "section": "Fries add on offer CI - known \\pi - Watch me 👀",
+    "text": "Fries add on offer CI - known \\pi - Watch me 👀"
   },
   {
-    "objectID": "week3/slides.html#customer-takeaway-ci---you-try",
-    "href": "week3/slides.html#customer-takeaway-ci---you-try",
+    "objectID": "week3/slides.html#customer-takeaway-ci---known-pi---you-try",
+    "href": "week3/slides.html#customer-takeaway-ci---known-pi---you-try",
     "title": "Sampling and estimation",
-    "section": "Customer takeaway CI - You try ✏️",
-    "text": "Customer takeaway CI - You try ✏️"
+    "section": "Customer takeaway CI - known \\pi - You try ✏️",
+    "text": "Customer takeaway CI - known \\pi - You try ✏️"
   },
   {
-    "objectID": "week3/slides.html#boba-membership-program-ci---watch-me",
-    "href": "week3/slides.html#boba-membership-program-ci---watch-me",
+    "objectID": "week3/slides.html#boba-membership-program-ci---unknown-pi---watch-me",
+    "href": "week3/slides.html#boba-membership-program-ci---unknown-pi---watch-me",
     "title": "Sampling and estimation",
-    "section": "Boba membership program CI - Watch me 👀",
-    "text": "Boba membership program CI - Watch me 👀"
+    "section": "Boba membership program CI - unknown \\pi - Watch me 👀",
+    "text": "Boba membership program CI - unknown \\pi - Watch me 👀"
   },
   {
-    "objectID": "week3/slides.html#customer-churn-ci---you-try",
-    "href": "week3/slides.html#customer-churn-ci---you-try",
+    "objectID": "week3/slides.html#customer-churn-ci-pi---you-try",
+    "href": "week3/slides.html#customer-churn-ci-pi---you-try",
     "title": "Sampling and estimation",
-    "section": "Customer churn CI - You try ✏️",
-    "text": "Customer churn CI - You try ✏️"
+    "section": "Customer churn CI \\pi - You try ✏️",
+    "text": "Customer churn CI \\pi - You try ✏️"
   },
   {
     "objectID": "week3/slides.html#summary",
