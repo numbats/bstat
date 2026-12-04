@@ -2468,21 +2468,7 @@
     "href": "week3/slides.html#ci-for-a-proportion",
     "title": "Sampling and estimation",
     "section": "CI for a proportion",
-    "text": "CI for a proportion\nFor a confidence interval, \\sigma or \\pi is usually unknown. We use s with the t distribution for a mean, or \\hat p with the normal approximation for a proportion.\nFor the proportion approximation, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5.\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\n\\hat p\\;\\pm\\;z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad z^*=\\Phi^{-1}(1-\\alpha/2).\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
-  },
-  {
-    "objectID": "week3/slides.html#proportion-data-1",
-    "href": "week3/slides.html#proportion-data-1",
-    "title": "Sampling and estimation",
-    "section": "Proportion data",
-    "text": "Proportion data\n\nNotation population and sample p\nFormulae for SE\nSample distribution to Z\nSample size?\nCLT?"
-  },
-  {
-    "objectID": "week3/slides.html#proportion-data-2",
-    "href": "week3/slides.html#proportion-data-2",
-    "title": "Sampling and estimation",
-    "section": "Proportion data",
-    "text": "Proportion data\n\nDensity plot\nCI formula/logic"
+    "text": "CI for a proportion\n\nRecall for means the general anatomy of a CI\nRecall for means we use Z and t if the SD is unknown\nProportions are straightforward\n\nFor a confidence interval, \\sigma or \\pi is usually unknown. We use s with the t distribution for a mean, or \\hat p with the normal approximation for a proportion.\nFor the proportion approximation, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5.\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\n\\hat p\\;\\pm\\;z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad z^*=\\Phi^{-1}(1-\\alpha/2).\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
   },
   {
     "objectID": "week3/slides.html#customer-who-churn-ci-pi---watch-me",
@@ -2524,7 +2510,7 @@
     "href": "week3/slides.html#boba-upsize-full-app-proportion",
     "title": "Sampling and estimation",
     "section": "Boba upsize full app (proportion) 🧋",
-    "text": "Boba upsize full app (proportion) 🧋\n\n\n\nBoba upsize offer: each customer either accepts (1) or declines (0). Assume a population proportion \\pi = 0.65.\n\nSample: draw 5–30 customers and calculate \\hat p = X/n.\nSample proportions: compare successive draws and their estimated \\mathrm{SE}(\\hat p) = \\sqrt{\\hat p(1-\\hat p)/n}.\nCLT: vary \\pi and n; inspect the Bernoulli outcomes and the exact sampling distribution of \\hat p. Check n\\pi \\geq 5 and n(1-\\pi) \\geq 5 before using a Normal approximation."
+    "text": "Boba upsize full app (proportion) 🧋\n\n\n\n\n\n\n\nBoba upsize offer: each customer either accepts (1) or declines (0). Assume a population proportion \\pi = 0.65.\n\nSample: draw 5–30 customers and calculate \\hat p = X/n.\nSample proportions: compare successive draws and their estimated \\mathrm{SE}(\\hat p) = \\sqrt{\\hat p(1-\\hat p)/n}.\nCLT: vary \\pi and n; inspect the Bernoulli outcomes and the exact sampling distribution of \\hat p. Check n\\pi \\geq 5 and n(1-\\pi) \\geq 5 before using a Normal approximation."
   },
   {
     "objectID": "week4/reading/index.html",

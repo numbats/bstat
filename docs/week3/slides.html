@@ -1934,29 +1934,17 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </section>
 <section id="ci-for-a-proportion" class="slide level2">
 <h2>CI for a proportion</h2>
+<ul>
+<li>Recall for means the general anatomy of a CI</li>
+<li>Recall for means we use Z and t if the SD is unknown</li>
+<li>Proportions are straightforward</li>
+</ul>
 <p>For a confidence interval, <span class="math inline">\sigma</span> or <span class="math inline">\pi</span> is usually unknown. We use <span class="math inline">s</span> with the <strong>t distribution</strong> for a mean, or <span class="math inline">\hat p</span> with the <strong>normal approximation</strong> for a proportion.</p>
 <p>For the proportion approximation, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>.</p>
 <p>The confidence level is <span class="math inline">1-\alpha</span>. For example, a 95% confidence level has <span class="math inline">\alpha=0.05</span>; a 90% confidence level has <span class="math inline">\alpha=0.10</span>.</p>
 <p>When <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>, the approximate interval is</p>
 <p><span class="math display">\hat p\;\pm\;z^*\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad z^*=\Phi^{-1}(1-\alpha/2).</span></p>
 <p>In Excel: <code>=NORM.S.INV(1-alpha/2)</code>. At 95% confidence, <span class="math inline">z^*\approx1.96</span>.</p>
-</section>
-<section id="proportion-data-1" class="slide level2">
-<h2>Proportion data</h2>
-<ul>
-<li>Notation population and sample p</li>
-<li>Formulae for SE</li>
-<li>Sample distribution to Z</li>
-<li>Sample size?</li>
-<li>CLT?</li>
-</ul>
-</section>
-<section id="proportion-data-2" class="slide level2">
-<h2>Proportion data</h2>
-<ul>
-<li>Density plot</li>
-<li>CI formula/logic</li>
-</ul>
 <!-- ## Fries add on offer CI - known $\pi$ - Watch me 👀
 
 ## Customer takeaway CI - known $\pi$ - You try ✏️ -->
@@ -2026,8 +2014,32 @@ window.addEventListener("load", () => {
 </section>
 <section id="boba-upsize-full-app-proportion" class="slide level2">
 <h2>Boba upsize full app (proportion) 🧋</h2>
-<iframe class="boba-upsize-app" src="../apps/boba-upsize/index.html" title="Boba upsize sampling proportions simulator" style="width:100%;height:510px;border:0;">
+<div class="boba-upsize-live">
+
+</div>
+<iframe id="boba-upsize-simulator" class="boba-upsize-app" src="../apps/boba-upsize/index.html" title="Boba upsize sampling proportions simulator" style="border:0;">
 </iframe>
+<script>
+window.addEventListener("load", () => {
+  if (document.documentElement.classList.contains("print-pdf")) return;
+  const app = document.getElementById("boba-upsize-simulator");
+  document.body.appendChild(app);
+  Object.assign(app.style, {position:"fixed", zIndex:20, display:"none"});
+  const showUpsize = () => {
+    const slot = window.Reveal?.getCurrentSlide()?.querySelector(".boba-upsize-live");
+    if (!slot) { app.style.display = "none"; return; }
+    const slide = slot.closest("section");
+    const scale = slide.getBoundingClientRect().width / slide.offsetWidth;
+    const available = slide.getBoundingClientRect().bottom - slot.getBoundingClientRect().top - 20;
+    slot.style.height = Math.max(0, available / scale) + "px";
+    const bounds = slot.getBoundingClientRect();
+    Object.assign(app.style, {display:"block", left:bounds.left+"px", top:bounds.top+"px", width:bounds.width+"px", height:bounds.height+"px"});
+  };
+  if (window.Reveal) { Reveal.on("slidechanged", showUpsize); Reveal.on("resize", showUpsize); }
+  window.addEventListener("resize", showUpsize);
+  showUpsize();
+});
+</script>
 <div class="boba-upsize-print">
 <p><strong>Boba upsize offer:</strong> each customer either accepts (1) or declines (0). Assume a population proportion <span class="math inline">\pi = 0.65</span>.</p>
 <ul>
@@ -2038,9 +2050,11 @@ window.addEventListener("load", () => {
 </div>
 <style>
 .boba-upsize-print {display:none;}
+.boba-upsize-live {height:580px;}
+.print-pdf .boba-upsize-live {display:none;}
 .print-pdf .boba-upsize-app {display:none;}
 .print-pdf .boba-upsize-print {display:block;}
-@media print {.boba-upsize-app {display:none;} .boba-upsize-print {display:block;}}
+@media print {.boba-upsize-app,.boba-upsize-live {display:none !important;} .boba-upsize-print {display:block;}}
 </style>
 <!-- Planning instructions (first draft implemented above)
 - Similar layout as the boba app of means
