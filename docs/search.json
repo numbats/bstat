@@ -907,7 +907,14 @@
     "href": "week4/slides.html#source-page-001",
     "title": "Testing business claims",
     "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 1\nETX1100/ETX5900 Business Statistics\nWeek 4: Hypothesis tests for means and proportions\nThe source PDF originally labels this workshop as Week 5.\n\nVisual from source page 1."
+    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 1\nETX1100/ETX5900 Business Statistics\nWeek 4: Hypothesis tests for means and proportions\nThe source PDF originally labels this workshop as Week 5."
+  },
+  {
+    "objectID": "week4/slides.html#etf-proportion-page-009",
+    "href": "week4/slides.html#etf-proportion-page-009",
+    "title": "Testing business claims",
+    "section": "Which proportion goes into the standard error?",
+    "text": "Which proportion goes into the standard error?\nSource: ETF1100 Week 7 seminar, page 9\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
   },
   {
     "objectID": "week4/slides.html#save-these-slides-as-a-pdf",
@@ -2454,7 +2461,7 @@
     "href": "week3/slides.html#sampling-and-proportions",
     "title": "Sampling and estimation",
     "section": "Sampling and proportions",
-    "text": "Sampling and proportions\nSource: ETF1100 Week 7 seminar, page 8\n\n\nSuppose 60% of all customers would recommend us: \\pi=0.60 is fixed.\nThis sample has n=30 customers: 18 recommend us, so \\hat p=18/30=0.60.\n\n\n\n\n\n\n\n\n\nOther random samples give different \\hat p values. Estimate their spread with \\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\hat p(1-\\hat p)/n}.\nThe curve uses the known illustration value \\pi=0.60, giving \\operatorname{SE}(\\hat p)\\approx0.089."
+    "text": "Sampling and proportions\n\n\nSuppose 60% of all customers would recommend our boba shop:\n\n\\pi=0.60 is fixed.\nOur sample of n=30 customers: 18 recommend us, so \\hat p=18/30=0.60.\n\n\n\n\n\n\n\n\n\nWe survey on different days, and those samples give different \\hat p values.\n\nWe estimate the spread of the sample proportion \\hat p from population \\pi with:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\hat p(1-\\hat p)/n}."
   },
   {
     "objectID": "week3/slides.html#proportions-and-confidence-intervals-in-practice",
