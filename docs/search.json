@@ -2160,14 +2160,7 @@
     "href": "week3/slides.html#todays-roadmap",
     "title": "Sampling and estimation",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nAssignment\nGood questions\nRecap\nSample distribution\n\nBoba sales\n\nSampling variability\nSample distribution\n\n\nHow to reduce sampling variability?\n\nIncrease sample size\nCLT\n\n10 MIN BREAK\nHow to we communicate uncertainty?\n\nCI\n\nDo you know the population SD?\n\nYes use Z\nNo use t\n\nProportion\n\nBoba membership sign ups\nFormula\nUse Z distribution\nActivity\n\nExercise"
-  },
-  {
-    "objectID": "week3/slides.html#boxplot-improvement",
-    "href": "week3/slides.html#boxplot-improvement",
-    "title": "Sampling and estimation",
-    "section": "Boxplot improvement",
-    "text": "Boxplot improvement\nShow the Mean Marker or Line\n\nSelect your data and go to Insert &gt; Insert Statistic Chart &gt; Box and Whisker.\nRight-click a box in the chart and choose Format Data Series.\nUnder Series Options, check Show mean markers (displays an ×) or Show mean line.\n\nShow the Exact Mean Value\n• Data labels: Select the chart, click the + icon (Chart Elements), and check Data Labels. You can click individual labels to select and delete non-mean labels if you only want the mean value visible. • Formula cell: Calculate =AVERAGE(range) in a cell beside or below your table to read the exact number directly."
+    "text": "Today’s roadmap\n\nRecap\nSample distribution\n\nBoba sales\n\nSampling variability\nSample distribution\n\n\nHow to reduce sampling variability?\nHow to we communicate uncertainty?\n10 MIN BREAK\nProblem: Unknown SD\nProportion\nExercise"
   },
   {
     "objectID": "week3/slides.html#population-and-sampling",
@@ -2447,7 +2440,7 @@
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^*=\\Phi^{-1}(1-\\alpha/2)\nNORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n\\mathrm{SE}=\\dfrac{s}{\\sqrt n},\\quad df=n-1\nt^*=t_{df}^{-1}(1-\\alpha/2)\nT.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^*=1-\\alpha/2)\nNORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n$= t^*=t_{n-1}(1-\\alpha/2)\nT.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
   },
   {
     "objectID": "week3/slides.html#proportion-data",
@@ -2464,18 +2457,11 @@
     "text": "Sampling and proportions\n\n\nSuppose our 60% of all customers recommend our boba shop:\n\nPopulation proportion \\pi=0.60 is fixed.\nOur sample of n=30 customers: 20 recommend us, so \\hat p=20/30\\approx0.67.\n\n\n\n\n\n\n\n\n\nWe survey on different days, and those samples give different \\hat p values.\n\nWe estimate the \\text{SE} or spread of the sample proportion \\hat p from population \\pi"
   },
   {
-    "objectID": "week3/slides.html#do-we-know-the-population-parameter",
-    "href": "week3/slides.html#do-we-know-the-population-parameter",
+    "objectID": "week3/slides.html#do-we-know-the-population-parameter-for-se",
+    "href": "week3/slides.html#do-we-know-the-population-parameter-for-se",
     "title": "Sampling and estimation",
-    "section": "Do we know the population parameter?",
-    "text": "Do we know the population parameter?"
-  },
-  {
-    "objectID": "week3/slides.html#etf-proportion-page-008",
-    "href": "week3/slides.html#etf-proportion-page-008",
-    "title": "Sampling and estimation",
-    "section": "Sampling distribution of a sample proportion",
-    "text": "Sampling distribution of a sample proportion\n\\operatorname{SE}(\\hat p)=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}.\nFor a sufficiently large sample, \\hat p is approximately normal with mean \\pi and this standard error. The source checks n\\pi\\geq5 and n(1-\\pi)\\geq5.\nFor a confidence interval, \\pi is unknown, so estimate the standard error with \\hat p:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad n\\hat p\\geq5,\\quad n(1-\\hat p)\\geq5."
+    "section": "Do we know the population parameter for SE?",
+    "text": "Do we know the population parameter for SE?\nSources: ETF1100 Week 7 seminar, pages 8–9\nFor a sample mean, the population SD \\sigma determines the standard error. For a sample proportion, the population proportion \\pi determines it.\n\n\n\n\n\n\n\n\n\nStandard error\nMean \\bar X\nProportion \\hat p\n\n\n\n\nPopulation parameter known\n\\displaystyle\\frac{\\sigma}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\n\n\nEstimated from the sample\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\nFor a confidence interval, \\sigma or \\pi is usually unknown. We use s with the t distribution for a mean, or \\hat p with the normal approximation for a proportion.\nFor the proportion approximation, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5."
   },
   {
     "objectID": "week3/slides.html#etf-proportion-page-011",

@@ -175,11 +175,9 @@
 <p>Click <strong>☰ (menu) &gt; Tools &gt; PDF export mode</strong>, then <strong>Ctrl/Cmd + P</strong> and choose <strong>Save as PDF</strong>.</p>
 </div>
 </section>
-<section id="todays-roadmap" class="slide level2 scrollable">
+<section id="todays-roadmap" class="slide level2">
 <h2>Today’s roadmap</h2>
 <ul>
-<li>Assignment</li>
-<li>Good questions</li>
 <li>Recap</li>
 <li>Sample distribution
 <ul>
@@ -189,54 +187,32 @@
 <li>Sample distribution</li>
 </ul></li>
 </ul></li>
-<li>How to reduce sampling variability?
-<ul>
-<li>Increase sample size</li>
-<li>CLT</li>
-</ul></li>
+<li>How to reduce sampling variability?</li>
+<li>How to we communicate uncertainty?</li>
 <li>10 MIN BREAK</li>
-<li>How to we communicate uncertainty?
-<ul>
-<li>CI</li>
-</ul></li>
-<li>Do you know the population SD?
-<ul>
-<li>Yes use Z</li>
-<li>No use t</li>
-</ul></li>
-<li>Proportion
-<ul>
-<li>Boba membership sign ups</li>
-<li>Formula</li>
-<li>Use Z distribution</li>
-<li>Activity</li>
-</ul></li>
+<li>Problem: Unknown SD</li>
+<li>Proportion</li>
 <li>Exercise</li>
 </ul>
-</section>
-<section id="assignment" class="title-slide slide level1 center">
-<h1>Assignment</h1>
-<ul>
-<li>Instructions</li>
-</ul>
-</section>
+<!-- # Assignment
 
-<section>
-<section id="good-questions-from-w2" class="title-slide slide level1 center">
-<h1>Good questions from W2</h1>
+- Instructions
 
+# Good questions from W2 
+
+## Boxplot improvement
+
+Show the Mean Marker or Line
+
+1. Select your data and go to Insert > Insert Statistic Chart > Box and Whisker.
+2. Right-click a box in the chart and choose Format Data Series.
+3. Under Series Options, check Show mean markers (displays an ×) or Show mean line.
+
+Show the Exact Mean Value
+
+• Data labels: Select the chart, click the + icon (Chart Elements), and check Data Labels. You can click individual labels to select and delete non-mean labels if you only want the mean value visible.
+• Formula cell: Calculate =AVERAGE(range) in a cell beside or below your table to read the exact number directly. -->
 </section>
-<section id="boxplot-improvement" class="slide level2">
-<h2>Boxplot improvement</h2>
-<p>Show the Mean Marker or Line</p>
-<ol type="1">
-<li>Select your data and go to Insert &gt; Insert Statistic Chart &gt; Box and Whisker.</li>
-<li>Right-click a box in the chart and choose Format Data Series.</li>
-<li>Under Series Options, check Show mean markers (displays an ×) or Show mean line.</li>
-</ol>
-<p>Show the Exact Mean Value</p>
-<p>• Data labels: Select the chart, click the + icon (Chart Elements), and check Data Labels. You can click individual labels to select and delete non-mean labels if you only want the mean value visible. • Formula cell: Calculate =AVERAGE(range) in a cell beside or below your table to read the exact number directly.</p>
-</section></section>
 <section>
 <section id="on-last-episode" class="title-slide slide level1 section-slide center">
 <h1>On last episode…</h1>
@@ -1739,16 +1715,15 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 <div class="ci-steps">
 <div class="ci-node ci-step">
-<p><strong>Use Z</strong><br>
+<p><strong>Use <span class="math inline">Z</span></strong><br>
 <span class="math inline">\mathrm{SE}=\dfrac{\sigma}{\sqrt n}</span><br>
-<span class="math inline">z^*=\Phi^{-1}(1-\alpha/2)</span><br>
+<span class="math inline">z^*=1-\alpha/2)</span><br>
 <code>NORM.S.INV(1 - α/2)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm z^*\mathrm{SE}</span></p>
 </div>
 <div class="ci-node ci-step">
-<p><strong>Use t</strong><br>
-<span class="math inline">\mathrm{SE}=\dfrac{s}{\sqrt n},\quad df=n-1</span><br>
-<span class="math inline">t^*=t_{df}^{-1}(1-\alpha/2)</span><br>
+<p><strong>Use <span class="math inline">t</span></strong><br>
+$= <span class="math inline">t^*=t_{n-1}(1-\alpha/2)</span><br>
 <code>T.INV(1 - α/2, df)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm t^*\mathrm{SE}</span></p>
 </div>
@@ -1895,15 +1870,45 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 - Show sampling distribution as a density plot - bottom in right col
 -->
 </section>
-<section id="do-we-know-the-population-parameter" class="slide level2">
-<h2>Do we know the population parameter?</h2>
-</section>
-<section id="etf-proportion-page-008" class="slide level2">
-<h2>Sampling distribution of a sample proportion</h2>
-<p><span class="math display">\operatorname{SE}(\hat p)=\sqrt{\frac{\pi(1-\pi)}{n}}.</span></p>
-<p>For a sufficiently large sample, <span class="math inline">\hat p</span> is approximately normal with mean <span class="math inline">\pi</span> and this standard error. The source checks <span class="math inline">n\pi\geq5</span> and <span class="math inline">n(1-\pi)\geq5</span>.</p>
-<p><strong>For a confidence interval</strong>, <span class="math inline">\pi</span> is unknown, so estimate the standard error with <span class="math inline">\hat p</span>:</p>
-<p><span class="math display">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad n\hat p\geq5,\quad n(1-\hat p)\geq5.</span></p>
+<section id="do-we-know-the-population-parameter-for-se" class="slide level2 smaller">
+<h2>Do we know the population parameter for SE?</h2>
+<p><em>Sources: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=8">ETF1100 Week 7 seminar, pages 8–9</a></em></p>
+<p>For a <strong>sample mean</strong>, the population SD <span class="math inline">\sigma</span> determines the standard error. For a <strong>sample proportion</strong>, the population proportion <span class="math inline">\pi</span> determines it.</p>
+<div style="font-size: 0.82em;">
+<table class="caption-top">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Standard error</th>
+<th style="text-align: center;">Mean <span class="math inline">\bar X</span></th>
+<th style="text-align: center;">Proportion <span class="math inline">\hat p</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Population parameter known</strong></td>
+<td style="text-align: center;"><span class="math inline">\displaystyle\frac{\sigma}{\sqrt n}</span></td>
+<td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\pi(1-\pi)}{n}}</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Estimated from the sample</strong></td>
+<td style="text-align: center;"><span class="math inline">\displaystyle\frac{s}{\sqrt n}</span></td>
+<td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For a confidence interval, <span class="math inline">\sigma</span> or <span class="math inline">\pi</span> is usually unknown. We use <span class="math inline">s</span> with the <strong>t distribution</strong> for a mean, or <span class="math inline">\hat p</span> with the <strong>normal approximation</strong> for a proportion.</p>
+<p>For the proportion approximation, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>.</p>
+<!--
+- Table of mean and proportion as cols
+- Their population SE formual as a row
+- Their sample SE forumla as another row
+-->
 </section>
 <section id="etf-proportion-page-011" class="slide level2">
 <h2>Confidence interval for a proportion</h2>
