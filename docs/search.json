@@ -2457,25 +2457,18 @@
     "text": "Sampling and proportions\n\n\nSuppose our 60% of all customers recommend our boba shop:\n\nPopulation proportion \\pi=0.60 is fixed.\nOur sample of n=30 customers: 20 recommend us, so \\hat p=20/30\\approx0.67.\n\n\n\n\n\n\n\n\n\nWe survey on different days, and those samples give different \\hat p values.\n\nWe estimate the \\text{SE} or spread of the sample proportion \\hat p from population \\pi"
   },
   {
-    "objectID": "week3/slides.html#do-we-know-the-population-parameter-for-se",
-    "href": "week3/slides.html#do-we-know-the-population-parameter-for-se",
+    "objectID": "week3/slides.html#do-we-know-the-population-parameter",
+    "href": "week3/slides.html#do-we-know-the-population-parameter",
     "title": "Sampling and estimation",
-    "section": "Do we know the population parameter for SE?",
-    "text": "Do we know the population parameter for SE?\nSources: ETF1100 Week 7 seminar, pages 8–9\nFor a sample mean, the population SD \\sigma determines the standard error. For a sample proportion, the population proportion \\pi determines it.\n\n\n\n\n\n\n\n\n\nStandard error\nMean \\bar X\nProportion \\hat p\n\n\n\n\nPopulation parameter known\n\\displaystyle\\frac{\\sigma}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\n\n\nEstimated from the sample\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\nFor a confidence interval, \\sigma or \\pi is usually unknown. We use s with the t distribution for a mean, or \\hat p with the normal approximation for a proportion.\nFor the proportion approximation, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5."
+    "section": "Do we know the population parameter?",
+    "text": "Do we know the population parameter?\n\n\n\n\n\n\nTip\n\n\n\nFor a sample mean, the population SD \\sigma determines the standard error.\nFor a sample proportion, the population proportion \\pi determines it.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMean \\bar X\nProportion \\hat p\n\n\n\n\nPopulation parameter\n\\mu\n\\pi\n\n\nPopulation SD\n\\sigma\n\\sqrt{\\pi(1-\\pi)}\n\n\nStandard Error \\text{SE}\n\\displaystyle\\frac{\\sigma}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\n\n\nEstimated SE \\widehat{\\text{SE}}\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}"
   },
   {
-    "objectID": "week3/slides.html#etf-proportion-page-011",
-    "href": "week3/slides.html#etf-proportion-page-011",
+    "objectID": "week3/slides.html#ci-for-a-proportion",
+    "href": "week3/slides.html#ci-for-a-proportion",
     "title": "Sampling and estimation",
-    "section": "Confidence interval for a proportion",
-    "text": "Confidence interval for a proportion\nSource: ETF1100 Week 7 seminar, page 11\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\n\\hat p\\;\\pm\\;z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad z^*=\\Phi^{-1}(1-\\alpha/2).\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
-  },
-  {
-    "objectID": "week3/slides.html#source-page-004",
-    "href": "week3/slides.html#source-page-004",
-    "title": "Sampling and estimation",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 4"
+    "section": "CI for a proportion",
+    "text": "CI for a proportion\nFor a confidence interval, \\sigma or \\pi is usually unknown. We use s with the t distribution for a mean, or \\hat p with the normal approximation for a proportion.\nFor the proportion approximation, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5.\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\n\\hat p\\;\\pm\\;z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad z^*=\\Phi^{-1}(1-\\alpha/2).\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
   },
   {
     "objectID": "week3/slides.html#proportion-data-1",
@@ -2492,32 +2485,18 @@
     "text": "Proportion data\n\nDensity plot\nCI formula/logic"
   },
   {
-    "objectID": "week3/slides.html#fries-add-on-offer-ci---known-pi---watch-me",
-    "href": "week3/slides.html#fries-add-on-offer-ci---known-pi---watch-me",
+    "objectID": "week3/slides.html#customer-who-churn-ci-pi---watch-me",
+    "href": "week3/slides.html#customer-who-churn-ci-pi---watch-me",
     "title": "Sampling and estimation",
-    "section": "Fries add on offer CI - known \\pi - Watch me 👀",
-    "text": "Fries add on offer CI - known \\pi - Watch me 👀"
+    "section": "Customer who churn CI \\pi - Watch me 👀",
+    "text": "Customer who churn CI \\pi - Watch me 👀"
   },
   {
-    "objectID": "week3/slides.html#customer-takeaway-ci---known-pi---you-try",
-    "href": "week3/slides.html#customer-takeaway-ci---known-pi---you-try",
+    "objectID": "week3/slides.html#boba-membership-program-ci---unknown-pi---you-try",
+    "href": "week3/slides.html#boba-membership-program-ci---unknown-pi---you-try",
     "title": "Sampling and estimation",
-    "section": "Customer takeaway CI - known \\pi - You try ✏️",
-    "text": "Customer takeaway CI - known \\pi - You try ✏️"
-  },
-  {
-    "objectID": "week3/slides.html#boba-membership-program-ci---unknown-pi---watch-me",
-    "href": "week3/slides.html#boba-membership-program-ci---unknown-pi---watch-me",
-    "title": "Sampling and estimation",
-    "section": "Boba membership program CI - unknown \\pi - Watch me 👀",
-    "text": "Boba membership program CI - unknown \\pi - Watch me 👀"
-  },
-  {
-    "objectID": "week3/slides.html#customer-churn-ci-pi---you-try",
-    "href": "week3/slides.html#customer-churn-ci-pi---you-try",
-    "title": "Sampling and estimation",
-    "section": "Customer churn CI \\pi - You try ✏️",
-    "text": "Customer churn CI \\pi - You try ✏️"
+    "section": "Boba membership program CI - unknown \\pi - You try ✏️",
+    "text": "Boba membership program CI - unknown \\pi - You try ✏️"
   },
   {
     "objectID": "week3/slides.html#summary",
@@ -2534,11 +2513,18 @@
     "text": "Assignment work that can now be completed 🤳\n\n\nQ1–Q3 complete. Q5 still needs the test result.\nDue: Monday 4 January 2027, 11:55 pm Melbourne time\nWorth: 20% of the unit"
   },
   {
-    "objectID": "week3/slides.html#boba-full-app",
-    "href": "week3/slides.html#boba-full-app",
+    "objectID": "week3/slides.html#boba-price-full-app-means",
+    "href": "week3/slides.html#boba-price-full-app-means",
     "title": "Sampling and estimation",
-    "section": "Boba full app",
-    "text": "Boba full app"
+    "section": "Boba price full app (means) 🧋",
+    "text": "Boba price full app (means) 🧋"
+  },
+  {
+    "objectID": "week3/slides.html#boba-upsize-full-app-proportion",
+    "href": "week3/slides.html#boba-upsize-full-app-proportion",
+    "title": "Sampling and estimation",
+    "section": "Boba upsize full app (proportion) 🧋",
+    "text": "Boba upsize full app (proportion) 🧋\n\n\n\nBoba upsize offer: each customer either accepts (1) or declines (0). Assume a population proportion \\pi = 0.65.\n\nSample: draw 5–30 customers and calculate \\hat p = X/n.\nSample proportions: compare successive draws and their estimated \\mathrm{SE}(\\hat p) = \\sqrt{\\hat p(1-\\hat p)/n}.\nCLT: vary \\pi and n; inspect the Bernoulli outcomes and the exact sampling distribution of \\hat p. Check n\\pi \\geq 5 and n(1-\\pi) \\geq 5 before using a Normal approximation."
   },
   {
     "objectID": "week4/reading/index.html",

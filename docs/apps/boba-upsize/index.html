@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boba upsize — sampling proportions</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<nav role="tablist" aria-label="Simulation views">
+<button role="tab" id="tab-sample" aria-controls="sample" aria-selected="true" tabindex="0">Sample</button>
+<button role="tab" id="tab-proportions" aria-controls="proportions" aria-selected="false" tabindex="-1">Sample proportions</button>
+<button role="tab" id="tab-clt" aria-controls="clt" aria-selected="false" tabindex="-1">CLT</button>
+</nav>
+<div class="controls">
+<label>Customers per sample (n): <strong id="n-value">20</strong>
+<input id="n" type="range" min="5" max="30" step="5" value="20" list="sizes"><datalist id="sizes"><option value="5"></option><option value="10"></option><option value="15"></option><option value="20"></option><option value="25"></option><option value="30"></option></datalist></label>
+<div id="population">Population proportion (π)<strong>0.65 (65%)</strong></div>
+<div class="actions"><button id="draw" class="primary">Draw sample</button><button id="reset">Reset</button></div>
+</div>
+<section id="sample" role="tabpanel" aria-labelledby="tab-sample">
+<div class="cards" aria-live="polite"><div>Upsize (1)<strong id="yes">—</strong></div><div>No upsize (0)<strong id="no">—</strong></div><div>Sample proportion (p̂)<strong id="p">—</strong></div></div>
+<div class="plots"><div><h2>One dot = one customer</h2><div id="dots" class="dots" aria-label="Customer outcomes"></div><p class="legend"><span class="blue">●</span> Upsize (1) <span class="coral">●</span> No upsize (0)</p></div><div><h2>Customers in each category</h2><div id="counts"></div></div></div>
+<p class="note" id="sample-note">Draw a sample to see who takes up the offer.</p>
+</section>
+<section id="proportions" role="tabpanel" aria-labelledby="tab-proportions" hidden>
+<div class="cards" aria-live="polite"><div>Latest sample p̂<strong id="latest-p">—</strong></div><div>Estimated SE<strong id="se">—</strong></div><div>Samples drawn<strong id="draws">0</strong></div></div>
+<div id="history"></div><p class="note">One bar per draw; the latest is dark blue. Dashed line: population π = 0.65. Estimated SE = √[p̂(1 − p̂) / n] for the latest draw.</p>
+<p class="note" id="history-note">Changing n keeps earlier draws. Reset clears both sampling tabs.</p>
+</section>
+<section id="clt" role="tabpanel" aria-labelledby="tab-clt" hidden>
+<label class="pi-control">Population proportion (π): <strong id="pi-value">0.65</strong><input id="pi" type="range" min="0" max="1" step="0.01" value="0.65"></label>
+<div class="cards" aria-live="polite"><div>Expected upsizes: nπ<strong id="np"></strong></div><div>Expected non-upsizes: n(1 − π)<strong id="nq"></strong></div><div>Both at least 5?<strong id="condition"></strong></div></div>
+<div class="plots"><div><h2>One customer: Bernoulli(π)</h2><div id="bernoulli"></div></div><div><h2>Sampling distribution of p̂</h2><div id="distribution"></div></div></div>
+<p class="note" id="clt-note"></p>
+</section>
+</main>
+</body></html>

@@ -1870,10 +1870,24 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 - Show sampling distribution as a density plot - bottom in right col
 -->
 </section>
-<section id="do-we-know-the-population-parameter-for-se" class="slide level2 smaller">
-<h2>Do we know the population parameter for SE?</h2>
-<p><em>Sources: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=8">ETF1100 Week 7 seminar, pages 8–9</a></em></p>
-<p>For a <strong>sample mean</strong>, the population SD <span class="math inline">\sigma</span> determines the standard error. For a <strong>sample proportion</strong>, the population proportion <span class="math inline">\pi</span> determines it.</p>
+<section id="do-we-know-the-population-parameter" class="slide level2 smaller">
+<h2>Do we know the population parameter?</h2>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>For a <strong>sample mean</strong>, the population SD <span class="math inline">\sigma</span> determines the standard error.</li>
+<li>For a <strong>sample proportion</strong>, the population proportion <span class="math inline">\pi</span> determines it.</li>
+</ul>
+</div>
+</div>
+</div>
 <div style="font-size: 0.82em;">
 <table class="caption-top">
 <colgroup>
@@ -1883,44 +1897,49 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Standard error</th>
+<th style="text-align: left;"></th>
 <th style="text-align: center;">Mean <span class="math inline">\bar X</span></th>
 <th style="text-align: center;">Proportion <span class="math inline">\hat p</span></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Population parameter known</strong></td>
+<td style="text-align: left;"><strong>Population parameter</strong></td>
+<td style="text-align: center;"><span class="math inline">\mu</span></td>
+<td style="text-align: center;"><span class="math inline">\pi</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Population SD</strong></td>
+<td style="text-align: center;"><span class="math inline">\sigma</span></td>
+<td style="text-align: center;"><span class="math inline">\sqrt{\pi(1-\pi)}</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Standard Error</strong> <span class="math inline">\text{SE}</span></td>
 <td style="text-align: center;"><span class="math inline">\displaystyle\frac{\sigma}{\sqrt n}</span></td>
 <td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\pi(1-\pi)}{n}}</span></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Estimated from the sample</strong></td>
+<td style="text-align: left;"><strong>Estimated SE</strong> <span class="math inline">\widehat{\text{SE}}</span></td>
 <td style="text-align: center;"><span class="math inline">\displaystyle\frac{s}{\sqrt n}</span></td>
 <td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}</span></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>For a confidence interval, <span class="math inline">\sigma</span> or <span class="math inline">\pi</span> is usually unknown. We use <span class="math inline">s</span> with the <strong>t distribution</strong> for a mean, or <span class="math inline">\hat p</span> with the <strong>normal approximation</strong> for a proportion.</p>
-<p>For the proportion approximation, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>.</p>
 <!--
 - Table of mean and proportion as cols
 - Their population SE formual as a row
 - Their sample SE forumla as another row
 -->
 </section>
-<section id="etf-proportion-page-011" class="slide level2">
-<h2>Confidence interval for a proportion</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=11">ETF1100 Week 7 seminar, page 11</a></em></p>
+<section id="ci-for-a-proportion" class="slide level2">
+<h2>CI for a proportion</h2>
+<p>For a confidence interval, <span class="math inline">\sigma</span> or <span class="math inline">\pi</span> is usually unknown. We use <span class="math inline">s</span> with the <strong>t distribution</strong> for a mean, or <span class="math inline">\hat p</span> with the <strong>normal approximation</strong> for a proportion.</p>
+<p>For the proportion approximation, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>.</p>
 <p>The confidence level is <span class="math inline">1-\alpha</span>. For example, a 95% confidence level has <span class="math inline">\alpha=0.05</span>; a 90% confidence level has <span class="math inline">\alpha=0.10</span>.</p>
 <p>When <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>, the approximate interval is</p>
 <p><span class="math display">\hat p\;\pm\;z^*\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad z^*=\Phi^{-1}(1-\alpha/2).</span></p>
 <p>In Excel: <code>=NORM.S.INV(1-alpha/2)</code>. At 95% confidence, <span class="math inline">z^*\approx1.96</span>.</p>
-</section>
-<section id="source-page-004" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=4">Workshop5_Hypothesis_Testing_II.pdf, page 4</a></em></p>
 </section>
 <section id="proportion-data-1" class="slide level2">
 <h2>Proportion data</h2>
@@ -1938,18 +1957,15 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <li>Density plot</li>
 <li>CI formula/logic</li>
 </ul>
+<!-- ## Fries add on offer CI - known $\pi$ - Watch me 👀
+
+## Customer takeaway CI - known $\pi$ - You try ✏️ -->
 </section>
-<section id="fries-add-on-offer-ci---known-pi---watch-me" class="slide level2">
-<h2>Fries add on offer CI - known <span class="math inline">\pi</span> - Watch me 👀</h2>
+<section id="customer-who-churn-ci-pi---watch-me" class="slide level2">
+<h2>Customer who churn CI <span class="math inline">\pi</span> - Watch me 👀</h2>
 </section>
-<section id="customer-takeaway-ci---known-pi---you-try" class="slide level2">
-<h2>Customer takeaway CI - known <span class="math inline">\pi</span> - You try ✏️</h2>
-</section>
-<section id="boba-membership-program-ci---unknown-pi---watch-me" class="slide level2">
-<h2>Boba membership program CI - unknown <span class="math inline">\pi</span> - Watch me 👀</h2>
-</section>
-<section id="customer-churn-ci-pi---you-try" class="slide level2">
-<h2>Customer churn CI <span class="math inline">\pi</span> - You try ✏️</h2>
+<section id="boba-membership-program-ci---unknown-pi---you-try" class="slide level2">
+<h2>Boba membership program CI - unknown <span class="math inline">\pi</span> - You try ✏️</h2>
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
@@ -1973,8 +1989,8 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <p><img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb959OfJdbew7J63ZZ_CVSkzvv7uAgkeyeGyHLJWHonQ&amp;s=10.png" style="width:50.0%"></p>
 </div></div>
 </section>
-<section id="boba-full-app" class="slide level2">
-<h2>Boba full app</h2>
+<section id="boba-price-full-app-means" class="slide level2">
+<h2>Boba price full app (means) 🧋</h2>
 <div class="boba-live" data-boba-tab="ci" data-boba-mode="full" data-boba-tabs="sample,means,sampling,clt,ci">
 
 </div>
@@ -2007,6 +2023,33 @@ window.addEventListener("load", () => {
 .print-pdf .boba-live {display:none;}
 @media print {#boba-simulator {display:none !important;} .boba-live {display:none;}}
 </style>
+</section>
+<section id="boba-upsize-full-app-proportion" class="slide level2">
+<h2>Boba upsize full app (proportion) 🧋</h2>
+<iframe class="boba-upsize-app" src="../apps/boba-upsize/index.html" title="Boba upsize sampling proportions simulator" style="width:100%;height:510px;border:0;">
+</iframe>
+<div class="boba-upsize-print">
+<p><strong>Boba upsize offer:</strong> each customer either accepts (1) or declines (0). Assume a population proportion <span class="math inline">\pi = 0.65</span>.</p>
+<ul>
+<li><strong>Sample:</strong> draw 5–30 customers and calculate <span class="math inline">\hat p = X/n</span>.</li>
+<li><strong>Sample proportions:</strong> compare successive draws and their estimated <span class="math inline">\mathrm{SE}(\hat p) = \sqrt{\hat p(1-\hat p)/n}</span>.</li>
+<li><strong>CLT:</strong> vary <span class="math inline">\pi</span> and <span class="math inline">n</span>; inspect the Bernoulli outcomes and the exact sampling distribution of <span class="math inline">\hat p</span>. Check <span class="math inline">n\pi \geq 5</span> and <span class="math inline">n(1-\pi) \geq 5</span> before using a Normal approximation.</li>
+</ul>
+</div>
+<style>
+.boba-upsize-print {display:none;}
+.print-pdf .boba-upsize-app {display:none;}
+.print-pdf .boba-upsize-print {display:block;}
+@media print {.boba-upsize-app {display:none;} .boba-upsize-print {display:block;}}
+</style>
+<!-- Planning instructions (first draft implemented above)
+- Similar layout as the boba app of means
+- Use coloured dots and bar plots to show proportion of customers that take up an upsize offer
+- Pi = 65 
+- Tab 1 "Sample" is a single sample proportion with counts fo each category and then proportion as cards, button to draw a sample, number of customers as n in a slider 5- 30 increments
+- Tab 2 "Sample proportions" showing successive draws, with Sample p and Estimated SE as cards, number of customers as n in a slider 5- 30 increments
+- Tab 3 "CLT", pi on a slider between 0 - 1, show bernoulli distribution as a histogram, show cards of n p and n 1-p and whether that are over n = 5 or not
+-->
 
 
 </section></section>
