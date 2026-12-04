@@ -2370,7 +2370,7 @@
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left.\n\n\n\n\nThe upper critical value = 0.95 + 0.025 = 0.975\n=NORM.S.INV(0.975)\nz^* = 1.96\n\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\nTherefore:\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}"
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2 = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
@@ -2426,7 +2426,7 @@
     "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - You try ✏️",
-    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nt=0 corresponds to \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
+    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\nt=0 corresponds to \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try-1",
@@ -2440,14 +2440,7 @@
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\n\n\n\nflowchart LR\n  A[\"Choose confidence level C&lt;br/&gt;α = 1 − C\"] --&gt; B{\"Population SD σ known?\"}\n  B -- Yes --&gt; K[\"Use Z&lt;br/&gt;SE = σ / √n&lt;br/&gt;z* = NORM.S.INV(1 − α/2)&lt;br/&gt;CI: x̄ ± z* × SE\"]\n  B -- No --&gt; U[\"Use t&lt;br/&gt;SE = s / √n; df = n − 1&lt;br/&gt;t* = T.INV(1 − α/2, df)&lt;br/&gt;CI: x̄ ± t* × SE\"]\n  K --&gt; I[\"Interpret the interval&lt;br/&gt;for population mean μ\"]\n  U --&gt; I\n\n  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000,font-size:18px;\n  classDef step fill:#EAF4FB,stroke:#006DAE,color:#000,font-size:18px;\n  classDef neutral fill:#F7F7F7,stroke:#737373,color:#000,font-size:18px;\n  class B choice;\n  class K,U step;\n  class A,I neutral;\n\n\n\n\n\n\n\nFor a small sample, check that the population is approximately normal. For larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
-  },
-  {
-    "objectID": "week3/slides.html#sampling-and-ci-recap-1",
-    "href": "week3/slides.html#sampling-and-ci-recap-1",
-    "title": "Sampling and estimation",
-    "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\n\nMap design\nsample size + SE\nSampling distribution\nCLT\nCI, confidence\n\nKnown SD Z and unknown SD t\n\nSeen cases where we know both population \\mu and SD \\sigma, or\nSee cases where where we don’t know the population SD \\sigma"
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^*=\\Phi^{-1}(1-\\alpha/2)\nNORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n\\mathrm{SE}=\\dfrac{s}{\\sqrt n},\\quad df=n-1\nt^*=t_{df}^{-1}(1-\\alpha/2)\nT.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
   },
   {
     "objectID": "week3/slides.html#proportion-data",

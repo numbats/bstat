@@ -147,9 +147,6 @@
       margin-right: 0; 
     }
   </style>
-  <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
-  <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
-  <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -988,6 +985,9 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 .compact-z-warning .callout-title { display: none; }
 .compact-z-warning .callout-body { padding: 0.25em 0.5em; }
 .compact-z-warning .callout-content p { margin: 0; }
+.compact-ci-recall .callout { margin: 0; }
+.compact-ci-recall .callout-body { padding: 0.2em 0.5em; }
+.compact-ci-recall .callout-content p { margin: 0; }
 .compact-density-plots > p { margin: 0.08em 0; }
 .compact-density-plots .cell,
 .compact-density-plots figure,
@@ -1178,23 +1178,9 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <ol start="3" type="1">
 <li><strong>Find our critical value <span class="math inline">z^*</span></strong></li>
 </ol>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Recall</strong></p>
-</div>
-<div class="callout-content">
-<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
-</div>
-</div>
-</div>
 <ul>
-<li>The upper critical value = 0.95 + 0.025 = 0.975</li>
-<li><code>=NORM.S.INV(0.975)</code></li>
-<li><span class="math inline">z^* = 1.96</span></li>
+<li>The upper critical value = <span class="math inline">1 - \alpha/2</span> = 1 - 0.05/2 = 0.975</li>
+<li><code>=NORM.S.INV(0.975)</code> = <span class="math inline">z^* = 1.96</span></li>
 </ul>
 <ol start="4" type="1">
 <li><p><strong>Calculate your margin of error</strong></p>
@@ -1203,7 +1189,6 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <li><span class="math inline">1.96 \times \text{SE}</span></li>
 </ul></li>
 </ol>
-<p>Therefore:</p>
 <p><span class="math display">
 \boxed{\text{95\% CI} = \bar{x} \pm z^* \times \text{SE}}
 </span></p>
@@ -1228,7 +1213,22 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </div>
 </div>
 </div>
-</div></div>
+</div><div class="compact-ci-recall" style="font-size: 0.72em; margin: 0.15em 0;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
 <section id="calculating-a-ci---z-distribution---watch-me" class="slide level2 smaller ci-calculation">
 <h2>Calculating a CI - Z distribution - Watch me 👀</h2>
@@ -1604,9 +1604,6 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p>You randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.</p>
 <div class="columns" style="font-size: 0.77em;">
 <div class="column" style="width:52%;">
-<div style="height: 105px; text-align: center; margin-bottom: 0.2em;">
-<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK31S1Afx0rFcvnqfhDexcX58rO9GrpK71mG49MY3u9w&amp;s=300" alt="Harry Styles concert photograph" style="height: 100%; max-width: 100%; object-fit: contain;"></p>
-</div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1656,7 +1653,6 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div></div>
 <!--
 - Place sample statistics and CI in a table, right col
-- Photo above the plot, resize and center if needed
 - A density plot of t distribution with mu indicated in left col,
 - Try fit all content on this slide in one slide
 - Follow slide 24 as guide
@@ -1709,33 +1705,76 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <section id="sampling-and-ci-recap" class="slide level2 smaller">
 <h2>Sampling and CI recap</h2>
 <p><strong>Which confidence interval should we use for a population mean?</strong></p>
-<div class="cell" data-reveal="true" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-<pre class="mermaid mermaid-js">flowchart LR
-  A["Choose confidence level C&lt;br/&gt;α = 1 − C"] --&gt; B{"Population SD σ known?"}
-  B -- Yes --&gt; K["Use Z&lt;br/&gt;SE = σ / √n&lt;br/&gt;z* = NORM.S.INV(1 − α/2)&lt;br/&gt;CI: x̄ ± z* × SE"]
-  B -- No --&gt; U["Use t&lt;br/&gt;SE = s / √n; df = n − 1&lt;br/&gt;t* = T.INV(1 − α/2, df)&lt;br/&gt;CI: x̄ ± t* × SE"]
-  K --&gt; I["Interpret the interval&lt;br/&gt;for population mean μ"]
-  U --&gt; I
-
-  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000,font-size:18px;
-  classDef step fill:#EAF4FB,stroke:#006DAE,color:#000,font-size:18px;
-  classDef neutral fill:#F7F7F7,stroke:#737373,color:#000,font-size:18px;
-  class B choice;
-  class K,U step;
-  class A,I neutral;
-</pre>
+<style>
+.ci-recap-flow { display: grid; grid-template-columns: 19% 5% 19% 7% 31% 5% 14%; align-items: center; font-size: 0.57em; margin: 0.7em 0 1em; }
+.ci-recap-flow .ci-node { border: 1.5px solid #737373; background: #F7F7F7; padding: 0.35em; text-align: center; }
+.ci-recap-flow .ci-choice { border-color: #8A6D00; border-radius: 50%; background: #FFD54F; padding: 0.85em 0.35em; }
+.ci-recap-flow .ci-steps { display: grid; gap: 0.55em; }
+.ci-recap-flow .ci-step { border-color: #006DAE; background: #EAF4FB; padding: 0.25em 0.3em; }
+.ci-recap-flow .ci-step p { margin: 0.1em 0; }
+.ci-recap-flow .ci-step code { white-space: nowrap; font-size: 0.86em; }
+.ci-recap-flow .ci-arrow, .ci-recap-flow .ci-branches { text-align: center; color: #737373; }
+.ci-recap-flow .ci-branches { position: relative; height: 100%; color: #006DAE; }
+.ci-recap-flow .ci-branches svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ci-recap-flow .ci-branch-label { position: absolute; left: 38%; margin: 0; padding: 0 0.1em; background: white; font-size: 0.9em; }
+.ci-recap-flow .ci-branch-yes { top: 17%; }
+.ci-recap-flow .ci-branch-no { bottom: 17%; }
+</style>
+<div class="ci-recap-flow">
+<div class="ci-node">
+<p>Choose confidence level <span class="math inline">C</span><br>
+<span class="math inline">\alpha=1-C</span></p>
 </div>
-<p></p></figure><p></p>
+<div class="ci-arrow">
+<p><span class="math inline">\rightarrow</span></p>
+</div>
+<div class="ci-node ci-choice">
+<p>Population SD <span class="math inline">\sigma</span> known?</p>
+</div>
+<div class="ci-branches">
+<svg viewbox="0 0 100 100" preserveaspectratio="none" aria-hidden="true">
+<defs><marker id="ci-recap-arrowhead" markerwidth="7" markerheight="7" refx="6" refy="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#737373"></path></marker></defs> <path d="M0,50 L96,25 M0,50 L96,75" fill="none" stroke="#737373" stroke-width="1.2" vector-effect="non-scaling-stroke" marker-end="url(#ci-recap-arrowhead)"></path>
+</svg>
+<p><span class="ci-branch-label ci-branch-yes">Yes</span> <span class="ci-branch-label ci-branch-no">No</span></p>
+</div>
+<div class="ci-steps">
+<div class="ci-node ci-step">
+<p><strong>Use Z</strong><br>
+<span class="math inline">\mathrm{SE}=\dfrac{\sigma}{\sqrt n}</span><br>
+<span class="math inline">z^*=\Phi^{-1}(1-\alpha/2)</span><br>
+<code>NORM.S.INV(1 - α/2)</code><br>
+<span class="math inline">\mathrm{CI}:\ \bar x\pm z^*\mathrm{SE}</span></p>
+</div>
+<div class="ci-node ci-step">
+<p><strong>Use t</strong><br>
+<span class="math inline">\mathrm{SE}=\dfrac{s}{\sqrt n},\quad df=n-1</span><br>
+<span class="math inline">t^*=t_{df}^{-1}(1-\alpha/2)</span><br>
+<code>T.INV(1 - α/2, df)</code><br>
+<span class="math inline">\mathrm{CI}:\ \bar x\pm t^*\mathrm{SE}</span></p>
 </div>
 </div>
+<div class="ci-arrow">
+<p><span class="math inline">\rightarrow</span></p>
 </div>
-<div style="font-size: 0.72em;">
-<p>For a small sample, check that the population is approximately normal. For larger samples, the central limit theorem supports an approximately normal sampling distribution of <span class="math inline">\bar X</span>.</p>
+<div class="ci-node">
+<p>Interpret the interval for population mean <span class="math inline">\mu</span></p>
+</div>
+</div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>For a small sample, check that the population is approximately normal.</li>
+<li>For larger samples, the central limit theorem supports an approximately normal sampling distribution of <span class="math inline">\bar X</span>.</li>
+</ul>
+</div>
+</div>
 </div>
 <!--
  - Mermaid diagram for calculating CI
@@ -1753,24 +1792,9 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
   - Use t to find crit value + Excel function
   - mean +/- crit * SE
 -->
-</section>
-<section id="sampling-and-ci-recap-1" class="slide level2">
-<h2>Sampling and CI recap</h2>
-<ul>
-<li>Map design</li>
-<li>sample size + SE</li>
-<li>Sampling distribution</li>
-<li>CLT</li>
-<li>CI, confidence
-<ul>
-<li>Known SD Z and unknown SD t</li>
-</ul></li>
-<li>Seen cases where we know both population <span class="math inline">\mu</span> and SD <span class="math inline">\sigma</span>, or</li>
-<li>See cases where where we don’t know the population SD <span class="math inline">\sigma</span></li>
-</ul>
 </section></section>
 <section>
-<section id="final-boss-proportion-data" class="title-slide slide level1 section center">
+<section id="final-boss-proportion-data" class="title-slide slide level1 section-slide center">
 <h1>Final boss: Proportion data</h1>
 
 </section>
