@@ -2447,18 +2447,18 @@
     "href": "week3/slides.html#proportion-data",
     "title": "Sampling and estimation",
     "section": "Proportion data",
-    "text": "Proportion data\n\nProportion data represents the share or division of an entity, ranging from 0 - 1.\n\nSo far:\n\nWorking with means \\mu or \\bar x e.g. price, time, rating\nWorked with percentages/proportions/fractions in probability\n\nWhat if we are interested in estimating the mean and uncertainty of a proportion?\ne.g. Proportion of female CEOs, proportion of the customers that churn"
+    "text": "Proportion data\n\nProportion data represents the share or division of an entity, expressed as a fraction, decimal or percentage\n\nSo far, we’ve seen:\n\nfractions/proportions/percentages/ in probability\nmeans \\mu or \\bar x e.g. price, time, rating\n\nWhat if we are interested in estimating the population proportion \\pi and it’s uncertainty?\ne.g. Proportion of female CEOs in Australia, proportion of the customers that recommend our business\nPopulation proportion \\pi\nSample proportion \\hat{p}"
   },
   {
-    "objectID": "week3/slides.html#etf-proportion-page-006",
-    "href": "week3/slides.html#etf-proportion-page-006",
+    "objectID": "week3/slides.html#sampling-and-proportions",
+    "href": "week3/slides.html#sampling-and-proportions",
     "title": "Sampling and estimation",
-    "section": "Proportions: notation",
-    "text": "Proportions: notation\nSource: ETF1100 Week 7 seminar, page 6\nA proportion is the relative frequency of a characteristic, so it lies between 0 and 1.\n\nPopulation proportion: \\pi.\nSample proportion: \\hat p=X/n, where X observations have the characteristic among n observations.\n\nGrocery-store example: 47 of 80 shoppers used a trolley, so \\hat p=47/80=0.5875. The others used a basket (28) or carried items by hand (5)."
+    "section": "Sampling and proportions",
+    "text": "Sampling and proportions\nSource: ETF1100 Week 7 seminar, page 8\n\n\nSuppose 60% of all customers would recommend us: \\pi=0.60 is fixed.\nThis sample has n=30 customers: 18 recommend us, so \\hat p=18/30=0.60.\n\n\n\n\n\n\n\n\n\nOther random samples give different \\hat p values. Estimate their spread with \\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\hat p(1-\\hat p)/n}.\nThe curve uses the known illustration value \\pi=0.60, giving \\operatorname{SE}(\\hat p)\\approx0.089."
   },
   {
-    "objectID": "week3/slides.html#etf-proportion-page-007",
-    "href": "week3/slides.html#etf-proportion-page-007",
+    "objectID": "week3/slides.html#proportions-and-confidence-intervals-in-practice",
+    "href": "week3/slides.html#proportions-and-confidence-intervals-in-practice",
     "title": "Sampling and estimation",
     "section": "Proportions and confidence intervals in practice",
     "text": "Proportions and confidence intervals in practice\nSource: ETF1100 Week 7 seminar, page 7\nA study of adolescent smoking prevalence in Australia reports an estimated 13.2% prevalence of ever smoking in 2022–2023, with a 95% confidence interval of 12.7% to 13.6%. It compares this with a projected background trend of 5.8%, with a 95% interval of 5.6% to 6.0%.\nThe intervals express uncertainty around the estimates. Source example: Egger et al., Medical Journal of Australia (2025), DOI: 10.5694/mja2.70000."
@@ -2468,14 +2468,7 @@
     "href": "week3/slides.html#etf-proportion-page-008",
     "title": "Sampling and estimation",
     "section": "Sampling distribution of a sample proportion",
-    "text": "Sampling distribution of a sample proportion\nSource: ETF1100 Week 7 seminar, page 8\nWe use the sample proportion \\hat p to estimate the population proportion \\pi. The value of \\hat p changes from sample to sample.\n\\operatorname{SE}(\\hat p)=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}.\nFor a sufficiently large sample, \\hat p is approximately normal with mean \\pi and this standard error. The source checks n\\pi\\geq5 and n(1-\\pi)\\geq5."
-  },
-  {
-    "objectID": "week3/slides.html#etf-proportion-page-009",
-    "href": "week3/slides.html#etf-proportion-page-009",
-    "title": "Sampling and estimation",
-    "section": "Which proportion goes into the standard error?",
-    "text": "Which proportion goes into the standard error?\nSource: ETF1100 Week 7 seminar, page 9\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\nFor a confidence interval, \\pi is unknown, so estimate the standard error with \\hat p:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad n\\hat p\\geq5,\\quad n(1-\\hat p)\\geq5."
+    "text": "Sampling distribution of a sample proportion\nSource: ETF1100 Week 7 seminar, page 8\nWe use the sample proportion \\hat p to estimate the population proportion \\pi. The value of \\hat p changes from sample to sample.\n\\operatorname{SE}(\\hat p)=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}.\nFor a sufficiently large sample, \\hat p is approximately normal with mean \\pi and this standard error. The source checks n\\pi\\geq5 and n(1-\\pi)\\geq5.\nFor a confidence interval, \\pi is unknown, so estimate the standard error with \\hat p:\n\\widehat{\\operatorname{SE}}(\\hat p)=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad n\\hat p\\geq5,\\quad n(1-\\hat p)\\geq5."
   },
   {
     "objectID": "week3/slides.html#etf-proportion-page-010",
@@ -2545,7 +2538,7 @@
     "href": "week3/slides.html#summary",
     "title": "Sampling and estimation",
     "section": "Summary",
-    "text": "Summary\n\nMap design\nsample size + SE\nSampling distribution\nCLT\nCI, confidence\n\nKnown SD Z and unknown SD t\n\nMermaid flow diagram\nSeen cases where we know both population \\mu and SD \\sigma, or\nSee cases where where we don’t know the population SD \\sigma\nSampling logic and SE\nProportion and means\nCI structure"
+    "text": "Summary\n\nsample size + SE\nSampling distribution\nCLT\nCI structure\nMermaid flow diagram\nProportion and means"
   },
   {
     "objectID": "week3/slides.html#assignment-work-that-can-now-be-completed",

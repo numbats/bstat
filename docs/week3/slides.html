@@ -1801,27 +1801,66 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <section id="proportion-data" class="slide level2">
 <h2>Proportion data</h2>
 <blockquote>
-<p>Proportion data represents the share or division of an entity, ranging from 0 - 1.</p>
+<p>Proportion data represents the share or division of an entity, expressed as a fraction, decimal or percentage</p>
 </blockquote>
-<p>So far:</p>
+<p>So far, we’ve seen:</p>
 <ul>
-<li>Working with means <span class="math inline">\mu</span> or <span class="math inline">\bar x</span> e.g.&nbsp;price, time, rating</li>
-<li>Worked with percentages/proportions/fractions in probability</li>
+<li>fractions/proportions/percentages/ in probability</li>
+<li>means <span class="math inline">\mu</span> or <span class="math inline">\bar x</span> e.g.&nbsp;price, time, rating</li>
 </ul>
-<p><strong>What if we are interested in estimating the mean and uncertainty of a proportion?</strong></p>
-<p>e.g.&nbsp;Proportion of female CEOs, proportion of the customers that churn</p>
+<p><strong>What if we are interested in estimating the population proportion <span class="math inline">\pi</span> and it’s uncertainty?</strong></p>
+<p>e.g.&nbsp;Proportion of female CEOs in Australia, proportion of the customers that recommend our business</p>
+<p>Population proportion <span class="math inline">\pi</span><br>
+Sample proportion <span class="math inline">\hat{p}</span></p>
 </section>
-<section id="etf-proportion-page-006" class="slide level2">
-<h2>Proportions: notation</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=6">ETF1100 Week 7 seminar, page 6</a></em></p>
-<p>A <strong>proportion</strong> is the relative frequency of a characteristic, so it lies between <span class="math inline">0</span> and <span class="math inline">1</span>.</p>
-<ul>
-<li>Population proportion: <span class="math inline">\pi</span>.</li>
-<li>Sample proportion: <span class="math inline">\hat p=X/n</span>, where <span class="math inline">X</span> observations have the characteristic among <span class="math inline">n</span> observations.</li>
-</ul>
-<p><strong>Grocery-store example:</strong> 47 of 80 shoppers used a trolley, so <span class="math inline">\hat p=47/80=0.5875</span>. The others used a basket (28) or carried items by hand (5).</p>
+<section id="sampling-and-proportions" class="slide level2 smaller">
+<h2>Sampling and proportions</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=8">ETF1100 Week 7 seminar, page 8</a></em></p>
+<div class="columns" style="font-size: 0.82em;">
+<div class="column" style="width:49%;">
+<p><strong>Suppose 60% of all customers would recommend us:</strong> <span class="math inline">\pi=0.60</span> is fixed.</p>
+<p>This sample has <span class="math inline">n=30</span> customers: 18 recommend us, so <span class="math inline">\hat p=18/30=0.60</span>.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-37-1.png" class="quarto-figure quarto-figure-center" alt="Thirty sampled customers in three rows; 18 green dots recommend the business and 12 grey dots do not." width="489"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Other random samples give different <span class="math inline">\hat p</span> values.</strong> Estimate their spread with <span class="math inline">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\hat p(1-\hat p)/n}</span>.</p>
+<p>The curve uses the known illustration value <span class="math inline">\pi=0.60</span>, giving <span class="math inline">\operatorname{SE}(\hat p)\approx0.089</span>.</p>
+</div><div class="column" style="width:51%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-38-1.png" class="quarto-figure quarto-figure-center" alt="Histogram of six illustrative sample proportions from samples of 30, ranging from one half to seven tenths." width="489"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-39-1.png" class="quarto-figure quarto-figure-center" alt="Approximate normal sampling distribution of the sample proportion, centred at population proportion 0.60, with standard error about 0.089 for samples of 30." width="489"></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<!--
+- Many dots in a plot n = 30,
+- 0.60 of dots colour in green, rest in grey
+- $\pi$ is fixed as 0.60
+- Formula for SE using \hat p
+- Show 6 sample draws as a histogram - top in right col
+- Show sampling distribution as a density plot - bottom in right col
+-->
 </section>
-<section id="etf-proportion-page-007" class="slide level2">
+<section id="proportions-and-confidence-intervals-in-practice" class="slide level2">
 <h2>Proportions and confidence intervals in practice</h2>
 <p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=7">ETF1100 Week 7 seminar, page 7</a></em></p>
 <p>A study of adolescent smoking prevalence in Australia reports an estimated <strong>13.2%</strong> prevalence of ever smoking in 2022–2023, with a <strong>95% confidence interval of 12.7% to 13.6%</strong>. It compares this with a projected background trend of <strong>5.8%</strong>, with a <strong>95% interval of 5.6% to 6.0%</strong>.</p>
@@ -1833,12 +1872,6 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p>We use the sample proportion <span class="math inline">\hat p</span> to estimate the population proportion <span class="math inline">\pi</span>. The value of <span class="math inline">\hat p</span> changes from sample to sample.</p>
 <p><span class="math display">\operatorname{SE}(\hat p)=\sqrt{\frac{\pi(1-\pi)}{n}}.</span></p>
 <p>For a sufficiently large sample, <span class="math inline">\hat p</span> is approximately normal with mean <span class="math inline">\pi</span> and this standard error. The source checks <span class="math inline">n\pi\geq5</span> and <span class="math inline">n(1-\pi)\geq5</span>.</p>
-</section>
-<section id="etf-proportion-page-009" class="slide level2">
-<h2>Which proportion goes into the standard error?</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=9">ETF1100 Week 7 seminar, page 9</a></em></p>
-<p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
-<p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
 <p><strong>For a confidence interval</strong>, <span class="math inline">\pi</span> is unknown, so estimate the standard error with <span class="math inline">\hat p</span>:</p>
 <p><span class="math display">\widehat{\operatorname{SE}}(\hat p)=\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad n\hat p\geq5,\quad n(1-\hat p)\geq5.</span></p>
 </section>
@@ -1892,20 +1925,12 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
 <ul>
-<li>Map design</li>
 <li>sample size + SE</li>
 <li>Sampling distribution</li>
 <li>CLT</li>
-<li>CI, confidence
-<ul>
-<li>Known SD Z and unknown SD t</li>
-</ul></li>
-<li>Mermaid flow diagram</li>
-<li>Seen cases where we know both population <span class="math inline">\mu</span> and SD <span class="math inline">\sigma</span>, or</li>
-<li>See cases where where we don’t know the population SD <span class="math inline">\sigma</span></li>
-<li>Sampling logic and SE</li>
-<li>Proportion and means</li>
 <li>CI structure</li>
+<li>Mermaid flow diagram</li>
+<li>Proportion and means</li>
 </ul>
 </section>
 <section id="assignment-work-that-can-now-be-completed" class="slide level2">
