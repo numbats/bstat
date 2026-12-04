@@ -2454,7 +2454,7 @@
     "href": "week3/slides.html#proportion-data",
     "title": "Sampling and estimation",
     "section": "Proportion data",
-    "text": "Proportion data\n\nProportion data represents the share or division of an entity, expressed as a fraction, decimal or percentage\n\nSo far, we’ve seen:\n\nfractions/proportions/percentages/ in probability\nmeans \\mu or \\bar x e.g. price, time, rating\n\nWhat if we are interested in estimating the population proportion \\pi and it’s uncertainty?\ne.g. Proportion of female CEOs in Australia, proportion of the customers that recommend our business\nPopulation proportion \\pi\nSample proportion \\hat{p}"
+    "text": "Proportion data\n\n\nProportion data represents the share or division of an entity, expressed as a fraction, decimal or percentage\n\n\n\n\n\nSo far, we’ve seen:\nfractions/proportions/percentages/ in probability\nmeans \\mu or \\bar x e.g. price, time, rating\n\n\nWhat if we are interested in estimating the population proportion \\pi and it’s uncertainty?\n\n\n\n\n\n\nMean\nProportion\n\n\n\n\nPopulation parameter\n\\mu\n\\pi\n\n\nSample statistic\n\\bar{x}\n\\hat{p}\n\n\n\nExample: If 12 of 50 sampled CEOs are women, \\hat{p}=12/50=0.24 estimates \\pi."
   },
   {
     "objectID": "week3/slides.html#sampling-and-proportions",
