@@ -2363,14 +2363,14 @@
     "href": "week3/slides.html#anatomy-of-a-ci",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nChoose our confidence level\n\n\nHow much probability do we want to capture?\n1 - \\alpha =  95\\% confidence level\n\n\nIdentify how much probability is outside of interval\n\n\nThis is our \\alpha\nOur interval is two-sided so we split this in two\n\\alpha/2 = 2.5\\% per tail"
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nChoose our confidence level C\n\nHow much probability do we want to capture?\n1 - \\alpha =  95\\% confidence level\n\nIdentify how much probability is outside of interval\n\nThis is our $= 1-C\nOur interval is two-sided so\n\\alpha/2 = 2.5\\% per tail"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2 = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2 = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
@@ -2440,7 +2440,7 @@
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^*=1-\\alpha/2)\nNORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n$= t^*=t_{n-1}(1-\\alpha/2)\nT.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^*=1-\\alpha/2\nNORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n$= t^*=t_{n-1}(1-\\alpha/2)\nT.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
   },
   {
     "objectID": "week3/slides.html#proportion-data",
@@ -2471,11 +2471,11 @@
     "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nRemember the Z distribution? \nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad Z\\sim N(0,1)\n\n\n\n\n\n\nSo far:\nWe’ve learned that estimating an unknown population SD leads us to the t-distribution for means.\n\nBut does estimating the SE of a proportion also mean we need t? 😏\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n🙅‍♀️ NO!\nFor large enough samples, \\hat p \\approx Z \n\\begin{gathered}\n\\hat P\\approx N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\n\n\n\n\nTip\n\n\n\nCheck n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
   },
   {
-    "objectID": "week3/slides.html#anatomoy-of-a-ci-for-proportion",
-    "href": "week3/slides.html#anatomoy-of-a-ci-for-proportion",
+    "objectID": "week3/slides.html#anatomy-of-a-ci-for-proportion",
+    "href": "week3/slides.html#anatomy-of-a-ci-for-proportion",
     "title": "Sampling and estimation",
-    "section": "Anatomoy of a CI for proportion",
-    "text": "Anatomoy of a CI for proportion\n\n\n\\hat p \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\nChoose your confidence level C\nIdentify how much probability is outside of interval 1-\\alpha/2\nFind our critical value z^*\n\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2  = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\n\nCalculate your margin of error\n\nz^* \\times \\text{SE} \n\\boxed{\\text{95\\% CI} = \\hat{p} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left.\n\n\n\n\n\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
+    "section": "Anatomy of a CI for proportion",
+    "text": "Anatomy of a CI for proportion\n\n\n\\hat p \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\nChoose your confidence level C\nIdentify how much probability is outside of interval 1-\\alpha/2\nFind our critical value z^*\n\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\hat{p} \\pm z^* \\times \\text{SE}}"
   },
   {
     "objectID": "week3/slides.html#customer-who-churn-ci-pi---watch-me",

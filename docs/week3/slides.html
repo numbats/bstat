@@ -1114,20 +1114,18 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="column" style="width:55%;">
 <div style="font-size: 0.72em;">
 <ol type="1">
-<li><strong>Choose our confidence level</strong></li>
-</ol>
+<li><p><strong>Choose our confidence level</strong> <span class="math inline">C</span></p>
 <ul>
 <li>How much probability do we want to capture?</li>
 <li><span class="math inline">1 - \alpha =  95\%</span> confidence level</li>
-</ul>
-<ol start="2" type="1">
-<li><strong>Identify how much probability is outside of interval</strong></li>
-</ol>
+</ul></li>
+<li><p><strong>Identify how much probability is outside of interval</strong></p>
 <ul>
-<li>This is our <span class="math inline">\alpha</span></li>
-<li>Our interval is two-sided so we split this in two</li>
+<li>This is our $= <span class="math inline">1-C</span></li>
+<li>Our interval is two-sided so</li>
 <li><span class="math inline">\alpha/2 = 2.5\%</span> per tail</li>
-</ul>
+</ul></li>
+</ol>
 </div>
 </div><div class="column" style="width:45%;">
 <div class="cell" data-layout-align="center">
@@ -1152,13 +1150,11 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <div class="column" style="width:55%;">
 <div style="font-size: 0.72em;">
 <ol start="3" type="1">
-<li><strong>Find our critical value <span class="math inline">z^*</span></strong></li>
-</ol>
+<li><p><strong>Find our critical value <span class="math inline">z^*</span></strong></p>
 <ul>
 <li>The upper critical value = <span class="math inline">1 - \alpha/2</span> = 1 - 0.05/2 = 0.975</li>
 <li><code>=NORM.S.INV(0.975)</code> = <span class="math inline">z^* = 1.96</span></li>
-</ul>
-<ol start="4" type="1">
+</ul></li>
 <li><p><strong>Calculate your margin of error</strong></p>
 <ul>
 <li><span class="math inline">z^* \times \text{SE}</span></li>
@@ -1717,7 +1713,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="ci-node ci-step">
 <p><strong>Use <span class="math inline">Z</span></strong><br>
 <span class="math inline">\mathrm{SE}=\dfrac{\sigma}{\sqrt n}</span><br>
-<span class="math inline">z^*=1-\alpha/2)</span><br>
+<span class="math inline">z^*=1-\alpha/2</span><br>
 <code>NORM.S.INV(1 - α/2)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm z^*\mathrm{SE}</span></p>
 </div>
@@ -1985,8 +1981,8 @@ Z \sim \mathcal{N}\left(0,1\right)
 </div>
 </div></div>
 </section>
-<section id="anatomoy-of-a-ci-for-proportion" class="slide level2">
-<h2>Anatomoy of a CI for proportion</h2>
+<section id="anatomy-of-a-ci-for-proportion" class="slide level2">
+<h2>Anatomy of a CI for proportion</h2>
 <div style="font-size: 0.72em;">
 <p><span class="math display">
 \hat p \pm \overbrace{\underbrace{z^*}_{\text{Critical Value}} \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \sqrt{\frac{\hat p(1-\hat p)}{n}}
@@ -1994,24 +1990,22 @@ Z \sim \mathcal{N}\left(0,1\right)
 </div>
 <div class="columns">
 <div class="column" style="width:55%;">
-<div style="font-size: 0.72em;">
+<div style="font-size: 0.6em;">
 <ol type="1">
 <li><strong>Choose your confidence level </strong><span class="math inline">C</span></li>
 <li><strong>Identify how much probability is outside of interval</strong> <span class="math inline">1-\alpha/2</span></li>
-<li><strong>Find our critical value <span class="math inline">z^*</span></strong></li>
-</ol>
+<li><strong>Find our critical value <span class="math inline">z^*</span></strong>
 <ul>
-<li>The upper critical value = <span class="math inline">1 - \alpha/2 = 1 - 0.05/2  = 0.975</span></li>
 <li><code>=NORM.S.INV(0.975)</code> = <span class="math inline">z^* = 1.96</span></li>
-</ul>
-<ol start="4" type="1">
+</ul></li>
 <li><strong>Calculate your margin of error</strong>
 <ul>
-<li><span class="math inline">z^* \times \text{SE}</span> <span class="math display">
-\boxed{\text{95\% CI} = \hat{p} \pm z^* \times \text{SE}}
-</span></li>
+<li><span class="math inline">1.96 \times \text{SE}</span></li>
 </ul></li>
 </ol>
+<p><span class="math display">
+\boxed{\text{95\% CI} = \hat{p} \pm z^* \times \text{SE}}
+</span></p>
 </div>
 </div><div class="column compact-density-plots" style="width:45%;">
 <!-- - 97.5% to the left of 1.96 density plot -->
@@ -2033,25 +2027,7 @@ Z \sim \mathcal{N}\left(0,1\right)
 </div>
 </div>
 </div>
-</div><div class="compact-ci-recall" style="font-size: 0.72em; margin: 0.15em 0;">
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Recall</strong></p>
-</div>
-<div class="callout-content">
-<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p>The confidence level is <span class="math inline">1-\alpha</span>. For example, a 95% confidence level has <span class="math inline">\alpha=0.05</span>; a 90% confidence level has <span class="math inline">\alpha=0.10</span>.</p>
-<p>When <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>, the approximate interval is</p>
-<p>In Excel: <code>=NORM.S.INV(1-alpha/2)</code>. At 95% confidence, <span class="math inline">z^*\approx1.96</span>.</p>
+</div></div>
 <!-- ## Fries add on offer CI - known $\pi$ - Watch me 👀
 
 ## Customer takeaway CI - known $\pi$ - You try ✏️ -->
