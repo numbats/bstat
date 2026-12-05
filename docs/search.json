@@ -914,7 +914,7 @@
     "href": "week4/slides.html#todays-roadmap",
     "title": "Testing business claims",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nSample evidence ## Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for proportion, unknown pi\nStatistical inference: estimation vs testing\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nWhat if we make the wrong decision?\nType I and II errors\n\nAnatomy of a hypothesis test\n\nTest statistic\nSampling distribution under the null\n\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values\nOne-tailed vs two-tailed tests\np-values\n\n10 MIN BREAK\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nSample evidence ## Today’s roadmap\n\nAssignment\nRecap\n\nStatistical inference: estimation vs testing\nSampling variability and SE\nt* for mean, unknown SD\nZ* for proportion, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nObserved effect size\nStandard error\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\nStatistical significance\n\n10 MIN BREAK\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
   },
   {
     "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
@@ -928,7 +928,21 @@
     "href": "week4/slides.html#inferential-statistics",
     "title": "Testing business claims",
     "section": "Inferential statistics",
-    "text": "Inferential statistics\nLast week, we asked what the population parameter could be. This week, we ask whether it could reasonably be a particular value."
+    "text": "Inferential statistics\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be.\nThis week, we ask whether it could reasonably be a particular value."
+  },
+  {
+    "objectID": "week4/slides.html#sampling-variability-and-se",
+    "href": "week4/slides.html#sampling-variability-and-se",
+    "title": "Testing business claims",
+    "section": "Sampling variability and SE",
+    "text": "Sampling variability and SE"
+  },
+  {
+    "objectID": "week4/slides.html#unknown-population-sd",
+    "href": "week4/slides.html#unknown-population-sd",
+    "title": "Testing business claims",
+    "section": "Unknown population SD",
+    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;\n  classDef step fill:#F7F7F7,stroke:#737373,color:#000;\n  class A choice;\n  class M,P,MS,PS,MC,PC step;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)\n\n\nFor confidence level C, \\alpha=1-C. Use a random, independent sample. For a small sample mean, check approximate population normality; for a proportion, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5 before using the normal approximation."
   },
   {
     "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",

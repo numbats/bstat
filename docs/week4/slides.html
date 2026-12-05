@@ -147,6 +147,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -196,11 +199,10 @@
 <li>Assignment</li>
 <li>Recap
 <ul>
-<li>Sampling variability</li>
-<li>SE</li>
+<li>Statistical inference: estimation vs testing</li>
+<li>Sampling variability and SE</li>
 <li>t* for mean, unknown SD</li>
 <li>Z* for proportion, unknown pi</li>
-<li>Statistical inference: estimation vs testing</li>
 </ul></li>
 <li>Does this T-shirt fit?</li>
 <li>From customer to business owner</li>
@@ -212,22 +214,31 @@
 </ul></li>
 <li>Making decisions under uncertainty
 <ul>
-<li>What if we make the wrong decision?</li>
 <li>Type I and II errors</li>
 </ul></li>
 <li>Anatomy of a hypothesis test
 <ul>
+<li>Observed effect size</li>
+<li>Standard error</li>
 <li>Test statistic</li>
+</ul></li>
+<li>How unusual is our evidence?
+<ul>
 <li>Sampling distribution under the null</li>
+<li>p-value</li>
+<li>One tail vs two tail</li>
 </ul></li>
 <li>How unusual is too unusual?
 <ul>
 <li>Significance level <span class="math inline">\alpha</span></li>
-<li>Critical values</li>
-<li>One-tailed vs two-tailed tests</li>
-<li>p-values</li>
+<li>Critical values and rejection regions</li>
+<li>Statistical significance</li>
 </ul></li>
 <li>10 MIN BREAK</li>
+<li>Does the difference actually matter?
+<ul>
+<li>Statistical vs practical significance</li>
+</ul></li>
 <li>Testing the population mean
 <ul>
 <li>Watch me</li>
@@ -265,7 +276,132 @@
 </section>
 <section id="inferential-statistics" class="slide level2">
 <h2>Inferential statistics</h2>
-<p>Last week, we asked what the population parameter could be. This week, we ask whether it could reasonably be a particular value.</p>
+<div class="columns">
+<div class="column" style="width:52%;">
+<ul>
+<li>Descriptive
+<ul>
+<li>Summarise, describe, simplify <strong>data at hand</strong></li>
+<li>e.g Compute a sample mean fuel prices in Dec</li>
+</ul></li>
+<li>Inferential
+<ul>
+<li>To make educated guess or test claims about the wider <strong>population</strong></li>
+<li>e.g.&nbsp;Estimating CI for the population average for fuel prices in Australia</li>
+</ul></li>
+</ul>
+</div><div class="column branches-chart" style="width:48%;">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TD
+  Statistics --&gt; B[Descriptive]
+  Statistics --&gt; C[Inferential]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div></div>
+<p>Last week, we asked what the population parameter could be.<br>
+This week, we ask whether it could reasonably be a particular value.</p>
+</section>
+<section id="sampling-variability-and-se" class="slide level2">
+<h2>Sampling variability and SE</h2>
+<!-- Planning note: Insert boba app means sample means tab -->
+<div class="boba-live" data-boba-tab="means" data-boba-mode="intro-se" data-boba-tabs="sample,means">
+<iframe id="boba-simulator" src="../apps/boba/site/index.html" title="Boba price sampling simulator" style="width:100%;height:100%;border:0;">
+</iframe>
+</div>
+<script>
+// One persistent iframe; later slides provide an empty slot and a selected tab.
+window.addEventListener("load", () => {
+  const app = document.getElementById("boba-simulator");
+  if (document.documentElement.classList.contains("print-pdf")) return;
+  document.body.appendChild(app);
+  Object.assign(app.style, {position:"fixed", zIndex:20, display:"none"});
+  const showBoba = () => {
+    const slot = window.Reveal?.getCurrentSlide()?.querySelector("[data-boba-tab]");
+    if (!slot) { app.style.display = "none"; return; }
+    const slide = slot.closest("section");
+    const scale = slide.getBoundingClientRect().width / slide.offsetWidth;
+    const available = slide.getBoundingClientRect().bottom - slot.getBoundingClientRect().top - 20;
+    slot.style.height = Math.max(0, available / scale) + "px";
+    const bounds = slot.getBoundingClientRect();
+    Object.assign(app.style, {display:"block", left:bounds.left+"px", top:bounds.top+"px", width:bounds.width+"px", height:bounds.height+"px"});
+    app.contentWindow.postMessage({bobaTab:slot.dataset.bobaTab, bobaMode:slot.dataset.bobaMode || "full", bobaTabs:slot.dataset.bobaTabs || "sample,means,sampling,ci"}, window.location.origin);
+  };
+  if (window.Reveal) { Reveal.on("slidechanged", showBoba); Reveal.on("resize", showBoba); }
+  app.addEventListener("load", () => setTimeout(showBoba, 1000));
+  window.addEventListener("resize", showBoba);
+  showBoba();
+});
+</script>
+<style>
+.boba-live {height:480px;}
+.print-pdf .boba-live {display:none;}
+@media print {#boba-simulator {display:none !important;} .boba-live {display:none;}}
+</style>
+</section>
+<section id="unknown-population-sd" class="slide level2 smaller">
+<h2>Unknown population SD</h2>
+<!--
+- Mermaid diagram - horizontal
+- Means or Proportions
+- SE formula using sample x or p
+- CI formula with t or z*
+- Follow conventions in week3 slides
+-->
+<p><strong>Estimate the standard error from the sample, then build a confidence interval.</strong></p>
+<div class="cell" data-reveal="true" data-fig-width="12" data-fig-height="3.8" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+  A{What are we estimating?}
+  A --&gt; M["Mean μ&lt;br/&gt;Sample mean x̄"]
+  A --&gt; P["Proportion π&lt;br/&gt;Sample proportion p̂ = x/n"]
+  M --&gt; MS["$$\mathrm{SE}=\dfrac{s}{\sqrt n}$$"]
+  MS --&gt; MC["$$\mathrm{CI}:\ \bar x\pm t^*_{n-1}\mathrm{SE}$$"]
+  P --&gt; PS["$$\mathrm{SE}=\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$$"]
+  PS --&gt; PC["$$\mathrm{CI}:\ \hat p\pm z^*\mathrm{SE}$$"]
+  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;
+  classDef step fill:#F7F7F7,stroke:#737373,color:#000;
+  class A choice;
+  class M,P,MS,PS,MC,PC step;
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="columns" style="font-size: 0.8em;">
+<div class="column" style="width:50%;">
+<p><strong>Mean:</strong> <span class="math inline">s</span> is the sample SD; <span class="math inline">df=n-1</span>.</p>
+<p><span class="math inline">t^* =</span> <code>T.INV(1 - α/2, n - 1)</code></p>
+</div><div class="column" style="width:50%;">
+<p><strong>Proportion:</strong> <span class="math inline">x</span> counts successes in <span class="math inline">n</span> trials.</p>
+<p><span class="math inline">z^* =</span> <code>NORM.S.INV(1 - α/2)</code></p>
+</div></div>
+<div style="font-size: 0.65em;">
+<p>For confidence level <span class="math inline">C</span>, <span class="math inline">\alpha=1-C</span>. Use a random, independent sample. For a small sample mean, check approximate population normality; for a proportion, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span> before using the normal approximation.</p>
+</div>
+</section></section>
+<section id="does-this-t-shirt-fit" class="title-slide slide level1 section-slide center">
+<h1>Does this T-shirt fit?</h1>
+
+</section>
+
+<section>
+<section id="how-do-we-test-our-claims" class="title-slide slide level1 section-slide center">
+<h1>How do we test our claims?</h1>
+
 </section>
 <section id="anatomy-of-a-hypothesis-test" class="slide level2">
 <h2>Anatomy of a hypothesis test</h2>
@@ -443,14 +579,17 @@ H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} 
 </section></section>
 <section id="break" class="title-slide slide level1 section-slide center">
 <h1>Break</h1>
-
+<countdown-timer id="week3-top-quarter" minutes="10" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
 </section>
 
 <section>
-<section id="testing-the-population-mean" class="title-slide slide level1 center">
+<section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
 <h1>Testing the population mean</h1>
-<pre><code>* Watch me
-* You try</code></pre>
+<ul>
+<li>Watch me</li>
+<li>You try</li>
+</ul>
 </section>
 <section id="source-page-014" class="slide level2">
 <h2></h2>
