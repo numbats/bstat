@@ -2482,14 +2482,14 @@
     "href": "week3/slides.html#customer-who-churn-ci---watch-me",
     "title": "Sampling and estimation",
     "section": "Customer who churn CI - Watch me 👀",
-    "text": "Customer who churn CI - Watch me 👀\nA boba chain wants to estimate the proportion of loyalty members who have stopped purchasing in the last 90 days.\nOut of 200 randomly selected members, 46 have stopped purchasing.\nQuestion: Construct and interpret a 95% confidence interval for the population proportion of customers who have churned."
+    "text": "Customer who churn CI - Watch me 👀\n\n\n\nA boba chain wants to estimate the proportion of loyalty members who have stopped purchasing in the last 90 days (churned) 😓\nOut of 200 randomly selected members, 46 have stopped purchasing.\nConstruct and interpret a 95% confidence interval for the population proportion of customers who have churned.\nThe sample gives \\hat p=46/200=0.23."
   },
   {
     "objectID": "week3/slides.html#customer-who-churn-ci---watch-me-1",
     "href": "week3/slides.html#customer-who-churn-ci---watch-me-1",
     "title": "Sampling and estimation",
     "section": "Customer who churn CI - Watch me 👀",
-    "text": "Customer who churn CI - Watch me 👀\n=NORM.S.INV(0.975)\n=SQRT(0.23*(1-0.23)/200)"
+    "text": "Customer who churn CI - Watch me 👀\n\n\n\n\n\n\n\n\n\nWorked solution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{46}{200}=0.23.\nNormal approximation: n\\hat p=46&gt;5 and n(1-\\hat p)=154&gt;5 ✓\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.23(0.77)}{200}}=0.02976\n Excel: =SQRT(0.23*(1-0.23)/200)\nCritical value: =NORM.S.INV(0.975) \\approx1.96.\n95% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.23\\pm1.96(0.02976)\n=(0.1717,\\;0.2883)\n Excel lower/upper limits:\n=0.23-NORM.S.INV(0.975)*SQRT(0.23*0.77/200)\n=0.23+NORM.S.INV(0.975)*SQRT(0.23*0.77/200)\nWe are 95% confident that 17.2% to 28.8% of all loyalty members have stopped purchasing in the last 90 days."
   },
   {
     "objectID": "week3/slides.html#boba-membership-program-ci---you-try",

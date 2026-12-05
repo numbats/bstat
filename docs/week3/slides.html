@@ -2032,14 +2032,100 @@ Z \sim \mathcal{N}\left(0,1\right)
 </section>
 <section id="customer-who-churn-ci---watch-me" class="slide level2">
 <h2>Customer who churn CI - Watch me 👀</h2>
-<p>A boba chain wants to estimate the <strong>proportion of loyalty members who have stopped purchasing in the last 90 days.</strong></p>
-<p>Out of 200 randomly selected members, 46 have stopped purchasing.</p>
-<p><strong>Question: Construct and interpret a 95% confidence interval for the population proportion of customers who have churned.</strong></p>
+<!--
+- Bar plot of p and 1-p
+- Density plot of Z distribution with 95% shaded
+-->
+<div class="columns">
+<div class="column" style="font-size: 0.8em;">
+<p>A boba chain wants to estimate the proportion of <strong>loyalty members who have stopped purchasing in the last 90 days</strong> (churned) 😓</p>
+<p>Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have stopped purchasing.</p>
+<p><strong>Construct and interpret a 95% confidence interval for the population proportion of customers who have churned.</strong></p>
+<p>The sample gives <span class="math inline">\hat p=46/200=0.23</span>.</p>
+</div><div class="column compact-density-plots" style="width:48%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-42-1.png" style="width:100.0%" alt="Sample proportions: 46 of 200 members churned (23%); 154 did not churn (77%)."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" style="width:100.0%" alt="Standard normal distribution with the central 95% shaded between minus 1.96 and plus 1.96, leaving 2.5% in each tail."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section>
 <section id="customer-who-churn-ci---watch-me-1" class="slide level2">
 <h2>Customer who churn CI - Watch me 👀</h2>
-<p>=NORM.S.INV(0.975)</p>
-<p>=SQRT(0.23*(1-0.23)/200)</p>
+<!--
+- Two columns
+- Formula for calculating \hat p
+- Check the normal approximation that n of p and n of (1-p) are > 5
+- Formula and Calculate SE =SQRT(0.23*(1-0.23)/200)
+- Find z* crit =NORM.S.INV(0.975)
+- Calculate and interpret internval
+- Solution in callout tip
+- Density plot of Z distribution with 95% shaded right col
+- Interval plot right col bottom
+-->
+<div class="columns">
+<div class="column" style="width:56%;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Worked solution</strong></p>
+</div>
+<div class="callout-content">
+<div style="font-size: 0.64em;">
+<p><strong>Estimate:</strong> <span class="math inline">\hat p=\dfrac{x}{n}=\dfrac{46}{200}=0.23</span>.</p>
+<p><strong>Normal approximation:</strong> <span class="math inline">n\hat p=46&gt;5</span> and <span class="math inline">n(1-\hat p)=154&gt;5</span> ✓</p>
+<p><strong>Estimated standard error:</strong> <span class="math display">
+\widehat{SE}=\sqrt{\frac{\hat p(1-\hat p)}{n}}
+=\sqrt{\frac{0.23(0.77)}{200}}=0.02976
+</span> Excel: <code>=SQRT(0.23*(1-0.23)/200)</code></p>
+<p><strong>Critical value:</strong> <code>=NORM.S.INV(0.975)</code> <span class="math inline">\approx1.96</span>.</p>
+<p><strong>95% confidence interval:</strong> <span class="math display">
+\hat p\pm z^*\widehat{SE}=0.23\pm1.96(0.02976)
+=(0.1717,\;0.2883)
+</span> Excel lower/upper limits:<br>
+<code>=0.23-NORM.S.INV(0.975)*SQRT(0.23*0.77/200)</code><br>
+<code>=0.23+NORM.S.INV(0.975)*SQRT(0.23*0.77/200)</code></p>
+<p>We are <strong>95% confident</strong> that <strong>17.2% to 28.8%</strong> of all loyalty members have stopped purchasing in the last 90 days.</p>
+</div>
+</div>
+</div>
+</div>
+</div><div class="column compact-density-plots" style="width:44%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-44-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-45-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section>
 <section id="boba-membership-program-ci---you-try" class="slide level2">
 <h2>Boba membership program CI - You try ✏️</h2>
