@@ -2,12 +2,13 @@
 * {box-sizing:border-box}
 html,body {height:100%;margin:0;overflow:hidden}
 body {padding:4px 12px}
-main {height:100%;display:flex;flex-direction:column;border:1px solid #ddd;border-radius:7px;overflow:hidden}
-nav {display:flex;flex-shrink:0;border-bottom:1px solid #ddd;padding:8px 12px 0;gap:2px;background:#fafafa}
+main {height:100%;display:flex;flex-direction:column;overflow:hidden}
+nav {display:flex;flex-shrink:0;border-bottom:1px solid rgba(40,70,94,.1);padding:4px 8px 0;gap:0;background:white}
 button {font:inherit;cursor:pointer;border:1px solid #bbb;border-radius:5px;background:white;padding:7px 14px;color:#333}
 button:focus-visible,input:focus-visible {outline:3px solid #006dae;outline-offset:2px}
-nav button {margin-bottom:-1px;border:1px solid transparent;border-radius:6px 6px 0 0;padding:10px 14px;background:transparent}
-nav button[aria-selected=true] {color:#006dae;font-weight:bold;border-color:#ddd #ddd white;background:white}
+nav button {display:block;margin:0 0 -1px;border:1px solid transparent;border-radius:3px 3px 0 0;padding:8px 16px;background:transparent;color:#006dae;font-size:14.4px;line-height:22px;font-weight:600}
+nav button:hover {border-color:#e9ecef #e9ecef #dee2e6}
+nav button[aria-selected=true] {color:#006dae;font-weight:bold;border-color:#dee2e6 #dee2e6 white;background:white}
 .primary {background:#006dae;color:white;border-color:#006dae}
 .controls {display:grid;grid-template-columns:1.5fr 1fr auto;align-items:center;gap:24px;padding:12px 18px;flex-shrink:0}
 .controls strong {display:block}
@@ -40,5 +41,5 @@ body.clt #population,body.clt .actions {display:none}
  html,body {overflow:auto}main {min-height:650px;height:100%}
  .controls {gap:12px;grid-template-columns:1fr 1fr}.actions {grid-column:1/-1}
  .cards {gap:5px}.cards>div {padding:6px;font-size:12px}.cards strong {font-size:21px}
- nav {gap:0;padding:6px 0 0}nav button {padding:10px;font-size:14px}
+ nav {overflow-x:auto}nav button {white-space:nowrap}
 }

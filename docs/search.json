@@ -2286,7 +2286,7 @@
     "href": "week3/slides.html#clt-in-practice---watch-me",
     "title": "Sampling and estimation",
     "section": "CLT in practice - Watch me 👀",
-    "text": "CLT in practice - Watch me 👀\n\n\n\nIs our boba store meeting its revenue target?\nMost customers buy one bubble tea; some add toppings, snacks or drinks for friends. Individual transaction amounts are right-skewed.\nPast transactions have mean \\mu=\\$9 and SD \\sigma=\\$3. We take a random sample of n=65 transactions.\nThe manager considers a sample mean below \\$8 a poor sales outcome. What is P(\\bar X&lt;8)?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe individual amounts are skewed. With n=65, the CLT lets us approximate the sample mean by \\bar X\\sim\\mathcal{N}(9,3/\\sqrt{65})."
+    "text": "CLT in practice - Watch me 👀\n\n\n\nIs our boba store meeting its revenue target?\n\nMost customers buy one bubble tea; some add toppings, snacks or drinks for friends. Individual transaction amounts are right-skewed.\n\nPast transactions have mean \\mu=\\$9 and SD \\sigma=\\$3. We take a random sample of n=65 transactions.\n\nThe manager considers a sample mean below \\$8 a poor sales outcome. What is P(\\bar X&lt;8)?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe individual amounts are skewed. With n=65, the CLT lets us approximate the sample mean by \\bar X\\sim\\mathcal{N}(9,3/\\sqrt{65})."
   },
   {
     "objectID": "week3/slides.html#clt-in-practice---watch-me-1",
@@ -2300,7 +2300,7 @@
     "href": "week3/slides.html#clt-in-practice---you-try",
     "title": "Sampling and estimation",
     "section": "CLT in practice - You try ✏️",
-    "text": "CLT in practice - You try ✏️\n\n\n \n\n\n\nCustomer satisfaction at a boba store\nCustomers rate their experience from 0 to 10 in the loyalty app. Most give high ratings; a few report poor experiences. Individual ratings are left-skewed.\nPast ratings have mean \\mu=8.5 and SD \\sigma=1.5. We take a random sample of n=36 customers.\nThe marketing team wants an average rating above 9 before launching a campaign. What is P(\\bar X&gt;9)?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe individual ratings are skewed. With n=36, the CLT lets us approximate the sample mean by \\bar X\\sim\\mathcal{N}(8.5,1.5/\\sqrt{36})."
+    "text": "CLT in practice - You try ✏️\n\n\n \n\n\n\nCustomer satisfaction at a boba store\n\nCustomers rate their experience from 0 to 10 in the loyalty app. Most give high ratings; a few report poor experiences. Individual ratings are left-skewed.\n\nPast ratings have mean \\mu=8.5 and SD \\sigma=1.5. We take a random sample of n=36 customers.\nThe marketing team wants an average rating above 9 before launching a campaign. What is P(\\bar X&gt;9)?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe individual ratings are skewed. With n=36, the CLT lets us approximate the sample mean by \\bar X\\sim\\mathcal{N}(8.5,1.5/\\sqrt{36})."
   },
   {
     "objectID": "week3/slides.html#clt-in-practice---you-try-1",
@@ -2363,14 +2363,14 @@
     "href": "week3/slides.html#anatomy-of-a-ci",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nChoose our confidence level C\n\nHow much probability do we want to capture?\n1 - \\alpha =  95\\% confidence level\n\nIdentify how much probability is outside of interval\n\nThis is our $= 1-C\nOur interval is two-sided so\n\\alpha/2 = 2.5\\% per tail"
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nChoose our confidence level C\n\nHow much probability do we want to capture?\nC =  95\\% confidence level\n\nIdentify how much probability is outside of interval\n\nThis is our \\alpha = 1-C\nOur interval is two-sided so\n\\alpha/2 = 2.5\\% per tail"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2 = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nCumulative probability = 1 - \\alpha/2\n1 - 0.05/2  = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",

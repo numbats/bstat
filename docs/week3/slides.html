@@ -175,7 +175,7 @@
 <p>Click <strong>☰ (menu) &gt; Tools &gt; PDF export mode</strong>, then <strong>Ctrl/Cmd + P</strong> and choose <strong>Save as PDF</strong>.</p>
 </div>
 </section>
-<section id="todays-roadmap" class="slide level2">
+<section id="todays-roadmap" class="slide level2" style="font-size: 0.75em;">
 <h2>Today’s roadmap</h2>
 <ul>
 <li>Recap</li>
@@ -686,10 +686,13 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <div class="columns">
 <div class="column" style="width:48%;">
 <div style="font-size: 0.85em;">
-<p><strong>Is our boba store meeting its revenue target?</strong></p>
-<p>Most customers buy one bubble tea; some add toppings, snacks or drinks for friends. <strong>Individual transaction amounts are right-skewed.</strong></p>
-<p>Past transactions have mean <span class="math inline">\mu=\$9</span> and SD <span class="math inline">\sigma=\$3</span>. We take a random sample of <strong><span class="math inline">n=65</span></strong> transactions.</p>
-<p>The manager considers a <strong>sample mean below <span class="math inline">\$8</span></strong> a poor sales outcome. What is <span class="math inline">P(\bar X&lt;8)</span>?</p>
+<p><strong>Is our boba store meeting its revenue target?</strong><br>
+<br>
+Most customers buy one bubble tea; some add toppings, snacks or drinks for friends. <strong>Individual transaction amounts are right-skewed.</strong><br>
+<br>
+Past transactions have mean <span class="math inline">\mu=\$9</span> and SD <span class="math inline">\sigma=\$3</span>. We take a random sample of <strong><span class="math inline">n=65</span></strong> transactions.<br>
+<br>
+The manager considers a <strong>sample mean below <span class="math inline">\$8</span></strong> a poor sales outcome. What is <span class="math inline">P(\bar X&lt;8)</span>?</p>
 </div>
 </div><div class="column" style="width:52%;">
 <div class="cell" data-layout-align="center">
@@ -778,10 +781,12 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <div class="columns">
 <div class="column" style="width:48%;">
 <div style="font-size: 0.85em;">
-<p><strong>Customer satisfaction at a boba store</strong></p>
-<p>Customers rate their experience from 0 to 10 in the loyalty app. Most give high ratings; a few report poor experiences. <strong>Individual ratings are left-skewed.</strong></p>
-<p>Past ratings have mean <span class="math inline">\mu=8.5</span> and SD <span class="math inline">\sigma=1.5</span>. We take a random sample of <strong><span class="math inline">n=36</span></strong> customers.</p>
-<p>The marketing team wants an <strong>average rating above 9</strong> before launching a campaign. What is <span class="math inline">P(\bar X&gt;9)</span>?</p>
+<p><strong>Customer satisfaction at a boba store</strong><br>
+<br>
+Customers rate their experience from 0 to 10 in the loyalty app. Most give high ratings; a few report poor experiences. <strong>Individual ratings are left-skewed.</strong><br>
+<br>
+Past ratings have mean <span class="math inline">\mu=8.5</span> and SD <span class="math inline">\sigma=1.5</span>. We take a random sample of <strong><span class="math inline">n=36</span></strong> customers.<br>
+The marketing team wants an <strong>average rating above 9</strong> before launching a campaign. What is <span class="math inline">P(\bar X&gt;9)</span>?</p>
 </div>
 </div><div class="column" style="width:52%;">
 <div class="cell" data-layout-align="center">
@@ -1117,11 +1122,11 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <li><p><strong>Choose our confidence level</strong> <span class="math inline">C</span></p>
 <ul>
 <li>How much probability do we want to capture?</li>
-<li><span class="math inline">1 - \alpha =  95\%</span> confidence level</li>
+<li><span class="math inline">C =  95\%</span> confidence level</li>
 </ul></li>
 <li><p><strong>Identify how much probability is outside of interval</strong></p>
 <ul>
-<li>This is our $= <span class="math inline">1-C</span></li>
+<li>This is our <span class="math inline">\alpha = 1-C</span></li>
 <li>Our interval is two-sided so</li>
 <li><span class="math inline">\alpha/2 = 2.5\%</span> per tail</li>
 </ul></li>
@@ -1152,12 +1157,12 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <ol start="3" type="1">
 <li><p><strong>Find our critical value <span class="math inline">z^*</span></strong></p>
 <ul>
-<li>The upper critical value = <span class="math inline">1 - \alpha/2</span> = 1 - 0.05/2 = 0.975</li>
+<li>Cumulative probability = <span class="math inline">1 - \alpha/2</span></li>
+<li><span class="math inline">1 - 0.05/2  = 0.975</span></li>
 <li><code>=NORM.S.INV(0.975)</code> = <span class="math inline">z^* = 1.96</span></li>
 </ul></li>
 <li><p><strong>Calculate your margin of error</strong></p>
 <ul>
-<li><span class="math inline">z^* \times \text{SE}</span></li>
 <li><span class="math inline">1.96 \times \text{SE}</span></li>
 </ul></li>
 </ol>
