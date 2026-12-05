@@ -945,6 +945,20 @@
     "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;\n  classDef step fill:#F7F7F7,stroke:#737373,color:#000;\n  class A choice;\n  class M,P,MS,PS,MC,PC step;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)\n\n\nFor confidence level C, \\alpha=1-C. Use a random, independent sample. For a small sample mean, check approximate population normality; for a proportion, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5 before using the normal approximation."
   },
   {
+    "objectID": "week4/slides.html#does-this-t-shirt-fit",
+    "href": "week4/slides.html#does-this-t-shirt-fit",
+    "title": "Testing business claims",
+    "section": "Does this T shirt fit?",
+    "text": "Does this T shirt fit?\nHow do you know whether it actually fits you?\n\n\nWhat size do I normally wear? ~ My benchmark\nCould the label be wrong?\nMeasure it ~ gather evidence\nHow different is it from my benchmark?\nHow much variation in the fit am I willing to put up with\nHow much evidence do I have to question the label"
+  },
+  {
+    "objectID": "week4/slides.html#customer-to-business-owner",
+    "href": "week4/slides.html#customer-to-business-owner",
+    "title": "Testing business claims",
+    "section": "Customer to business owner",
+    "text": "Customer to business owner\nFrom customer to business owner Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.\nYour manufacturer claims that: - The average shoulder width is 50 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.\nHow can you determine whether the manufacturer is living up to its claims?"
+  },
+  {
     "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",
     "href": "week4/slides.html#anatomy-of-a-hypothesis-test",
     "title": "Testing business claims",
