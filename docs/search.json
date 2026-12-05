@@ -2335,7 +2335,7 @@
     "href": "week3/slides.html#sampling-distribution-and-z-distribution-1",
     "title": "Sampling and estimation",
     "section": "Sampling distribution and Z distribution",
-    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\n\n\n\n\n\n\n\nP(\\mu-1.96SE\\leq\\bar X\\leq\\mu+1.96SE) = 0.95 🔍\n\n\n\n\n\\begin{gathered}\n\\bar{X} \\sim \\mathcal{N}\\left(\\mu,\\frac{\\sigma}{\\sqrt{n}}\\right) \\\\\n\\bar{X} \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\nSample distributions have SD = SE \\frac{\\sigma}{\\sqrt{n}} 🔍\nZ distributions have a SD = 1 = SE!\n\n\n\n\n\n\n\n\nLogic\n\n\n\nNow transformed, we can use probabilty to calculate the Z scores (inverse values) for 95%!!"
+    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\n\n\n\n\n\n\n\nP(\\mu-1.96SE\\leq\\bar X\\leq\\mu+1.96SE) = 0.95 🔍\n\n\n\n\n\\begin{gathered}\n\\bar{X} \\sim \\mathcal{N}\\left(\\mu,\\frac{\\sigma}{\\sqrt{n}}\\right) \\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\nSample distributions have SD = SE \\frac{\\sigma}{\\sqrt{n}} 🔍\nZ distributions have a SD = 1 = SE!\n\n\n\n\n\n\n\n\nLogic\n\n\n\nNow transformed, we can use probabilty to calculate the Z scores (inverse values) for 95%!!"
   },
   {
     "objectID": "week3/slides.html#probability-to-confidence",
@@ -2461,14 +2461,21 @@
     "href": "week3/slides.html#do-we-know-the-population-parameter",
     "title": "Sampling and estimation",
     "section": "Do we know the population parameter?",
-    "text": "Do we know the population parameter?\n\n\n\n\n\n\n\n\n\n\n\n\nMean \\bar X\nProportion \\hat p\n\n\n\n\nUnknown population parameter\n\\mu\n\\pi\n\n\nSample estimate\n\\bar x\n\\hat p\n\n\nEstimated SE \\widehat{\\text{SE}}\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\nOur sample of n=30 customers: 20 recommends our store 🧋\n\n\\hat p=\\frac{20}{30}=0.667\n \n\\widehat{SE}=\\sqrt{\\frac{0.667(1-0.667)}{30}} \\approx0.086\n$$\n\n\n\n\n\n\n\nTip\n\n\nJust as we use the sample SD (s) to estimate uncertainty about a mean, we use the sample proportion (\\hat p) to estimate uncertainty about a proportion."
+    "text": "Do we know the population parameter?\n\n\n\n\n\n\n\n\n\n\n\n\nMean \\bar X\nProportion \\hat p\n\n\n\n\nUnknown population parameter\n\\mu\n\\pi\n\n\nSample estimate\n\\bar x\n\\hat p\n\n\nEstimated SE \\widehat{\\text{SE}}\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\nOur sample of n=30 customers: 20 recommends our store 🧋\n\n\\hat p=\\frac{20}{30}=0.667\n \n\\widehat{SE}=\\sqrt{\\frac{0.667(1-0.667)}{30}} \\approx0.086\n\n\n\n\n\n\n\n\nTip\n\n\nJust as we use the sample SD (s) to estimate uncertainty about a mean, we use the sample proportion (\\hat p) to estimate uncertainty about a proportion."
   },
   {
-    "objectID": "week3/slides.html#ci-for-a-proportion",
-    "href": "week3/slides.html#ci-for-a-proportion",
+    "objectID": "week3/slides.html#proportion-sampling-distribution-and-z",
+    "href": "week3/slides.html#proportion-sampling-distribution-and-z",
     "title": "Sampling and estimation",
-    "section": "CI for a proportion",
-    "text": "CI for a proportion\n\n\n\n\n\n\nRecall\n\n\nWith a sufficiently large random sample, the sampling distribution of sample proportions is approximately normal.\n\n\n\n\n\nSo far:\nWe’ve learned that estimating an unknown population SD leads us to the t-distribution for means.\nBut does estimating the SE of a proportion also mean we need t? 😏\n\nRemember the Z distribution?\n\nZ = \\frac{\\text{Value} - \\text{Mean}}{SD} = \\frac{\\hat P-\\pi}{\\sqrt{\\pi(1-\\pi)/n}}\n\n\n\n\n\nRecall for means the general anatomy of a CI\nRecall for means we use Z and t if the SD is unknown\nProportions are straightforward\n\nFor a confidence interval, \\sigma or \\pi is usually unknown. We use s with the t distribution for a mean, or \\hat p with the normal approximation for a proportion.\nFor the proportion approximation, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5.\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\n\\hat p\\;\\pm\\;z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}},\\qquad z^*=\\Phi^{-1}(1-\\alpha/2).\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
+    "section": "Proportion sampling distribution and Z",
+    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nRemember the Z distribution? \nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad Z\\sim N(0,1)\n\n\n\n\n\n\nSo far:\nWe’ve learned that estimating an unknown population SD leads us to the t-distribution for means.\n\nBut does estimating the SE of a proportion also mean we need t? 😏\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n🙅‍♀️ NO!\nFor large enough samples, \\hat p \\approx Z \n\\begin{gathered}\n\\hat P\\approx N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\n\n\n\n\nTip\n\n\n\nCheck n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
+  },
+  {
+    "objectID": "week3/slides.html#anatomoy-of-a-ci-for-proportion",
+    "href": "week3/slides.html#anatomoy-of-a-ci-for-proportion",
+    "title": "Sampling and estimation",
+    "section": "Anatomoy of a CI for proportion",
+    "text": "Anatomoy of a CI for proportion\n\n\n\\hat p \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\nChoose your confidence level C\nIdentify how much probability is outside of interval 1-\\alpha/2\nFind our critical value z^*\n\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2  = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\n\nCalculate your margin of error\n\nz^* \\times \\text{SE} \n\\boxed{\\text{95\\% CI} = \\hat{p} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left.\n\n\n\n\n\nThe confidence level is 1-\\alpha. For example, a 95% confidence level has \\alpha=0.05; a 90% confidence level has \\alpha=0.10.\nWhen n\\hat p\\geq5 and n(1-\\hat p)\\geq5, the approximate interval is\nIn Excel: =NORM.S.INV(1-alpha/2). At 95% confidence, z^*\\approx1.96."
   },
   {
     "objectID": "week3/slides.html#customer-who-churn-ci-pi---watch-me",

@@ -1018,7 +1018,7 @@ P(\mu-1.96SE\leq\bar X\leq\mu+1.96SE) = 0.95 🔍
 <p><span class="math display">
 \begin{gathered}
 \bar{X} \sim \mathcal{N}\left(\mu,\frac{\sigma}{\sqrt{n}}\right) \\
-\bar{X} \sim \mathcal{N}\left(0,1\right)
+Z \sim \mathcal{N}\left(0,1\right)
 \end{gathered}
 </span></p>
 <div style="font-size: 0.7em;">
@@ -1913,7 +1913,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 \hat p=\frac{20}{30}=0.667
 </span> <span class="math display">
 \widehat{SE}=\sqrt{\frac{0.667(1-0.667)}{30}} \approx0.086
-</span>$$</p>
+</span></p>
 </div></div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
@@ -1934,8 +1934,8 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 - Their sample SE forumla as another row
 -->
 </section>
-<section id="ci-for-a-proportion" class="slide level2">
-<h2>CI for a proportion</h2>
+<section id="proportion-sampling-distribution-and-z" class="slide level2 smaller">
+<h2>Proportion sampling distribution and Z</h2>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1945,33 +1945,112 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <p><strong>Recall</strong></p>
 </div>
 <div class="callout-content">
-<p>With a sufficiently large random sample, the sampling distribution of sample proportions is <strong>approximately normal</strong>.</p>
+<p>Remember the <span class="math inline">Z</span> distribution? <span class="math display">
+Z = \frac{\text{value} - \text{mean}}{\text{SD}} \qquad Z\sim N(0,1)
+</span></p>
 </div>
 </div>
 </div>
 <div class="columns">
 <div class="column">
 <p>So far:</p>
-<p>We’ve learned that estimating an <strong>unknown population SD</strong> leads us to the t-distribution for <strong>means</strong>.</p>
-<p>But does estimating the SE of a proportion also mean we need <span class="math inline">t</span>? 😏<br>
-</p>
-<p>Remember the <span class="math inline">Z</span> distribution?</p>
+<p>We’ve learned that estimating an <strong>unknown population SD</strong> leads us to the t-distribution for <strong>means</strong>.<br>
+<br>
+But does estimating the SE of a proportion also mean we need <span class="math inline">t</span>? 😏</p>
 <p><span class="math display">
-Z = \frac{\text{Value} - \text{Mean}}{SD} = \frac{\hat P-\pi}{\sqrt{\pi(1-\pi)/n}}
+\widehat{SE}= \displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}
 </span></p>
 </div><div class="column">
-
+<p>🙅‍♀️ NO!</p>
+<p>For large enough samples, <span class="math inline">\hat p \approx Z</span> <span class="math display">
+\begin{gathered}
+\hat P\approx N\left(\pi,\sqrt{\frac{\pi(1-\pi)}{n}}\right)\\
+Z \sim \mathcal{N}\left(0,1\right)
+\end{gathered}
+</span></p>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<div style="font-size: 0.73em;">
+<p>Check <span class="math inline">n</span> of <span class="math inline">\hat p\geq5</span> and <span class="math inline">n</span> of <span class="math inline">(1-\hat p)\geq5</span>.</p>
+</div>
+</div>
+</div>
+</div>
 </div></div>
+</section>
+<section id="anatomoy-of-a-ci-for-proportion" class="slide level2">
+<h2>Anatomoy of a CI for proportion</h2>
+<div style="font-size: 0.72em;">
+<p><span class="math display">
+\hat p \pm \overbrace{\underbrace{z^*}_{\text{Critical Value}} \times \text{SE}}^{\text{Margin of Error}} \qquad \text{SE} = \sqrt{\frac{\hat p(1-\hat p)}{n}}
+</span></p>
+</div>
+<div class="columns">
+<div class="column" style="width:55%;">
+<div style="font-size: 0.72em;">
+<ol type="1">
+<li><strong>Choose your confidence level </strong><span class="math inline">C</span></li>
+<li><strong>Identify how much probability is outside of interval</strong> <span class="math inline">1-\alpha/2</span></li>
+<li><strong>Find our critical value <span class="math inline">z^*</span></strong></li>
+</ol>
 <ul>
-<li>Recall for means the general anatomy of a CI</li>
-<li>Recall for means we use Z and t if the SD is unknown</li>
-<li>Proportions are straightforward</li>
+<li>The upper critical value = <span class="math inline">1 - \alpha/2 = 1 - 0.05/2  = 0.975</span></li>
+<li><code>=NORM.S.INV(0.975)</code> = <span class="math inline">z^* = 1.96</span></li>
 </ul>
-<p>For a confidence interval, <span class="math inline">\sigma</span> or <span class="math inline">\pi</span> is usually unknown. We use <span class="math inline">s</span> with the <strong>t distribution</strong> for a mean, or <span class="math inline">\hat p</span> with the <strong>normal approximation</strong> for a proportion.</p>
-<p>For the proportion approximation, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>.</p>
+<ol start="4" type="1">
+<li><strong>Calculate your margin of error</strong>
+<ul>
+<li><span class="math inline">z^* \times \text{SE}</span> <span class="math display">
+\boxed{\text{95\% CI} = \hat{p} \pm z^* \times \text{SE}}
+</span></li>
+</ul></li>
+</ol>
+</div>
+</div><div class="column compact-density-plots" style="width:45%;">
+<!-- - 97.5% to the left of 1.96 density plot -->
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-40-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="compact-ci-recall" style="font-size: 0.72em; margin: 0.15em 0;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
 <p>The confidence level is <span class="math inline">1-\alpha</span>. For example, a 95% confidence level has <span class="math inline">\alpha=0.05</span>; a 90% confidence level has <span class="math inline">\alpha=0.10</span>.</p>
 <p>When <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>, the approximate interval is</p>
-<p><span class="math display">\hat p\;\pm\;z^*\sqrt{\frac{\hat p(1-\hat p)}{n}},\qquad z^*=\Phi^{-1}(1-\alpha/2).</span></p>
 <p>In Excel: <code>=NORM.S.INV(1-alpha/2)</code>. At 95% confidence, <span class="math inline">z^*\approx1.96</span>.</p>
 <!-- ## Fries add on offer CI - known $\pi$ - Watch me 👀
 
