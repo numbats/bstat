@@ -1713,14 +1713,12 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="ci-node ci-step">
 <p><strong>Use <span class="math inline">Z</span></strong><br>
 <span class="math inline">\mathrm{SE}=\dfrac{\sigma}{\sqrt n}</span><br>
-<span class="math inline">z^*=1-\alpha/2</span><br>
-<code>NORM.S.INV(1 - α/2)</code><br>
+$z^* = $<code>NORM.S.INV(1 - α/2)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm z^*\mathrm{SE}</span></p>
 </div>
 <div class="ci-node ci-step">
 <p><strong>Use <span class="math inline">t</span></strong><br>
-$= <span class="math inline">t^*=t_{n-1}(1-\alpha/2)</span><br>
-<code>T.INV(1 - α/2, df)</code><br>
+$= <span class="math inline">t^*</span> =<code>T.INV(1 - α/2, df)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm t^*\mathrm{SE}</span></p>
 </div>
 </div>
@@ -2032,11 +2030,33 @@ Z \sim \mathcal{N}\left(0,1\right)
 
 ## Customer takeaway CI - known $\pi$ - You try ✏️ -->
 </section>
-<section id="customer-who-churn-ci-pi---watch-me" class="slide level2">
-<h2>Customer who churn CI <span class="math inline">\pi</span> - Watch me 👀</h2>
+<section id="customer-who-churn-ci---watch-me" class="slide level2">
+<h2>Customer who churn CI - Watch me 👀</h2>
+<p>A boba chain wants to estimate the <strong>proportion of loyalty members who have stopped purchasing in the last 90 days.</strong></p>
+<p>Out of 200 randomly selected members, 46 have stopped purchasing.</p>
+<p><strong>Question: Construct and interpret a 95% confidence interval for the population proportion of customers who have churned.</strong></p>
 </section>
-<section id="boba-membership-program-ci---unknown-pi---you-try" class="slide level2">
-<h2>Boba membership program CI - unknown <span class="math inline">\pi</span> - You try ✏️</h2>
+<section id="customer-who-churn-ci---watch-me-1" class="slide level2">
+<h2>Customer who churn CI - Watch me 👀</h2>
+<p>=NORM.S.INV(0.975)</p>
+<p>=SQRT(0.23*(1-0.23)/200)</p>
+</section>
+<section id="boba-membership-program-ci---you-try" class="slide level2">
+<h2>Boba membership program CI - You try ✏️</h2>
+<p>The boba shop introduces a new loyalty membership program. Among 150 randomly surveyed customers, 93 signed up.</p>
+<ol type="1">
+<li>Estimate the population proportion interested in joining.</li>
+<li>Check whether the normal approximation is appropriate.</li>
+<li>Construct a <strong>90%</strong> confidence interval using Excel.</li>
+<li>Interpret the interval in context.</li>
+</ol>
+</section>
+<section id="boba-membership-program-ci---you-try-1" class="slide level2">
+<h2>Boba membership program CI - You try ✏️</h2>
+<p>p=93/150=0.62</p>
+<p>==0.0396</p>
+<p>z^*=(0.95)=1.645</p>
+<p>90%&nbsp;CI=0.62(0.0396)</p>
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>

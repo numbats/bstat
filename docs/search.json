@@ -2440,7 +2440,7 @@
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^*=1-\\alpha/2\nNORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n$= t^*=t_{n-1}(1-\\alpha/2)\nT.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\n$z^* = $NORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n$= t^* =T.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
   },
   {
     "objectID": "week3/slides.html#proportion-data",
@@ -2478,18 +2478,32 @@
     "text": "Anatomy of a CI for proportion\n\n\n\\hat p \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\nChoose your confidence level C\nIdentify how much probability is outside of interval 1-\\alpha/2\nFind our critical value z^*\n\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\hat{p} \\pm z^* \\times \\text{SE}}"
   },
   {
-    "objectID": "week3/slides.html#customer-who-churn-ci-pi---watch-me",
-    "href": "week3/slides.html#customer-who-churn-ci-pi---watch-me",
+    "objectID": "week3/slides.html#customer-who-churn-ci---watch-me",
+    "href": "week3/slides.html#customer-who-churn-ci---watch-me",
     "title": "Sampling and estimation",
-    "section": "Customer who churn CI \\pi - Watch me 👀",
-    "text": "Customer who churn CI \\pi - Watch me 👀"
+    "section": "Customer who churn CI - Watch me 👀",
+    "text": "Customer who churn CI - Watch me 👀\nA boba chain wants to estimate the proportion of loyalty members who have stopped purchasing in the last 90 days.\nOut of 200 randomly selected members, 46 have stopped purchasing.\nQuestion: Construct and interpret a 95% confidence interval for the population proportion of customers who have churned."
   },
   {
-    "objectID": "week3/slides.html#boba-membership-program-ci---unknown-pi---you-try",
-    "href": "week3/slides.html#boba-membership-program-ci---unknown-pi---you-try",
+    "objectID": "week3/slides.html#customer-who-churn-ci---watch-me-1",
+    "href": "week3/slides.html#customer-who-churn-ci---watch-me-1",
     "title": "Sampling and estimation",
-    "section": "Boba membership program CI - unknown \\pi - You try ✏️",
-    "text": "Boba membership program CI - unknown \\pi - You try ✏️"
+    "section": "Customer who churn CI - Watch me 👀",
+    "text": "Customer who churn CI - Watch me 👀\n=NORM.S.INV(0.975)\n=SQRT(0.23*(1-0.23)/200)"
+  },
+  {
+    "objectID": "week3/slides.html#boba-membership-program-ci---you-try",
+    "href": "week3/slides.html#boba-membership-program-ci---you-try",
+    "title": "Sampling and estimation",
+    "section": "Boba membership program CI - You try ✏️",
+    "text": "Boba membership program CI - You try ✏️\nThe boba shop introduces a new loyalty membership program. Among 150 randomly surveyed customers, 93 signed up.\n\nEstimate the population proportion interested in joining.\nCheck whether the normal approximation is appropriate.\nConstruct a 90% confidence interval using Excel.\nInterpret the interval in context."
+  },
+  {
+    "objectID": "week3/slides.html#boba-membership-program-ci---you-try-1",
+    "href": "week3/slides.html#boba-membership-program-ci---you-try-1",
+    "title": "Sampling and estimation",
+    "section": "Boba membership program CI - You try ✏️",
+    "text": "Boba membership program CI - You try ✏️\np=93/150=0.62\n==0.0396\nz^*=(0.95)=1.645\n90% CI=0.62(0.0396)"
   },
   {
     "objectID": "week3/slides.html#summary",
