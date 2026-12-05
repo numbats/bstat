@@ -1264,8 +1264,9 @@ Assume the population SD is known from quality control records to be <strong>8 g
 A random sample of <span class="math inline">n=40</span> servings has a mean weight <span class="math inline">\bar x</span> of 112 g.</p>
 <p><strong>Construct a 95% confidence interval for the population mean serving weight of medium fries.</strong></p>
 </div>
-<div class="columns" style="font-size: 0.72em;">
+<div class="columns">
 <div class="column" style="width:52%;">
+<div style="font-size: 0.72em;">
 <p><strong>In Excel</strong></p>
 <ol type="1">
 <li>Enter the sample mean <code>112</code>, population SD <code>8</code> and sample size <code>40</code>.</li>
@@ -1273,7 +1274,8 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <li>Find <span class="math inline">z^*</span> with <code>=NORM.S.INV(0.975)</code>.</li>
 <li>Use <code>=112-NORM.S.INV(0.975)*8/SQRT(40)</code> and <code>=112+NORM.S.INV(0.975)*8/SQRT(40)</code> for the limits.</li>
 </ol>
-<div style="font-size: 0.72em;">
+</div>
+<div style="font-size: 0.8em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1553,14 +1555,16 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div style="font-size: 0.70em;">
 <p>For the 16 lunchtime orders, <span class="math inline">\bar{x}=7.5</span> minutes and <span class="math inline">s=2.4</span> minutes.</p>
 </div>
-<div class="columns" style="font-size: 0.70em;">
+<div class="columns">
 <div class="column" style="width:52%;">
+<div style="font-size: 0.70em;">
 <ol type="1">
 <li><strong>Use <span class="math inline">t</span>:</strong> <span class="math inline">\sigma</span> is unknown, and the waiting times are approximately normal. Degrees of freedom: <span class="math inline">n-1=15</span>.</li>
 <li><strong>Standard error:</strong> <span class="math inline">\widehat{SE}=s/\sqrt{n}=2.4/\sqrt{16}=0.6</span> minutes.</li>
 <li><strong>Critical value:</strong> For a 90% CI, leave 5% in each tail. <span class="math inline">t^*=t_{0.95,15}\approx1.753</span>.</li>
 <li><strong>Interval:</strong> <span class="math inline">\bar{x}\pm t^*\widehat{SE}=7.5\pm1.753(0.6)</span>.</li>
 </ol>
+</div>
 </div><div class="column" style="width:48%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1572,7 +1576,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div></div>
-<div style="font-size: 0.9em;">
+<div style="font-size: 0.7em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1662,13 +1666,13 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - Follow slide 24 as guide
 -->
 </section>
-<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2 smaller ci-calculation">
+<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2 ci-calculation">
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
-<div style="font-size: 0.70em;">
+<div style="font-size: 0.72em;">
 <p>For the 10 GA listings, <span class="math inline">\bar{x}=\text{AUD }184.40</span> and <span class="math inline">s=\text{AUD }79.98</span>.</p>
 </div>
-<div class="columns" style="font-size: 0.75em;">
-<div class="column" style="width:52%;">
+<div class="columns">
+<div class="column" style="font-size: 0.68em;">
 <ol type="1">
 <li><strong>Use <span class="math inline">t</span>:</strong> <span class="math inline">\sigma</span> is unknown and prices are assumed approximately normal. Degrees of freedom: <span class="math inline">n-1=9</span>.</li>
 <li><strong>Standard error:</strong> <span class="math inline">\widehat{SE}=s/\sqrt n=79.98/\sqrt{10}\approx25.29</span>.</li>
@@ -1686,7 +1690,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div></div>
-<div style="font-size: 0.73em;">
+<div style="font-size: 0.70em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1752,7 +1756,8 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 <div class="ci-node ci-step">
 <p><strong>Use <span class="math inline">t</span></strong><br>
-<span class="math inline">\mathrm{SE}=\dfrac{s}{\sqrt n}</span> <span class="math inline">t^* =</span> <code>T.INV(1 - α/2, df)</code><br>
+<span class="math inline">\mathrm{SE}=\dfrac{s}{\sqrt n}</span><br>
+<span class="math inline">t^* =</span> <code>T.INV(1 - α/2, df)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm t^*\mathrm{SE}</span></p>
 </div>
 </div>
@@ -2327,7 +2332,7 @@ use slide 57 as a guide
 </section>
 <section id="boba-price-full-app-means" class="slide level2">
 <h2>Boba price full app (means) 🧋</h2>
-<div class="boba-live" data-boba-tab="ci" data-boba-mode="full" data-boba-tabs="sample,means,sampling,clt,ci">
+<div class="boba-live" data-boba-tab="sample" data-boba-mode="full" data-boba-tabs="sample,means,sampling,clt,ci">
 
 </div>
 <script>
@@ -2388,14 +2393,6 @@ window.addEventListener("load", () => {
   showUpsize();
 });
 </script>
-<div class="boba-upsize-print">
-<p><strong>Boba upsize offer:</strong> each customer either accepts (1) or declines (0). Assume a population proportion <span class="math inline">\pi = 0.65</span>.</p>
-<ul>
-<li><strong>Sample:</strong> draw 5–30 customers and calculate <span class="math inline">\hat p = X/n</span>.</li>
-<li><strong>Sample proportions:</strong> compare successive draws and their estimated <span class="math inline">\mathrm{SE}(\hat p) = \sqrt{\hat p(1-\hat p)/n}</span>.</li>
-<li><strong>CLT:</strong> vary <span class="math inline">\pi</span> and <span class="math inline">n</span>; inspect the Bernoulli outcomes and the exact sampling distribution of <span class="math inline">\hat p</span>. Check <span class="math inline">n\pi \geq 5</span> and <span class="math inline">n(1-\pi) \geq 5</span> before using a Normal approximation.</li>
-</ul>
-</div>
 <style>
 .boba-upsize-print {display:none;}
 .boba-upsize-live {height:580px;}

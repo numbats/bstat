@@ -2384,7 +2384,7 @@
     "href": "week3/slides.html#calculating-a-ci---z-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - Z distribution - You try ✏️",
-    "text": "Calculating a CI - Z distribution - You try ✏️\n\n \n\nAre you being short-changed on your fries?\n\nA fast-food chain claims an average serving weight of 115 g for its medium fries.\nAssume the population SD is known from quality control records to be 8 g.\nA random sample of n=40 servings has a mean weight \\bar x of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\n\n\nIn Excel\n\nEnter the sample mean 112, population SD 8 and sample size 40.\nCalculate the standard error with =8/SQRT(40).\nFind z^* with =NORM.S.INV(0.975).\nUse =112-NORM.S.INV(0.975)*8/SQRT(40) and =112+NORM.S.INV(0.975)*8/SQRT(40) for the limits.\n\n\n\n\n\n\n\n\nSolution\n\n\n\\text{SE}=8/\\sqrt{40}\\approx 1.26 and z^*\\approx 1.96, so the 95% CI is 112\\pm 1.96(8/\\sqrt{40})=\\boxed{(109.52,\\ 114.48)\\text{ g}}. The 115 g target is outside this interval, suggesting the mean serving weight is below target."
+    "text": "Calculating a CI - Z distribution - You try ✏️\n\n \n\nAre you being short-changed on your fries?\n\nA fast-food chain claims an average serving weight of 115 g for its medium fries.\nAssume the population SD is known from quality control records to be 8 g.\nA random sample of n=40 servings has a mean weight \\bar x of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\n\n\n\nIn Excel\n\nEnter the sample mean 112, population SD 8 and sample size 40.\nCalculate the standard error with =8/SQRT(40).\nFind z^* with =NORM.S.INV(0.975).\nUse =112-NORM.S.INV(0.975)*8/SQRT(40) and =112+NORM.S.INV(0.975)*8/SQRT(40) for the limits.\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\\text{SE}=8/\\sqrt{40}\\approx 1.26 and z^*\\approx 1.96, so the 95% CI is 112\\pm 1.96(8/\\sqrt{40})=\\boxed{(109.52,\\ 114.48)\\text{ g}}. The 115 g target is outside this interval, suggesting the mean serving weight is below target."
   },
   {
     "objectID": "week3/slides.html#different-levels-of-confidence",
@@ -2419,7 +2419,7 @@
     "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me-1",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - Watch me 👀",
-    "text": "Calculating a CI - t distribution - Watch me 👀\n\nFor the 16 lunchtime orders, \\bar{x}=7.5 minutes and s=2.4 minutes.\n\n\n\n\nUse t: \\sigma is unknown, and the waiting times are approximately normal. Degrees of freedom: n-1=15.\nStandard error: \\widehat{SE}=s/\\sqrt{n}=2.4/\\sqrt{16}=0.6 minutes.\nCritical value: For a 90% CI, leave 5% in each tail. t^*=t_{0.95,15}\\approx1.753.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=7.5\\pm1.753(0.6).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nThe 90% CI is 7.5\\pm1.753(0.6)=\\boxed{(6.45,\\ 8.55)\\text{ minutes}}. We are 90% confident that the population mean lunchtime wait is between 6.45 and 8.55 minutes.\nIn Excel: =T.INV(0.95,15) gives t^*; use =7.5-T.INV(0.95,15)*2.4/SQRT(16) and =7.5+T.INV(0.95,15)*2.4/SQRT(16) for the limits."
+    "text": "Calculating a CI - t distribution - Watch me 👀\n\nFor the 16 lunchtime orders, \\bar{x}=7.5 minutes and s=2.4 minutes.\n\n\n\n\n\nUse t: \\sigma is unknown, and the waiting times are approximately normal. Degrees of freedom: n-1=15.\nStandard error: \\widehat{SE}=s/\\sqrt{n}=2.4/\\sqrt{16}=0.6 minutes.\nCritical value: For a 90% CI, leave 5% in each tail. t^*=t_{0.95,15}\\approx1.753.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=7.5\\pm1.753(0.6).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nThe 90% CI is 7.5\\pm1.753(0.6)=\\boxed{(6.45,\\ 8.55)\\text{ minutes}}. We are 90% confident that the population mean lunchtime wait is between 6.45 and 8.55 minutes.\nIn Excel: =T.INV(0.95,15) gives t^*; use =7.5-T.INV(0.95,15)*2.4/SQRT(16) and =7.5+T.INV(0.95,15)*2.4/SQRT(16) for the limits."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
@@ -2440,7 +2440,7 @@
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^* = NORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n\\mathrm{SE}=\\dfrac{s}{\\sqrt n} t^* = T.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^* = NORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n\\mathrm{SE}=\\dfrac{s}{\\sqrt n}\nt^* = T.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
   },
   {
     "objectID": "week3/slides.html#proportion-data",
@@ -2538,7 +2538,7 @@
     "href": "week3/slides.html#boba-upsize-full-app-proportion",
     "title": "Sampling and estimation",
     "section": "Boba upsize full app (proportion) 🧋",
-    "text": "Boba upsize full app (proportion) 🧋\n\n\n\n\n\n\n\nBoba upsize offer: each customer either accepts (1) or declines (0). Assume a population proportion \\pi = 0.65.\n\nSample: draw 5–30 customers and calculate \\hat p = X/n.\nSample proportions: compare successive draws and their estimated \\mathrm{SE}(\\hat p) = \\sqrt{\\hat p(1-\\hat p)/n}.\nCLT: vary \\pi and n; inspect the Bernoulli outcomes and the exact sampling distribution of \\hat p. Check n\\pi \\geq 5 and n(1-\\pi) \\geq 5 before using a Normal approximation."
+    "text": "Boba upsize full app (proportion) 🧋"
   },
   {
     "objectID": "week4/reading/index.html",
