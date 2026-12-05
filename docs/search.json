@@ -2328,7 +2328,7 @@
     "href": "week3/slides.html#clt-in-practice---watch-me-1",
     "title": "Sampling and estimation",
     "section": "CLT in practice - Watch me 👀",
-    "text": "CLT in practice - Watch me 👀\n\n\nWhat is the chance that 65 transactions average below $8?\nThe CLT gives \\bar X\\approx\\mathcal{N}(9,3/\\sqrt{65}) because\n\\mathrm{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}=\\frac{3}{\\sqrt{65}}\\approx0.3721.\nStandardise: z=(8-9)/0.3721\\approx-2.69.\nP(\\bar X&lt;8)\\approx P(Z&lt;-2.69)\\approx0.0036.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.DIST(8,9,3/SQRT(65),TRUE) gives 0.0036. By the CLT approximation, about 0.36% of random samples of 65 transactions would average below $8."
+    "text": "CLT in practice - Watch me 👀\n\n\nWhat is the chance that 65 transactions average below $8?\n\n1. Invoke the CLT\nAlthough individual transaction amounts are right-skewed, our sample size is sufficiently large (n=65) to approximate the sampling distribution with a Normal distribution.\n2. Calculate our standard error \n\\mathrm{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}\n=\\frac{3}{\\sqrt{65}}\\approx0.3721\n\n3. Establish our sampling distribution \n\\bar X\\overset{\\text{approx.}}{\\sim}\\mathcal N(9,0.3721)\n\n\n\n\n\n\n\n\n\n\n\n\n\n4. Calculate the shaded area in Excel\nFind (P(\\bar X&lt;8)).\n=NORM.DIST(8,9,3/SQRT(65),TRUE)\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.DIST(8,9,3/SQRT(65),TRUE) gives 0.0036. By the CLT approximation, about 0.36% of random samples of 65 transactions would average below $8."
   },
   {
     "objectID": "week3/slides.html#clt-in-practice---you-try",
@@ -2342,7 +2342,7 @@
     "href": "week3/slides.html#clt-in-practice---you-try-1",
     "title": "Sampling and estimation",
     "section": "CLT in practice - You try ✏️",
-    "text": "CLT in practice - You try ✏️\n\n\n\nWhat is the chance that 36 customers average above 9?\nThe CLT gives \\bar X\\approx\\mathcal{N}(8.5,1.5/\\sqrt{36}).\n\\mathrm{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}=\\frac{1.5}{\\sqrt{36}}=0.25.\nStandardise: z=(9-8.5)/0.25=2.\nP(\\bar X&gt;9)\\approx P(Z&gt;2)=0.0228.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =1-NORM.DIST(9,8.5,1.5/SQRT(36),TRUE) gives 0.0228. By the CLT approximation, about 2.28% of random samples of 36 customers would average above 9."
+    "text": "CLT in practice - You try ✏️\n\n\nWhat is the chance that 36 customers average above 9?\n\n1. Invoke the CLT\nAlthough individual ratings are left-skewed, our sample size is sufficiently large (n=36) to approximate the sampling distribution with a Normal distribution.\n2. Calculate our standard error \n\\mathrm{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}\n=\\frac{1.5}{\\sqrt{36}}=0.25\n\n3. Establish our sampling distribution \n\\bar X\\overset{\\text{approx.}}{\\sim}\\mathcal N(8.5,0.25)\n\n\n\n\n\n\n\n\n\n\n\n\n\n4. Calculate the shaded area in Excel\nFind P(\\bar X&gt;9) by subtracting the area to the left of 9 from 1.\n=1-NORM.DIST(9,8.5,1.5/SQRT(36),TRUE)\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =1-NORM.DIST(9,8.5,1.5/SQRT(36),TRUE) gives 0.0228. By the CLT approximation, about 2.28% of random samples of 36 customers would average above 9."
   },
   {
     "objectID": "week3/slides.html#boba-sales-1",

@@ -743,10 +743,17 @@ The manager considers a <strong>sample mean below <span class="math inline">\$8<
 <div class="columns">
 <div class="column" style="width:49%;">
 <p><strong>What is the chance that 65 transactions average below $8?</strong></p>
-<p>The CLT gives <span class="math inline">\bar X\approx\mathcal{N}(9,3/\sqrt{65})</span> because</p>
-<p><span class="math display">\mathrm{SE}(\bar X)=\frac{\sigma}{\sqrt n}=\frac{3}{\sqrt{65}}\approx0.3721.</span></p>
-<p>Standardise: <span class="math inline">z=(8-9)/0.3721\approx-2.69</span>.</p>
-<p><span class="math display">P(\bar X&lt;8)\approx P(Z&lt;-2.69)\approx0.0036.</span></p>
+<div style="font-size:0.7em">
+<p><strong>1. Invoke the CLT</strong></p>
+<p>Although individual transaction amounts are right-skewed, our sample size is sufficiently large (<span class="math inline">n=65</span>) to approximate the sampling distribution with a Normal distribution.</p>
+<p><strong>2. Calculate our standard error</strong> <span class="math display">
+\mathrm{SE}(\bar X)=\frac{\sigma}{\sqrt n}
+=\frac{3}{\sqrt{65}}\approx0.3721
+</span></p>
+<p><strong>3. Establish our sampling distribution</strong> <span class="math display">
+\bar X\overset{\text{approx.}}{\sim}\mathcal N(9,0.3721)
+</span></p>
+</div>
 </div><div class="column" style="width:51%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -756,6 +763,11 @@ The manager considers a <strong>sample mean below <span class="math inline">\$8<
 </figure>
 </div>
 </div>
+</div>
+<div style="font-size:0.7em">
+<p><strong>4. Calculate the shaded area in Excel</strong></p>
+<p>Find <span class="math inline">(P(\bar X&lt;8))</span>.</p>
+<p><code>=NORM.DIST(8,9,3/SQRT(65),TRUE)</code></p>
 </div>
 </div><div class="fragment" style="font-size: 1em;">
 <div class="callout callout-tip callout-titled callout-style-default">
@@ -830,29 +842,34 @@ The marketing team wants an <strong>average rating above 9</strong> before launc
 </section>
 <section id="clt-in-practice---you-try-1" class="slide level2 smaller">
 <h2>CLT in practice - You try ✏️</h2>
-<!--
-- Density plot Z showing region of interest
-- Show working out of SE and x to Z
-- Show formula P(\bar X>=8.5) =P(Z>=?)
-- Excel Solution in call out tip ## Tip  =NORM.DIST(8, 9, 3/SQRT(36), TRUE)
-- Follow slide 25 as a guide
--->
 <div class="columns">
 <div class="column" style="width:49%;">
 <p><strong>What is the chance that 36 customers average above 9?</strong></p>
-<p>The CLT gives <span class="math inline">\bar X\approx\mathcal{N}(8.5,1.5/\sqrt{36})</span>.</p>
-<p><span class="math display">\mathrm{SE}(\bar X)=\frac{\sigma}{\sqrt n}=\frac{1.5}{\sqrt{36}}=0.25.</span></p>
-<p>Standardise: <span class="math inline">z=(9-8.5)/0.25=2</span>.</p>
-<p><span class="math display">P(\bar X&gt;9)\approx P(Z&gt;2)=0.0228.</span></p>
+<div style="font-size:0.7em">
+<p><strong>1. Invoke the CLT</strong></p>
+<p>Although individual ratings are left-skewed, our sample size is sufficiently large (<span class="math inline">n=36</span>) to approximate the sampling distribution with a Normal distribution.</p>
+<p><strong>2. Calculate our standard error</strong> <span class="math display">
+\mathrm{SE}(\bar X)=\frac{\sigma}{\sqrt n}
+=\frac{1.5}{\sqrt{36}}=0.25
+</span></p>
+<p><strong>3. Establish our sampling distribution</strong> <span class="math display">
+\bar X\overset{\text{approx.}}{\sim}\mathcal N(8.5,0.25)
+</span></p>
+</div>
 </div><div class="column" style="width:51%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" alt="Standard Normal density with the small right-tail area beyond z equals 2 shaded dark blue." width="508"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-18-1.png" class="quarto-figure quarto-figure-center" alt="Normal approximation for the mean rating of 36 customers. The small area to the right of 9 is shaded dark blue; the distribution is centred at 8.5." width="508"></p>
 </figure>
 </div>
 </div>
+</div>
+<div style="font-size:0.7em">
+<p><strong>4. Calculate the shaded area in Excel</strong></p>
+<p>Find <span class="math inline">P(\bar X&gt;9)</span> by subtracting the area to the left of 9 from 1.</p>
+<p><code>=1-NORM.DIST(9,8.5,1.5/SQRT(36),TRUE)</code></p>
 </div>
 </div><div class="fragment" style="font-size: 1em;">
 <div class="callout callout-tip callout-titled callout-style-default">
