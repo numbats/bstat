@@ -1872,22 +1872,8 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </section>
 <section id="do-we-know-the-population-parameter" class="slide level2 smaller">
 <h2>Do we know the population parameter?</h2>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Tip</strong></p>
-</div>
-<div class="callout-content">
-<ul>
-<li>For a <strong>sample mean</strong>, the population SD <span class="math inline">\sigma</span> determines the standard error.</li>
-<li>For a <strong>sample proportion</strong>, the population proportion <span class="math inline">\pi</span> determines it.</li>
-</ul>
-</div>
-</div>
-</div>
+<div class="columns">
+<div class="column">
 <div style="font-size: 0.82em;">
 <table class="caption-top">
 <colgroup>
@@ -1904,27 +1890,43 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Population parameter</strong></td>
+<td style="text-align: left;"><strong>Unknown population parameter</strong></td>
 <td style="text-align: center;"><span class="math inline">\mu</span></td>
 <td style="text-align: center;"><span class="math inline">\pi</span></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Population SD</strong></td>
-<td style="text-align: center;"><span class="math inline">\sigma</span></td>
-<td style="text-align: center;"><span class="math inline">\sqrt{\pi(1-\pi)}</span></td>
+<td style="text-align: left;"><strong>Sample estimate</strong></td>
+<td style="text-align: center;"><span class="math inline">\bar x</span></td>
+<td style="text-align: center;"><span class="math inline">\hat p</span></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Standard Error</strong> <span class="math inline">\text{SE}</span></td>
-<td style="text-align: center;"><span class="math inline">\displaystyle\frac{\sigma}{\sqrt n}</span></td>
-<td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\pi(1-\pi)}{n}}</span></td>
-</tr>
-<tr class="even">
 <td style="text-align: left;"><strong>Estimated SE</strong> <span class="math inline">\widehat{\text{SE}}</span></td>
 <td style="text-align: center;"><span class="math inline">\displaystyle\frac{s}{\sqrt n}</span></td>
 <td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}</span></td>
 </tr>
 </tbody>
 </table>
+</div>
+</div><div class="column">
+<p>Our sample of <span class="math inline">n=30</span> customers: 20 recommends our store 🧋</p>
+<p><span class="math display">
+\hat p=\frac{20}{30}=0.667
+</span> <span class="math display">
+\widehat{SE}=\sqrt{\frac{0.667(1-0.667)}{30}} \approx0.086
+</span>$$</p>
+</div></div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<p>Just as we use the <strong>sample SD</strong> (<span class="math inline">s</span>) to estimate uncertainty about a mean, we use the <strong>sample proportion</strong> (<span class="math inline">\hat p</span>) to estimate uncertainty about a proportion.</p>
+</div>
+</div>
 </div>
 <!--
 - Table of mean and proportion as cols
@@ -1934,6 +1936,32 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </section>
 <section id="ci-for-a-proportion" class="slide level2">
 <h2>CI for a proportion</h2>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p>With a sufficiently large random sample, the sampling distribution of sample proportions is <strong>approximately normal</strong>.</p>
+</div>
+</div>
+</div>
+<div class="columns">
+<div class="column">
+<p>So far:</p>
+<p>We’ve learned that estimating an <strong>unknown population SD</strong> leads us to the t-distribution for <strong>means</strong>.</p>
+<p>But does estimating the SE of a proportion also mean we need <span class="math inline">t</span>? 😏<br>
+</p>
+<p>Remember the <span class="math inline">Z</span> distribution?</p>
+<p><span class="math display">
+Z = \frac{\text{Value} - \text{Mean}}{SD} = \frac{\hat P-\pi}{\sqrt{\pi(1-\pi)/n}}
+</span></p>
+</div><div class="column">
+
+</div></div>
 <ul>
 <li>Recall for means the general anatomy of a CI</li>
 <li>Recall for means we use Z and t if the SD is unknown</li>
