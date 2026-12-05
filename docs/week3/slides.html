@@ -1254,8 +1254,12 @@ Our population SD <span class="math inline">\sigma</span> = $3<br>
 </section>
 <section id="calculating-a-ci---z-distribution---you-try" class="slide level2 smaller ci-calculation">
 <h2>Calculating a CI - Z distribution - You try ✏️</h2>
+<countdown-timer id="introductions-timer" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
 <div style="font-size: 0.80em;">
-<p><strong>Are you being short-changed on your fries?</strong><br> A fast-food chain claims an average serving weight of 115 g for its medium fries.<br>
+<p><strong>Are you being short-changed on your fries?</strong><br>
+<br>
+A fast-food chain claims an average serving weight of 115 g for its medium fries.<br>
 Assume the population SD is known from quality control records to be <strong>8 g.</strong><br>
 A random sample of <span class="math inline">n=40</span> servings has a mean weight <span class="math inline">\bar x</span> of 112 g.</p>
 <p><strong>Construct a 95% confidence interval for the population mean serving weight of medium fries.</strong></p>
@@ -1269,17 +1273,6 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <li>Find <span class="math inline">z^*</span> with <code>=NORM.S.INV(0.975)</code>.</li>
 <li>Use <code>=112-NORM.S.INV(0.975)*8/SQRT(40)</code> and <code>=112+NORM.S.INV(0.975)*8/SQRT(40)</code> for the limits.</li>
 </ol>
-</div><div class="column" style="width:48%;">
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-29-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at 112 grams. The 95% interval from 109.52 to 114.48 grams is shaded blue; the 115-gram target is marked outside it."></p>
-</figure>
-</div>
-</div>
-</div>
-</div></div>
 <div style="font-size: 0.72em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
@@ -1295,16 +1288,48 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div>
+</div><div class="column" style="width:48%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-29-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Normal curve illustrating a confidence interval centred at 112 grams. The 95% interval from 109.52 to 114.48 grams is shaded blue; the 115-gram target is marked outside it."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 <!-- Discussion: Is 115 g consistent with our interval estimate? What might this mean for customers and the business? -->
 </section>
 <section id="different-levels-of-confidence" class="slide level2">
 <h2>Different levels of confidence</h2>
 <p>Why don’t analysts use 99.9% confidence intervals for everything?</p>
+<div class="columns">
+<div class="column">
+<div style="font-size: 0.85em;">
 <!-- - Interval plot to compare 90%, 95%, 99% -->
 <!-- - Assume saming size stays the same -->
-<p>For the <strong>same fries sample</strong> (<span class="math inline">\bar{x}=112</span> g, <span class="math inline">\sigma=8</span> g, <span class="math inline">n=40</span>), the standard error stays at <span class="math inline">8/\sqrt{40}\approx1.26</span> g. Only the critical value changes.</p>
-
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-30-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="Three confidence intervals centred at 112 grams for the same sample of 40 servings, with each mean point matching its interval colour. Blue darkens from the 90% interval, 109.92 to 114.08 grams, through the 95% interval, 109.52 to 114.48 grams, to the Monash blue 99% interval, 108.74 to 115.26 grams."><div style="font-size: 0.78em;">
+<ul>
+<li>For the <strong>fries sample</strong> (<span class="math inline">\bar{x}=112</span> g, <span class="math inline">\sigma=8</span> g, <span class="math inline">n=40</span>)</li>
+<li>The SE stays at <span class="math inline">8/\sqrt{40}\approx1.26</span> g.</li>
+<li><strong>Only the critical value changes</strong></li>
+</ul>
+</div>
+</div><div class="column">
+<p><br>
+<br>
+</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-30-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Three confidence intervals centred at 112 grams for the same sample of 40 servings, with each mean point matching its interval colour. Blue darkens from the 90% interval, 109.92 to 114.08 grams, through the 95% interval, 109.52 to 114.48 grams, to the Monash blue 99% interval, 108.74 to 115.26 grams."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<div style="font-size: 0.78em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1314,8 +1339,8 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
+<p>Tradeoff between confidence and precision</p>
 <ul>
-<li>There is a tradeoff between confidence and precision</li>
 <li>The higher the confidence level, the wider the interval becomes.</li>
 <li>This makes estimates less precise and potentially less useful for decision-making.</li>
 </ul>
@@ -1478,7 +1503,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div>
-<p><span class="math inline">t=0</span> means <span class="math inline">\bar{x}=\mu</span>; the population mean <span class="math inline">\mu</span> is <strong>unknown</strong>.</p>
+<p>The population mean <span class="math inline">\mu</span> and <span class="math inline">\sigma</span> is <strong>unknown</strong>.</p>
 </div><div class="column" style="width:48%;">
 <table class="caption-top">
 <thead>
@@ -1509,7 +1534,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <td style="text-align: right;">90%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CI to construct</td>
+<td style="text-align: left;">CI</td>
 <td style="text-align: right;"><span class="math inline">\bar{x}\pm t^*\dfrac{s}{\sqrt n}</span></td>
 </tr>
 </tbody>
@@ -1523,10 +1548,12 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - Follow slide  as guide
 -->
 </section>
-<section id="calculating-a-ci---t-distribution---watch-me-1" class="slide level2 smaller">
+<section id="calculating-a-ci---t-distribution---watch-me-1" class="slide level2 ci-calculation">
 <h2>Calculating a CI - t distribution - Watch me 👀</h2>
+<div style="font-size: 0.70em;">
 <p>For the 16 lunchtime orders, <span class="math inline">\bar{x}=7.5</span> minutes and <span class="math inline">s=2.4</span> minutes.</p>
-<div class="columns" style="font-size: 0.75em;">
+</div>
+<div class="columns" style="font-size: 0.70em;">
 <div class="column" style="width:52%;">
 <ol type="1">
 <li><strong>Use <span class="math inline">t</span>:</strong> <span class="math inline">\sigma</span> is unknown, and the waiting times are approximately normal. Degrees of freedom: <span class="math inline">n-1=15</span>.</li>
@@ -1545,7 +1572,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div></div>
-<div style="font-size: 0.73em;">
+<div style="font-size: 0.9em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1579,7 +1606,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
  </countdown-timer>
 <p><strong>How much should you pay for a Harry Styles concert ticket?</strong></p>
 <p>You randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.</p>
-<div class="columns" style="font-size: 0.77em;">
+<div class="columns" style="font-size: 0.70em;">
 <div class="column" style="width:52%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1590,7 +1617,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div>
-<p><span class="math inline">t=0</span> corresponds to <span class="math inline">\bar{x}=\mu</span>; the population mean <span class="math inline">\mu</span> is <strong>unknown</strong>.</p>
+<p>The population mean <span class="math inline">\mu</span> and <span class="math inline">\sigma</span> is <strong>unknown</strong>.</p>
 </div><div class="column" style="width:48%;">
 <table class="caption-top">
 <thead>
@@ -1621,7 +1648,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <td style="text-align: right;">95%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CI to construct</td>
+<td style="text-align: left;">CI</td>
 <td style="text-align: right;"><span class="math inline">\bar{x}\pm t^*\dfrac{s}{\sqrt n}</span></td>
 </tr>
 </tbody>
@@ -1635,9 +1662,11 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 - Follow slide 24 as guide
 -->
 </section>
-<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2 smaller">
+<section id="calculating-a-ci---t-distribution---you-try-1" class="slide level2 smaller ci-calculation">
 <h2>Calculating a CI - t distribution - You try ✏️</h2>
+<div style="font-size: 0.70em;">
 <p>For the 10 GA listings, <span class="math inline">\bar{x}=\text{AUD }184.40</span> and <span class="math inline">s=\text{AUD }79.98</span>.</p>
+</div>
 <div class="columns" style="font-size: 0.75em;">
 <div class="column" style="width:52%;">
 <ol type="1">
@@ -1667,7 +1696,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
-<p>Using the unrounded values, the <strong>95% CI is AUD 127.19 to AUD 241.61</strong>. We are 95% confident that the population mean resale price of a GA ticket lies in this interval.</p>
+<p>Using the unrounded values, the 95% CI is <span class="math inline">\boxed{(\text{AUD }127.19,\ \text{AUD }241.61)}</span>. We are 95% confident that the population mean resale price of a GA ticket lies in this interval.</p>
 <p><strong>In Excel:</strong> <code>=T.INV(0.975,9)</code> gives <span class="math inline">t^*</span>; use <code>=184.4-T.INV(0.975,9)*79.98/SQRT(10)</code> and <code>=184.4+T.INV(0.975,9)*79.98/SQRT(10)</code> for the limits.</p>
 </div>
 </div>
@@ -1718,12 +1747,12 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="ci-node ci-step">
 <p><strong>Use <span class="math inline">Z</span></strong><br>
 <span class="math inline">\mathrm{SE}=\dfrac{\sigma}{\sqrt n}</span><br>
-$z^* = $<code>NORM.S.INV(1 - α/2)</code><br>
+<span class="math inline">z^* =</span> <code>NORM.S.INV(1 - α/2)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm z^*\mathrm{SE}</span></p>
 </div>
 <div class="ci-node ci-step">
 <p><strong>Use <span class="math inline">t</span></strong><br>
-$= <span class="math inline">t^*</span> =<code>T.INV(1 - α/2, df)</code><br>
+<span class="math inline">\mathrm{SE}=\dfrac{s}{\sqrt n}</span> <span class="math inline">t^* =</span> <code>T.INV(1 - α/2, df)</code><br>
 <span class="math inline">\mathrm{CI}:\ \bar x\pm t^*\mathrm{SE}</span></p>
 </div>
 </div>
@@ -1811,7 +1840,8 @@ $= <span class="math inline">t^*</span> =<code>T.INV(1 - α/2, df)</code><br>
 </tr>
 </tbody>
 </table>
-<p><strong>Example:</strong> If 12 of 50 sampled CEOs are women, <span class="math inline">\hat{p}=12/50=0.24</span> estimates <span class="math inline">\pi</span>.</p>
+<p><br>
+<strong>Example:</strong> If 12 of 50 sampled CEOs are women, <span class="math inline">\hat{p}=12/50=0.24</span> estimates <span class="math inline">\pi</span>.</p>
 </div>
 <!--
 - Table of mean and propoortion statistics
@@ -2093,7 +2123,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <p><strong>Critical value:</strong> <code>=NORM.S.INV(0.975)</code> <span class="math inline">\approx1.96</span>.</p>
 <p><strong>95% confidence interval:</strong> <span class="math display">
 \hat p\pm z^*\widehat{SE}=0.23\pm1.96(0.02976)
-=(0.1717,\;0.2883)
+=\boxed{(0.1717,\;0.2883)}
 </span> Excel lower/upper limits:<br>
 <code>=0.23-NORM.S.INV(0.975)*SQRT(0.23*0.77/200)</code><br>
 <code>=0.23+NORM.S.INV(0.975)*SQRT(0.23*0.77/200)</code></p>
@@ -2186,7 +2216,7 @@ use slide 57 as a guide
 <p><strong>Critical value:</strong> <code>=NORM.S.INV(0.95)</code> <span class="math inline">\approx1.645</span>.</p>
 <p><strong>90% confidence interval:</strong> <span class="math display">
 \hat p\pm z^*\widehat{SE}=0.62\pm1.645(0.03963)
-=(0.5548,\;0.6852)
+=\boxed{(0.5548,\;0.6852)}
 </span> Excel lower/upper limits:<br>
 <code>=0.62-NORM.S.INV(0.95)*SQRT(0.62*0.38/150)</code><br>
 <code>=0.62+NORM.S.INV(0.95)*SQRT(0.62*0.38/150)</code></p>

@@ -347,7 +347,7 @@
     "href": "week8/slides.html#source-page-027",
     "title": "Integrated business case, communication and revision",
     "section": "",
-    "text": "Question 4_solutions\n\nObtain a 90% confidence interval for the true proportion of Australian households that claim to have made lifestyle changes due to escalating energy prices. Since np=180*0.35=63 and n(1-p)=180(1-0.35) = 117 are both &gt;5, the normal approximation is reasonable. \n0.35 – 1.645 * 0.03555 &lt; \\pi{} &lt; 0.35 + 1.645 * 0.03555\n \n0.2915 &lt; \\pi{} &lt; 0.40848\n We are 90% confident that the true proportion of households who have made the change to lifestyle due to increasing energy prices is estimated to lie, on average between 29.15% and 40.85%\n\nSource: Workshop8_solutions.pdf, page 27\n\nVisual from source page 27."
+    "text": "Question 4_solutions\n\nObtain a 90% confidence interval for the true proportion of Australian households that claim to have made lifestyle changes due to escalating energy prices. Since np=180*0.35=63 and n(1-p)=180(1-0.35) = 117 are both &gt;5, the normal approximation is reasonable. \n0.35 – 1.645 * 0.03555 &lt; \\pi{} &lt; 0.35 + 1.645 * 0.03555\n \n\\boxed{(0.2915,\\;0.40848)}\n We are 90% confident that the true proportion of households who have made the change to lifestyle due to increasing energy prices is estimated to lie, on average between 29.15% and 40.85%\n\nSource: Workshop8_solutions.pdf, page 27\n\nVisual from source page 27."
   },
   {
     "objectID": "week8/slides.html#source-page-028",
@@ -823,7 +823,7 @@
     "href": "week6/slides.html#tut-source-page-013",
     "title": "Multiple regression and model evaluation",
     "section": "Worked solution: number of classes",
-    "text": "Worked solution: number of classes\nThe multiple-regression output estimates the No_classes slope at about 2.400 minutes per class.\nHolding waiting time fixed, one more class is associated with about 2.4 minutes more travel time on average.\nThe source’s 95% confidence interval is approximately -0.138 to 4.939 minutes. Because it includes zero, the two-sided 5% test does not find strong evidence of a nonzero conditional slope.\nSource: ETF1100 Week 9 tutorial solutions, page 13."
+    "text": "Worked solution: number of classes\nThe multiple-regression output estimates the No_classes slope at about 2.400 minutes per class.\nHolding waiting time fixed, one more class is associated with about 2.4 minutes more travel time on average.\nThe source’s 95% confidence interval is approximately \\boxed{(-0.138,\\ 4.939)\\text{ minutes}}. Because it includes zero, the two-sided 5% test does not find strong evidence of a nonzero conditional slope.\nSource: ETF1100 Week 9 tutorial solutions, page 13."
   },
   {
     "objectID": "week6/slides.html#tut-source-page-014",
@@ -2384,14 +2384,14 @@
     "href": "week3/slides.html#calculating-a-ci---z-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - Z distribution - You try ✏️",
-    "text": "Calculating a CI - Z distribution - You try ✏️\n\nAre you being short-changed on your fries? A fast-food chain claims an average serving weight of 115 g for its medium fries.\nAssume the population SD is known from quality control records to be 8 g.\nA random sample of n=40 servings has a mean weight \\bar x of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\n\n\nIn Excel\n\nEnter the sample mean 112, population SD 8 and sample size 40.\nCalculate the standard error with =8/SQRT(40).\nFind z^* with =NORM.S.INV(0.975).\nUse =112-NORM.S.INV(0.975)*8/SQRT(40) and =112+NORM.S.INV(0.975)*8/SQRT(40) for the limits.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\\text{SE}=8/\\sqrt{40}\\approx 1.26 and z^*\\approx 1.96, so the 95% CI is 112\\pm 1.96(8/\\sqrt{40})=\\boxed{(109.52,\\ 114.48)\\text{ g}}. The 115 g target is outside this interval, suggesting the mean serving weight is below target."
+    "text": "Calculating a CI - Z distribution - You try ✏️\n\n \n\nAre you being short-changed on your fries?\n\nA fast-food chain claims an average serving weight of 115 g for its medium fries.\nAssume the population SD is known from quality control records to be 8 g.\nA random sample of n=40 servings has a mean weight \\bar x of 112 g.\nConstruct a 95% confidence interval for the population mean serving weight of medium fries.\n\n\n\nIn Excel\n\nEnter the sample mean 112, population SD 8 and sample size 40.\nCalculate the standard error with =8/SQRT(40).\nFind z^* with =NORM.S.INV(0.975).\nUse =112-NORM.S.INV(0.975)*8/SQRT(40) and =112+NORM.S.INV(0.975)*8/SQRT(40) for the limits.\n\n\n\n\n\n\n\n\nSolution\n\n\n\\text{SE}=8/\\sqrt{40}\\approx 1.26 and z^*\\approx 1.96, so the 95% CI is 112\\pm 1.96(8/\\sqrt{40})=\\boxed{(109.52,\\ 114.48)\\text{ g}}. The 115 g target is outside this interval, suggesting the mean serving weight is below target."
   },
   {
     "objectID": "week3/slides.html#different-levels-of-confidence",
     "href": "week3/slides.html#different-levels-of-confidence",
     "title": "Sampling and estimation",
     "section": "Different levels of confidence",
-    "text": "Different levels of confidence\nWhy don’t analysts use 99.9% confidence intervals for everything?\n\n\nFor the same fries sample (\\bar{x}=112 g, \\sigma=8 g, n=40), the standard error stays at 8/\\sqrt{40}\\approx1.26 g. Only the critical value changes.\n\n\n\n\n\n\n\n\nTip\n\n\n\nThere is a tradeoff between confidence and precision\nThe higher the confidence level, the wider the interval becomes.\nThis makes estimates less precise and potentially less useful for decision-making."
+    "text": "Different levels of confidence\nWhy don’t analysts use 99.9% confidence intervals for everything?\n\n\n\n\n\n\nFor the fries sample (\\bar{x}=112 g, \\sigma=8 g, n=40)\nThe SE stays at 8/\\sqrt{40}\\approx1.26 g.\nOnly the critical value changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nTradeoff between confidence and precision\n\nThe higher the confidence level, the wider the interval becomes.\nThis makes estimates less precise and potentially less useful for decision-making."
   },
   {
     "objectID": "week3/slides.html#unknown-population-sd",
@@ -2412,42 +2412,42 @@
     "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - Watch me 👀",
-    "text": "Calculating a CI - t distribution - Watch me 👀\nA boba store manager wants to estimate the average lunchtime wait after receiving customer complaints. They randomly sample 16 orders and record the time from ordering to receiving a drink. Assume individual waiting times are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\nt=0 means \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n16\n\n\nMean, \\bar{x}\n7.5 minutes\n\n\nSample SD, s\n2.4 minutes\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n90%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct and interpret a 90% confidence interval for the population mean customer waiting time."
+    "text": "Calculating a CI - t distribution - Watch me 👀\nA boba store manager wants to estimate the average lunchtime wait after receiving customer complaints. They randomly sample 16 orders and record the time from ordering to receiving a drink. Assume individual waiting times are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\nThe population mean \\mu and \\sigma is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n16\n\n\nMean, \\bar{x}\n7.5 minutes\n\n\nSample SD, s\n2.4 minutes\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n90%\n\n\nCI\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct and interpret a 90% confidence interval for the population mean customer waiting time."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---watch-me-1",
     "href": "week3/slides.html#calculating-a-ci---t-distribution---watch-me-1",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - Watch me 👀",
-    "text": "Calculating a CI - t distribution - Watch me 👀\nFor the 16 lunchtime orders, \\bar{x}=7.5 minutes and s=2.4 minutes.\n\n\n\nUse t: \\sigma is unknown, and the waiting times are approximately normal. Degrees of freedom: n-1=15.\nStandard error: \\widehat{SE}=s/\\sqrt{n}=2.4/\\sqrt{16}=0.6 minutes.\nCritical value: For a 90% CI, leave 5% in each tail. t^*=t_{0.95,15}\\approx1.753.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=7.5\\pm1.753(0.6).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nThe 90% CI is 7.5\\pm1.753(0.6)=\\boxed{(6.45,\\ 8.55)\\text{ minutes}}. We are 90% confident that the population mean lunchtime wait is between 6.45 and 8.55 minutes.\nIn Excel: =T.INV(0.95,15) gives t^*; use =7.5-T.INV(0.95,15)*2.4/SQRT(16) and =7.5+T.INV(0.95,15)*2.4/SQRT(16) for the limits."
+    "text": "Calculating a CI - t distribution - Watch me 👀\n\nFor the 16 lunchtime orders, \\bar{x}=7.5 minutes and s=2.4 minutes.\n\n\n\n\nUse t: \\sigma is unknown, and the waiting times are approximately normal. Degrees of freedom: n-1=15.\nStandard error: \\widehat{SE}=s/\\sqrt{n}=2.4/\\sqrt{16}=0.6 minutes.\nCritical value: For a 90% CI, leave 5% in each tail. t^*=t_{0.95,15}\\approx1.753.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=7.5\\pm1.753(0.6).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nThe 90% CI is 7.5\\pm1.753(0.6)=\\boxed{(6.45,\\ 8.55)\\text{ minutes}}. We are 90% confident that the population mean lunchtime wait is between 6.45 and 8.55 minutes.\nIn Excel: =T.INV(0.95,15) gives t^*; use =7.5-T.INV(0.95,15)*2.4/SQRT(16) and =7.5+T.INV(0.95,15)*2.4/SQRT(16) for the limits."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
     "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - You try ✏️",
-    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\nt=0 corresponds to \\bar{x}=\\mu; the population mean \\mu is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI to construct\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
+    "text": "Calculating a CI - t distribution - You try ✏️\n\n \nHow much should you pay for a Harry Styles concert ticket?\nYou randomly sample 10 resale listings for individual general admission (GA) tickets. Assume resale prices are approximately normally distributed.\n\n\n\n\n\n\n\n\n\n\n\nThe population mean \\mu and \\sigma is unknown.\n\n\n\n\nSample statistic\nValue\n\n\n\n\nSize, n\n10\n\n\nMean, \\bar{x}\nAUD 184.40\n\n\nSample SD, s\nAUD 79.98\n\n\nPopulation SD, \\sigma\nUnknown\n\n\nConfidence level\n95%\n\n\nCI\n\\bar{x}\\pm t^*\\dfrac{s}{\\sqrt n}\n\n\n\nConstruct a 95% confidence interval for the population mean resale price of a GA ticket."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---t-distribution---you-try-1",
     "href": "week3/slides.html#calculating-a-ci---t-distribution---you-try-1",
     "title": "Sampling and estimation",
     "section": "Calculating a CI - t distribution - You try ✏️",
-    "text": "Calculating a CI - t distribution - You try ✏️\nFor the 10 GA listings, \\bar{x}=\\text{AUD }184.40 and s=\\text{AUD }79.98.\n\n\n\nUse t: \\sigma is unknown and prices are assumed approximately normal. Degrees of freedom: n-1=9.\nStandard error: \\widehat{SE}=s/\\sqrt n=79.98/\\sqrt{10}\\approx25.29.\nCritical value: For a 95% CI, leave 2.5% in each tail. t^*=t_{0.975,9}\\approx2.262.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=184.40\\pm2.262(25.29).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nUsing the unrounded values, the 95% CI is AUD 127.19 to AUD 241.61. We are 95% confident that the population mean resale price of a GA ticket lies in this interval.\nIn Excel: =T.INV(0.975,9) gives t^*; use =184.4-T.INV(0.975,9)*79.98/SQRT(10) and =184.4+T.INV(0.975,9)*79.98/SQRT(10) for the limits."
+    "text": "Calculating a CI - t distribution - You try ✏️\n\nFor the 10 GA listings, \\bar{x}=\\text{AUD }184.40 and s=\\text{AUD }79.98.\n\n\n\n\nUse t: \\sigma is unknown and prices are assumed approximately normal. Degrees of freedom: n-1=9.\nStandard error: \\widehat{SE}=s/\\sqrt n=79.98/\\sqrt{10}\\approx25.29.\nCritical value: For a 95% CI, leave 2.5% in each tail. t^*=t_{0.975,9}\\approx2.262.\nInterval: \\bar{x}\\pm t^*\\widehat{SE}=184.40\\pm2.262(25.29).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nUsing the unrounded values, the 95% CI is \\boxed{(\\text{AUD }127.19,\\ \\text{AUD }241.61)}. We are 95% confident that the population mean resale price of a GA ticket lies in this interval.\nIn Excel: =T.INV(0.975,9) gives t^*; use =184.4-T.INV(0.975,9)*79.98/SQRT(10) and =184.4+T.INV(0.975,9)*79.98/SQRT(10) for the limits."
   },
   {
     "objectID": "week3/slides.html#sampling-and-ci-recap",
     "href": "week3/slides.html#sampling-and-ci-recap",
     "title": "Sampling and estimation",
     "section": "Sampling and CI recap",
-    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\n$z^* = $NORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n$= t^* =T.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
+    "text": "Sampling and CI recap\nWhich confidence interval should we use for a population mean?\n\n\n\nChoose confidence level C\n\\alpha=1-C\n\n\n\\rightarrow\n\n\nPopulation SD \\sigma known?\n\n\n\n \n\nYes No\n\n\n\nUse Z\n\\mathrm{SE}=\\dfrac{\\sigma}{\\sqrt n}\nz^* = NORM.S.INV(1 - α/2)\n\\mathrm{CI}:\\ \\bar x\\pm z^*\\mathrm{SE}\n\n\nUse t\n\\mathrm{SE}=\\dfrac{s}{\\sqrt n} t^* = T.INV(1 - α/2, df)\n\\mathrm{CI}:\\ \\bar x\\pm t^*\\mathrm{SE}\n\n\n\n\\rightarrow\n\n\nInterpret the interval for population mean \\mu\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor a small sample, check that the population is approximately normal.\nFor larger samples, the central limit theorem supports an approximately normal sampling distribution of \\bar X."
   },
   {
     "objectID": "week3/slides.html#proportion-data",
     "href": "week3/slides.html#proportion-data",
     "title": "Sampling and estimation",
     "section": "Proportion data",
-    "text": "Proportion data\n\n\nProportion data represents the share or division of an entity, expressed as a fraction, decimal or percentage\n\n\n\n\n\nSo far, we’ve seen:\nfractions/proportions/percentages/ in probability\nmeans \\mu or \\bar x e.g. price, time, rating\n\n\nWhat if we are interested in estimating the population proportion \\pi and it’s uncertainty?\n\n\n\n\n\n\nMean\nProportion\n\n\n\n\nPopulation parameter\n\\mu\n\\pi\n\n\nSample statistic\n\\bar{x}\n\\hat{p}\n\n\n\nExample: If 12 of 50 sampled CEOs are women, \\hat{p}=12/50=0.24 estimates \\pi."
+    "text": "Proportion data\n\n\nProportion data represents the share or division of an entity, expressed as a fraction, decimal or percentage\n\n\n\n\n\nSo far, we’ve seen:\nfractions/proportions/percentages/ in probability\nmeans \\mu or \\bar x e.g. price, time, rating\n\n\nWhat if we are interested in estimating the population proportion \\pi and it’s uncertainty?\n\n\n\n\n\n\nMean\nProportion\n\n\n\n\nPopulation parameter\n\\mu\n\\pi\n\n\nSample statistic\n\\bar{x}\n\\hat{p}\n\n\n\n\nExample: If 12 of 50 sampled CEOs are women, \\hat{p}=12/50=0.24 estimates \\pi."
   },
   {
     "objectID": "week3/slides.html#sampling-and-proportions",
@@ -2489,7 +2489,7 @@
     "href": "week3/slides.html#customer-who-churn-ci---watch-me-1",
     "title": "Sampling and estimation",
     "section": "Customer who churn CI - Watch me 👀",
-    "text": "Customer who churn CI - Watch me 👀\n\n\n\n\n\n\n\n\nSolution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{46}{200}=0.23.\nNormal approximation: n of \\hat p=46&gt;5 and n of (1-\\hat p)=154&gt;5\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.23(0.77)}{200}}=0.02976\n Excel: =SQRT(0.23*(1-0.23)/200)\nCritical value: =NORM.S.INV(0.975) \\approx1.96.\n95% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.23\\pm1.96(0.02976)\n=(0.1717,\\;0.2883)\n Excel lower/upper limits:\n=0.23-NORM.S.INV(0.975)*SQRT(0.23*0.77/200)\n=0.23+NORM.S.INV(0.975)*SQRT(0.23*0.77/200)\nWe are 95% confident that 17.2% to 28.8% of all loyalty members have stopped purchasing in the last 90 days."
+    "text": "Customer who churn CI - Watch me 👀\n\n\n\n\n\n\n\n\nSolution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{46}{200}=0.23.\nNormal approximation: n of \\hat p=46&gt;5 and n of (1-\\hat p)=154&gt;5\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.23(0.77)}{200}}=0.02976\n Excel: =SQRT(0.23*(1-0.23)/200)\nCritical value: =NORM.S.INV(0.975) \\approx1.96.\n95% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.23\\pm1.96(0.02976)\n=\\boxed{(0.1717,\\;0.2883)}\n Excel lower/upper limits:\n=0.23-NORM.S.INV(0.975)*SQRT(0.23*0.77/200)\n=0.23+NORM.S.INV(0.975)*SQRT(0.23*0.77/200)\nWe are 95% confident that 17.2% to 28.8% of all loyalty members have stopped purchasing in the last 90 days."
   },
   {
     "objectID": "week3/slides.html#boba-membership-program-ci---you-try",
@@ -2503,7 +2503,7 @@
     "href": "week3/slides.html#boba-membership-program-ci---you-try-1",
     "title": "Sampling and estimation",
     "section": "Boba membership program CI - You try ✏️",
-    "text": "Boba membership program CI - You try ✏️\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{93}{150}=0.62.\nNormal approximation: n\\hat p=93&gt;5 and n(1-\\hat p)=57&gt;5\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.62(0.38)}{150}}=0.03963\n Excel: =SQRT(0.62*(1-0.62)/150)\nCritical value: =NORM.S.INV(0.95) \\approx1.645.\n90% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.62\\pm1.645(0.03963)\n=(0.5548,\\;0.6852)\n Excel lower/upper limits:\n=0.62-NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\n=0.62+NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\nWe are 90% confident that 55.5% to 68.5% of all customers have signed up for the new loyalty membership program."
+    "text": "Boba membership program CI - You try ✏️\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{93}{150}=0.62.\nNormal approximation: n\\hat p=93&gt;5 and n(1-\\hat p)=57&gt;5\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.62(0.38)}{150}}=0.03963\n Excel: =SQRT(0.62*(1-0.62)/150)\nCritical value: =NORM.S.INV(0.95) \\approx1.645.\n90% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.62\\pm1.645(0.03963)\n=\\boxed{(0.5548,\\;0.6852)}\n Excel lower/upper limits:\n=0.62-NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\n=0.62+NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\nWe are 90% confident that 55.5% to 68.5% of all customers have signed up for the new loyalty membership program."
   },
   {
     "objectID": "week3/slides.html#summary",
@@ -3042,7 +3042,7 @@
     "href": "week5/slides.html#reg-source-page-028",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Interpret the slope interval",
-    "text": "Interpret the slope interval\nThe source interval corresponds to approximately AUD $920 to $1,266 per additional sqm. We are 95% confident that the population mean price increase per additional sqm lies in this range.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 28"
+    "text": "Interpret the slope interval\nThe source interval corresponds to approximately \\boxed{(\\text{AUD }920,\\ \\text{AUD }1{,}266)} per additional sqm. We are 95% confident that the population mean price increase per additional sqm lies in this range.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 28"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-029",
@@ -3098,7 +3098,7 @@
     "href": "week5/slides.html#reg-source-page-036",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Marketing: slope interval",
-    "text": "Marketing: slope interval\nThe source 95% interval for the income slope is approximately 0.277 to 0.314 dollars of spend per income dollar. Equivalently, a $1,000 increase in income is associated with $277 to $314 higher mean spend.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 36"
+    "text": "Marketing: slope interval\nThe source 95% interval for the income slope is approximately \\boxed{(0.277,\\ 0.314)} dollars of spend per income dollar. Equivalently, a $1,000 increase in income is associated with $277 to $314 higher mean spend.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 36"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-037",
