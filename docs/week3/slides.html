@@ -569,7 +569,7 @@ The <strong>total area</strong> under the curve is 1.</p>
 </div>
 </div></div>
 </section>
-<section id="moderate-purchase---watch-me" class="slide level2">
+<section id="moderate-purchase---watch-me" class="slide level2 smaller">
 <h2>Moderate purchase - Watch me 👀</h2>
 <p>What is the probability that a <strong>sample of 10</strong> customers makes a purchase between <strong>$24 and $26</strong>?<br>
 Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
@@ -596,7 +596,8 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <p>What is the probability that a <strong>sample of 10</strong> customers makes a purchase between <strong>$24 and $26</strong>?</p>
 <p>The sample mean has distribution <span class="math inline">\bar X\sim\mathcal{N}(25,8/\sqrt{10})</span>.</p>
 
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-9-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25 with standard error 8 divided by the square root of 10. The area between 24 and 26 is shaded dark blue." width="768"><div class="callout callout-tip callout-titled callout-style-default">
+<img data-src="slides_files/figure-revealjs/unnamed-chunk-9-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25 with standard error 8 divided by the square root of 10. The area between 24 and 26 is shaded dark blue." width="768"><div class="fragment">
+<div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
@@ -607,6 +608,7 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <div class="callout-content">
 <p><strong>Excel:</strong> <code>=NORM.DIST(26,25,8/SQRT(10),TRUE)-NORM.DIST(24,25,8/SQRT(10),TRUE)</code></p>
 <p>The probability is <strong>0.3074</strong>, or about <strong>30.74%</strong>.</p>
+</div>
 </div>
 </div>
 </div>
@@ -641,7 +643,8 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 </p>
 <p>For <span class="math inline">\bar X\sim\mathcal{N}(25,8/\sqrt{15})</span>, find <span class="math inline">c</span> such that <span class="math inline">P(\bar X\leq c)=0.75</span>.</p>
 
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-11-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25. Seventy-five percent of the area is shaded to the left of an unknown cutoff c, labelled c equals question mark." width="768"><div class="callout callout-tip callout-titled callout-style-default">
+<img data-src="slides_files/figure-revealjs/unnamed-chunk-11-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25. Seventy-five percent of the area is shaded to the left of an unknown cutoff c, labelled c equals question mark." width="768"><div class="fragment">
+<div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
@@ -651,6 +654,7 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 </div>
 <div class="callout-content">
 <p><strong>Excel:</strong> <code>=NORM.INV(0.75,25,8/SQRT(15))</code> gives <strong><span class="math inline">c\approx\$26.39</span></strong>.</p>
+</div>
 </div>
 </div>
 </div>
@@ -666,7 +670,8 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 -->
 <p>Because individual purchases are Normal, <span class="math inline">\bar X\sim\mathcal{N}(25,8/\sqrt{8})</span> even for <span class="math inline">n=8</span>. Find <span class="math inline">P(\bar X\leq30)</span>.</p>
 
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-12-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25 with standard error 8 divided by the square root of 8. The area to the left of 30 is shaded dark blue." width="768"><div class="callout callout-tip callout-titled callout-style-default">
+<img data-src="slides_files/figure-revealjs/unnamed-chunk-12-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Normal sampling distribution centred on 25 with standard error 8 divided by the square root of 8. The area to the left of 30 is shaded dark blue." width="768"><div class="fragment">
+<div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
@@ -677,6 +682,7 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <div class="callout-content">
 <!-- - Add solution -->
 <p><strong>Excel:</strong> <code>=NORM.DIST(30,25,8/SQRT(8),TRUE)</code> gives <strong>0.9615</strong>, or about <strong>96.15%</strong>.</p>
+</div>
 </div>
 </div>
 </div>
@@ -751,7 +757,7 @@ The manager considers a <strong>sample mean below <span class="math inline">\$8<
 </div>
 </div>
 </div>
-</div><div style="font-size: 1em;">
+</div><div class="fragment" style="font-size: 1em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -848,7 +854,7 @@ The marketing team wants an <strong>average rating above 9</strong> before launc
 </div>
 </div>
 </div>
-</div><div style="font-size: 1em;">
+</div><div class="fragment" style="font-size: 1em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1236,7 +1242,7 @@ Our population SD <span class="math inline">\sigma</span> = $3<br>
 </div>
 </div>
 </div></div>
-<div style="font-size: 0.76em;">
+<div class="fragment" style="font-size: 0.76em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1275,7 +1281,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <li>Use <code>=112-NORM.S.INV(0.975)*8/SQRT(40)</code> and <code>=112+NORM.S.INV(0.975)*8/SQRT(40)</code> for the limits.</li>
 </ol>
 </div>
-<div style="font-size: 0.8em;">
+<div class="fragment" style="font-size: 0.8em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1576,7 +1582,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div></div>
-<div style="font-size: 0.7em;">
+<div class="fragment" style="font-size: 0.7em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1690,7 +1696,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div></div>
-<div style="font-size: 0.70em;">
+<div class="fragment" style="font-size: 0.70em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2109,6 +2115,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <h2>Customer who churn CI - Watch me 👀</h2>
 <div class="columns">
 <div class="column" style="width:56%;">
+<div class="fragment">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2133,6 +2140,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <code>=0.23-NORM.S.INV(0.975)*SQRT(0.23*0.77/200)</code><br>
 <code>=0.23+NORM.S.INV(0.975)*SQRT(0.23*0.77/200)</code></p>
 <p>We are <strong>95% confident</strong> that <strong>17.2% to 28.8%</strong> of all loyalty members have stopped purchasing in the last 90 days.</p>
+</div>
 </div>
 </div>
 </div>
@@ -2202,6 +2210,7 @@ use slide 57 as a guide
 -->
 <div class="columns">
 <div class="column" style="width:56%;">
+<div class="fragment">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2226,6 +2235,7 @@ use slide 57 as a guide
 <code>=0.62-NORM.S.INV(0.95)*SQRT(0.62*0.38/150)</code><br>
 <code>=0.62+NORM.S.INV(0.95)*SQRT(0.62*0.38/150)</code></p>
 <p>We are <strong>90% confident</strong> that <strong>55.5% to 68.5%</strong> of all customers have signed up for the new loyalty membership program.</p>
+</div>
 </div>
 </div>
 </div>
