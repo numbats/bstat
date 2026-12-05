@@ -2370,7 +2370,7 @@
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2 = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
+    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nThe upper critical value = 1 - \\alpha/2 = 1 - 0.05/2 = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\nz^* \\times \\text{SE}\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
@@ -2503,14 +2503,21 @@
     "href": "week3/slides.html#boba-membership-program-ci---you-try-1",
     "title": "Sampling and estimation",
     "section": "Boba membership program CI - You try ✏️",
-    "text": "Boba membership program CI - You try ✏️\n\n\n\n\n\n\n\n\n\nWorked solution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{93}{150}=0.62.\nNormal approximation: n\\hat p=93&gt;5 and n(1-\\hat p)=57&gt;5\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.62(0.38)}{150}}=0.03963\n Excel: =SQRT(0.62*(1-0.62)/150)\nCritical value: =NORM.S.INV(0.95) \\approx1.645.\n90% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.62\\pm1.645(0.03963)\n=(0.5548,\\;0.6852)\n Excel lower/upper limits:\n=0.62-NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\n=0.62+NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\nWe are 90% confident that 55.5% to 68.5% of all customers have signed up for the new loyalty membership program."
+    "text": "Boba membership program CI - You try ✏️\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nEstimate: \\hat p=\\dfrac{x}{n}=\\dfrac{93}{150}=0.62.\nNormal approximation: n\\hat p=93&gt;5 and n(1-\\hat p)=57&gt;5\nEstimated standard error: \n\\widehat{SE}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n=\\sqrt{\\frac{0.62(0.38)}{150}}=0.03963\n Excel: =SQRT(0.62*(1-0.62)/150)\nCritical value: =NORM.S.INV(0.95) \\approx1.645.\n90% confidence interval: \n\\hat p\\pm z^*\\widehat{SE}=0.62\\pm1.645(0.03963)\n=(0.5548,\\;0.6852)\n Excel lower/upper limits:\n=0.62-NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\n=0.62+NORM.S.INV(0.95)*SQRT(0.62*0.38/150)\nWe are 90% confident that 55.5% to 68.5% of all customers have signed up for the new loyalty membership program."
   },
   {
     "objectID": "week3/slides.html#summary",
     "href": "week3/slides.html#summary",
     "title": "Sampling and estimation",
     "section": "Summary",
-    "text": "Summary\n\nsample size + SE\nSampling distribution\nCLT\nCI structure\nMermaid flow diagram\nProportion and means"
+    "text": "Summary\n\nUse a sample to estimate a population parameter and communicate uncertainty.\n\n\nSampling and variability\n\nSampling variability: different random samples give different estimates.\nSampling distribution: a statistic’s distribution across repeated samples of the same size.\nSE: the SD of the sampling distribution. Quadrupling n halves SE.\nCLT: with sufficiently large random samples, sample means are approximately normal, even for a skewed population.\n\n\nConfidence intervals\nEstimate \\pm critical value \\times SE\n\n\n\nTarget\nSE\nUse\n\n\n\n\nMean: \\sigma known\n\\sigma/\\sqrt n\nz^*\n\n\nMean: \\sigma unknown\ns/\\sqrt n\nt^*_{n-1}\n\n\nProportion: \\hat p=x/n\n\\sqrt{\\hat p(1-\\hat p)/n}\nz^*"
+  },
+  {
+    "objectID": "week3/slides.html#exercise---you-try",
+    "href": "week3/slides.html#exercise---you-try",
+    "title": "Sampling and estimation",
+    "section": "Exercise: - You try ✏️",
+    "text": "Exercise: - You try ✏️\n\n \n\n\n\n\n\n\nImportant\n\n\n\nAnswer the exercise questions in Moodle\n30 mins\nPassword protected\nWork together!"
   },
   {
     "objectID": "week3/slides.html#assignment-work-that-can-now-be-completed",

@@ -1139,7 +1139,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </div>
 </div></div>
 </section>
-<section id="anatomy-of-a-ci-1" class="slide level2 smaller">
+<section id="anatomy-of-a-ci-1" class="slide level2">
 <h2>Anatomy of a CI</h2>
 <div style="font-size: 0.72em;">
 <p><span class="math display">
@@ -1148,7 +1148,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </div>
 <div class="columns">
 <div class="column" style="width:55%;">
-<div style="font-size: 0.72em;">
+<div style="font-size: 0.6em;">
 <ol start="3" type="1">
 <li><p><strong>Find our critical value <span class="math inline">z^*</span></strong></p>
 <ul>
@@ -1164,6 +1164,21 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 <p><span class="math display">
 \boxed{\text{95\% CI} = \bar{x} \pm z^* \times \text{SE}}
 </span></p>
+</div>
+<div class="compact-ci-recall" style="font-size: 0.6em; margin: 0.15em 0;">
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
+</div>
+</div>
+</div>
 </div>
 </div><div class="column compact-density-plots" style="width:45%;">
 <!-- - 97.5% to the left of 1.96 density plot -->
@@ -1185,22 +1200,7 @@ This is the core idea behind a <strong>95% confidence interval!</strong></p>
 </div>
 </div>
 </div>
-</div><div class="compact-ci-recall" style="font-size: 0.72em; margin: 0.15em 0;">
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Recall</strong></p>
-</div>
-<div class="callout-content">
-<p><code>NORM.S.INV()</code> finds the Z-score corresponding to a <strong>cumulative probability from the left</strong>.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="calculating-a-ci---z-distribution---watch-me" class="slide level2 smaller ci-calculation">
 <h2>Calculating a CI - Z distribution - Watch me 👀</h2>
@@ -2168,7 +2168,7 @@ use slide 57 as a guide
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Worked solution</strong></p>
+<p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
 <div style="font-size: 0.64em;">
@@ -2213,14 +2213,71 @@ use slide 57 as a guide
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
+<div style="font-size: 0.64em;">
+<p><strong>Use a sample to estimate a population parameter and communicate uncertainty.</strong></p>
+<div class="columns">
+<div class="column" style="width:45%;">
+<h3 id="sampling-and-variability">Sampling and variability</h3>
 <ul>
-<li>sample size + SE</li>
-<li>Sampling distribution</li>
-<li>CLT</li>
-<li>CI structure</li>
-<li>Mermaid flow diagram</li>
-<li>Proportion and means</li>
+<li><strong>Sampling variability:</strong> different random samples give different estimates.</li>
+<li><strong>Sampling distribution:</strong> a statistic’s distribution across repeated samples of the same size.</li>
+<li><strong>SE:</strong> the SD of the sampling distribution. Quadrupling <span class="math inline">n</span> halves SE.</li>
+<li><strong>CLT:</strong> with sufficiently large random samples, sample means are approximately normal, even for a skewed population.</li>
 </ul>
+</div><div class="column" style="width:55%;">
+<h3 id="confidence-intervals">Confidence intervals</h3>
+<p><strong>Estimate <span class="math inline">\pm</span> critical value <span class="math inline">\times</span> SE</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Target</th>
+<th>SE</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mean: <span class="math inline">\sigma</span> known</td>
+<td><span class="math inline">\sigma/\sqrt n</span></td>
+<td><span class="math inline">z^*</span></td>
+</tr>
+<tr class="even">
+<td>Mean: <span class="math inline">\sigma</span> unknown</td>
+<td><span class="math inline">s/\sqrt n</span></td>
+<td><span class="math inline">t^*_{n-1}</span></td>
+</tr>
+<tr class="odd">
+<td>Proportion: <span class="math inline">\hat p=x/n</span></td>
+<td><span class="math inline">\sqrt{\hat p(1-\hat p)/n}</span></td>
+<td><span class="math inline">z^*</span></td>
+</tr>
+</tbody>
+</table>
+</div></div>
+</div>
+</section>
+<section id="exercise---you-try" class="slide level2">
+<h2>Exercise: - You try ✏️</h2>
+<countdown-timer id="week2-in-class-exercise" minutes="30" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<div class="callout callout-important callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Important</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>Answer the exercise questions in Moodle</li>
+<li>30 mins</li>
+<li>Password protected</li>
+<li>Work together!</li>
+</ul>
+</div>
+</div>
+</div>
 </section>
 <section id="assignment-work-that-can-now-be-completed" class="slide level2">
 <h2><strong>Assignment work that can now be completed</strong> 🤳</h2>
