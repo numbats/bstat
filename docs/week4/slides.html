@@ -6,7 +6,9 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-contrib/countdown-0.6.0/countdown.js"></script>
+<link href="../site_libs/quarto-contrib/countdown-0.6.0/countdown.css" rel="stylesheet"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.11.9">
 
   <meta name="dcterms.date" content="2026-12-15">
@@ -165,20 +167,6 @@
 </div>
 
 </section>
-<section id="source-page-001" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=1">Workshop5_Hypothesis_Testing_II.pdf, page 1</a></em></p>
-<h3 id="etx1100etx5900-business-statistics">ETX1100/ETX5900 Business Statistics</h3>
-<p>Week 4: Hypothesis tests for means and proportions</p>
-<p>The source PDF originally labels this workshop as Week 5.</p>
-</section>
-<section id="etf-proportion-page-009" class="slide level2">
-<h2>Which proportion goes into the standard error?</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=9">ETF1100 Week 7 seminar, page 9</a></em></p>
-<p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
-<p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
-
-<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section>
 <section id="save-these-slides-as-a-pdf" class="slide level2" style="text-align: center;">
 <h2>Save these slides as a PDF</h2>
 <div style="font-size: 1.45em; line-height: 1.35; text-align: center;">
@@ -187,45 +175,100 @@
 <p>Click <strong>☰ (menu) &gt; Tools &gt; PDF export mode</strong>, then <strong>Ctrl/Cmd + P</strong> and choose <strong>Save as PDF</strong>.</p>
 </div>
 </section>
-<section id="source-page-002" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=2">Workshop5_Hypothesis_Testing_II.pdf, page 2</a></em></p>
-<h3 id="reminders">Reminders</h3>
-<p>Assignment due on 19 Jan 2026 at 11:55pm. Please start early! Consultation (dedicated student hours) - see Moodle for time/location. 2</p>
+<section id="todays-roadmap" class="slide level2" style="font-size: 0.75em;">
+<h2>Today’s roadmap</h2>
+<ul>
+<li>Assignment</li>
+<li>Recap
+<ul>
+<li>Sampling variability</li>
+<li>SE</li>
+<li>t* for mean, unknown SD</li>
+<li>Z* for p, unknown pi</li>
+</ul></li>
+<li>Does this T-shirt fit?</li>
+<li>From customer to business owner</li>
+<li>Establishing claims
+<ul>
+<li>Null benchmark</li>
+<li>Sample evidence ## Today’s roadmap</li>
+</ul></li>
+<li>Assignment</li>
+<li>Recap
+<ul>
+<li>Sampling variability</li>
+<li>SE</li>
+<li>t* for mean, unknown SD</li>
+<li>Z* for proportion, unknown pi</li>
+<li>Statistical inference: estimation vs testing</li>
+</ul></li>
+<li>Does this T-shirt fit?</li>
+<li>From customer to business owner</li>
+<li>Establishing claims
+<ul>
+<li>Null benchmark</li>
+<li>Alternative hypothesis</li>
+<li>Sample evidence</li>
+</ul></li>
+<li>Making decisions under uncertainty
+<ul>
+<li>What if we make the wrong decision?</li>
+<li>Type I and II errors</li>
+</ul></li>
+<li>Anatomy of a hypothesis test
+<ul>
+<li>Test statistic</li>
+<li>Sampling distribution under the null</li>
+</ul></li>
+<li>How unusual is too unusual?
+<ul>
+<li>Significance level <span class="math inline">\alpha</span></li>
+<li>Critical values</li>
+<li>One-tailed vs two-tailed tests</li>
+<li>p-values</li>
+</ul></li>
+<li>10 MIN BREAK</li>
+<li>Testing the population mean
+<ul>
+<li>Watch me</li>
+<li>You try</li>
+</ul></li>
+<li>Testing the population proportion
+<ul>
+<li>Watch me</li>
+<li>You try</li>
+</ul></li>
+<li>Recall
+<ul>
+<li>Connection to confidence intervals</li>
+<li>Consequences of our decisions</li>
+</ul></li>
+<li>Summary</li>
+<li>Exercises</li>
+</ul>
 </section>
-<section id="source-page-003" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=3">Workshop5_Hypothesis_Testing_II.pdf, page 3</a></em></p>
-<h3 id="hypothesis-test-for-evidence-based-decisions">Hypothesis Test for Evidence-based Decisions</h3>
-<p>Sample Sampling STATISTICS Distribution DESCRIPTIVE INFERENTIAL ESTIMATION HYPOTHESIS TESTS Point &amp; Interval Estimating the value of a Testing a claim about the value population parameter of a population parameter (mean <span class="math inline">\mu</span> or proportion <span class="math inline">\pi</span>) (mean <span class="math inline">\mu</span> or proportion <span class="math inline">\pi</span>) 3</p>
+<section id="assignment-work-that-can-now-be-completed" class="slide level2">
+<h2><strong>Assignment work that can now be completed</strong> 🤳</h2>
 <div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image6.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 3.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image4.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 3.</figcaption>
-</figure>
-</div>
+<div class="column">
+<p><strong>Q1–Q5 complete: the full assignment is can be completed by end of today!</strong></p>
+<p><strong>Due:</strong> Monday 4 January 2027, 11:55 pm Melbourne time</p>
+<p><strong>Worth:</strong> 20% of the unit</p>
+</div><div class="column">
+<p><img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb959OfJdbew7J63ZZ_CVSkzvv7uAgkeyeGyHLJWHonQ&amp;s=10.png" style="width:50.0%"></p>
 </div></div>
-<h3 id="lesson-outcomes">Lesson outcomes:</h3>
-<p>Identify a business problem Formulate a hypothesis using variables relevant to the problem Establish the degree of evidence for the hypotheses Interpret results in the context of the business problem Identify potential errors in hypothesis testing Explain the implications of these errors for business decision-making Textbook references: Berenson et al Basic Business Statistics 5th edition, Chapter 9, Sections 9.1-9.7 4</p>
 </section>
-<section id="source-page-005" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=5">Workshop5_Hypothesis_Testing_II.pdf, page 5</a></em></p>
-<h3 id="hypothesis-testing---classic-example">Hypothesis Testing - Classic Example</h3>
-<p>An hypothesis test is conducted to decide between two hypotheses: the null H0 and the alternative, H1. H0: Defendant is not guilty (‘status quo’; default) H1: Defendant is guilty (experimental/research hypothesis) Reject H0: GUILTY! There IS enough evidence against H0 - the defendant is guilty. Do not reject H0: NOT GUILTY (INNOCENT!) There IS NOT enough evidence against H0 - the defendant is not guilty. 5</p>
+<section>
+<section id="recap" class="title-slide slide level1 section-slide center">
+<h1>Recap</h1>
+
 </section>
-<section id="source-page-006" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=6">Workshop5_Hypothesis_Testing_II.pdf, page 6</a></em></p>
+<section id="inferential-statistics" class="slide level2">
+<h2>Inferential statistics</h2>
+<p>Last week, we asked what the population parameter could be. This week, we ask whether it could reasonably be a particular value.</p>
+</section>
+<section id="anatomy-of-a-hypothesis-test" class="slide level2">
+<h2>Anatomy of a hypothesis test</h2>
 <h3 id="step-process-in-hypothesis-testing">5 Step Process in Hypothesis Testing</h3>
 <p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
 value of a population parameter (\mu_0 or \pi_0)
@@ -393,22 +436,21 @@ H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} 
 <li>Decision Rule: Reject H 0 if p-value &lt; <span class="math inline">\alpha</span></li>
 <li>Conclusion 13</li>
 </ol>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image10.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 13.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image11.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 13.</figcaption>
-</figure>
-</div>
-</div></div>
+
+<img data-src="figures/hypothesis-source/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 17.</p></section>
+<section id="how-unusual-is-unusual" class="slide level2">
+<h2>How unusual is unusual?</h2>
+</section></section>
+<section id="break" class="title-slide slide level1 section-slide center">
+<h1>Break</h1>
+
+</section>
+
+<section>
+<section id="testing-the-population-mean" class="title-slide slide level1 center">
+<h1>Testing the population mean</h1>
+<pre><code>* Watch me
+* You try</code></pre>
 </section>
 <section id="source-page-014" class="slide level2">
 <h2></h2>
@@ -483,8 +525,17 @@ Reject H0 if p-value &lt; \alpha{}
 </span> Since 0.015609 &lt; 0.05, we can reject H0</li>
 <li>Conclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17</li>
 </ol>
-
-<img data-src="figures/hypothesis-source/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 17.</p></section>
+</section></section>
+<section>
+<section id="testing-the-population-proportion" class="title-slide slide level1 section-slide center">
+<h1>Testing the population proportion</h1>
+<pre><code>* Watch me
+* You try</code></pre>
+</section>
+<section id="etf-proportion-page-009" class="slide level2">
+<h2>Which proportion goes into the standard error?</h2>
+<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 7 ETF1100 S1 2026 (updated).pdf#page=9">ETF1100 Week 7 seminar, page 9</a></em></p>
+</section>
 <section id="source-page-018" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=18">Workshop5_Hypothesis_Testing_II.pdf, page 18</a></em></p>
@@ -540,6 +591,14 @@ Reject H0 if p-value &lt; \alpha{}
 <ol start="2" type="a">
 <li>Interpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22</li>
 </ol>
+<p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
+<p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
+
+<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section></section>
+<section>
+<section id="type-i-and-ii-errors" class="title-slide slide level1 section-slide center">
+<h1>Type I and II errors</h1>
+
 </section>
 <section id="source-page-023" class="slide level2">
 <h2></h2>
@@ -558,13 +617,13 @@ Pr(Type I Error) = \alpha{}
 <section id="source-page-024" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=24">Workshop5_Hypothesis_Testing_II.pdf, page 24</a></em></p>
-<h3 id="type-i-and-ii-errors">Type I and II errors</h3>
+<h3 id="type-i-and-ii-errors-1">Type I and II errors</h3>
 <p>Since the conclusions that we draw are based on sample data - using a decision rule, there is the chance of making two possible errors: Type I Error: Reject H0 when it’s actually true. Conclude guilty, when defendant is innocent. - The probability of a Type I error is denoted by <span class="math inline">\alpha</span>. - This value is also referred to as the “Level of Significance”. Type II Error: Do not reject H0 when it’s actually false. Conclude not guilty, when defendant is guilty. - The probability of making a Type II error is denoted by <span class="math inline">\beta</span>. - (1- <span class="math inline">\beta</span>) is referred to as the “Power of the Test”. NOTE: If we retain the null, we do not say it is true. We do not say we “accept” it; we simply do not reject it. 24</p>
 </section>
 <section id="source-page-025" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=25">Workshop5_Hypothesis_Testing_II.pdf, page 25</a></em></p>
-<h3 id="type-i-and-ii-errors-1">Type I and II errors</h3>
+<h3 id="type-i-and-ii-errors-2">Type I and II errors</h3>
 <p>The smaller we make <span class="math inline">\alpha</span>, the bigger <span class="math inline">\beta</span> becomes. This inverse relationship must be considered when choosing the significance level <span class="math inline">\alpha</span>. (1-<span class="math inline">\beta</span>) is referred to as the “Power of the Test”. The true ‘state of the world’ Statistical Decision H0 TRUE H0 FALSE Type II error Do not reject H0 Correct decision <span class="math display">
 Pr(Type II error) = \beta{}
 </span> Type I error Reject H0 Correct decision <span class="math display">
@@ -604,19 +663,34 @@ H0: \mu{} = 855
 H1: \mu{} &lt; 855
 </span> Type I error: A Type 1 error is rejecting H0, when H0 is true. We find sufficient evidence the mean length of steel bars is less than 855mm when in fact it is not. Type II error: A Type II error is retaining the null, when the null is false. We find insufficient evidence the mean length of steel bars is less than 855mm when in fact it is. 29</p>
 </section>
-<section id="assignment-work-that-can-now-be-completed" class="slide level2">
-<h2><strong>Assignment work that can now be completed</strong> 🤳</h2>
-<div class="columns">
-<div class="column">
-<p><strong>Q1–Q5 complete: the full assignment is teachable.</strong></p>
-<p><strong>Due:</strong> Monday 4 January 2027, 11:55 pm Melbourne time</p>
-<p><strong>Worth:</strong> 20% of the unit</p>
-</div><div class="column">
-<p><img data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb959OfJdbew7J63ZZ_CVSkzvv7uAgkeyeGyHLJWHonQ&amp;s=10.png" style="width:50.0%"></p>
-</div></div>
-
-
+<section id="summary" class="slide level2">
+<h2>Summary</h2>
 </section>
+<section id="exercise---you-try" class="slide level2">
+<h2>Exercise: - You try ✏️</h2>
+<countdown-timer id="week2-in-class-exercise" minutes="30" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<div class="callout callout-important callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Important</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>Answer the exercise questions in Moodle</li>
+<li>30 mins</li>
+<li>Password protected</li>
+<li>Work together!</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">

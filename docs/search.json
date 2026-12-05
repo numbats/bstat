@@ -903,20 +903,6 @@
     "text": "Try\n\n\n\n\n\n\n\nQuestions (printed page)\nPurpose\n\n\n\n\n15.21 (p. 626); 15.23–15.24 (p. 626)\nDegrees of freedom, expected counts and an independence decision from contingency data.\n\n\n3.36–3.37 (p. 128)\nCalculate and interpret correlation before fitting a line.\n\n\n12.1–12.2 (p. 465); 12.7 (p. 466)\nInterpret an equation, avoid extrapolation, then fit a line to data.\n\n\n12.10–12.12 (p. 472); 12.21 (p. 477)\nExplain R² and diagnose a residual pattern.\n\n\n\nStart with 15.21, 15.23, 3.36 and 12.1. Ch. 15’s other chi-square procedures and Ch. 13’s multiple regression are assigned elsewhere or are outside this week’s adopted sequence."
   },
   {
-    "objectID": "week4/slides.html#source-page-001",
-    "href": "week4/slides.html#source-page-001",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 1\nETX1100/ETX5900 Business Statistics\nWeek 4: Hypothesis tests for means and proportions\nThe source PDF originally labels this workshop as Week 5."
-  },
-  {
-    "objectID": "week4/slides.html#etf-proportion-page-009",
-    "href": "week4/slides.html#etf-proportion-page-009",
-    "title": "Testing business claims",
-    "section": "Which proportion goes into the standard error?",
-    "text": "Which proportion goes into the standard error?\nSource: ETF1100 Week 7 seminar, page 9\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
-  },
-  {
     "objectID": "week4/slides.html#save-these-slides-as-a-pdf",
     "href": "week4/slides.html#save-these-slides-as-a-pdf",
     "title": "Testing business claims",
@@ -924,32 +910,32 @@
     "text": "Save these slides as a PDF\n\nPress E, then Ctrl/Cmd + P and choose Save as PDF.\nOR\nClick ☰ (menu) &gt; Tools &gt; PDF export mode, then Ctrl/Cmd + P and choose Save as PDF."
   },
   {
-    "objectID": "week4/slides.html#source-page-002",
-    "href": "week4/slides.html#source-page-002",
+    "objectID": "week4/slides.html#todays-roadmap",
+    "href": "week4/slides.html#todays-roadmap",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 2\nReminders\nAssignment due on 19 Jan 2026 at 11:55pm. Please start early! Consultation (dedicated student hours) - see Moodle for time/location. 2"
+    "section": "Today’s roadmap",
+    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nSample evidence ## Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for proportion, unknown pi\nStatistical inference: estimation vs testing\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nWhat if we make the wrong decision?\nType I and II errors\n\nAnatomy of a hypothesis test\n\nTest statistic\nSampling distribution under the null\n\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values\nOne-tailed vs two-tailed tests\np-values\n\n10 MIN BREAK\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
   },
   {
-    "objectID": "week4/slides.html#source-page-003",
-    "href": "week4/slides.html#source-page-003",
+    "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
+    "href": "week4/slides.html#assignment-work-that-can-now-be-completed",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 3\nHypothesis Test for Evidence-based Decisions\nSample Sampling STATISTICS Distribution DESCRIPTIVE INFERENTIAL ESTIMATION HYPOTHESIS TESTS Point & Interval Estimating the value of a Testing a claim about the value population parameter of a population parameter (mean \\mu or proportion \\pi) (mean \\mu or proportion \\pi) 3\n\n\n\n\n\nVisual from source page 3.\n\n\n\n\n\n\nVisual from source page 3.\n\n\n\nLesson outcomes:\nIdentify a business problem Formulate a hypothesis using variables relevant to the problem Establish the degree of evidence for the hypotheses Interpret results in the context of the business problem Identify potential errors in hypothesis testing Explain the implications of these errors for business decision-making Textbook references: Berenson et al Basic Business Statistics 5th edition, Chapter 9, Sections 9.1-9.7 4"
+    "section": "Assignment work that can now be completed 🤳",
+    "text": "Assignment work that can now be completed 🤳\n\n\nQ1–Q5 complete: the full assignment is can be completed by end of today!\nDue: Monday 4 January 2027, 11:55 pm Melbourne time\nWorth: 20% of the unit"
   },
   {
-    "objectID": "week4/slides.html#source-page-005",
-    "href": "week4/slides.html#source-page-005",
+    "objectID": "week4/slides.html#inferential-statistics",
+    "href": "week4/slides.html#inferential-statistics",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 5\nHypothesis Testing - Classic Example\nAn hypothesis test is conducted to decide between two hypotheses: the null H0 and the alternative, H1. H0: Defendant is not guilty (‘status quo’; default) H1: Defendant is guilty (experimental/research hypothesis) Reject H0: GUILTY! There IS enough evidence against H0 - the defendant is guilty. Do not reject H0: NOT GUILTY (INNOCENT!) There IS NOT enough evidence against H0 - the defendant is not guilty. 5"
+    "section": "Inferential statistics",
+    "text": "Inferential statistics\nLast week, we asked what the population parameter could be. This week, we ask whether it could reasonably be a particular value."
   },
   {
-    "objectID": "week4/slides.html#source-page-006",
-    "href": "week4/slides.html#source-page-006",
+    "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",
+    "href": "week4/slides.html#anatomy-of-a-hypothesis-test",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 6\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Anatomy of a hypothesis test",
+    "text": "Anatomy of a hypothesis test\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",
@@ -998,7 +984,14 @@
     "href": "week4/slides.html#source-page-013",
     "title": "Testing business claims",
     "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 13\nP-Value Approach - 5 Step Process\n\nHypotheses: \nH0: \\mu{} = \\mu_0                          H0: \\mu{} = \\mu_0   H0: \\mu{} = \\mu_0\n \nH1: \\mu{} \\ne{} \\mu_0                          H1: \\mu{} &lt; \\mu_0   H1: \\mu{} &gt; \\mu_0\n\nCalculate Test Statistic (Zcalc or tcalc)\np-value\nDecision Rule: Reject H0 if p-value &lt; \\alpha\nConclusion\nHypotheses: \nH0: \\pi{} = \\pi_0                          H0: \\pi{} = \\pi_0   H0: \\pi{} = \\pi_0\n \nH1: \\pi{} \\ne{} \\pi_0                          H1: \\pi{} &lt; \\pi_0   H1: \\pi{} &gt; \\pi_0\n\nCalculate Test Statistic (Zcalc)\np-value\nDecision Rule: Reject H 0 if p-value &lt; \\alpha\nConclusion 13\n\n\n\n\n\n\nVisual from source page 13.\n\n\n\n\n\n\nVisual from source page 13."
+    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 13\nP-Value Approach - 5 Step Process\n\nHypotheses: \nH0: \\mu{} = \\mu_0                          H0: \\mu{} = \\mu_0   H0: \\mu{} = \\mu_0\n \nH1: \\mu{} \\ne{} \\mu_0                          H1: \\mu{} &lt; \\mu_0   H1: \\mu{} &gt; \\mu_0\n\nCalculate Test Statistic (Zcalc or tcalc)\np-value\nDecision Rule: Reject H0 if p-value &lt; \\alpha\nConclusion\nHypotheses: \nH0: \\pi{} = \\pi_0                          H0: \\pi{} = \\pi_0   H0: \\pi{} = \\pi_0\n \nH1: \\pi{} \\ne{} \\pi_0                          H1: \\pi{} &lt; \\pi_0   H1: \\pi{} &gt; \\pi_0\n\nCalculate Test Statistic (Zcalc)\np-value\nDecision Rule: Reject H 0 if p-value &lt; \\alpha\nConclusion 13\n\n\nVisual from source page 17."
+  },
+  {
+    "objectID": "week4/slides.html#how-unusual-is-unusual",
+    "href": "week4/slides.html#how-unusual-is-unusual",
+    "title": "Testing business claims",
+    "section": "How unusual is unusual?",
+    "text": "How unusual is unusual?"
   },
   {
     "objectID": "week4/slides.html#source-page-014",
@@ -1026,7 +1019,14 @@
     "href": "week4/slides.html#source-page-017",
     "title": "Testing business claims",
     "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 17\nTask 1: Marketing Campaign\n\nDecision rule: \nReject H0 if p-value &lt; \\alpha{}\n Since 0.015609 &lt; 0.05, we can reject H0\nConclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17\n\n\nVisual from source page 17."
+    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 17\nTask 1: Marketing Campaign\n\nDecision rule: \nReject H0 if p-value &lt; \\alpha{}\n Since 0.015609 &lt; 0.05, we can reject H0\nConclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17"
+  },
+  {
+    "objectID": "week4/slides.html#etf-proportion-page-009",
+    "href": "week4/slides.html#etf-proportion-page-009",
+    "title": "Testing business claims",
+    "section": "Which proportion goes into the standard error?",
+    "text": "Which proportion goes into the standard error?\nSource: ETF1100 Week 7 seminar, page 9"
   },
   {
     "objectID": "week4/slides.html#source-page-018",
@@ -1061,7 +1061,7 @@
     "href": "week4/slides.html#source-page-022",
     "title": "Testing business claims",
     "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 22\nTask 2: Online Transaction Success Rate\n\nInterpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22"
+    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 22\nTask 2: Online Transaction Success Rate\n\nInterpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22\n\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
   },
   {
     "objectID": "week4/slides.html#source-page-023",
@@ -1113,11 +1113,18 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 29\nTask 4: Interpretation of Type 1 and II errors\nHypotheses: \nH0: \\mu{} = 855\n \nH1: \\mu{} &lt; 855\n Type I error: A Type 1 error is rejecting H0, when H0 is true. We find sufficient evidence the mean length of steel bars is less than 855mm when in fact it is not. Type II error: A Type II error is retaining the null, when the null is false. We find insufficient evidence the mean length of steel bars is less than 855mm when in fact it is. 29"
   },
   {
-    "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
-    "href": "week4/slides.html#assignment-work-that-can-now-be-completed",
+    "objectID": "week4/slides.html#summary",
+    "href": "week4/slides.html#summary",
     "title": "Testing business claims",
-    "section": "Assignment work that can now be completed 🤳",
-    "text": "Assignment work that can now be completed 🤳\n\n\nQ1–Q5 complete: the full assignment is teachable.\nDue: Monday 4 January 2027, 11:55 pm Melbourne time\nWorth: 20% of the unit"
+    "section": "Summary",
+    "text": "Summary"
+  },
+  {
+    "objectID": "week4/slides.html#exercise---you-try",
+    "href": "week4/slides.html#exercise---you-try",
+    "title": "Testing business claims",
+    "section": "Exercise: - You try ✏️",
+    "text": "Exercise: - You try ✏️\n\n \n\n\n\n\n\n\nImportant\n\n\n\nAnswer the exercise questions in Moodle\n30 mins\nPassword protected\nWork together!"
   },
   {
     "objectID": "week4/index.html",
