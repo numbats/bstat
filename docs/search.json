@@ -914,7 +914,7 @@
     "href": "week4/slides.html#todays-roadmap",
     "title": "Testing business claims",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nSample evidence ## Today’s roadmap\n\nAssignment\nRecap\n\nStatistical inference: estimation vs testing\nSampling variability and SE\nt* for mean, unknown SD\nZ* for proportion, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nObserved effect size\nStandard error\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\nStatistical significance\n\n10 MIN BREAK\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nObserved effect size\nStandard error\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\nStatistical significance\n\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
   },
   {
     "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
@@ -2196,6 +2196,13 @@
     "title": "Sampling and estimation",
     "section": "Today’s roadmap",
     "text": "Today’s roadmap\n\nRecap\nSample distribution\n\nBoba sales\n\nSampling variability\nSample distribution\n\n\nHow to reduce sampling variability?\nHow to we communicate uncertainty?\n10 MIN BREAK\nProblem: Unknown SD\nProportion\nExercise"
+  },
+  {
+    "objectID": "week3/slides.html#ed-ie.com",
+    "href": "week3/slides.html#ed-ie.com",
+    "title": "Sampling and estimation",
+    "section": "ed-ie.com 💡",
+    "text": "ed-ie.com 💡\n\nSign into ed-ie.com via on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week3"
   },
   {
     "objectID": "week3/slides.html#population-and-sampling",
