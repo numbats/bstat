@@ -949,7 +949,14 @@
     "href": "week4/slides.html#does-this-t-shirt-fit",
     "title": "Testing business claims",
     "section": "Does this T shirt fit?",
-    "text": "Does this T shirt fit?\nHow do you know whether it actually fits you?\n\n\nWhat size do I normally wear? ~ My benchmark\nCould the label be wrong?\nMeasure it ~ gather evidence\nHow different is it from my benchmark?\nHow much variation in the fit am I willing to put up with\nHow much evidence do I have to question the label"
+    "text": "Does this T shirt fit?\nHow do you know whether it actually fits you?\n\n\nWhat size do I normally wear? ~ My benchmark\nCould the label be wrong?\nMeasure it ~ gather evidence\nHow different is it from my benchmark?\nHow much variation in the fit am I willing to put up with\nHow much evidence do I have to question the label\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis."
+  },
+  {
+    "objectID": "week4/slides.html#is-it-worth-the-risk",
+    "href": "week4/slides.html#is-it-worth-the-risk",
+    "title": "Testing business claims",
+    "section": "Is it worth the risk?",
+    "text": "Is it worth the risk?\nSuppose you are shopping for a T-shirt online. You usually wear a medium with a shoulder width of 44 cm.\nYou look at the product description, sizing chart and customer reviews before deciding whether to buy it.\nWhat could go wrong with your decision?\nTable for type 1 and 2 errors"
   },
   {
     "objectID": "week4/slides.html#customer-to-business-owner",
@@ -959,11 +966,39 @@
     "text": "Customer to business owner\nFrom customer to business owner Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.\nYour manufacturer claims that: - The average shoulder width is 50 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.\nHow can you determine whether the manufacturer is living up to its claims?"
   },
   {
+    "objectID": "week4/slides.html#bench-mark-and-suspicion",
+    "href": "week4/slides.html#bench-mark-and-suspicion",
+    "title": "Testing business claims",
+    "section": "Bench mark and suspicion",
+    "text": "Bench mark and suspicion\n\nThree dot plots, with different means and spread"
+  },
+  {
+    "objectID": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
+    "href": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
+    "title": "Testing business claims",
+    "section": "Even if the manufacturer is telling the truth…",
+    "text": "Even if the manufacturer is telling the truth…\nEven if the true population mean is 50 cm, not every sample will produce a sample mean of 50 cm.\nWe already know this because of sampling variability.\nSampling distribution and showing the same means from dot plot"
+  },
+  {
+    "objectID": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
+    "href": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
+    "title": "Testing business claims",
+    "section": "Is it worth the risk as a business owner?",
+    "text": "Is it worth the risk as a business owner?\nou must decide whether there is enough evidence to challenge the manufacturer’s claim. Reality (unknown to us) H₀ is true Mean is 44 cm H₀ is false Mean differs from 44 cm Reject H₀ Challenge the manufacturer Type I error\nFalse alarm Correct decision\nDetect a genuine problem Fail to reject H₀ Do not challenge the manufacturer Correct decision\nAvoid a false accusation Type II error\nMiss a genuine problem\nThen ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns"
+  },
+  {
     "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",
     "href": "week4/slides.html#anatomy-of-a-hypothesis-test",
     "title": "Testing business claims",
     "section": "Anatomy of a hypothesis test",
-    "text": "Anatomy of a hypothesis test\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "text": "Anatomy of a hypothesis test\n\n\\text{Test statistic}=\\frac{\\text{Observed estimate}-\\text{Hypothesised value}}{\\text{Standard error}}\n\n\nt=\\frac{\\bar{x}-\\mu_0}{SE}\n\n\nLook familiar (Z and t!)\nNumerator: How different is our evidence from the benchmark?\nDenominator: How much sampling variability do we expect?\nThe test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim.\nIn a hypothesis test, we are assuming a particular population proportion is true and evaluating our evidence against it."
+  },
+  {
+    "objectID": "week4/slides.html#how-unusual-is-too-unusual",
+    "href": "week4/slides.html#how-unusual-is-too-unusual",
+    "title": "Testing business claims",
+    "section": "How unusual is too unusual?",
+    "text": "How unusual is too unusual?\n\nRecall CI last week\nInterval plot and with H0 in dash line\nRejection region\nAlpha is “significance level” or error rate\nZ distribution and a Z- statistic\nCritical value approach\nP value approach\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",

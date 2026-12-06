@@ -388,13 +388,22 @@ window.addEventListener("load", () => {
 <p>How do you know whether it actually fits you?</p>
 
 <img data-src="https://img.magnific.com/premium-photo/red-tshirt-png-simple-unisex-fashion-transparent-design-transparent-background_53876-949860.jpg" class="r-stretch"><ul>
-<li>What size do I normally wear? ~ My benchmark</li>
-<li>Could the label be wrong?</li>
-<li>Measure it ~ gather evidence</li>
-<li>How different is it from my benchmark?</li>
-<li>How much variation in the fit am I willing to put up with</li>
-<li>How much evidence do I have to question the label</li>
+<li><p>What size do I normally wear? ~ My benchmark</p></li>
+<li><p>Could the label be wrong?</p></li>
+<li><p>Measure it ~ gather evidence</p></li>
+<li><p>How different is it from my benchmark?</p></li>
+<li><p>How much variation in the fit am I willing to put up with</p></li>
+<li><p>How much evidence do I have to question the label</p></li>
+<li><p>Sample evidence to make an inference about a population parameter.</p></li>
+<li><p>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</p></li>
 </ul>
+</section>
+<section id="is-it-worth-the-risk" class="slide level2">
+<h2>Is it worth the risk?</h2>
+<p>Suppose you are shopping for a T-shirt online. You usually wear a medium with a shoulder width of 44 cm.</p>
+<p>You look at the product description, sizing chart and customer reviews before deciding whether to buy it.</p>
+<p>What could go wrong with your decision?</p>
+<p>Table for type 1 and 2 errors</p>
 </section>
 <section id="customer-to-business-owner" class="slide level2">
 <h2>Customer to business owner</h2>
@@ -402,8 +411,55 @@ window.addEventListener("load", () => {
 <p>Your manufacturer claims that: - The average shoulder width is 50 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.</p>
 <p>How can you determine whether the manufacturer is living up to its claims?</p>
 </section>
+<section id="bench-mark-and-suspicion" class="slide level2">
+<h2>Bench mark and suspicion</h2>
+<ul>
+<li>Three dot plots, with different means and spread</li>
+</ul>
+</section>
+<section id="even-if-the-manufacturer-is-telling-the-truth" class="slide level2">
+<h2>Even if the manufacturer is telling the truth…</h2>
+<p>Even if the true population mean is 50 cm, not every sample will produce a sample mean of 50 cm.</p>
+<p>We already know this because of sampling variability.</p>
+<p>Sampling distribution and showing the same means from dot plot</p>
+</section>
+<section id="is-it-worth-the-risk-as-a-business-owner" class="slide level2">
+<h2>Is it worth the risk as a business owner?</h2>
+<p>ou must decide whether there is enough evidence to challenge the manufacturer’s claim. Reality (unknown to us) H₀ is true Mean is 44 cm H₀ is false Mean differs from 44 cm Reject H₀ Challenge the manufacturer Type I error</p>
+<p>False alarm Correct decision</p>
+<p>Detect a genuine problem Fail to reject H₀ Do not challenge the manufacturer Correct decision</p>
+<p>Avoid a false accusation Type II error</p>
+<p>Miss a genuine problem</p>
+<p>Then ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns</p>
+</section>
 <section id="anatomy-of-a-hypothesis-test" class="slide level2">
 <h2>Anatomy of a hypothesis test</h2>
+<p><span class="math display">
+\text{Test statistic}=\frac{\text{Observed estimate}-\text{Hypothesised value}}{\text{Standard error}}
+</span></p>
+<p><span class="math display">
+t=\frac{\bar{x}-\mu_0}{SE}
+</span></p>
+<ul>
+<li>Look familiar (Z and t!)</li>
+<li>Numerator: How different is our evidence from the benchmark?</li>
+<li>Denominator: How much sampling variability do we expect?</li>
+<li>The test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</li>
+<li>Hypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim.</li>
+<li>In a hypothesis test, we are assuming a particular population proportion is true and evaluating our evidence against it.</li>
+</ul>
+</section>
+<section id="how-unusual-is-too-unusual" class="slide level2">
+<h2>How unusual is too unusual?</h2>
+<ul>
+<li>Recall CI last week</li>
+<li>Interval plot and with H0 in dash line</li>
+<li>Rejection region</li>
+<li>Alpha is “significance level” or error rate</li>
+<li>Z distribution and a Z- statistic</li>
+<li>Critical value approach</li>
+<li>P value approach</li>
+</ul>
 <h3 id="step-process-in-hypothesis-testing">5 Step Process in Hypothesis Testing</h3>
 <p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
 value of a population parameter (\mu_0 or \pi_0)
