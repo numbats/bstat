@@ -1950,11 +1950,43 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 - Show sampling distribution as a density plot - bottom in right col
 -->
 </section>
+<section id="proportions-are-actually-means" class="slide level2 smaller">
+<h2>Proportions are actually means!</h2>
+<p>In a sample of <span class="math inline">n=10</span> customers, code <strong>recommends our store = 1</strong> and <strong>does not recommend = 0</strong>.</p>
+
+<img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Ten customer outcomes: seven blue tiles labelled 1 for recommends and three grey tiles labelled 0 for does not recommend." width="960"><p><strong>A proportion is really the mean of binary outcome</strong></p>
+<p><span class="math display">
+\hat p=\bar x=\frac{1+1+1+1+1+1+1+0+0+0}{10}=\frac{7}{10}=0.70
+</span></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>For a <strong>single binary outcome</strong> <span class="math inline">X</span>:</p>
+<p><span class="math display">
+\mu_X=\pi,\qquad \sigma_X=\sqrt{\pi(1-\pi)}
+</span></p>
+</div><div class="column" style="width:50%;">
+<p>For the <strong>sample proportion</strong> <span class="math inline">\hat P=\bar X</span>:</p>
+<p><span class="math display">
+\operatorname{SD}(\hat P)=\operatorname{SE}(\hat P)=\frac{\sigma_X}{\sqrt n}=\sqrt{\frac{\pi(1-\pi)}{n}}
+</span></p>
+</div></div>
+<div style="font-size: 0.65em;">
+<p>The SE formula assumes independent observations with the same population proportion <span class="math inline">\pi</span>.</p>
+</div>
+<!--
+- Sample of n = 10 customers, show the binary outcome as tiles.
+- Success are coloured in blue. Failures in grey
+- Show SD of proportion formula
+-->
+</section>
 <section id="do-we-know-the-population-parameter" class="slide level2 smaller">
 <h2>Do we know the population parameter?</h2>
 <div class="columns">
 <div class="column">
 <div style="font-size: 0.82em;">
+<ul>
+<li>Added Population SD, True SE after Sample estimate</li>
+</ul>
 <table class="caption-top">
 <colgroup>
 <col style="width: 27%">
@@ -1986,6 +2018,11 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </tr>
 </tbody>
 </table>
+<p>But we rarely would know the <strong>true SE</strong>?</p>
+<ul>
+<li>For <em>means</em>, substitute <span class="math inline">s</span> for <span class="math inline">\sigma</span></li>
+<li>For <em>proportions</em>, substitute <span class="math inline">\hat p</span> for <span class="math inline">\pi</span>.</li>
+</ul>
 </div>
 </div><div class="column">
 <p>Our sample of <span class="math inline">n=30</span> customers: 20 recommends our store 🧋</p>
@@ -2025,29 +2062,28 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <p><strong>Recall</strong></p>
 </div>
 <div class="callout-content">
-<p>Remember the <span class="math inline">Z</span> distribution? <span class="math display">
-Z = \frac{\text{value} - \text{mean}}{\text{SD}} \qquad Z\sim N(0,1)
-</span></p>
+<p>The CLT states, with sufficiently large samples, the sampling distribution of a <span class="math inline">\hat p</span> is approximately Normal.</p>
 </div>
 </div>
 </div>
 <div class="columns">
 <div class="column">
-<p>So far:</p>
-<p>We’ve learned that estimating an <strong>unknown population SD</strong> leads us to the t-distribution for <strong>means</strong>.<br>
-<br>
-But does estimating the SE of a proportion also mean we need <span class="math inline">t</span>? 😏</p>
+<p>With the help of CLT:</p>
+<p><span class="math display">
+\hat P\overset{\text{approx.}}{\sim}N\left(\pi,\sqrt{\frac{\pi(1-\pi)}{n}}\right)
+</span></p>
+<p>We standardise our <span class="math inline">\hat P</span> with our SE into <span class="math inline">Z</span> scores</p>
+<p><span class="math display">
+Z = \frac{\text{value} - \text{mean}}{\text{SD}} \qquad \frac{\hat P-\pi}{\widehat{SE}} \sim N(0,1)
+</span></p>
 <p><span class="math display">
 \widehat{SE}= \displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}
 </span></p>
 </div><div class="column">
-<p>🙅‍♀️ NO!</p>
-<p>For large enough samples, standardised <span class="math inline">\hat p \approx Z</span> <span class="math display">
-\begin{gathered}
-\hat P\approx N\left(\pi,\sqrt{\frac{\pi(1-\pi)}{n}}\right)\\
-Z \sim \mathcal{N}\left(0,1\right)
-\end{gathered}
-</span></p>
+<ul>
+<li>Density plot of a sampling distribution of proportion with pi as the mean no other axis ticks - top</li>
+<li>Density plot of Z distribution - bottom</li>
+</ul>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2057,9 +2093,10 @@ Z \sim \mathcal{N}\left(0,1\right)
 <p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<div style="font-size: 0.73em;">
+<section id="is-the-normal-approximation-appropriate" class="slide level2" style="font-size: 0.73em;">
+<h2>Is the Normal approximation appropriate?</h2>
 <p>Check <span class="math inline">n</span> of <span class="math inline">\hat p\geq5</span> and <span class="math inline">n</span> of <span class="math inline">(1-\hat p)\geq5</span>.</p>
-</div>
+</section>
 </div>
 </div>
 </div>
@@ -2098,7 +2135,7 @@ Z \sim \mathcal{N}\left(0,1\right)
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-42-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -2107,7 +2144,7 @@ Z \sim \mathcal{N}\left(0,1\right)
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-42-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -2136,7 +2173,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" style="width:100.0%" alt="Sample proportions: 46 of 200 members churned (23%); 154 did not churn (77%)."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-44-1.png" style="width:100.0%" alt="Sample proportions: 46 of 200 members churned (23%); 154 did not churn (77%)."></p>
 </figure>
 </div>
 </div>
@@ -2145,7 +2182,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-44-1.png" style="width:100.0%" alt="Standard normal distribution with the central 95% shaded between minus 1.96 and plus 1.96, leaving 2.5% in each tail."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-45-1.png" style="width:100.0%" alt="Standard normal distribution with the central 95% shaded between minus 1.96 and plus 1.96, leaving 2.5% in each tail."></p>
 </figure>
 </div>
 </div>
@@ -2191,7 +2228,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-45-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-46-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
 </figure>
 </div>
 </div>
@@ -2200,7 +2237,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-46-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-47-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
 </figure>
 </div>
 </div>
@@ -2228,7 +2265,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-47-1.png" style="width:100.0%" alt="Of 150 surveyed customers, 93 signed up (62%) and 57 did not (38%)."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-48-1.png" style="width:100.0%" alt="Of 150 surveyed customers, 93 signed up (62%) and 57 did not (38%)."></p>
 </figure>
 </div>
 </div>
@@ -2286,7 +2323,7 @@ use slide 57 as a guide
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-48-1.png" style="width:100.0%" alt="Central 90% of the standard normal distribution between the critical values minus 1.645 and plus 1.645."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-49-1.png" style="width:100.0%" alt="Central 90% of the standard normal distribution between the critical values minus 1.645 and plus 1.645."></p>
 </figure>
 </div>
 </div>
@@ -2295,7 +2332,7 @@ use slide 57 as a guide
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-49-1.png" style="width:100.0%" alt="Estimated membership proportion 62%, with a 90% confidence interval from 55.5% to 68.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-50-1.png" style="width:100.0%" alt="Estimated membership proportion 62%, with a 90% confidence interval from 55.5% to 68.5%."></p>
 </figure>
 </div>
 </div>
