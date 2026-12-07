@@ -2552,21 +2552,14 @@
     "href": "week3/slides.html#do-we-know-the-population-parameter",
     "title": "Sampling and estimation",
     "section": "Do we know the population parameter?",
-    "text": "Do we know the population parameter?\n\n\n\n\nAdded Population SD, True SE after Sample estimate\n\n\n\n\n\n\n\n\n\n\nMean \\bar X\nProportion \\hat p\n\n\n\n\nUnknown population parameter\n\\mu\n\\pi\n\n\nSample estimate\n\\bar x\n\\hat p\n\n\nEstimated SE \\widehat{\\text{SE}}\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\nBut we rarely would know the true SE?\n\nFor means, substitute s for \\sigma\nFor proportions, substitute \\hat p for \\pi.\n\n\n\nOur sample of n=30 customers: 20 recommends our store 🧋\n\n\\hat p=\\frac{20}{30}=0.667\n \n\\widehat{SE}=\\sqrt{\\frac{0.667(1-0.667)}{30}} \\approx0.086\n\n\n\n\n\n\n\n\nTip\n\n\nJust as we use the sample SD (s) to estimate uncertainty about a mean, we use the sample proportion (\\hat p) to estimate uncertainty about a proportion."
+    "text": "Do we know the population parameter?\n\n\n\n\n\n\n\n\n\n\n\n\n\nMean \\bar X\nProportion \\hat p\n\n\n\n\nUnknown population parameter\n\\mu\n\\pi\n\n\nSample estimate\n\\bar x\n\\hat p\n\n\nPopulation SD\n\\sigma\n\\sqrt{\\pi(1-\\pi)}\n\n\nTrue SE\n\\displaystyle\\frac{\\sigma}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\n\n\nEstimated SE \\widehat{\\text{SE}}\n\\displaystyle\\frac{s}{\\sqrt n}\n\\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\nOur sample of n=30 customers: 20 recommends our store 🧋\n\n\\hat p=\\frac{20}{30}=0.667\n \n\\widehat{SE}=\\sqrt{\\frac{0.667(1-0.667)}{30}} \\approx0.086\n\n\n\n\n\n\n\n\nTip\n\n\nBut we rarely would know the true SE?\n\n\nFor means, substitute s for \\sigma\nFor proportions, substitute \\hat p for \\pi."
   },
   {
     "objectID": "week3/slides.html#proportion-sampling-distribution-and-z",
     "href": "week3/slides.html#proportion-sampling-distribution-and-z",
     "title": "Sampling and estimation",
     "section": "Proportion sampling distribution and Z",
-    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nThe CLT states, with sufficiently large samples, the sampling distribution of a \\hat p is approximately Normal.\n\n\n\n\n\nWith the help of CLT:\n\n\\hat P\\overset{\\text{approx.}}{\\sim}N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\n\nWe standardise our \\hat P with our SE into Z scores\n\nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad \\frac{\\hat P-\\pi}{\\widehat{SE}} \\sim N(0,1)\n\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\nDensity plot of a sampling distribution of proportion with pi as the mean no other axis ticks - top\nDensity plot of Z distribution - bottom\n\n\n\n\n\n\n\nTip\n\n\n\nIs the Normal approximation appropriate?\nCheck n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
-  },
-  {
-    "objectID": "week3/slides.html#is-the-normal-approximation-appropriate",
-    "href": "week3/slides.html#is-the-normal-approximation-appropriate",
-    "title": "Sampling and estimation",
-    "section": "Is the Normal approximation appropriate?",
-    "text": "Is the Normal approximation appropriate?\nCheck n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
+    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nThe CLT states, with sufficiently large samples, the sampling distribution of a \\hat p is approximately Normal.\n\n\n\n\n\nWith the help of CLT:\n\n\\hat P\\overset{\\text{approx.}}{\\sim}N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\n\nWe standardise our \\hat P with our SE into Z scores\n\nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad \\frac{\\hat P-\\pi}{\\widehat{SE}} \\sim N(0,1)\n\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nIs the Normal approximation appropriate? Check n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-for-proportion",
