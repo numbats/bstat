@@ -949,14 +949,7 @@
     "href": "week4/slides.html#does-this-t-shirt-fit",
     "title": "Testing business claims",
     "section": "Does this T shirt fit? 📏",
-    "text": "Does this T shirt fit? 📏\n\n\n\n\n\n\nHow I check?\n\n\nStatistical idea\n\n\n\n\n\n\nWhat size do I normally wear?\n\n\nMy benchmark\n\n\n\n\nCould the label be wrong?\n\n\nMy suspicion\n\n\n\n\nMeasure it\n\n\nCollect data\n\n\n\n\nHow different is it from usual size?\n\n\nEvaluate data\n\n\n\n\nHow much do I care about the fit?\n\n\nMy tolerance threshold\n\n\n\n\nHow much evidence do I have to question the label?\n\n\nEvaluate my evidence"
-  },
-  {
-    "objectID": "week4/slides.html#is-it-worth-the-risk",
-    "href": "week4/slides.html#is-it-worth-the-risk",
-    "title": "Testing business claims",
-    "section": "Is it worth the risk?",
-    "text": "Is it worth the risk?\nSuppose you are shopping for a T-shirt online. You usually wear a medium with a shoulder width of 44 cm.\nYou look at the product description, sizing chart and customer reviews before deciding whether to buy it.\nWhat could go wrong with your decision?\nTable for type 1 and 2 errors"
+    "text": "Does this T shirt fit? 📏\n\n\n\n\n\n\nThought process\n\n\nStatistical idea\n\n\n\n\n\n\nWhat size do I normally wear?\n\n\nMy benchmark\n\n\n\n\nCould the label be wrong?\n\n\nMy suspicion\n\n\n\n\nMeasure it\n\n\nCollect data\n\n\n\n\nHow different is it from usual size?\n\n\nEvaluate data\n\n\n\n\nHow much do I care about the fit?\n\n\nMy tolerance threshold\n\n\n\n\nDo I have reason to doubt the label?\n\n\nMake a decision\n\n\n\n\n\nMeasuring one T-shirt is easy. But what if you had 10,000 T-shirts? 😧😧😧"
   },
   {
     "objectID": "week4/slides.html#customer-to-business-owner",
