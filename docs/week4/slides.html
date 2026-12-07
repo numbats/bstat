@@ -301,7 +301,6 @@ class C inferential;
 <div style="font-size: 0.9em">
 <ul>
 <li class="fragment">Last week, we asked <strong>what the population parameter could be</strong> (CI)<br>
-<br>
 </li>
 <li class="fragment">This week, we ask <strong>whether it could reasonably be a particular value</strong> (Hypothesis testing).</li>
 </ul>
@@ -359,7 +358,7 @@ window.addEventListener("load", () => {
   color: var(--mermaid-label-fg-color);
 }
 </style>
-<div class="cell" data-reveal="true" data-fig-width="12" data-fig-height="3.8" data-layout-align="default">
+<div class="cell" data-reveal="true" data-fig-width="12" data-fig-height="2.4" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class=""><p></p>
@@ -373,10 +372,10 @@ window.addEventListener("load", () => {
   MS --&gt; MC["$$\mathrm{CI}:\ \bar x\pm t^*_{n-1}\mathrm{SE}$$"]
   P --&gt; PS["$$\mathrm{SE}=\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$$"]
   PS --&gt; PC["$$\mathrm{CI}:\ \hat p\pm z^*\mathrm{SE}$$"]
-  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;
-  classDef proportion fill:#E2F0D9,stroke:#70AD47,color:#000;
+  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;
+  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;
   class A choice;
-  class P,PS,PC proportion;
+  class M,MS,MC mean;
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -387,9 +386,27 @@ window.addEventListener("load", () => {
 <div class="column" style="width:50%;">
 <p><strong>Mean:</strong> <span class="math inline">s</span> is the sample SD; <span class="math inline">df=n-1</span>.</p>
 <p><span class="math inline">t^* =</span> <code>T.INV(1 - α/2, n - 1)</code></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-3-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
+</figure>
+</div>
+</div>
+</div>
 </div><div class="column" style="width:50%;">
 <p><strong>Proportion:</strong> <span class="math inline">x</span> counts successes in <span class="math inline">n</span> trials.</p>
 <p><span class="math inline">z^* =</span> <code>NORM.S.INV(1 - α/2)</code></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-4-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
+</figure>
+</div>
+</div>
+</div>
 </div></div>
 </section></section>
 <section>
@@ -464,14 +481,75 @@ Make a decision
 </tbody>
 </table>
 </div>
-<p>Measuring one T-shirt is easy. But what if you had 10,000 T-shirts? 😧😧😧</p>
+<div class="fragment">
+<p>Measuring one T-shirt is easy. But what if you had 10,000 T-shirts? 😧</p>
+</div>
 </section>
-<section id="customer-to-business-owner" class="slide level2">
+<section id="customer-to-business-owner" class="slide level2 smaller">
 <h2>Customer to business owner</h2>
-<p>Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.</p>
-<p>Your manufacturer claims that: - The average shoulder width is 44 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.</p>
-<p>How can you determine whether the manufacturer is living up to its claims?</p>
-<p>Testing a mean Testing a proportion Are the T-shirts correctly sized on average? Are too many T-shirts incorrectly sized? (_0=44) (p_0=0.05)</p>
+<p>Imagine you are launching your own clothing brand.<br>
+You have outsourced the manufacturing of <strong>10,000</strong> medium-sized T-shirts.</p>
+<div class="columns">
+<div class="column">
+<p><br>
+<br>
+The manufacturer claims that:</p>
+<ul>
+<li>The average shoulder width is <strong>44 cm</strong>.</li>
+<li>Only <strong>5%</strong> of T-shirts are defective.</li>
+</ul>
+</div><div class="column">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://www.arlisman.com/wp-content/uploads/2020/04/T-shirt-manufacturers..-1.jpeg" class="quarto-figure quarto-figure-center" style="width:40.0%"></p>
+</figure>
+</div>
+<p>We cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡<br>
+</p>
+</div></div>
+<div class="fragment">
+<p>But how much evidence is enough to challenge my manufacturer’s claim? 🧐</p>
+</div>
+</section>
+<section id="establish-our-business-claims" class="slide level2 smaller">
+<h2>Establish our business claims</h2>
+<p>The manufacturer claims that:</p>
+<ul>
+<li>The average shoulder width is <strong>44 cm</strong>.</li>
+<li>Only <strong>5%</strong> of T-shirts are defective.<br>
+We can be split by data type and write them as hypotheses:</li>
+</ul>
+<div class="columns">
+<div class="column">
+<p><strong>Are the T-shirts’ should width correctly sized on average?</strong></p>
+<ul>
+<li>Shoulder width is a<strong>continuous</strong> variable</li>
+<li>Testing if <strong>mean</strong> shoulder width is really 44 cm</li>
+</ul>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu&amp;=50\\
+\
+H_1:\mu&amp;\neq50
+\end{aligned}
+</span></p>
+</div><div class="column">
+<p>Are too many T-shirts incorrectly sized?</p>
+<ul>
+<li>5% of order is defective</li>
+<li>Testing if the <strong>proportion</strong> of defective shirts is <strong>more than 5%</strong></li>
+</ul>
+<p><span class="math display">
+\begin{aligned}
+H_0:p&amp;=0.05\\
+\
+H_1:p&amp;&gt;0.05
+\end{aligned}
+</span></p>
+</div></div>
+<blockquote>
+<p>A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data</p>
+</blockquote>
 </section>
 <section id="bench-mark-and-suspicion" class="slide level2">
 <h2>Bench mark and suspicion</h2>
@@ -1303,6 +1381,44 @@ H1: \mu{} &lt; 855
     // Move progress bar
     menu_div = document.querySelector(".progress");
     document.querySelector(".slides").appendChild(menu_div);
+    </script>
+
+    
+    <script>
+      // htmlwidgets need to know to resize themselves when slides are shown/hidden.
+      // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
+      // slide changes (different for each slide format).
+      (function () {
+        // dispatch for htmlwidgets
+        function fireSlideEnter() {
+          const event = window.document.createEvent("Event");
+          event.initEvent("slideenter", true, true);
+          window.document.dispatchEvent(event);
+        }
+
+        function fireSlideChanged(previousSlide, currentSlide) {
+          fireSlideEnter();
+
+          // dispatch for shiny
+          if (window.jQuery) {
+            if (previousSlide) {
+              window.jQuery(previousSlide).trigger("hidden");
+            }
+            if (currentSlide) {
+              window.jQuery(currentSlide).trigger("shown");
+            }
+          }
+        }
+
+        // hookup for slidy
+        if (window.w3c_slidy) {
+          window.w3c_slidy.add_observer(function (slide_num) {
+            // slide_num starts at position 1
+            fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
+          });
+        }
+
+      })();
     </script>
 
     <script id="quarto-html-after-body" type="application/javascript">
