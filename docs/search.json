@@ -2475,7 +2475,7 @@
     "href": "week3/slides.html#different-levels-of-confidence",
     "title": "Sampling and estimation",
     "section": "Different levels of confidence",
-    "text": "Different levels of confidence\nWhy don’t analysts use 99.9% confidence intervals for everything?\n\n\n\n\n\n\nFor the fries sample (\\bar{x}=112 g, \\sigma=8 g, n=40)\nThe SE stays at 8/\\sqrt{40}\\approx1.26 g.\nOnly the critical value changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nTradeoff between confidence and precision\n\nThe higher the confidence level, the wider the interval becomes.\nThis makes estimates less precise and potentially less useful for decision-making."
+    "text": "Different levels of confidence\nWhy don’t analysts use 99.9% confidence intervals for everything?\n\n\n\n\n\n\nFor the fries sample (\\bar{x}=112 g, \\sigma=8 g, n=40)\nThe SE stays at 8/\\sqrt{40}\\approx1.26 g.\nOnly the critical value changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nConfidence and precision\n\n\n\nThe higher the confidence level, the wider the interval becomes.\nThis makes estimates less precise and potentially less useful for decision-making."
   },
   {
     "objectID": "week3/slides.html#unknown-population-sd",

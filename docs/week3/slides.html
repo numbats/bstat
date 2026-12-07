@@ -1351,11 +1351,11 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div></div>
 <!-- Discussion: Is 115 g consistent with our interval estimate? What might this mean for customers and the business? -->
 </section>
-<section id="different-levels-of-confidence" class="slide level2">
+<section id="different-levels-of-confidence" class="slide level2 smaller">
 <h2>Different levels of confidence</h2>
 <p>Why don’t analysts use 99.9% confidence intervals for everything?</p>
 <div class="columns">
-<div class="column">
+<div class="column" style="width:48%;">
 <div style="font-size: 0.85em;">
 <!-- - Interval plot to compare 90%, 95%, 99% -->
 <!-- - Assume saming size stays the same -->
@@ -1365,10 +1365,6 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <li><strong>Only the critical value changes</strong></li>
 </ul>
 </div>
-</div><div class="column">
-<p><br>
-<br>
-</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1378,18 +1374,28 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div>
+</div><div class="column" style="width:52%;">
+<!-- - Density plot showing different critical values for confidence of 90%,95%,99% -->
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal density with paired critical values at plus or minus 1.645 for 90%, 1.960 for 95%, and 2.576 for 99% confidence. Higher confidence places the cutoffs further from zero."></p>
+</figure>
+</div>
+</div>
+</div>
 </div></div>
-<div style="font-size: 0.78em;">
+<div style="font-size: 0.72em; line-height: 1.2;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Tip</strong></p>
+<p><strong>Confidence and precision</strong></p>
 </div>
 <div class="callout-content">
-<p>Tradeoff between confidence and precision</p>
 <ul>
 <li>The higher the confidence level, the wider the interval becomes.</li>
 <li>This makes estimates less precise and potentially less useful for decision-making.</li>
@@ -1446,7 +1452,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-32-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
 </figure>
 </div>
 </div>
@@ -1509,7 +1515,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-32-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-33-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
 </figure>
 </div>
 </div>
@@ -1540,7 +1546,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-33-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t distribution with 15 degrees of freedom. The central 90% is shaded blue, with 5% in each tail. The centre, t equals zero, corresponds to a sample mean equal to the unknown population mean."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-34-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t distribution with 15 degrees of freedom. The central 90% is shaded blue, with 5% in each tail. The centre, t equals zero, corresponds to a sample mean equal to the unknown population mean."></p>
 </figure>
 </div>
 </div>
@@ -1610,7 +1616,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-34-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t density with 15 degrees of freedom. The middle 90% between minus and plus 1.753 is blue; the two 5% tails are coral."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-35-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t density with 15 degrees of freedom. The middle 90% between minus and plus 1.753 is blue; the two 5% tails are coral."></p>
 </figure>
 </div>
 </div>
@@ -1656,7 +1662,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-35-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t distribution with nine degrees of freedom. The central 95% between minus and plus 2.262 is shaded blue. At t equals zero, the sample mean equals the unknown population mean."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-36-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t distribution with nine degrees of freedom. The central 95% between minus and plus 2.262 is shaded blue. At t equals zero, the sample mean equals the unknown population mean."></p>
 </figure>
 </div>
 </div>
@@ -1724,7 +1730,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-36-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t density with nine degrees of freedom. The middle 95% between minus and plus 2.262 is blue; each coral tail contains 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-37-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="t density with nine degrees of freedom. The middle 95% between minus and plus 2.262 is blue; each coral tail contains 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -1908,7 +1914,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-37-1.png" class="quarto-figure quarto-figure-center" alt="Thirty sampled customers in three rows; 20 green dots recommend the business and 10 grey dots do not." width="489"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-38-1.png" class="quarto-figure quarto-figure-center" alt="Thirty sampled customers in three rows; 20 green dots recommend the business and 10 grey dots do not." width="489"></p>
 </figure>
 </div>
 </div>
@@ -1920,7 +1926,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-38-1.png" class="quarto-figure quarto-figure-center" alt="Histogram of six illustrative sample proportions from samples of 30, ranging from one half to seven tenths." width="489"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-39-1.png" class="quarto-figure quarto-figure-center" alt="Histogram of six illustrative sample proportions from samples of 30, ranging from one half to seven tenths." width="489"></p>
 </figure>
 </div>
 </div>
@@ -1929,7 +1935,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-39-1.png" class="quarto-figure quarto-figure-center" alt="Approximate normal sampling distribution of the sample proportion, centred at population proportion 0.60, with standard error about 0.089 for samples of 30." width="489"></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-40-1.png" class="quarto-figure quarto-figure-center" alt="Approximate normal sampling distribution of the sample proportion, centred at population proportion 0.60, with standard error about 0.089 for samples of 30." width="489"></p>
 </figure>
 </div>
 </div>
@@ -2092,7 +2098,7 @@ Z \sim \mathcal{N}\left(0,1\right)
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-40-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with 97.5% of its area shaded blue to the left of the upper critical value 1.96; the right tail is 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -2101,7 +2107,7 @@ Z \sim \mathcal{N}\left(0,1\right)
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-42-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal curve with the middle 95% shaded blue between critical values minus 1.96 and plus 1.96; each tail is 2.5%."></p>
 </figure>
 </div>
 </div>
@@ -2130,7 +2136,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-42-1.png" style="width:100.0%" alt="Sample proportions: 46 of 200 members churned (23%); 154 did not churn (77%)."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" style="width:100.0%" alt="Sample proportions: 46 of 200 members churned (23%); 154 did not churn (77%)."></p>
 </figure>
 </div>
 </div>
@@ -2139,7 +2145,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" style="width:100.0%" alt="Standard normal distribution with the central 95% shaded between minus 1.96 and plus 1.96, leaving 2.5% in each tail."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-44-1.png" style="width:100.0%" alt="Standard normal distribution with the central 95% shaded between minus 1.96 and plus 1.96, leaving 2.5% in each tail."></p>
 </figure>
 </div>
 </div>
@@ -2185,7 +2191,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-44-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-45-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
 </figure>
 </div>
 </div>
@@ -2194,7 +2200,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-45-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-46-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
 </figure>
 </div>
 </div>
@@ -2222,7 +2228,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-46-1.png" style="width:100.0%" alt="Of 150 surveyed customers, 93 signed up (62%) and 57 did not (38%)."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-47-1.png" style="width:100.0%" alt="Of 150 surveyed customers, 93 signed up (62%) and 57 did not (38%)."></p>
 </figure>
 </div>
 </div>
@@ -2280,7 +2286,7 @@ use slide 57 as a guide
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-47-1.png" style="width:100.0%" alt="Central 90% of the standard normal distribution between the critical values minus 1.645 and plus 1.645."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-48-1.png" style="width:100.0%" alt="Central 90% of the standard normal distribution between the critical values minus 1.645 and plus 1.645."></p>
 </figure>
 </div>
 </div>
@@ -2289,7 +2295,7 @@ use slide 57 as a guide
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-48-1.png" style="width:100.0%" alt="Estimated membership proportion 62%, with a 90% confidence interval from 55.5% to 68.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-49-1.png" style="width:100.0%" alt="Estimated membership proportion 62%, with a 90% confidence interval from 55.5% to 68.5%."></p>
 </figure>
 </div>
 </div>
