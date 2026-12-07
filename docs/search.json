@@ -2384,7 +2384,7 @@
     "href": "week3/slides.html#clt-in-practice---you-try",
     "title": "Sampling and estimation",
     "section": "CLT in practice - You try ✏️",
-    "text": "CLT in practice - You try ✏️\n\n\n \n\n\n\nCustomer satisfaction at a boba store\n\nCustomers rate their experience from 0 to 10 in the loyalty app. Most give high ratings; a few report poor experiences. Individual ratings are left-skewed.\n\nPast ratings have mean \\mu=8.5 and SD \\sigma=1.5. We take a random sample of n=36 customers.\nThe marketing team wants an average rating above 9 before launching a campaign. What is P(\\bar X&gt;9)?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe individual ratings are skewed. With n=36, the CLT lets us approximate the sample mean by \\bar X\\sim\\mathcal{N}(8.5,1.5/\\sqrt{36})."
+    "text": "CLT in practice - You try ✏️\n\n\n \n\n\n\nCustomer satisfaction at a boba store\n\nCustomers rate their experience from 0 to 10 in the loyalty app. Most give high ratings; a few report poor experiences. Individual ratings are left-skewed.\n\nPast ratings have mean \\mu=8.5 and SD \\sigma=1.5. We take a random sample of n=36 customers.\n\nThe marketing team wants an average rating above 9 before launching a campaign. What is P(\\bar X&gt;9)?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nThe individual ratings are skewed. With n=36, the CLT lets us approximate the sample mean by \\bar X\\sim\\mathcal{N}(8.5,1.5/\\sqrt{36})."
   },
   {
     "objectID": "week3/slides.html#clt-in-practice---you-try-1",
