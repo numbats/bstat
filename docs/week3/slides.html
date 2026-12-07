@@ -641,7 +641,7 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 <h2>Top 25% of customers - You try ✏️</h2>
 <countdown-timer id="week3-top-quarter" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
-<p>If I take a <strong>sample of 15 customers</strong>, what is the <strong>average purchase amount</strong> that marks the threshold, so that 75% of customers spend no more than this amount?<br>
+<p>If I take a <strong>sample of 15 customers</strong>, what is the <strong>average purchase amount</strong> that marks the threshold, so that 75% of sample means is no more than this amount?<br>
 </p>
 <p>Find <span class="math inline">c</span> such that <span class="math inline">P(\bar X\leq c)=0.75</span>.</p>
 
@@ -663,7 +663,7 @@ Find <span class="math inline">P(24&lt;\bar X&lt;26)</span></p>
 </section>
 <section id="top-25-of-customers---you-try-1" class="slide level2 smaller">
 <h2>Top 25% of customers - You try ✏️</h2>
-<p>If I take a <strong>sample of 15 customers</strong>, what is the <strong>average purchase amount</strong> that marks the threshold, so that 75% of customers spend no more than this amount?<br>
+<p>If I take a <strong>sample of 15 customers</strong>, what is the <strong>average purchase amount</strong> that marks the threshold, so that 75% of sample means is no more than this amount?<br>
 </p>
 <p>For <span class="math inline">\bar X\sim\mathcal{N}(25,8/\sqrt{15})</span>, find <span class="math inline">c</span> such that <span class="math inline">P(\bar X\leq c)=0.75</span>.</p>
 
@@ -1076,7 +1076,7 @@ Z \sim \mathcal{N}\left(0,1\right)
 <div style="font-size: 0.7em;">
 <ul>
 <li>Sample distributions have SD = SE <span class="math inline">\frac{\sigma}{\sqrt{n}}</span> 🔍</li>
-<li>Z distributions have a SD = 1 = SE!</li>
+<li>Z distributions 1 SD = 1 SE units!</li>
 </ul>
 </div>
 <div class="callout callout-tip callout-titled callout-style-default">
@@ -2035,7 +2035,7 @@ But does estimating the SE of a proportion also mean we need <span class="math i
 </span></p>
 </div><div class="column">
 <p>🙅‍♀️ NO!</p>
-<p>For large enough samples, <span class="math inline">\hat p \approx Z</span> <span class="math display">
+<p>For large enough samples, standardised <span class="math inline">\hat p \approx Z</span> <span class="math display">
 \begin{gathered}
 \hat P\approx N\left(\pi,\sqrt{\frac{\pi(1-\pi)}{n}}\right)\\
 Z \sim \mathcal{N}\left(0,1\right)
@@ -2070,9 +2070,10 @@ Z \sim \mathcal{N}\left(0,1\right)
 <div style="font-size: 0.6em;">
 <ol type="1">
 <li><strong>Choose your confidence level </strong><span class="math inline">C</span></li>
-<li><strong>Identify how much probability is outside of interval</strong> <span class="math inline">1-\alpha/2</span></li>
+<li><strong>Identify how much probability is outside of interval</strong> <span class="math inline">\alpha = (1-C)/2</span></li>
 <li><strong>Find our critical value <span class="math inline">z^*</span></strong>
 <ul>
+<li>Cumulative probabilty = <span class="math inline">1-\alpha/2</span></li>
 <li><code>=NORM.S.INV(0.975)</code> = <span class="math inline">z^* = 1.96</span></li>
 </ul></li>
 <li><strong>Calculate your margin of error</strong>

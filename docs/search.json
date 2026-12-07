@@ -2349,14 +2349,14 @@
     "href": "week3/slides.html#top-25-of-customers---you-try",
     "title": "Sampling and estimation",
     "section": "Top 25% of customers - You try ✏️",
-    "text": "Top 25% of customers - You try ✏️\n\n \nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of customers spend no more than this amount?\n\nFind c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value"
+    "text": "Top 25% of customers - You try ✏️\n\n \nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of sample means is no more than this amount?\n\nFind c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value"
   },
   {
     "objectID": "week3/slides.html#top-25-of-customers---you-try-1",
     "href": "week3/slides.html#top-25-of-customers---you-try-1",
     "title": "Sampling and estimation",
     "section": "Top 25% of customers - You try ✏️",
-    "text": "Top 25% of customers - You try ✏️\nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of customers spend no more than this amount?\n\nFor \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{15}), find c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.INV(0.75,25,8/SQRT(15)) gives c\\approx\\$26.39."
+    "text": "Top 25% of customers - You try ✏️\nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of sample means is no more than this amount?\n\nFor \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{15}), find c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.INV(0.75,25,8/SQRT(15)) gives c\\approx\\$26.39."
   },
   {
     "objectID": "week3/slides.html#weekend-spenders---you-try",
@@ -2419,7 +2419,7 @@
     "href": "week3/slides.html#sampling-distribution-and-z-distribution-1",
     "title": "Sampling and estimation",
     "section": "Sampling distribution and Z distribution",
-    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\n\n\n\n\n\n\n\nP(\\mu-1.96SE\\leq\\bar X\\leq\\mu+1.96SE) = 0.95 🔍\n\n\n\n\n\\begin{gathered}\n\\bar{X} \\sim \\mathcal{N}\\left(\\mu,\\frac{\\sigma}{\\sqrt{n}}\\right) \\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\nSample distributions have SD = SE \\frac{\\sigma}{\\sqrt{n}} 🔍\nZ distributions have a SD = 1 = SE!\n\n\n\n\n\n\n\n\nLogic\n\n\n\nNow transformed, we can use probabilty to calculate the Z scores (inverse values) for 95%!!"
+    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\n\n\n\n\n\n\n\nP(\\mu-1.96SE\\leq\\bar X\\leq\\mu+1.96SE) = 0.95 🔍\n\n\n\n\n\\begin{gathered}\n\\bar{X} \\sim \\mathcal{N}\\left(\\mu,\\frac{\\sigma}{\\sqrt{n}}\\right) \\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\nSample distributions have SD = SE \\frac{\\sigma}{\\sqrt{n}} 🔍\nZ distributions 1 SD = 1 SE units!\n\n\n\n\n\n\n\n\nLogic\n\n\n\nNow transformed, we can use probabilty to calculate the Z scores (inverse values) for 95%!!"
   },
   {
     "objectID": "week3/slides.html#probability-to-confidence",
@@ -2552,14 +2552,14 @@
     "href": "week3/slides.html#proportion-sampling-distribution-and-z",
     "title": "Sampling and estimation",
     "section": "Proportion sampling distribution and Z",
-    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nRemember the Z distribution? \nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad Z\\sim N(0,1)\n\n\n\n\n\n\nSo far:\nWe’ve learned that estimating an unknown population SD leads us to the t-distribution for means.\n\nBut does estimating the SE of a proportion also mean we need t? 😏\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n🙅‍♀️ NO!\nFor large enough samples, \\hat p \\approx Z \n\\begin{gathered}\n\\hat P\\approx N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\n\n\n\n\nTip\n\n\n\nCheck n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
+    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nRemember the Z distribution? \nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad Z\\sim N(0,1)\n\n\n\n\n\n\nSo far:\nWe’ve learned that estimating an unknown population SD leads us to the t-distribution for means.\n\nBut does estimating the SE of a proportion also mean we need t? 😏\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n🙅‍♀️ NO!\nFor large enough samples, standardised \\hat p \\approx Z \n\\begin{gathered}\n\\hat P\\approx N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\\\\\nZ \\sim \\mathcal{N}\\left(0,1\\right)\n\\end{gathered}\n\n\n\n\n\n\n\nTip\n\n\n\nCheck n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-for-proportion",
     "href": "week3/slides.html#anatomy-of-a-ci-for-proportion",
     "title": "Sampling and estimation",
     "section": "Anatomy of a CI for proportion",
-    "text": "Anatomy of a CI for proportion\n\n\n\\hat p \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\nChoose your confidence level C\nIdentify how much probability is outside of interval 1-\\alpha/2\nFind our critical value z^*\n\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\hat{p} \\pm z^* \\times \\text{SE}}"
+    "text": "Anatomy of a CI for proportion\n\n\n\\hat p \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\nChoose your confidence level C\nIdentify how much probability is outside of interval \\alpha = (1-C)/2\nFind our critical value z^*\n\nCumulative probabilty = 1-\\alpha/2\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\hat{p} \\pm z^* \\times \\text{SE}}"
   },
   {
     "objectID": "week3/slides.html#customer-who-churn-ci---watch-me",
