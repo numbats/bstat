@@ -1967,12 +1967,9 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </div><div class="column" style="width:50%;">
 <p>For the <strong>sample proportion</strong> <span class="math inline">\hat P=\bar X</span>:</p>
 <p><span class="math display">
-\operatorname{SD}(\hat P)=\operatorname{SE}(\hat P)=\frac{\sigma_X}{\sqrt n}=\sqrt{\frac{\pi(1-\pi)}{n}}
+\operatorname{SD}(\hat P)=\frac{\sigma_X}{\sqrt n}=\sqrt{\frac{\pi(1-\pi)}{n}}
 </span></p>
 </div></div>
-<div style="font-size: 0.65em;">
-<p>The SE formula assumes independent observations with the same population proportion <span class="math inline">\pi</span>.</p>
-</div>
 <!--
 - Sample of n = 10 customers, show the binary outcome as tiles.
 - Success are coloured in blue. Failures in grey
@@ -2061,8 +2058,25 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 - Their sample SE forumla as another row
 -->
 </section>
-<section id="proportion-sampling-distribution-and-z" class="slide level2 smaller">
+<section id="proportion-sampling-distribution-and-z" class="slide level2 smaller proportion-z-slide">
 <h2>Proportion sampling distribution and Z</h2>
+<style>
+.proportion-z-slide .cell-output-display,
+.proportion-z-slide .quarto-figure { margin: 0; }
+.reveal .proportion-z-slide .callout {
+  margin: 0.15em 0;
+  font-size: 0.65em !important;
+}
+.reveal .proportion-z-slide .callout-header { padding: 0.12em 0.45em; }
+.reveal .proportion-z-slide .callout-body { padding: 0.1em 0.35em !important; }
+.reveal .proportion-z-slide .callout p { margin: 0 !important; line-height: 1.15 !important; }
+.reveal .proportion-z-slide .callout-title {
+  line-height: 1.1;
+  padding: 0.05em 0.25em !important;
+  margin: 0 !important;
+}
+.reveal .proportion-z-slide .callout-content { padding: 0.05em 0.25em !important; }
+</style>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2072,7 +2086,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <p><strong>Recall</strong></p>
 </div>
 <div class="callout-content">
-<p>The CLT states, with sufficiently large samples, the sampling distribution of a <span class="math inline">\hat p</span> is approximately Normal.</p>
+<p>The CLT states, with sufficiently large samples, the sampling distribution of <span class="math inline">\hat p</span> is approximately Normal.</p>
 </div>
 </div>
 </div>
@@ -2107,7 +2121,7 @@ Z = \frac{\text{value} - \text{mean}}{\text{SD}} \qquad \frac{\hat P-\pi}{\wideh
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal density after standardising the sample proportion, centred at zero. The only axis tick is zero."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-43-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Standard normal density after standardising the sample proportion, centred at zero. Axis ticks run from minus three to three in increments of one."></p>
 </figure>
 </div>
 </div>
@@ -2121,9 +2135,7 @@ Z = \frac{\text{value} - \text{mean}}{\text{SD}} \qquad \frac{\hat P-\pi}{\wideh
 <p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<div style="font-size: 0.73em;">
-<p><strong>Is the Normal approximation appropriate?</strong> Check <span class="math inline">n</span> of <span class="math inline">\hat p\geq5</span> and <span class="math inline">n</span> of <span class="math inline">(1-\hat p)\geq5</span>.</p>
-</div>
+<p><strong>Is the Normal approximation appropriate?</strong> Check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span>.</p>
 </div>
 </div>
 </div>

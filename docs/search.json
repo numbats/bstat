@@ -2545,7 +2545,7 @@
     "href": "week3/slides.html#proportions-are-actually-means",
     "title": "Sampling and estimation",
     "section": "Proportions are actually means!",
-    "text": "Proportions are actually means!\nIn a sample of n=10 customers, code recommends our store = 1 and does not recommend = 0.\n\nA proportion is really the mean of binary outcome\n\n\\hat p=\\bar x=\\frac{1+1+1+1+1+1+1+0+0+0}{10}=\\frac{7}{10}=0.70\n\n\n\nFor a single binary outcome X:\n\n\\mu_X=\\pi,\\qquad \\sigma_X=\\sqrt{\\pi(1-\\pi)}\n\n\nFor the sample proportion \\hat P=\\bar X:\n\n\\operatorname{SD}(\\hat P)=\\operatorname{SE}(\\hat P)=\\frac{\\sigma_X}{\\sqrt n}=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\n\n\n\nThe SE formula assumes independent observations with the same population proportion \\pi."
+    "text": "Proportions are actually means!\nIn a sample of n=10 customers, code recommends our store = 1 and does not recommend = 0.\n\nA proportion is really the mean of binary outcome\n\n\\hat p=\\bar x=\\frac{1+1+1+1+1+1+1+0+0+0}{10}=\\frac{7}{10}=0.70\n\n\n\nFor a single binary outcome X:\n\n\\mu_X=\\pi,\\qquad \\sigma_X=\\sqrt{\\pi(1-\\pi)}\n\n\nFor the sample proportion \\hat P=\\bar X:\n\n\\operatorname{SD}(\\hat P)=\\frac{\\sigma_X}{\\sqrt n}=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}"
   },
   {
     "objectID": "week3/slides.html#do-we-know-the-population-parameter",
@@ -2559,7 +2559,7 @@
     "href": "week3/slides.html#proportion-sampling-distribution-and-z",
     "title": "Sampling and estimation",
     "section": "Proportion sampling distribution and Z",
-    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\nRecall\n\n\nThe CLT states, with sufficiently large samples, the sampling distribution of a \\hat p is approximately Normal.\n\n\n\n\n\nWith the help of CLT:\n\n\\hat P\\overset{\\text{approx.}}{\\sim}N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\n\nWe standardise our \\hat P with our SE into Z scores\n\nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad \\frac{\\hat P-\\pi}{\\widehat{SE}} \\sim N(0,1)\n\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nIs the Normal approximation appropriate? Check n of \\hat p\\geq5 and n of (1-\\hat p)\\geq5."
+    "text": "Proportion sampling distribution and Z\n\n\n\n\n\n\n\nRecall\n\n\nThe CLT states, with sufficiently large samples, the sampling distribution of \\hat p is approximately Normal.\n\n\n\n\n\nWith the help of CLT:\n\n\\hat P\\overset{\\text{approx.}}{\\sim}N\\left(\\pi,\\sqrt{\\frac{\\pi(1-\\pi)}{n}}\\right)\n\nWe standardise our \\hat P with our SE into Z scores\n\nZ = \\frac{\\text{value} - \\text{mean}}{\\text{SD}} \\qquad \\frac{\\hat P-\\pi}{\\widehat{SE}} \\sim N(0,1)\n\n\n\\widehat{SE}= \\displaystyle\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nIs the Normal approximation appropriate? Check n\\hat p\\geq5 and n(1-\\hat p)\\geq5."
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci-for-proportion",
