@@ -1,0 +1,33 @@
+/* Use <table class="fragment-rows"> with class="fragment" on each body row.
+   RevealJS controls click order and toggles .visible; CSS preserves row space. */
+.reveal table.fragment-rows > tbody > tr.fragment {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease;
+}
+
+.reveal table.fragment-rows > tbody > tr.fragment.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Keep the complete table in RevealJS PDF export and ordinary printing. */
+.print-pdf .reveal table.fragment-rows > tbody > tr.fragment {
+  opacity: 1;
+  visibility: visible;
+  transition: none;
+}
+
+@media print {
+  .reveal table.fragment-rows > tbody > tr.fragment {
+    opacity: 1;
+    visibility: visible;
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal table.fragment-rows > tbody > tr.fragment {
+    transition: none;
+  }
+}
