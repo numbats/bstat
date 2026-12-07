@@ -924,11 +924,11 @@
     "text": "Assignment work that can now be completed 🤳\n\n\nQ1–Q5 complete: the full assignment is can be completed by end of today!\nDue: Monday 4 January 2027, 11:55 pm Melbourne time\nWorth: 20% of the unit"
   },
   {
-    "objectID": "week4/slides.html#inferential-statistics",
-    "href": "week4/slides.html#inferential-statistics",
+    "objectID": "week4/slides.html#branches-of-statistics",
+    "href": "week4/slides.html#branches-of-statistics",
     "title": "Testing business claims",
-    "section": "Inferential statistics",
-    "text": "Inferential statistics\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be.\nThis week, we ask whether it could reasonably be a particular value."
+    "section": "Branches of statistics",
+    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be. (CI)\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing)."
   },
   {
     "objectID": "week4/slides.html#sampling-variability-and-se",
@@ -942,7 +942,7 @@
     "href": "week4/slides.html#unknown-population-sd",
     "title": "Testing business claims",
     "section": "Unknown population SD",
-    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;\n  classDef step fill:#F7F7F7,stroke:#737373,color:#000;\n  class A choice;\n  class M,P,MS,PS,MC,PC step;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)\n\n\nFor confidence level C, \\alpha=1-C. Use a random, independent sample. For a small sample mean, check approximate population normality; for a proportion, check n\\hat p\\geq5 and n(1-\\hat p)\\geq5 before using the normal approximation."
+    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;\n  classDef proportion fill:#E2F0D9,stroke:#70AD47,color:#000;\n  class A choice;\n  class P,PS,PC proportion;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)"
   },
   {
     "objectID": "week4/slides.html#does-this-t-shirt-fit",
@@ -963,7 +963,7 @@
     "href": "week4/slides.html#customer-to-business-owner",
     "title": "Testing business claims",
     "section": "Customer to business owner",
-    "text": "Customer to business owner\nFrom customer to business owner Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.\nYour manufacturer claims that: - The average shoulder width is 50 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.\nHow can you determine whether the manufacturer is living up to its claims?"
+    "text": "Customer to business owner\nFrom customer to business owner Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.\nYour manufacturer claims that: - The average shoulder width is 44 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.\nHow can you determine whether the manufacturer is living up to its claims?\nTesting a mean Testing a proportion Are the T-shirts correctly sized on average? Are too many T-shirts incorrectly sized? (_0=44) (p_0=0.05)"
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
@@ -994,11 +994,18 @@
     "text": "Anatomy of a hypothesis test\n\n\\text{Test statistic}=\\frac{\\text{Observed estimate}-\\text{Hypothesised value}}{\\text{Standard error}}\n\n\nt=\\frac{\\bar{x}-\\mu_0}{SE}\n\n\nLook familiar (Z and t!)\nNumerator: How different is our evidence from the benchmark?\nDenominator: How much sampling variability do we expect?\nThe test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim.\nIn a hypothesis test, we are assuming a particular population proportion is true and evaluating our evidence against it."
   },
   {
+    "objectID": "week4/slides.html#how-unusual-is-our-evidence",
+    "href": "week4/slides.html#how-unusual-is-our-evidence",
+    "title": "Testing business claims",
+    "section": "How unusual is our evidence?",
+    "text": "How unusual is our evidence?\n* Sampling distribution under the null\n* p-value"
+  },
+  {
     "objectID": "week4/slides.html#how-unusual-is-too-unusual",
     "href": "week4/slides.html#how-unusual-is-too-unusual",
     "title": "Testing business claims",
     "section": "How unusual is too unusual?",
-    "text": "How unusual is too unusual?\n\nRecall CI last week\nInterval plot and with H0 in dash line\nRejection region\nAlpha is “significance level” or error rate\nZ distribution and a Z- statistic\nCritical value approach\nP value approach\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "text": "How unusual is too unusual?\n\nRecall CI last week\nInterval plot and with H0 in dash line\nRejection region\nAlpha is “significance level” or error rate\nZ distribution and a Z- statistic\nCritical value approach\nP value approach\n\nCritical value approach\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\nP-value approach\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",

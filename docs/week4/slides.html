@@ -178,7 +178,7 @@
 <p>Click <strong>☰ (menu) &gt; Tools &gt; PDF export mode</strong>, then <strong>Ctrl/Cmd + P</strong> and choose <strong>Save as PDF</strong>.</p>
 </div>
 </section>
-<section id="todays-roadmap" class="slide level2" style="font-size: 0.75em;">
+<section id="todays-roadmap" class="slide level2 scrollable" style="font-size: 0.75em;">
 <h2>Today’s roadmap</h2>
 <ul>
 <li>Assignment</li>
@@ -259,10 +259,11 @@
 <h1>Recap</h1>
 
 </section>
-<section id="inferential-statistics" class="slide level2">
-<h2>Inferential statistics</h2>
+<section id="branches-of-statistics" class="slide level2">
+<h2>Branches of statistics</h2>
 <div class="columns">
 <div class="column" style="width:52%;">
+<div style="font-size: 0.7em">
 <ul>
 <li>Descriptive
 <ul>
@@ -275,6 +276,7 @@
 <li>e.g.&nbsp;Estimating CI for the population average for fuel prices in Australia</li>
 </ul></li>
 </ul>
+</div>
 </div><div class="column branches-chart" style="width:48%;">
 <div class="cell" data-reveal="true" data-layout-align="default">
 <div class="cell-output-display">
@@ -285,6 +287,9 @@
 <pre class="mermaid mermaid-js">flowchart TD
   Statistics --&gt; B[Descriptive]
   Statistics --&gt; C[Inferential]
+
+classDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;
+class C inferential;
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -292,8 +297,8 @@
 </div>
 </div>
 </div></div>
-<p>Last week, we asked what the population parameter could be.<br>
-This week, we ask whether it could reasonably be a particular value.</p>
+<p>Last week, we asked <strong>what the population parameter could be</strong>. (CI)<br>
+This week, we ask <strong>whether it could reasonably be a particular value</strong> (Hypothesis testing).</p>
 </section>
 <section id="sampling-variability-and-se" class="slide level2">
 <h2>Sampling variability and SE</h2>
@@ -357,9 +362,9 @@ window.addEventListener("load", () => {
   P --&gt; PS["$$\mathrm{SE}=\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$$"]
   PS --&gt; PC["$$\mathrm{CI}:\ \hat p\pm z^*\mathrm{SE}$$"]
   classDef choice fill:#FFD54F,stroke:#8A6D00,color:#000;
-  classDef step fill:#F7F7F7,stroke:#737373,color:#000;
+  classDef proportion fill:#E2F0D9,stroke:#70AD47,color:#000;
   class A choice;
-  class M,P,MS,PS,MC,PC step;
+  class P,PS,PC proportion;
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -374,9 +379,6 @@ window.addEventListener("load", () => {
 <p><strong>Proportion:</strong> <span class="math inline">x</span> counts successes in <span class="math inline">n</span> trials.</p>
 <p><span class="math inline">z^* =</span> <code>NORM.S.INV(1 - α/2)</code></p>
 </div></div>
-<div style="font-size: 0.65em;">
-<p>For confidence level <span class="math inline">C</span>, <span class="math inline">\alpha=1-C</span>. Use a random, independent sample. For a small sample mean, check approximate population normality; for a proportion, check <span class="math inline">n\hat p\geq5</span> and <span class="math inline">n(1-\hat p)\geq5</span> before using the normal approximation.</p>
-</div>
 </section></section>
 <section>
 <section id="how-do-we-test-our-claims" class="title-slide slide level1 section-slide center">
@@ -408,8 +410,9 @@ window.addEventListener("load", () => {
 <section id="customer-to-business-owner" class="slide level2">
 <h2>Customer to business owner</h2>
 <p>From customer to business owner Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.</p>
-<p>Your manufacturer claims that: - The average shoulder width is 50 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.</p>
+<p>Your manufacturer claims that: - The average shoulder width is 44 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.</p>
 <p>How can you determine whether the manufacturer is living up to its claims?</p>
+<p>Testing a mean Testing a proportion Are the T-shirts correctly sized on average? Are too many T-shirts incorrectly sized? (_0=44) (p_0=0.05)</p>
 </section>
 <section id="bench-mark-and-suspicion" class="slide level2">
 <h2>Bench mark and suspicion</h2>
@@ -449,6 +452,11 @@ t=\frac{\bar{x}-\mu_0}{SE}
 <li>In a hypothesis test, we are assuming a particular population proportion is true and evaluating our evidence against it.</li>
 </ul>
 </section>
+<section id="how-unusual-is-our-evidence" class="slide level2">
+<h2>How unusual is our evidence?</h2>
+<pre><code>* Sampling distribution under the null
+* p-value</code></pre>
+</section>
 <section id="how-unusual-is-too-unusual" class="slide level2">
 <h2>How unusual is too unusual?</h2>
 <ul>
@@ -460,6 +468,14 @@ t=\frac{\bar{x}-\mu_0}{SE}
 <li>Critical value approach</li>
 <li>P value approach</li>
 </ul>
+<p>Critical value approach</p>
+<p>Compare the test statistic to the critical value.</p>
+<p>(|-2.4|&gt;2.064)</p>
+<p>Reject (H_0).</p>
+<p>P-value approach</p>
+<p>Convert the test statistic into a tail probability.</p>
+<p>(p=0.0245&lt;0.05)</p>
+<p>Reject (H_0).</p>
 <h3 id="step-process-in-hypothesis-testing">5 Step Process in Hypothesis Testing</h3>
 <p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
 value of a population parameter (\mu_0 or \pi_0)
