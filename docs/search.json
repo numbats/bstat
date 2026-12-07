@@ -1326,15 +1326,15 @@
     "objectID": "week2/slides.html#mutually-exclusive-events",
     "href": "week2/slides.html#mutually-exclusive-events",
     "title": "Probability and distributions",
-    "section": "Mutually exclusive events 🎲 📝",
-    "text": "Mutually exclusive events 🎲 📝\n\n\n\n\nThere are 6 only possible outcomes in a rolling a fair, 6-sided die.\nWhat is the probability of rolling a 1 OR a 6?\n\n\n\n\nA single roll cannot produce both 1 and 6 = mutually exclusive event\n\nP(\\text{roll 1}) = \\frac{1}{6}\nP(\\text{roll 6}) = \\frac{1}{6}\n\n\n\n\n\nThe probability of A OR B is called the union, represented by \\cup \nP(\\text{roll 1} \\cup \\text{roll 6}) = \\frac{1}{6} + \\frac{1}{6}  = \\frac{2}{6}\n\n\n\n\n\n\n\n\nTip\n\n\nWhen two events are mutually exclusive (cannot happen together), add their probabilities to calculate the probability of either event occurring."
+    "section": "Mutually exclusive events 🎲 💡",
+    "text": "Mutually exclusive events 🎲 💡\n\n\n\n\nThere are 6 only possible outcomes in a rolling a fair, 6-sided die.\nWhat is the probability of rolling a 1 OR a 6?\n\n\n\n\nA single roll cannot produce both 1 and 6 = mutually exclusive event\n\nP(\\text{roll 1}) = \\frac{1}{6}\nP(\\text{roll 6}) = \\frac{1}{6}\n\n\n\n\n\nThe probability of A OR B is called the union, represented by \\cup \nP(\\text{roll 1} \\cup \\text{roll 6}) = \\frac{1}{6} + \\frac{1}{6}  = \\frac{2}{6}\n\n\n\n\n\n\n\n\nTip\n\n\nWhen two events are mutually exclusive (cannot happen together), add their probabilities to calculate the probability of either event occurring."
   },
   {
     "objectID": "week2/slides.html#non-mutually-exclusive-events",
     "href": "week2/slides.html#non-mutually-exclusive-events",
     "title": "Probability and distributions",
-    "section": "Non-mutually exclusive events 🎲 📝",
-    "text": "Non-mutually exclusive events 🎲 📝\n\n\nNow consider:\n\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\n\nWhat is the probability of Event A or B taking place?\n\n\nP(\\text{A}) = \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{2}{6}\n\n\nP(\\text{B}) = \\frac{1}{6} + \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{3}{6}\n\n\n\nSo we just add these two events together right? 😏    NO!\n\nP(\\text{A} \\cup \\text{B}) = \\frac{2}{6} + \\frac{3}{6} = \\frac{5}{6}\\quad🙅‍♀️\n\n\n\n\n\n\n\n\nTip\n\n\nThese events are not mutually exclusive , because rolling 6 satisfies both event conditions. Adding them will double count rolling 6!"
+    "section": "Non-mutually exclusive events 🎲 💡",
+    "text": "Non-mutually exclusive events 🎲 💡\n\n\nNow consider:\n\n\nEvent A: Rolling a 1 OR a 6\nEvent B: Rolling an even number 2, 4, 6\n\n\nWhat is the probability of Event A or B taking place?\n\n\nP(\\text{A}) = \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{2}{6}\n\n\nP(\\text{B}) = \\frac{1}{6} + \\frac{1}{6} + \\mathbf{\\frac{1}{6}}  = \\frac{3}{6}\n\n\n\nSo we just add these two events together right? 😏    NO!\n\nP(\\text{A} \\cup \\text{B}) = \\frac{2}{6} + \\frac{3}{6} = \\frac{5}{6}\\quad🙅‍♀️\n\n\n\n\n\n\n\n\nTip\n\n\nThese events are not mutually exclusive , because rolling 6 satisfies both event conditions. Adding them will double count rolling 6!"
   },
   {
     "objectID": "week2/slides.html#intersection",
@@ -1417,8 +1417,8 @@
     "objectID": "week2/slides.html#conditional-probability",
     "href": "week2/slides.html#conditional-probability",
     "title": "Probability and distributions",
-    "section": "Conditional probability 📝",
-    "text": "Conditional probability 📝\n\nProbability of an event occuring given that another event has already happened\n\n\n\nE: Does moderate exercise\nH: Has heart disease.\nExpressed as:\n\nP(\\text{E} \\mid \\text{H}) = \\frac{\\overbrace{P(\\text{E} \\cap \\text{H})}^{\\text{Intersection}}}{P(\\text{H})}\n\n\n\n       E H E ∩ H  Intersection: both events occur\n\n\n\n\n\n\n\n\nTip\n\n\n\nRecall that the intersection is the joint probability of Event E and H occuring\nEvent E is conditional on Event H"
+    "section": "Conditional probability 💡",
+    "text": "Conditional probability 💡\n\nProbability of an event occuring given that another event has already happened\n\n\n\nE: Does moderate exercise\nH: Has heart disease.\nExpressed as:\n\nP(\\text{E} \\mid \\text{H}) = \\frac{\\overbrace{P(\\text{E} \\cap \\text{H})}^{\\text{Intersection}}}{P(\\text{H})}\n\n\n\n       E H E ∩ H  Intersection: both events occur\n\n\n\n\n\n\n\n\nTip\n\n\n\nRecall that the intersection is the joint probability of Event E and H occuring\nEvent E is conditional on Event H"
   },
   {
     "objectID": "week2/slides.html#conditional-probability-1",
@@ -1459,8 +1459,8 @@
     "objectID": "week2/slides.html#independent-events-x",
     "href": "week2/slides.html#independent-events-x",
     "title": "Probability and distributions",
-    "section": "Independent events 🎲 x 🎲 📝",
-    "text": "Independent events 🎲 x 🎲 📝\n\nTwo events are independent if knowing that one event occurred does not change the probability of the other.\n\n\n\n\nIf Heart disease and Exercise are independent (i.e. they don’t affect each other) then: \n\nE: moderate exercise; H: has heart disease.\n\nP(\\text{E} \\mid \\text{H}) = P(\\text{E})"
+    "section": "Independent events 🎲 x 🎲 💡",
+    "text": "Independent events 🎲 x 🎲 💡\n\nTwo events are independent if knowing that one event occurred does not change the probability of the other.\n\n\n\n\nIf Heart disease and Exercise are independent (i.e. they don’t affect each other) then: \n\nE: moderate exercise; H: has heart disease.\n\nP(\\text{E} \\mid \\text{H}) = P(\\text{E})"
   },
   {
     "objectID": "week2/slides.html#independent-events-x-1",
@@ -2394,11 +2394,11 @@
     "text": "Boba sales 🧋\n\nWe know our sample mean isn’t the true mean. How can we report all plausible values?"
   },
   {
-    "objectID": "week3/slides.html#problem-of-the-unknown",
-    "href": "week3/slides.html#problem-of-the-unknown",
+    "objectID": "week3/slides.html#problem-of-the-unknown-mean",
+    "href": "week3/slides.html#problem-of-the-unknown-mean",
     "title": "Sampling and estimation",
-    "section": "Problem of the unknown",
-    "text": "Problem of the unknown\n\n\n\nSo far ⏭️\nWith the population mean \\mu and SD \\sigma\n\nWe can answer: “What is the probability of sampling a particular range of means?” using the sampling distribution\n\n\n\nLet’s flip this logic around ⏮️\n\nCan we use probability to estimate how far our \\bar{x} might be from an unknown population mean \\mu?"
+    "section": "Problem of the unknown mean 💡",
+    "text": "Problem of the unknown mean 💡\n\n\n\nSo far ⏭️\nWith the population mean \\mu and SD \\sigma\n\nWe can answer: “What is the probability of sampling a particular range of means?” using the sampling distribution\n\n\n\nLet’s flip this logic around ⏮️\n\nCan we use probability to estimate how far our \\bar{x} might be from an unknown population mean \\mu?"
   },
   {
     "objectID": "week3/slides.html#sampling-distribution-and-z-distribution",
@@ -2474,8 +2474,8 @@
     "objectID": "week3/slides.html#unknown-population-sd",
     "href": "week3/slides.html#unknown-population-sd",
     "title": "Sampling and estimation",
-    "section": "Unknown population SD",
-    "text": "Unknown population SD\n\n\nIf the population SD \\sigma is known, we use Z:\n\n\\bar x\\pm z^*\\frac{\\sigma}{\\sqrt{n}}\n\nBut when \\sigma is unknown, estimate it with the sample SD s and use t:\n\n\\bar x\\pm t^*_{n-1}\\frac{s}{\\sqrt{n}}\n\nEstimating s adds uncertainty. The t-distribution accounts for it when we standardise:\n\n\\mathcal{T}=\\frac{\\bar X-\\mu}{S/\\sqrt n}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou do not need to memorise the t-statistic formula.\n\n\n\n\n\n\n\\mathcal{T} \\sim t_{n-1} \\implies t_{df}\n\n\n\n\n\n\n\n\n\n\n\nBoba sample: \\bar{x}=\\$10.95, n=5, s=\\$1.20.\n\\widehat{SE}=s/\\sqrt{n}\\approx\\$0.54 and \\mathcal{T}\\sim t_4.\n\n\n\n\n\n\n\n\nTip\n\n\nBoth intervals use mean ± critical value × SE. Use s and t when \\sigma is unknown."
+    "section": "Unknown population SD 💡",
+    "text": "Unknown population SD 💡\n\n\nIf the population SD \\sigma is known, we use Z:\n\n\\bar x\\pm z^*\\frac{\\sigma}{\\sqrt{n}}\n\nBut when \\sigma is unknown, estimate it with the sample SD s and use t:\n\n\\bar x\\pm t^*_{n-1}\\frac{s}{\\sqrt{n}}\n\n\nEstimating s adds uncertainty. The t-distribution accounts for it when we standardise:\n\n\\mathcal{T}=\\frac{\\bar X-\\mu}{S/\\sqrt n}\n\n\n\n\n\n\n\n\n\nTip\n\n\nBoth intervals use mean ± critical value × SE. Use s and t when \\sigma is unknown.\n\n\n\n\n\n\n\n\\mathcal{T} \\sim t_{n-1} \\implies t_{df}\n\n\n\n\n\n\n\n\n\n\n\nMore uncertainty taller tails\n\n\n\nBoba sample: \\bar{x}=\\$10.95, n=5, s=\\$1.20.\n\\widehat{SE}=s/\\sqrt{n}\\approx\\$0.54 and \\mathcal{T}\\sim t_4."
   },
   {
     "objectID": "week3/slides.html#z-vs-t-distribution-ci",

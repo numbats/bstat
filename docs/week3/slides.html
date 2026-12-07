@@ -334,7 +334,7 @@ The <strong>total area</strong> under the curve is 1.</p>
 </section></section>
 <section>
 <section id="sampling-distribution" class="title-slide slide level1 section-slide center">
-<h1>Sampling distribution</h1>
+<h1>Sampling distribution 💡</h1>
 
 </section>
 <section id="boba-sales" class="slide level2">
@@ -926,8 +926,8 @@ The marketing team wants an <strong>average rating above 9</strong> before launc
 
 </div>
 </section>
-<section id="problem-of-the-unknown" class="slide level2">
-<h2>Problem of the unknown</h2>
+<section id="problem-of-the-unknown-mean" class="slide level2">
+<h2>Problem of the unknown mean 💡</h2>
 <div class="columns">
 <div class="column">
 <div style="font-size: 0.8em;">
@@ -1404,7 +1404,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 
 </section>
 <section id="unknown-population-sd" class="slide level2 smaller">
-<h2>Unknown population SD</h2>
+<h2>Unknown population SD 💡</h2>
 <div class="columns" style="font-size: 0.76em;">
 <div class="column">
 <p>If the <strong>population SD</strong> <span class="math inline">\sigma</span> is <strong>known</strong>, we use <span class="math inline">Z</span>:</p>
@@ -1415,43 +1415,13 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <p><span class="math display">
 \bar x\pm t^*_{n-1}\frac{s}{\sqrt{n}}
 </span></p>
+<div class="fragment">
 <p>Estimating <span class="math inline">s</span> adds uncertainty. The <strong>t-distribution</strong> accounts for it when we standardise:</p>
 <p><span class="math display">
 \mathcal{T}=\frac{\bar X-\mu}{S/\sqrt n}
 </span></p>
-<div class="compact-z-warning" style="font-size: 1em; margin: 0.1em 0 0;">
-<div class="callout callout-warning callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
 </div>
-<p><strong>Warning</strong></p>
-</div>
-<div class="callout-content">
-<p>You do not need to memorise the <span class="math inline">t</span>-statistic formula.</p>
-</div>
-</div>
-</div>
-</div>
-</div><div class="column">
-<p><span class="math display">
-\mathcal{T} \sim t_{n-1} \implies t_{df}
-</span></p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
-</figure>
-</div>
-</div>
-</div>
-<div style="text-align: center;">
-<p><strong>Boba sample:</strong> <span class="math inline">\bar{x}=\$10.95</span>, <span class="math inline">n=5</span>, <span class="math inline">s=\$1.20</span>.</p>
-<p><span class="math inline">\widehat{SE}=s/\sqrt{n}\approx\$0.54</span> and <span class="math inline">\mathcal{T}\sim t_4</span>.</p>
-</div>
-</div><div style="font-size: 1em;">
+<div style="font-size: 1em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1466,7 +1436,29 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </div>
 </div>
 </div>
+</div><div class="column">
+<div class="fragment">
+<p><span class="math display">
+\mathcal{T} \sim t_{n-1} \implies t_{df}
+</span></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-31-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
+</figure>
 </div>
+</div>
+</div>
+<center>
+<strong>More uncertainty taller tails</strong>
+</center>
+</div>
+<div style="text-align: center;">
+<p><strong>Boba sample:</strong> <span class="math inline">\bar{x}=\$10.95</span>, <span class="math inline">n=5</span>, <span class="math inline">s=\$1.20</span>.</p>
+<p><span class="math inline">\widehat{SE}=s/\sqrt{n}\approx\$0.54</span> and <span class="math inline">\mathcal{T}\sim t_4</span>.</p>
+</div>
+</div></div>
 </section>
 <section id="z-vs-t-distribution-ci" class="slide level2 smaller">
 <h2>Z vs t-distribution CI</h2>
