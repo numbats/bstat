@@ -963,7 +963,7 @@
     "href": "week4/slides.html#establish-our-business-claims",
     "title": "Testing business claims",
     "section": "Establish our business claims",
-    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective.\n\n\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nShoulder width is acontinuous variable\nTesting if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=50\\\\\n\\\nH_1:\\mu&\\neq50\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\n5% of order is defective\nTesting if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:p&=0.05\\\\\n\\\nH_1:p&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption is the benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nShoulder width is a continuous variable\nTesting if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\n5% of order is a percentage/fraction/proportion\nTesting if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:p&=0.05\\\\\n\\\nH_1:p&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
@@ -2247,11 +2247,11 @@
     "text": "ed-ie.com 💡\n\nSign into ed-ie.com via on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week3"
   },
   {
-    "objectID": "week3/slides.html#population-and-sampling-.smaller",
-    "href": "week3/slides.html#population-and-sampling-.smaller",
+    "objectID": "week3/slides.html#population-and-sampling",
+    "href": "week3/slides.html#population-and-sampling",
     "title": "Sampling and estimation",
-    "section": "Population and sampling {.smaller} 📝",
-    "text": "Population and sampling {.smaller} 📝\n\n\nPopulation\n\nAll members of the group we want to draw a conclusion about.\nPopulation mean (\\mu) and standard deviation (\\sigma)\n\nSample\n\nA subset of the population used to estimate its characteristics.\n\nWe use statistics to describe the sample\nSample mean (\\bar{x}) and standard deviation (s)\n=AVERAGE(...) =STDEV.S(...)"
+    "section": "Population and sampling 📝",
+    "text": "Population and sampling 📝\n\n\nPopulation\n\nAll members of the group we want to draw a conclusion about.\nPopulation mean (\\mu) and standard deviation (\\sigma)\n\nSample\n\nA subset of the population used to estimate its characteristics.\n\nWe use statistics to describe the sample\nSample mean (\\bar{x}) and standard deviation (s)\n=AVERAGE(...) =STDEV.S(...)"
   },
   {
     "objectID": "week3/slides.html#spread-and-sd",
@@ -2279,7 +2279,7 @@
     "href": "week3/slides.html#sampling-variability",
     "title": "Sampling and estimation",
     "section": "Sampling variability",
-    "text": "Sampling variability\nEach time we draw a sample, the sample mean is different\n\n\n\n\nStandard error (SE) measures how much a sample mean varies from the population mean across repeated samples\n\n\n\n\\mathrm{SE}(\\bar X)=\\frac{s}{\\sqrt n}\n\n\n\ns sample SD\nn sample size\n\n\n\n\n\n\n\n\n\nTip\n\n\nThink of SE \\approx SD of sample means"
+    "text": "Sampling variability\nEach time we draw a sample, the sample mean is different\n\n\n\n\nStandard error (SE) measures how much a sample mean varies from the population mean across repeated samples\n\n\n\n\\widehat{SE}(\\bar X)=\\frac{s}{\\sqrt n}\n\n\n\ns sample SD\nn sample size\n\n\n\n\n\n\n\n\n\nTip\n\n\nThink of SE \\approx SD of sample means"
   },
   {
     "objectID": "week3/slides.html#sampling-variability-1",
