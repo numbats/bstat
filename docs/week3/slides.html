@@ -39,6 +39,7 @@
     }
   </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-f525f5b7041537be1da0d4a60a4fc13d.css">
+  <link rel="stylesheet" href="../styles/slide-fragments.css">
   <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
   <script>document.addEventListener("DOMContentLoaded", function () {
  var mathElements = document.getElementsByClassName("math");
@@ -1952,19 +1953,31 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </section>
 <section id="proportions-are-actually-means" class="slide level2 smaller">
 <h2>Proportions are actually means!</h2>
+<div class="fragment">
 <p>In a sample of <span class="math inline">n=10</span> customers, code <strong>recommends our store = 1</strong> and <strong>does not recommend = 0</strong>.</p>
-
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center r-stretch" alt="Ten customer outcomes: seven blue tiles labelled 1 for recommends and three grey tiles labelled 0 for does not recommend." width="960"><p><strong>A proportion is really the mean of binary outcome</strong></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-41-1.png" class="quarto-figure quarto-figure-center" alt="Ten customer outcomes: seven blue tiles labelled 1 for recommends and three grey tiles labelled 0 for does not recommend." width="960"></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="fragment">
+<p><strong>A proportion is really the mean of binary outcome</strong></p>
 <p><span class="math display">
 \hat p=\bar x=\frac{1+1+1+1+1+1+1+0+0+0}{10}=\frac{7}{10}=0.70
 </span></p>
+</div>
 <div class="columns">
-<div class="column" style="width:50%;">
+<div class="column fragment" style="width:50%;">
 <p>For a <strong>single binary outcome</strong> <span class="math inline">X</span>:</p>
 <p><span class="math display">
 \mu_X=\pi,\qquad \sigma_X=\sqrt{\pi(1-\pi)}
 </span></p>
-</div><div class="column" style="width:50%;">
+</div><div class="column fragment" style="width:50%;">
 <p>For the <strong>sample proportion</strong> <span class="math inline">\hat P=\bar X</span>:</p>
 <p><span class="math display">
 \operatorname{SD}(\hat P)=\frac{\sigma_X}{\sqrt n}=\sqrt{\frac{\pi(1-\pi)}{n}}
@@ -1984,44 +1997,74 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 <!--
  - Added Population SD, True SE after Sample estimate
 -->
-<table class="caption-top">
-<colgroup>
-<col style="width: 27%">
-<col style="width: 36%">
-<col style="width: 36%">
-</colgroup>
+<table class="fragment-rows" style="width: 100%; table-layout: fixed;">
 <thead>
-<tr class="header">
-<th style="text-align: left;"></th>
-<th style="text-align: center;">Mean <span class="math inline">\bar X</span></th>
-<th style="text-align: center;">Proportion <span class="math inline">\hat p</span></th>
+<tr>
+<th scope="col">
+</th>
+<th scope="col" style="text-align: center;">
+Mean <span class="math inline">\bar X</span>
+</th>
+<th scope="col" style="text-align: center;">
+Proportion <span class="math inline">\hat p</span>
+</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Unknown population parameter</strong></td>
-<td style="text-align: center;"><span class="math inline">\mu</span></td>
-<td style="text-align: center;"><span class="math inline">\pi</span></td>
+<tr class="fragment">
+<th scope="row">
+<strong>Unknown population parameter</strong>
+</th>
+<td style="text-align: center;">
+<span class="math inline">\mu</span>
+</td>
+<td style="text-align: center;">
+<span class="math inline">\pi</span>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Sample estimate</strong></td>
-<td style="text-align: center;"><span class="math inline">\bar x</span></td>
-<td style="text-align: center;"><span class="math inline">\hat p</span></td>
+<tr class="fragment">
+<th scope="row">
+<strong>Sample estimate</strong>
+</th>
+<td style="text-align: center;">
+<span class="math inline">\bar x</span>
+</td>
+<td style="text-align: center;">
+<span class="math inline">\hat p</span>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Population SD</strong></td>
-<td style="text-align: center;"><span class="math inline">\sigma</span></td>
-<td style="text-align: center;"><span class="math inline">\sqrt{\pi(1-\pi)}</span></td>
+<tr class="fragment">
+<th scope="row">
+<strong>Population SD</strong>
+</th>
+<td style="text-align: center;">
+<span class="math inline">\sigma</span>
+</td>
+<td style="text-align: center;">
+<span class="math inline">\sqrt{\pi(1-\pi)}</span>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><strong>True SE</strong></td>
-<td style="text-align: center;"><span class="math inline">\displaystyle\frac{\sigma}{\sqrt n}</span></td>
-<td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\pi(1-\pi)}{n}}</span></td>
+<tr class="fragment">
+<th scope="row">
+<strong>True SE</strong>
+</th>
+<td style="text-align: center;">
+<span class="math inline">\displaystyle\frac{\sigma}{\sqrt n}</span>
+</td>
+<td style="text-align: center;">
+<span class="math inline">\displaystyle\sqrt{\frac{\pi(1-\pi)}{n}}</span>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Estimated SE</strong> <span class="math inline">\widehat{\text{SE}}</span></td>
-<td style="text-align: center;"><span class="math inline">\displaystyle\frac{s}{\sqrt n}</span></td>
-<td style="text-align: center;"><span class="math inline">\displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}</span></td>
+<tr class="fragment">
+<th scope="row">
+<strong>Estimated SE</strong> <span class="math inline">\widehat{\text{SE}}</span>
+</th>
+<td style="text-align: center;">
+<span class="math inline">\displaystyle\frac{s}{\sqrt n}</span>
+</td>
+<td style="text-align: center;">
+<span class="math inline">\displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}</span>
+</td>
 </tr>
 </tbody>
 </table>
@@ -2033,7 +2076,6 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </span> <span class="math display">
 \widehat{SE}=\sqrt{\frac{0.667(1-0.667)}{30}} \approx0.086
 </span></p>
-</div></div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2052,6 +2094,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </div>
 </div>
 </div>
+</div></div>
 <!--
 - Table of mean and proportion as cols
 - Their population SE formual as a row
