@@ -933,19 +933,25 @@ The marketing team wants an <strong>average rating above 9</strong> before launc
 <div class="columns">
 <div class="column">
 <div style="font-size: 0.8em;">
+<div class="fragment" data-fragment-index="0">
 <p>So far ⏭️</p>
 <p>With the population mean <span class="math inline">\mu</span> and SD <span class="math inline">\sigma</span></p>
 <ul>
 <li>We can answer: “What is the probability of sampling a particular range of means?” using the sampling distribution<br>
 </li>
 </ul>
+</div>
 <p><br>
-Let’s flip this logic around ⏮️</p>
+</p>
+<div class="fragment" data-fragment-index="1">
+<p>Let’s flip this logic around ⏮️</p>
 <blockquote>
 <p>Can we use probability to estimate how far our <span class="math inline">\bar{x}</span> might be from an <strong>unknown population mean</strong> <span class="math inline">\mu</span>?</p>
 </blockquote>
 </div>
+</div>
 </div><div class="column">
+<div class="fragment" data-fragment-index="0">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -955,12 +961,15 @@ Let’s flip this logic around ⏮️</p>
 </div>
 </div>
 </div>
+</div>
+<div class="fragment" data-fragment-index="1">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
 <p><img data-src="slides_files/figure-revealjs/unnamed-chunk-20-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Sampling distribution centred on the population mean mu. The middle 90 percent is shaded and labelled Known: 90%. A sample mean x bar is marked to the right of mu."></p>
 </figure>
+</div>
 </div>
 </div>
 </div>
@@ -982,7 +991,7 @@ Let’s flip this logic around ⏮️</p>
 </div>
 </div>
 <div class="columns">
-<div class="column">
+<div class="column fragment">
 <p><span class="math display">
 \bar{X} \sim \mathcal{N}\left(\mu,\frac{\sigma}{\sqrt{n}}\right) \implies \mathcal{N}\left(8,\frac{3}{\sqrt{5}}\right)
 </span></p>
@@ -1010,7 +1019,7 @@ Z &amp;= \frac{\text{value} - \mu}{\text{SD}}
 </div>
 </div>
 </div>
-</div><div class="column compact-density-plots">
+</div><div class="column fragment compact-density-plots">
 <style>
 .compact-z-warning .callout-title { display: none; }
 .compact-z-warning .callout-body { padding: 0.25em 0.5em; }
@@ -1861,7 +1870,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </blockquote>
 </div>
 <div class="columns">
-<div class="column">
+<div class="column fragment">
 <div class="columns" style="font-size: 0.72em;">
 <p>So far, we’ve seen:</p><ul>
 <li>fractions/proportions/percentages/ in probability</li>
@@ -1869,7 +1878,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 </ul>
 </div>
 <p><strong>What if we are interested in estimating the population proportion <span class="math inline">\pi</span> and it’s uncertainty?</strong></p>
-</div><div class="column">
+</div><div class="column fragment">
 <div style="font-size: 0.78em;">
 <table class="caption-top">
 <thead>
@@ -1906,7 +1915,7 @@ A random sample of <span class="math inline">n=40</span> servings has a mean wei
 <section id="sampling-and-proportions" class="slide level2 smaller">
 <h2>Sampling and proportions</h2>
 <div class="columns" style="font-size: 0.82em;">
-<div class="column" style="width:49%;">
+<div class="column fragment" style="width:49%;">
 <p><strong>Suppose our 60% of all customers recommend our boba shop:</strong><br>
 <br>
 Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
@@ -1921,7 +1930,7 @@ Population proportion <span class="math inline">\pi=0.60</span> is fixed.</p>
 </div>
 </div>
 <p><strong>We survey on different days, and those samples give different <span class="math inline">\hat p</span> values.</strong></p>
-</div><div class="column" style="width:51%;">
+</div><div class="column fragment" style="width:51%;">
 <p>We estimate the <span class="math inline">\text{SE}</span> or spread of the sample proportion <span class="math inline">\hat p</span> from population <span class="math inline">\pi</span></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -2069,7 +2078,7 @@ Proportion <span class="math inline">\hat p</span>
 </tbody>
 </table>
 </div>
-</div><div class="column">
+</div><div class="column fragment">
 <p>Our sample of <span class="math inline">n=30</span> customers: 20 recommends our store 🧋</p>
 <p><span class="math display">
 \hat p=\frac{20}{30}=0.667
@@ -2134,7 +2143,7 @@ Proportion <span class="math inline">\hat p</span>
 </div>
 </div>
 <div class="columns">
-<div class="column">
+<div class="column fragment">
 <p>With the help of CLT:</p>
 <p><span class="math display">
 \hat P\overset{\text{approx.}}{\sim}N\left(\pi,\sqrt{\frac{\pi(1-\pi)}{n}}\right)
@@ -2146,7 +2155,7 @@ Z = \frac{\text{value} - \text{mean}}{\text{SD}} \qquad \frac{\hat P-\pi}{\wideh
 <p><span class="math display">
 \widehat{SE}= \displaystyle\sqrt{\frac{\hat p(1-\hat p)}{n}}
 </span></p>
-</div><div class="column compact-density-plots">
+</div><div class="column fragment compact-density-plots">
 <!--
 - Density plot of a sampling distribution of proportion with pi as the mean no other axis ticks - top
 - Density plot of Z distribution - bottom
@@ -2269,6 +2278,9 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 </div>
 </div>
 </div>
+<p><span class="math display">
+\text{SE} = \frac{\sigma}{\sqrt{n}}
+</span></p>
 </div></div>
 </section>
 <section id="customer-who-churn-ci---watch-me-1" class="slide level2">
@@ -2352,6 +2364,9 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 </div>
 </div>
 </div>
+<p><span class="math display">
+\text{SE} = \frac{\sigma}{\sqrt{n}}
+</span></p>
 </div></div>
 </section>
 <section id="boba-membership-program-ci---you-try-1" class="slide level2">
@@ -2426,7 +2441,7 @@ use slide 57 as a guide
 <div style="font-size: 0.64em;">
 <p><strong>Use a sample to estimate a population parameter and communicate uncertainty.</strong></p>
 <div class="columns" style="column-gap: 3%;">
-<div class="column" style="width:44%;">
+<div class="column fragment" style="width:44%;">
 <h3 id="sampling-and-variability">Sampling and variability</h3>
 <ul>
 <li><strong>Sampling variability:</strong> different random samples give different estimates.</li>
@@ -2434,7 +2449,7 @@ use slide 57 as a guide
 <li><strong>SE:</strong> the SD of the sampling distribution. Quadrupling <span class="math inline">n</span> halves SE.</li>
 <li><strong>CLT:</strong> with sufficiently large random samples, sample means are approximately normal, even for a skewed population.</li>
 </ul>
-</div><div class="column" style="width:53%;">
+</div><div class="column fragment" style="width:53%;">
 <h3 id="confidence-intervals">Confidence intervals</h3>
 <p><strong>Estimate <span class="math inline">\pm</span> critical value <span class="math inline">\times</span> SE</strong></p>
 <table class="caption-top">
