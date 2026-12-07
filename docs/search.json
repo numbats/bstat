@@ -2240,11 +2240,11 @@
     "text": "ed-ie.com 💡\n\nSign into ed-ie.com via on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week3"
   },
   {
-    "objectID": "week3/slides.html#population-and-sampling",
-    "href": "week3/slides.html#population-and-sampling",
+    "objectID": "week3/slides.html#population-and-sampling-.smaller",
+    "href": "week3/slides.html#population-and-sampling-.smaller",
     "title": "Sampling and estimation",
-    "section": "Population and sampling",
-    "text": "Population and sampling\n\n\nPopulation\n\nAll members of the group we want to draw a conclusion about.\nPopulation mean (\\mu) and standard deviation (\\sigma)\n\nSample\n\nA subset of the population used to estimate its characteristics.\n\nWe use statistics to describe the sample\nSample mean (\\bar{x}) and standard deviation (s)\n=AVERAGE(...) =STDEV.S(...)"
+    "section": "Population and sampling {.smaller} 📝",
+    "text": "Population and sampling {.smaller} 📝\n\n\nPopulation\n\nAll members of the group we want to draw a conclusion about.\nPopulation mean (\\mu) and standard deviation (\\sigma)\n\nSample\n\nA subset of the population used to estimate its characteristics.\n\nWe use statistics to describe the sample\nSample mean (\\bar{x}) and standard deviation (s)\n=AVERAGE(...) =STDEV.S(...)"
   },
   {
     "objectID": "week3/slides.html#spread-and-sd",
@@ -2264,8 +2264,8 @@
     "objectID": "week3/slides.html#boba-sales",
     "href": "week3/slides.html#boba-sales",
     "title": "Sampling and estimation",
-    "section": "Boba sales 🧋",
-    "text": "Boba sales 🧋\n\nWhat is the average price of a cup of boba in our sample of 5 random people?"
+    "section": "Boba sales 🧋 📝",
+    "text": "Boba sales 🧋 📝\n\nWhat is the average price of a cup of boba in our sample of 5 random people?"
   },
   {
     "objectID": "week3/slides.html#sampling-variability",
@@ -2278,8 +2278,8 @@
     "objectID": "week3/slides.html#sampling-variability-1",
     "href": "week3/slides.html#sampling-variability-1",
     "title": "Sampling and estimation",
-    "section": "Sampling variability 🧋",
-    "text": "Sampling variability 🧋"
+    "section": "Sampling variability 🧋📝",
+    "text": "Sampling variability 🧋📝"
   },
   {
     "objectID": "week3/slides.html#sampling-distribution-1",
@@ -2306,8 +2306,8 @@
     "objectID": "week3/slides.html#what-if-my-population-is-skewed",
     "href": "week3/slides.html#what-if-my-population-is-skewed",
     "title": "Sampling and estimation",
-    "section": "What if my population is skewed? 🧋",
-    "text": "What if my population is skewed? 🧋"
+    "section": "What if my population is skewed? 🧋📝",
+    "text": "What if my population is skewed? 🧋📝"
   },
   {
     "objectID": "week3/slides.html#central-limit-theorem-clt",
@@ -2432,8 +2432,8 @@
     "objectID": "week3/slides.html#boba-sales-ci-1",
     "href": "week3/slides.html#boba-sales-ci-1",
     "title": "Sampling and estimation",
-    "section": "Boba sales + CI 🧋",
-    "text": "Boba sales + CI 🧋"
+    "section": "Boba sales + CI 🧋📝",
+    "text": "Boba sales + CI 🧋📝"
   },
   {
     "objectID": "week3/slides.html#anatomy-of-a-ci",
@@ -2446,8 +2446,8 @@
     "objectID": "week3/slides.html#anatomy-of-a-ci-1",
     "href": "week3/slides.html#anatomy-of-a-ci-1",
     "title": "Sampling and estimation",
-    "section": "Anatomy of a CI",
-    "text": "Anatomy of a CI\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nCumulative probability = 1 - \\alpha/2\n1 - 0.05/2  = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
+    "section": "Anatomy of a CI 📝",
+    "text": "Anatomy of a CI 📝\n\n\n\\bar{x} \\pm \\overbrace{\\underbrace{z^*}_{\\text{Critical Value}} \\times \\text{SE}}^{\\text{Margin of Error}} \\qquad \\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\n\n\n\n\n\n\nFind our critical value z^*\n\nCumulative probability = 1 - \\alpha/2\n1 - 0.05/2  = 0.975\n=NORM.S.INV(0.975) = z^* = 1.96\n\nCalculate your margin of error\n\n1.96 \\times \\text{SE}\n\n\n\n\\boxed{\\text{95\\% CI} = \\bar{x} \\pm z^* \\times \\text{SE}}\n\n\n\n\n\n\n\n\n\nRecall\n\n\nNORM.S.INV() finds the Z-score corresponding to a cumulative probability from the left."
   },
   {
     "objectID": "week3/slides.html#calculating-a-ci---z-distribution---watch-me",
@@ -2586,8 +2586,8 @@
     "objectID": "week3/slides.html#summary",
     "href": "week3/slides.html#summary",
     "title": "Sampling and estimation",
-    "section": "Summary",
-    "text": "Summary\n\nUse a sample to estimate a population parameter and communicate uncertainty.\n\n\nSampling and variability\n\nSampling variability: different random samples give different estimates.\nSampling distribution: a statistic’s distribution across repeated samples of the same size.\nSE: the SD of the sampling distribution. Quadrupling n halves SE.\nCLT: with sufficiently large random samples, sample means are approximately normal, even for a skewed population.\n\n\nConfidence intervals\nEstimate \\pm critical value \\times SE\n\n\n\nTarget\nSE\nUse\n\n\n\n\nMean: \\sigma known\n\\sigma/\\sqrt n\nz^*\n\n\nMean: \\sigma unknown\ns/\\sqrt n\nt^*_{n-1}\n\n\nProportion: \\hat p=x/n\n\\sqrt{\\hat p(1-\\hat p)/n}\nz^*"
+    "section": "Summary 📝",
+    "text": "Summary 📝\n\nUse a sample to estimate a population parameter and communicate uncertainty.\n\n\nSampling and variability\n\nSampling variability: different random samples give different estimates.\nSampling distribution: a statistic’s distribution across repeated samples of the same size.\nSE: the SD of the sampling distribution. Quadrupling n halves SE.\nCLT: with sufficiently large random samples, sample means are approximately normal, even for a skewed population.\n\n\nConfidence intervals\nEstimate \\pm critical value \\times SE\n\n\n\nTarget\nSE\nUse\n\n\n\n\nMean: \\sigma known\n\\sigma/\\sqrt n\nz^*\n\n\nMean: \\sigma unknown\ns/\\sqrt n\nt^*_{n-1}\n\n\nProportion: \\hat p=x/n\n\\sqrt{\\hat p(1-\\hat p)/n}\nz^*"
   },
   {
     "objectID": "week3/slides.html#exercise---you-try",
