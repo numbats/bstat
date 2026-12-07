@@ -928,7 +928,7 @@
     "href": "week4/slides.html#branches-of-statistics",
     "title": "Testing business claims",
     "section": "Branches of statistics",
-    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be. (CI)\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing)."
+    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be (CI)\n\n\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing)."
   },
   {
     "objectID": "week4/slides.html#sampling-variability-and-se",
@@ -956,7 +956,7 @@
     "href": "week4/slides.html#customer-to-business-owner",
     "title": "Testing business claims",
     "section": "Customer to business owner",
-    "text": "Customer to business owner\nFrom customer to business owner Imagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.\nYour manufacturer claims that: - The average shoulder width is 44 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.\nHow can you determine whether the manufacturer is living up to its claims?\nTesting a mean Testing a proportion Are the T-shirts correctly sized on average? Are too many T-shirts incorrectly sized? (_0=44) (p_0=0.05)"
+    "text": "Customer to business owner\nImagine you are launching your own clothing brand. You have outsourced the manufacturing of 10,000 medium-sized T-shirts.\nYour manufacturer claims that: - The average shoulder width is 44 cm. - Only 5% of T-shirts are defective. You cannot realistically inspect every T-shirt.\nHow can you determine whether the manufacturer is living up to its claims?\nTesting a mean Testing a proportion Are the T-shirts correctly sized on average? Are too many T-shirts incorrectly sized? (_0=44) (p_0=0.05)"
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
