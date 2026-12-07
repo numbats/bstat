@@ -2345,18 +2345,18 @@
     "text": "Moderate purchase - Watch me 👀\nWhat is the probability that a sample of 10 customers makes a purchase between $24 and $26?\nThe sample mean has distribution \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{10}).\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.DIST(26,25,8/SQRT(10),TRUE)-NORM.DIST(24,25,8/SQRT(10),TRUE)\nThe probability is 0.3074, or about 30.74%."
   },
   {
-    "objectID": "week3/slides.html#top-25-of-customers---you-try",
-    "href": "week3/slides.html#top-25-of-customers---you-try",
+    "objectID": "week3/slides.html#top-25-of-transactions---you-try",
+    "href": "week3/slides.html#top-25-of-transactions---you-try",
     "title": "Sampling and estimation",
-    "section": "Top 25% of customers - You try ✏️",
-    "text": "Top 25% of customers - You try ✏️\n\n \nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of sample means is no more than this amount?\n\nFind c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value"
+    "section": "Top 25% of transactions - You try ✏️",
+    "text": "Top 25% of transactions - You try ✏️\n\n \nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of sample means is no more than this amount?\n\nFind c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\nRecall\n\n\n\nUse =NORM.INV(probablility, mean, standard_dev) to find the threshold value"
   },
   {
-    "objectID": "week3/slides.html#top-25-of-customers---you-try-1",
-    "href": "week3/slides.html#top-25-of-customers---you-try-1",
+    "objectID": "week3/slides.html#top-25-of-transactions---you-try-1",
+    "href": "week3/slides.html#top-25-of-transactions---you-try-1",
     "title": "Sampling and estimation",
-    "section": "Top 25% of customers - You try ✏️",
-    "text": "Top 25% of customers - You try ✏️\nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of sample means is no more than this amount?\n\nFor \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{15}), find c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.INV(0.75,25,8/SQRT(15)) gives c\\approx\\$26.39."
+    "section": "Top 25% of transactions - You try ✏️",
+    "text": "Top 25% of transactions - You try ✏️\nIf I take a sample of 15 customers, what is the average purchase amount that marks the threshold, so that 75% of sample means is no more than this amount?\n\nFor \\bar X\\sim\\mathcal{N}(25,8/\\sqrt{15}), find c such that P(\\bar X\\leq c)=0.75.\n\n\n\n\n\n\n\n\nSolution\n\n\nExcel: =NORM.INV(0.75,25,8/SQRT(15)) gives c\\approx\\$26.39."
   },
   {
     "objectID": "week3/slides.html#weekend-spenders---you-try",
