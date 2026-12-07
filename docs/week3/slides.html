@@ -2269,17 +2269,8 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 </div>
 </div>
 </div>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-47-1.png" style="width:100.0%" alt="Standard normal distribution with the central 95% shaded between minus 1.96 and plus 1.96, leaving 2.5% in each tail."></p>
-</figure>
-</div>
-</div>
-</div>
 <p><span class="math display">
-\text{SE} = \frac{\sigma}{\sqrt{n}}
+\text{SE} = \sqrt{\frac{\hat p(1-\hat p)}{n}}
 </span></p>
 </div></div>
 </section>
@@ -2318,11 +2309,16 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 </div>
 </div>
 </div><div class="column compact-density-plots" style="width:44%;">
+<div style="font-size: 0.65em; line-height: 1.1; margin: 0;">
+<p><span class="math display">
+\widehat{SE}=\sqrt{\frac{\hat p(1-\hat p)}{n}}\approx 0.02976
+</span></p>
+</div>
 <div class="cell">
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-48-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-47-1.png" style="width:100.0%" alt="Central 95% of the standard normal distribution between the critical values minus 1.96 and plus 1.96."></p>
 </figure>
 </div>
 </div>
@@ -2331,7 +2327,7 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-49-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-48-1.png" style="width:100.0%" alt="Estimated churn proportion 23%, with a 95% confidence interval from 17.2% to 28.8%."></p>
 </figure>
 </div>
 </div>
@@ -2359,13 +2355,13 @@ Out of <strong>200 randomly selected members</strong>, <strong>46</strong> have 
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-50-1.png" style="width:100.0%" alt="Of 150 surveyed customers, 93 signed up (62%) and 57 did not (38%)."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-49-1.png" style="width:100.0%" alt="Of 150 surveyed customers, 93 signed up (62%) and 57 did not (38%)."></p>
 </figure>
 </div>
 </div>
 </div>
 <p><span class="math display">
-\text{SE} = \frac{\sigma}{\sqrt{n}}
+\text{SE} = \sqrt{\frac{\hat p(1-\hat p)}{n}}
 </span></p>
 </div></div>
 </section>
@@ -2416,11 +2412,16 @@ use slide 57 as a guide
 </div>
 </div>
 </div><div class="column compact-density-plots" style="width:44%;">
+<div style="font-size: 0.65em; line-height: 1.1; margin: 0;">
+<p><span class="math display">
+\widehat{SE}=\sqrt{\frac{\hat p(1-\hat p)}{n}}\approx 0.03963
+</span></p>
+</div>
 <div class="cell">
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-51-1.png" style="width:100.0%" alt="Central 90% of the standard normal distribution between the critical values minus 1.645 and plus 1.645."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-50-1.png" style="width:100.0%" alt="Central 90% of the standard normal distribution between the critical values minus 1.645 and plus 1.645."></p>
 </figure>
 </div>
 </div>
@@ -2429,7 +2430,7 @@ use slide 57 as a guide
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-52-1.png" style="width:100.0%" alt="Estimated membership proportion 62%, with a 90% confidence interval from 55.5% to 68.5%."></p>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-51-1.png" style="width:100.0%" alt="Estimated membership proportion 62%, with a 90% confidence interval from 55.5% to 68.5%."></p>
 </figure>
 </div>
 </div>
