@@ -963,7 +963,7 @@
     "href": "week4/slides.html#establish-our-business-claims",
     "title": "Testing business claims",
     "section": "Establish our business claims",
-    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nShoulder width is a continuous variable\nTesting if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\n5% of order is a percentage/fraction/proportion\nTesting if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:p&=0.05\\\\\n\\\nH_1:p&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: 5% of order is a percentage/fraction/proportion\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:p&=0.05\\\\\n\\\nH_1:p&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
@@ -1188,6 +1188,13 @@
     "title": "Testing business claims",
     "section": "Summary",
     "text": "Summary"
+  },
+  {
+    "objectID": "week4/slides.html#thank-you-susama",
+    "href": "week4/slides.html#thank-you-susama",
+    "title": "Testing business claims",
+    "section": "Thank you Susama",
+    "text": "Thank you Susama\n\nTeam member photo\nFrom Jan we will have Zheng Fan"
   },
   {
     "objectID": "week4/slides.html#exercise---you-try",
@@ -2412,7 +2419,7 @@
     "href": "week3/slides.html#sampling-distribution-and-z-distribution",
     "title": "Sampling and estimation",
     "section": "Sampling distribution and Z distribution",
-    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\nRecall\n\n\nThe standard normal distribution, a.k.a Z distribution has a mean \\mu = 0 and SD \\sigma = 1\n\n\n\n\n\n\n\\bar{X} \\sim \\mathcal{N}\\left(\\mu,\\frac{\\sigma}{\\sqrt{n}}\\right) \\implies \\mathcal{N}\\left(8,\\frac{3}{\\sqrt{5}}\\right)\n\nFor boba prices, \\mu=8, \\sigma=3 and n=5.\n\nWe can transform the sampling distribution into a Z distribution:\n\n\\begin{aligned}\nZ &= \\frac{\\text{value} - \\mu}{\\text{SD}}\n  \\implies \\frac{\\bar X - \\mu}{\\text{SE}}\n\\end{aligned}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou don’t need to know this formula, I’m just trying to help you connect the dots!\n\n\n\n\n\n\nSample means (\\bar X), in dollars\n\n\n\n\n\n\n\n\n\nStandardised sample means (Z)"
+    "text": "Sampling distribution and Z distribution\n\n\n\n\n\n\nRecall\n\n\n\nThe CLT states, with sufficiently large samples, the sampling distribution of \\bar x is approximately Normal.\nThe standard normal distribution, a.k.a Z distribution has a mean \\mu = 0 and SD \\sigma = 1\n\n\n\n\n\n\n\n\\bar{X} \\overset{\\text{approx.}}{\\sim} \\mathcal{N}\\left(\\mu,\\frac{\\sigma}{\\sqrt{n}}\\right) \\implies \\mathcal{N}\\left(8,\\frac{3}{\\sqrt{5}}\\right)\n\nFor boba prices, \\mu=8, \\sigma=3 and n=5.\n\nWe can transform the sampling distribution into a Z distribution:\n\n\\begin{aligned}\nZ &= \\frac{\\text{value} - \\mu}{\\text{SD}}\n  \\implies \\frac{\\bar X - \\mu}{\\text{SE}}\n\\end{aligned}\n\n\n\n\n\n\n\n\nWarning\n\n\nYou don’t need to know this formula, I’m just trying to help you connect the dots!\n\n\n\n\n\n\nSample means (\\bar X), in dollars\n\n\n\n\n\n\n\n\n\nStandardised sample means (Z)"
   },
   {
     "objectID": "week3/slides.html#sampling-distribution-and-z-distribution-1",
