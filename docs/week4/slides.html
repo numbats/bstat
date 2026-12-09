@@ -516,7 +516,7 @@ The manufacturer claims that:</p>
 <blockquote style="font-size: 0.8em; line-height: 1.2; margin: 0.4em auto;">
 A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data
 </blockquote>
-<div class="columns" style="fonti-size: 0.75em;">
+<div class="columns" style="font-size: 0.75em;">
 <div class="column fragment">
 <p><strong>1. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
 <ul>
@@ -538,9 +538,9 @@ H_1:\mu&amp;\neq44
 </ul>
 <p><span class="math display">
 \begin{aligned}
-H_0:p&amp;=0.05\\
+H_0:\pi&amp;=0.05\\
 \
-H_1:p&amp;&gt;0.05
+H_1:\pi&amp;&gt;0.05
 \end{aligned}
 </span></p>
 </div></div>
@@ -561,17 +561,52 @@ H_1:p&amp;&gt;0.05
 </div>
 </div>
 </section>
-<section id="bench-mark-and-suspicion" class="slide level2">
+<section id="bench-mark-and-suspicion" class="slide level2" style="font-size=0.75em">
 <h2>Bench mark and suspicion</h2>
+<p><strong>Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
+<div class="columns">
+<div class="column">
 <ul>
-<li>Three dot plots, with different means and spread</li>
+<li>Claim: The average shoulder width is <strong>44 cm</strong>.</li>
+<li>Test if <strong>mean</strong> shoulder width is really 44 cm</li>
 </ul>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu&amp;=44\\
+\
+H_1:\mu&amp;\neq44
+\end{aligned}
+</span></p>
+</div><div class="column">
+<!--
+- Adjust so the dot points are a single row (no duplicated values)
+- A mean 44
+- B mean 46.5
+- C 40.5
+-->
+<!--
+- Three dot plots, each representing a sample, with different means and spread
+- Dashed line showing H0
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-sample-dotplots-1.png" style="width:100.0%" alt="Three illustrative samples of ten distinct shoulder widths with irregular spacing and slight vertical jitter on the same scale. Sample A is centred at 44 cm with little spread; B at 46.5 cm with wide spread; C at 40.5 cm with little spread. A dashed line marks the null mean of 44 cm."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<p><strong>Which sample raises the most suspicion about the manufacturer’s claim?</strong> 🤔</p>
 </section>
 <section id="even-if-the-manufacturer-is-telling-the-truth" class="slide level2">
 <h2>Even if the manufacturer is telling the truth…</h2>
-<p>Even if the true population mean is 50 cm, not every sample will produce a sample mean of 50 cm.</p>
+<p>Even if the true population mean <em>is</em> 50 cm, not every sample will produce a sample mean of 50 cm.</p>
 <p>We already know this because of sampling variability.</p>
-<p>Sampling distribution and showing the same means from dot plot</p>
+<ul>
+<li>Sampling distribution and showing the same means from dot plot</li>
+</ul>
 </section>
 <section id="is-it-worth-the-risk-as-a-business-owner" class="slide level2">
 <h2>Is it worth the risk as a business owner?</h2>

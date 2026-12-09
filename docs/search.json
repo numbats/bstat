@@ -1054,21 +1054,21 @@
     "href": "week4/slides.html#establish-our-business-claims",
     "title": "Testing business claims",
     "section": "Establish our business claims",
-    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:p&=0.05\\\\\n\\\nH_1:p&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\\nH_1:\\pi&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
     "href": "week4/slides.html#bench-mark-and-suspicion",
     "title": "Testing business claims",
     "section": "Bench mark and suspicion",
-    "text": "Bench mark and suspicion\n\nThree dot plots, with different means and spread"
+    "text": "Bench mark and suspicion\nAre the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
   },
   {
     "objectID": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "href": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "title": "Testing business claims",
     "section": "Even if the manufacturer is telling the truth…",
-    "text": "Even if the manufacturer is telling the truth…\nEven if the true population mean is 50 cm, not every sample will produce a sample mean of 50 cm.\nWe already know this because of sampling variability.\nSampling distribution and showing the same means from dot plot"
+    "text": "Even if the manufacturer is telling the truth…\nEven if the true population mean is 50 cm, not every sample will produce a sample mean of 50 cm.\nWe already know this because of sampling variability.\n\nSampling distribution and showing the same means from dot plot"
   },
   {
     "objectID": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
