@@ -719,18 +719,53 @@ Reality (unknown to us)
 <p>A test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</p>
 </blockquote>
 <p><span class="math display">
-\text{Test statistic}=\frac{\text{Observed estimate}-\text{Hypothesised value}}{\text{Standard error}}
+\text{Test statistic}=\frac{\text{Sample estimate}-\text{Hypothesised value}}{\text{Standard error}}
 </span></p>
 <ul>
 <li><strong>Numerator</strong>: How different is our evidence from the benchmark? (Observed effect size)</li>
 <li><strong>Denominator</strong>: How much sampling variability do we expect?</li>
 </ul>
 </section>
-<section id="test-statistic-what-evidence-do-we-have-1" class="slide level2">
+<section id="test-statistic-what-evidence-do-we-have-1" class="slide level2 smaller">
 <h2>Test statistic: What evidence do we have?</h2>
+<p>The manufacturer claims <span class="math inline">\mu = 44</span> cm. Sample C has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} \approx 0.2836</span> cm.</p>
 <p><span class="math display">
-t=\frac{\bar{x}-\mu_0}{SE}
+t=\frac{40.5-44}{0.2836} \approx -12.34
 </span></p>
+<!--
+- 2 columns, 
+- x axis showing H0 and our sample estimate, and a segment showing the effect size of 4 in left column
+- in right column, t distribution showing H0 as the mean, and how many SE our sample estimate is from 44. 
+-->
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Difference in centimetres</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-observed-difference-1.png" style="width:100.0%" alt="A number line marking the Sample C mean at 40.5 cm and the null benchmark at 44 cm. A segment connects the two and shows a difference of 3.5 cm."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:52%;">
+<p><strong>Difference in standard errors</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-observed-t-1.png" style="width:100.0%" alt="The t distribution with nine degrees of freedom under the null is centred at zero. Sample C lies far to the left at t = -12.34. A segment shows the distance from the sample statistic to zero."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<p><strong>Does our sample raise even more suspicion or not? 😅</strong></p>
+</section>
+<section id="test-statistic-what-evidence-do-we-have-2" class="slide level2">
+<h2>Test statistic: What evidence do we have?</h2>
+<p>For our Sample C</p>
 <ul>
 <li>Look familiar (Z and t!)</li>
 </ul>
