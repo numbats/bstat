@@ -555,11 +555,43 @@ H_1:\pi&amp;&gt;0.05
 <div class="callout-content">
 <ul>
 <li><strong>Null hypothesis <span class="math inline">H_0</span></strong>: The default assumption. The <strong>benchmark</strong>, stating that there is no effect, no difference, or no relationship in the population</li>
-<li><strong>Alternative hypothesis <span class="math inline">H_0</span></strong>: The claim that contradicts the null hypothesis, our <strong>suspicion</strong>, proposing that an effect, difference, or relationship does exist.</li>
+<li><strong>Alternative hypothesis <span class="math inline">H_1</span></strong>: The claim that contradicts the null hypothesis, our <strong>suspicion</strong>, proposing that an effect, difference, or relationship does exist.</li>
 </ul>
 </div>
 </div>
 </div>
+</section>
+<section id="what-are-we-suspicious-of" class="slide level2">
+<h2>What are we suspicious of? (=, ≠, &lt;, &gt;)</h2>
+<!--
+- Two column table containing following text
+Our suspicion           Alternative hypothesis
+The average shoulder width is different from 44 cm  \(H_1:\mu\neq44\)
+The average shoulder width is smaller than 44 cm    \(H_1:\mu<44\)
+The average shoulder width is larger than 44 cm \(H_1:\mu>44\)
+-->
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Our suspicion</th>
+<th style="text-align: center;">Alternative hypothesis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The average shoulder width is different from 44 cm</td>
+<td style="text-align: center;"><span class="math inline">H_1:\mu\neq44</span></td>
+</tr>
+<tr class="even">
+<td>The average shoulder width is smaller than 44 cm</td>
+<td style="text-align: center;"><span class="math inline">H_1:\mu&lt;44</span></td>
+</tr>
+<tr class="odd">
+<td>The average shoulder width is larger than 44 cm</td>
+<td style="text-align: center;"><span class="math inline">H_1:\mu&gt;44</span></td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="bench-mark-and-suspicion" class="slide level2" style="font-size=0.75em">
 <h2>Bench mark and suspicion</h2>
@@ -777,7 +809,7 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 -->
 <div class="columns">
 <div class="column" style="width:62%;">
-<p>Let’s say, we observed <span class="math inline">t=-2</span>,<br>
+<p>Let’s say, we observed <span class="math inline">t=-2</span><br>
 two standard errors below the null benchmark.</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -791,11 +823,10 @@ two standard errors below the null benchmark.</p>
 </div><div class="column" style="width:38%;">
 <p>The <span style="color: firebrick;"><strong>red dashed lines</strong></span>: <span class="math inline">\pm</span> <strong>test statistic</strong><br>
 <br>
-The <span style="color: steelblue;"><strong>blue shaded region</strong></span>: <strong>probability</strong> of observing the test statistic!</p>
+The <span style="color: steelblue;"><strong>blue shaded regions</strong></span>: <strong>probability</strong> of observing the test statistic!</p>
 <p><span class="math display">
 \begin{aligned}
-p &amp;= P(T\le -2)+P(T\ge 2)\\
-  &amp;\approx 0.0766
+P(T\le -2)+P(T\ge 2) \approx 0.0766
 \end{aligned}
 </span></p>
 <p>Remember these dashed lines and shaded regions from week 2 and 3? 😏</p>
@@ -811,8 +842,11 @@ p &amp;= P(T\le -2)+P(T\ge 2)\\
 <li><p>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</p></li>
 </ul>
 </section>
-<section id="how-unusual-is-too-unusual" class="slide level2">
-<h2>How unusual is too unusual?</h2>
+<section id="where-are-we-looking-for-evidence-one-vs-two-tails" class="slide level2">
+<h2>Where are we looking for evidence? (One vs two tails)</h2>
+</section>
+<section id="how-unusual-is-too-unusual-signficance-level" class="slide level2">
+<h2>How unusual is too unusual? Signficance level</h2>
 <ul>
 <li>Recall CI last week</li>
 <li>Interval plot and with H0 in dash line</li>

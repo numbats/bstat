@@ -1054,7 +1054,14 @@
     "href": "week4/slides.html#establish-competing-business-claims",
     "title": "Testing business claims",
     "section": "Establish competing business claims",
-    "text": "Establish competing business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\\nH_1:\\pi&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+    "text": "Establish competing business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\\nH_1:\\pi&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_1: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+  },
+  {
+    "objectID": "week4/slides.html#what-are-we-suspicious-of",
+    "href": "week4/slides.html#what-are-we-suspicious-of",
+    "title": "Testing business claims",
+    "section": "What are we suspicious of? (=, ≠, <, >)",
+    "text": "What are we suspicious of? (=, ≠, &lt;, &gt;)\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
@@ -1096,7 +1103,7 @@
     "href": "week4/slides.html#difference-to-probability",
     "title": "Testing business claims",
     "section": "Difference to probability",
-    "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2,\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded region: probability of observing the test statistic!\n\n\\begin{aligned}\np &= P(T\\le -2)+P(T\\ge 2)\\\\\n  &\\approx 0.0766\n\\end{aligned}\n\nRemember these dashed lines and shaded regions from week 2 and 3? 😏"
+    "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded regions: probability of observing the test statistic!\n\n\\begin{aligned}\nP(T\\le -2)+P(T\\ge 2) \\approx 0.0766\n\\end{aligned}\n\nRemember these dashed lines and shaded regions from week 2 and 3? 😏"
   },
   {
     "objectID": "week4/slides.html#how-unusual-is-our-evidence",
@@ -1106,11 +1113,18 @@
     "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis."
   },
   {
-    "objectID": "week4/slides.html#how-unusual-is-too-unusual",
-    "href": "week4/slides.html#how-unusual-is-too-unusual",
+    "objectID": "week4/slides.html#where-are-we-looking-for-evidence-one-vs-two-tails",
+    "href": "week4/slides.html#where-are-we-looking-for-evidence-one-vs-two-tails",
     "title": "Testing business claims",
-    "section": "How unusual is too unusual?",
-    "text": "How unusual is too unusual?\n\nRecall CI last week\nInterval plot and with H0 in dash line\nRejection region\nAlpha is “significance level” or error rate\nZ distribution and a Z- statistic\nCritical value approach\nP value approach\n\nCritical value approach\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\nP-value approach\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Where are we looking for evidence? (One vs two tails)",
+    "text": "Where are we looking for evidence? (One vs two tails)"
+  },
+  {
+    "objectID": "week4/slides.html#how-unusual-is-too-unusual-signficance-level",
+    "href": "week4/slides.html#how-unusual-is-too-unusual-signficance-level",
+    "title": "Testing business claims",
+    "section": "How unusual is too unusual? Signficance level",
+    "text": "How unusual is too unusual? Signficance level\n\nRecall CI last week\nInterval plot and with H0 in dash line\nRejection region\nAlpha is “significance level” or error rate\nZ distribution and a Z- statistic\nCritical value approach\nP value approach\n\nCritical value approach\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\nP-value approach\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",
