@@ -1068,7 +1068,7 @@
     "href": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "title": "Testing business claims",
     "section": "Even if the claim is true…",
-    "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSmall dots show observations. Large light blue dots show sample means. The red bullseye marks 44 cm.\n\n\nSampling distribution under H_0\n\n\n\n\n\n\n\n\n\n\nIllustrative curve centred at 44 cm.\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error measures how much \\bar X varies across repeated samples of the same size."
+    "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
   },
   {
     "objectID": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
