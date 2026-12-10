@@ -1061,21 +1061,28 @@
     "href": "week4/slides.html#bench-mark-and-suspicion",
     "title": "Testing business claims",
     "section": "Bench mark and suspicion",
-    "text": "Bench mark and suspicion\nAre the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
+    "text": "Bench mark and suspicion\nAre the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
   },
   {
     "objectID": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "href": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "title": "Testing business claims",
     "section": "Even if the claim is true…",
-    "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
+    "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error \\widehat{SE} measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
   },
   {
     "objectID": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
     "href": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
     "title": "Testing business claims",
     "section": "Is it worth the risk as a business owner?",
-    "text": "Is it worth the risk as a business owner?\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\nTable Reality (unknown to us) H₀ is true Mean is 44 cm H₀ is false Mean differs from 44 cm Reject H₀ Challenge the manufacturer Type I error\n\nFalse alarm Correct decision\nDetect a genuine problem Fail to reject H₀ Do not challenge the manufacturer Correct decision\nAvoid a false accusation Type II error\nMiss a genuine problem\nThen ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns"
+    "text": "Is it worth the risk as a business owner?\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\n\n\n\n\n\n\n\n\n\nOur decision\nH_0 is trueThe mean is 44 cm\nH_0 is falseThe mean differs from 44 cm\n\n\n\n\nReject H_0Challenge the manufacturer\nType I errorRaise a false alarm\nCorrect decisionDetect a genuine problem\n\n\nFail to reject H_0Do not challenge the manufacturer\nCorrect decisionAvoid a false accusation\nType II errorMiss a genuine problem"
+  },
+  {
+    "objectID": "week4/slides.html#what-are-the-business-consequences",
+    "href": "week4/slides.html#what-are-the-business-consequences",
+    "title": "Testing business claims",
+    "section": "What are the business consequences?",
+    "text": "What are the business consequences?\nThen ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns"
   },
   {
     "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",

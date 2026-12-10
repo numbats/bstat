@@ -598,7 +598,9 @@ H_1:\mu&amp;\neq44
 </div>
 </div>
 </div></div>
+<div style="font-size: 0.7em;">
 <p><strong>Which sample raises the most suspicion about the manufacturer’s claim?</strong> 🤔</p>
+</div>
 </section>
 <section id="even-if-the-manufacturer-is-telling-the-truth" class="slide level2">
 <h2>Even if the claim is true…</h2>
@@ -632,13 +634,15 @@ H_1:\mu&amp;\neq44
 <p><strong>Recall</strong></p>
 </div>
 <div class="callout-content">
-<p>The standard error measures how much <span class="math inline">\bar X</span> varies across repeated samples of the same size.</p>
+<p>The standard error <span class="math inline">\widehat{SE}</span> measures how much <span class="math inline">\bar X</span> varies across repeated samples of the same size.</p>
 </div>
 </div>
 </div>
 </div>
 </div><div class="column" style="width:54%;">
+<div style="font-size: 0.7em;">
 <p><strong>Sampling distribution under <span class="math inline">H_0 = 44</span> </strong></p>
+</div>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -656,13 +660,57 @@ H_1:\mu&amp;\neq44
 <section id="is-it-worth-the-risk-as-a-business-owner" class="slide level2">
 <h2>Is it worth the risk as a business owner?</h2>
 <p>We must decide whether there is enough evidence to challenge the manufacturer’s claim.</p>
-<ul>
-<li>Table Reality (unknown to us) H₀ is true Mean is 44 cm H₀ is false Mean differs from 44 cm Reject H₀ Challenge the manufacturer Type I error</li>
-</ul>
-<p>False alarm Correct decision</p>
-<p>Detect a genuine problem Fail to reject H₀ Do not challenge the manufacturer Correct decision</p>
-<p>Avoid a false accusation Type II error</p>
-<p>Miss a genuine problem</p>
+<!--
+- 2 by 2 table using the following infomation to illustrate Type 1 and 2 errors. 
+- Columns: Reality (unknown to us)
+-   H₀ is true
+    -Mean is 44 cm  
+- H₀ is false
+    - Mean differs from 44 cm
+- Rows: Reject H₀
+Challenge the manufacturer  
+- Rpws:Fail to reject H₀
+Do not challenge the manufacturer   Correct decision
+- Type I error  (1, 1)
+    - False alarm   
+- Correct decision (1,2)
+ - Detect a genuine problem
+- Correct decision (2,1)
+    - Avoid a false accusation  
+- Type II error (2,2)
+    - Miss a genuine problem
+-->
+<div style="font-size: 0.7em;">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Our decision</th>
+<th style="text-align: left;"><span class="math inline">H_0</span> is true<br>The mean is 44 cm</th>
+<th style="text-align: left;"><span class="math inline">H_0</span> is false<br>The mean differs from 44 cm</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Reject <span class="math inline">H_0</span></strong><br>Challenge the manufacturer</td>
+<td style="text-align: left;"><strong>Type I error</strong><br>Raise a false alarm</td>
+<td style="text-align: left;"><strong>Correct decision</strong><br>Detect a genuine problem</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Fail to reject <span class="math inline">H_0</span></strong><br>Do not challenge the manufacturer</td>
+<td style="text-align: left;"><strong>Correct decision</strong><br>Avoid a false accusation</td>
+<td style="text-align: left;"><strong>Type II error</strong><br>Miss a genuine problem</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="what-are-the-business-consequences" class="slide level2">
+<h2>What are the business consequences?</h2>
 <p>Then ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns</p>
 </section>
 <section id="anatomy-of-a-hypothesis-test" class="slide level2">
