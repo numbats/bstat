@@ -1092,18 +1092,11 @@
     "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm. Sample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nDifference in centimetres\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes our sample raise even more suspicion or not? 😅"
   },
   {
-    "objectID": "week4/slides.html#test-statistic-what-evidence-do-we-have-2",
-    "href": "week4/slides.html#test-statistic-what-evidence-do-we-have-2",
-    "title": "Testing business claims",
-    "section": "Test statistic: What evidence do we have?",
-    "text": "Test statistic: What evidence do we have?\nFor our Sample C\n\nLook familiar (Z and t!)\n\n\n\n\n\n\n\nTip\n\n\nIn a hypothesis test, we assume the null claim H_0 is true and evaluating our evidence against it.\n\n\n\n\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis."
-  },
-  {
     "objectID": "week4/slides.html#how-unusual-is-our-evidence",
     "href": "week4/slides.html#how-unusual-is-our-evidence",
     "title": "Testing business claims",
     "section": "How unusual is our evidence?",
-    "text": "How unusual is our evidence?\n* Sampling distribution under the null\n* p-value"
+    "text": "How unusual is our evidence?\n* Sampling distribution under the null\n* p-value\n\nSample evidence to make an inference about a population parameter.\n\n- The significance level controls the probability of incorrectly rejecting a true null hypothesis."
   },
   {
     "objectID": "week4/slides.html#how-unusual-is-too-unusual",
