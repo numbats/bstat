@@ -1067,15 +1067,15 @@
     "objectID": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "href": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
     "title": "Testing business claims",
-    "section": "Even if the manufacturer is telling the truth…",
-    "text": "Even if the manufacturer is telling the truth…\nEven if the true population mean is 50 cm, not every sample will produce a sample mean of 50 cm.\nWe already know this because of sampling variability.\n\nSampling distribution and showing the same means from dot plot"
+    "section": "Even if the claim is true…",
+    "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSmall dots show observations. Large light blue dots show sample means. The red bullseye marks 44 cm.\n\n\nSampling distribution under H_0\n\n\n\n\n\n\n\n\n\n\nIllustrative curve centred at 44 cm.\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error measures how much \\bar X varies across repeated samples of the same size."
   },
   {
     "objectID": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
     "href": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
     "title": "Testing business claims",
     "section": "Is it worth the risk as a business owner?",
-    "text": "Is it worth the risk as a business owner?\nou must decide whether there is enough evidence to challenge the manufacturer’s claim. Reality (unknown to us) H₀ is true Mean is 44 cm H₀ is false Mean differs from 44 cm Reject H₀ Challenge the manufacturer Type I error\nFalse alarm Correct decision\nDetect a genuine problem Fail to reject H₀ Do not challenge the manufacturer Correct decision\nAvoid a false accusation Type II error\nMiss a genuine problem\nThen ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns"
+    "text": "Is it worth the risk as a business owner?\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\nTable Reality (unknown to us) H₀ is true Mean is 44 cm H₀ is false Mean differs from 44 cm Reject H₀ Challenge the manufacturer Type I error\n\nFalse alarm Correct decision\nDetect a genuine problem Fail to reject H₀ Do not challenge the manufacturer Correct decision\nAvoid a false accusation Type II error\nMiss a genuine problem\nThen ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns"
   },
   {
     "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",
