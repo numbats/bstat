@@ -768,14 +768,48 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 </div></div>
 <p><strong>Does our sample raise even more suspicion or not? 😅</strong></p>
 </section>
+<section id="difference-to-probability" class="slide level2 smaller">
+<h2>Difference to probability</h2>
+<p>How <strong>likely</strong> is our test statistic this far from zero, in either direction, if <span class="math inline">H_0</span> is true?</p>
+<!--
+- Density plot showing 2 SE test statistic away on a t distribution using dashed line and annotate 2 SE with a segment.
+- Shade in the probability at that test statisic  as the p value
+-->
+<div class="columns">
+<div class="column" style="width:62%;">
+<p>Let’s say, we observed <span class="math inline">t=-2</span>,<br>
+two standard errors below the null benchmark.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-illustrative-p-value-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom with both tails shaded beyond minus two and plus two. Dashed lines mark these cutoffs, and a segment from minus two to zero shows a distance of two standard errors."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:38%;">
+<p>The <span style="color: firebrick;"><strong>red dashed lines</strong></span>: <span class="math inline">\pm</span> <strong>test statistic</strong><br>
+<br>
+The <span style="color: steelblue;"><strong>blue shaded region</strong></span>: <strong>probability</strong> of observing the test statistic!</p>
+<p><span class="math display">
+\begin{aligned}
+p &amp;= P(T\le -2)+P(T\ge 2)\\
+  &amp;\approx 0.0766
+\end{aligned}
+</span></p>
+<p>Remember these dashed lines and shaded regions from week 2 and 3? 😏</p>
+</div></div>
+</section>
 <section id="how-unusual-is-our-evidence" class="slide level2">
 <h2>How unusual is our evidence?</h2>
-<pre><code>* Sampling distribution under the null
-* p-value
-
-Sample evidence to make an inference about a population parameter.
-
-- The significance level controls the probability of incorrectly rejecting a true null hypothesis.</code></pre>
+<blockquote>
+<p>The p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.</p>
+</blockquote>
+<ul>
+<li><p>Sample evidence to make an inference about a population parameter.</p></li>
+<li><p>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</p></li>
+</ul>
 </section>
 <section id="how-unusual-is-too-unusual" class="slide level2">
 <h2>How unusual is too unusual?</h2>

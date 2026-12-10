@@ -1092,11 +1092,18 @@
     "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm. Sample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nDifference in centimetres\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes our sample raise even more suspicion or not? 😅"
   },
   {
+    "objectID": "week4/slides.html#difference-to-probability",
+    "href": "week4/slides.html#difference-to-probability",
+    "title": "Testing business claims",
+    "section": "Difference to probability",
+    "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2,\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded region: probability of observing the test statistic!\n\n\\begin{aligned}\np &= P(T\\le -2)+P(T\\ge 2)\\\\\n  &\\approx 0.0766\n\\end{aligned}\n\nRemember these dashed lines and shaded regions from week 2 and 3? 😏"
+  },
+  {
     "objectID": "week4/slides.html#how-unusual-is-our-evidence",
     "href": "week4/slides.html#how-unusual-is-our-evidence",
     "title": "Testing business claims",
     "section": "How unusual is our evidence?",
-    "text": "How unusual is our evidence?\n* Sampling distribution under the null\n* p-value\n\nSample evidence to make an inference about a population parameter.\n\n- The significance level controls the probability of incorrectly rejecting a true null hypothesis."
+    "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis."
   },
   {
     "objectID": "week4/slides.html#how-unusual-is-too-unusual",
