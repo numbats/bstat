@@ -1050,11 +1050,11 @@
     "text": "Customer to business owner\nImagine you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective.\n\n\n\n\n\n\n\nWe cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡\n\n\n\nBut how much evidence is enough to challenge my manufacturer’s claim? 🧐"
   },
   {
-    "objectID": "week4/slides.html#establish-our-business-claims",
-    "href": "week4/slides.html#establish-our-business-claims",
+    "objectID": "week4/slides.html#establish-competing-business-claims",
+    "href": "week4/slides.html#establish-competing-business-claims",
     "title": "Testing business claims",
-    "section": "Establish our business claims",
-    "text": "Establish our business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\\nH_1:\\pi&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+    "section": "Establish competing business claims",
+    "text": "Establish competing business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\\nH_1:\\pi&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_0: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
   },
   {
     "objectID": "week4/slides.html#bench-mark-and-suspicion",
@@ -1071,25 +1071,25 @@
     "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error \\widehat{SE} measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
   },
   {
-    "objectID": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
-    "href": "week4/slides.html#is-it-worth-the-risk-as-a-business-owner",
+    "objectID": "week4/slides.html#the-risk-for-a-business-owner",
+    "href": "week4/slides.html#the-risk-for-a-business-owner",
     "title": "Testing business claims",
-    "section": "Is it worth the risk as a business owner?",
-    "text": "Is it worth the risk as a business owner?\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\n\n\n\n\n\n\n\n\n\nOur decision\nH_0 is trueThe mean is 44 cm\nH_0 is falseThe mean differs from 44 cm\n\n\n\n\nReject H_0Challenge the manufacturer\nType I errorRaise a false alarm\nCorrect decisionDetect a genuine problem\n\n\nFail to reject H_0Do not challenge the manufacturer\nCorrect decisionAvoid a false accusation\nType II errorMiss a genuine problem"
+    "section": "The risk for a business owner",
+    "text": "The risk for a business owner\n\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\n\n\n\n\n\n\n\n\n\nOur decision\n\n\nReality (unknown to us)\n\n\n\n\nH0 is trueμ = 44 cm\n\n\nH0 is falseμ ≠ 44 cm\n\n\n\n\n\n\nReject H0Challenge the manufacturer\n\n\nType I errorRaise a false alarm\n\n\nCorrect decisionDetect a genuine problem\n\n\n\n\nFail to reject H0Do not challenge the manufacturer\n\n\nCorrect decisionAvoid a false accusation\n\n\nType II errorMiss a genuine problem\n\n\n\n\nSo how do we decide if there is enough evidence then? ⚖️"
   },
   {
-    "objectID": "week4/slides.html#what-are-the-business-consequences",
-    "href": "week4/slides.html#what-are-the-business-consequences",
+    "objectID": "week4/slides.html#test-statistic-what-evidence-do-we-have",
+    "href": "week4/slides.html#test-statistic-what-evidence-do-we-have",
     "title": "Testing business claims",
-    "section": "What are the business consequences?",
-    "text": "What are the business consequences?\nThen ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns"
+    "section": "Test statistic: What evidence do we have?",
+    "text": "Test statistic: What evidence do we have?\n\nA test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\n\n\n\\text{Test statistic}=\\frac{\\text{Observed estimate}-\\text{Hypothesised value}}{\\text{Standard error}}\n\n\nNumerator: How different is our evidence from the benchmark? (Observed effect size)\nDenominator: How much sampling variability do we expect?"
   },
   {
-    "objectID": "week4/slides.html#anatomy-of-a-hypothesis-test",
-    "href": "week4/slides.html#anatomy-of-a-hypothesis-test",
+    "objectID": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
+    "href": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
     "title": "Testing business claims",
-    "section": "Anatomy of a hypothesis test",
-    "text": "Anatomy of a hypothesis test\n\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis.\n\n\n\\text{Test statistic}=\\frac{\\text{Observed estimate}-\\text{Hypothesised value}}{\\text{Standard error}}\n\n\nt=\\frac{\\bar{x}-\\mu_0}{SE}\n\n\nLook familiar (Z and t!)\nNumerator: How different is our evidence from the benchmark?\nDenominator: How much sampling variability do we expect?\nThe test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim.\nIn a hypothesis test, we are assuming a particular population proportion is true and evaluating our evidence against it."
+    "section": "Test statistic: What evidence do we have?",
+    "text": "Test statistic: What evidence do we have?\n\nt=\\frac{\\bar{x}-\\mu_0}{SE}\n\n\nLook familiar (Z and t!)\n\n\n\n\n\n\n\nTip\n\n\nIn a hypothesis test, we assume the null claim H_0 is true and evaluating our evidence against it.\n\n\n\n\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis."
   },
   {
     "objectID": "week4/slides.html#how-unusual-is-our-evidence",
@@ -1285,7 +1285,7 @@
     "href": "week4/slides.html#summary",
     "title": "Testing business claims",
     "section": "Summary",
-    "text": "Summary"
+    "text": "Summary\n\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim."
   },
   {
     "objectID": "week4/slides.html#thank-you-susama-and-hannah",
@@ -1789,7 +1789,7 @@
     "href": "index.html#teaching-team",
     "title": "ETX1100/ETX5900 Business Statistics",
     "section": "Teaching team",
-    "text": "Teaching team\nDr Fonti Kar, Chief Examiner\nTutors\n\nSusama Mahnaz\nHannah Comiskey\nLu Wang\nAditya Sharma\nZheng Fan\n\n Unit email: ETX5900.AllCampuses-x@monash.edu"
+    "text": "Teaching team\nDr Fonti Kar, Chief Examiner\nTutors\n\nSusama Mahnaz\nHannah Comiskey\nLu Wang\nAditya Sharma\nJavad Vahdat Atashgah\nTina Rashid Jafari\n\n Unit email: ETX5900.AllCampuses-x@monash.edu"
   },
   {
     "objectID": "index.html#weekly-schedule",
@@ -1803,7 +1803,7 @@
     "href": "index.html#consultations",
     "title": "ETX1100/ETX5900 Business Statistics",
     "section": "Consultations",
-    "text": "Consultations\n\n\n\n\nFormat\nMonday\nTuesday\nWednesday\n\n\n\n\nFonti\nOnline\n14:00 - 15:00\n\n14:00 - 15:00\n\n\nHannah\nH.655\n\n12:00 - 13:00\n\n\n\nSusama\nH.655\n\n16:00 - 17:00\n\n\n\n\nLink in Moodle &gt; Additional information and resources"
+    "text": "Consultations\n\n\n\n\n\n\n\n\n\n\n\nFormat\nMonday\nTuesday\nWednesday\n\n\n\n\nFonti\nOnline\n14:00 - 15:00\n\n14:00 - 15:00\n\n\nHannah / Lu\nH.655\n\n12:00 - 13:00\n\n\n\nSusama / Tina\nH.655\n\n16:00 - 17:00\n\n\n\n\nLink in Moodle &gt; Additional information and resources"
   },
   {
     "objectID": "index.html#assessment-summary",

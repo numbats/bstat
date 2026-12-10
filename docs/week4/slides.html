@@ -511,8 +511,8 @@ The manufacturer claims that:</p>
 <p><strong>But how much evidence is enough to challenge my manufacturer’s claim?</strong> 🧐</p>
 </div>
 </section>
-<section id="establish-our-business-claims" class="slide level2 smaller">
-<h2>Establish our business claims</h2>
+<section id="establish-competing-business-claims" class="slide level2 smaller">
+<h2>Establish competing business claims</h2>
 <blockquote style="font-size: 0.8em; line-height: 1.2; margin: 0.4em auto;">
 A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data
 </blockquote>
@@ -657,81 +657,99 @@ H_1:\mu&amp;\neq44
 <p><strong>If the manufacturer’s claim were true, how unusual would our observed evidence be?</strong> 🤨</p>
 </div>
 </section>
-<section id="is-it-worth-the-risk-as-a-business-owner" class="slide level2">
-<h2>Is it worth the risk as a business owner?</h2>
-<p>We must decide whether there is enough evidence to challenge the manufacturer’s claim.</p>
-<!--
-- 2 by 2 table using the following infomation to illustrate Type 1 and 2 errors. 
-- Columns: Reality (unknown to us)
--   H₀ is true
-    -Mean is 44 cm  
-- H₀ is false
-    - Mean differs from 44 cm
-- Rows: Reject H₀
-Challenge the manufacturer  
-- Rpws:Fail to reject H₀
-Do not challenge the manufacturer   Correct decision
-- Type I error  (1, 1)
-    - False alarm   
-- Correct decision (1,2)
- - Detect a genuine problem
-- Correct decision (2,1)
-    - Avoid a false accusation  
-- Type II error (2,2)
-    - Miss a genuine problem
--->
+<section id="the-risk-for-a-business-owner" class="slide level2">
+<h2>The risk for a business owner</h2>
 <div style="font-size: 0.7em;">
-<table class="caption-top">
+<p>We must decide whether there is enough evidence to challenge the manufacturer’s claim.</p>
+</div>
+<table class="fragment-rows" style="width: 100%; font-size: 0.7em;">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 33.33%;">
+</colgroup>
+<colgroup span="2" style="width: 33.33%;">
 </colgroup>
 <thead>
-<tr class="header">
-<th style="text-align: left;">Our decision</th>
-<th style="text-align: left;"><span class="math inline">H_0</span> is true<br>The mean is 44 cm</th>
-<th style="text-align: left;"><span class="math inline">H_0</span> is false<br>The mean differs from 44 cm</th>
+<tr>
+<th scope="col" rowspan="2" style="vertical-align: bottom;">
+Our decision
+</th>
+<th scope="colgroup" colspan="2" style="text-align: center;">
+Reality (unknown to us)
+</th>
+</tr>
+<tr>
+<th scope="col">
+<i>H</i><sub>0</sub> is true<br><i>μ</i> = 44 cm
+</th>
+<th scope="col">
+<i>H</i><sub>0</sub> is false<br><i>μ</i> ≠ 44 cm
+</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Reject <span class="math inline">H_0</span></strong><br>Challenge the manufacturer</td>
-<td style="text-align: left;"><strong>Type I error</strong><br>Raise a false alarm</td>
-<td style="text-align: left;"><strong>Correct decision</strong><br>Detect a genuine problem</td>
+<tr class="fragment">
+<th scope="row">
+<strong>Reject <i>H</i><sub>0</sub></strong><br><span style="font-weight: normal;">Challenge the manufacturer</span>
+</th>
+<td>
+<strong style="color: #a34700;">Type I error</strong><br>Raise a false alarm
+</td>
+<td>
+<strong style="color: #23733b;">Correct decision</strong><br>Detect a genuine problem
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Fail to reject <span class="math inline">H_0</span></strong><br>Do not challenge the manufacturer</td>
-<td style="text-align: left;"><strong>Correct decision</strong><br>Avoid a false accusation</td>
-<td style="text-align: left;"><strong>Type II error</strong><br>Miss a genuine problem</td>
+<tr class="fragment">
+<th scope="row">
+<strong>Fail to reject <i>H</i><sub>0</sub></strong><br><span style="font-weight: normal;">Do not challenge the manufacturer</span>
+</th>
+<td>
+<strong style="color: #23733b;">Correct decision</strong><br>Avoid a false accusation
+</td>
+<td>
+<strong style="color: #a34700;">Type II error</strong><br>Miss a genuine problem
+</td>
 </tr>
 </tbody>
 </table>
-</div>
+<p><strong>So how do we decide if there is enough evidence then?</strong> ⚖️</p>
 </section>
-<section id="what-are-the-business-consequences" class="slide level2">
-<h2>What are the business consequences?</h2>
-<p>Then ask the class to consider the business consequences. Type I error Type II error False alarm Missed detection Wrongly challenge the manufacturer Overlook a genuine manufacturing problem Damage supplier relationships Customer dissatisfaction Unnecessary investigation costs Increased product returns</p>
-</section>
-<section id="anatomy-of-a-hypothesis-test" class="slide level2">
-<h2>Anatomy of a hypothesis test</h2>
-<ul>
-<li>Sample evidence to make an inference about a population parameter.</li>
-<li>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</li>
-</ul>
+<section id="test-statistic-what-evidence-do-we-have" class="slide level2">
+<h2>Test statistic: What evidence do we have?</h2>
+<blockquote>
+<p>A test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</p>
+</blockquote>
 <p><span class="math display">
 \text{Test statistic}=\frac{\text{Observed estimate}-\text{Hypothesised value}}{\text{Standard error}}
 </span></p>
+<ul>
+<li><strong>Numerator</strong>: How different is our evidence from the benchmark? (Observed effect size)</li>
+<li><strong>Denominator</strong>: How much sampling variability do we expect?</li>
+</ul>
+</section>
+<section id="test-statistic-what-evidence-do-we-have-1" class="slide level2">
+<h2>Test statistic: What evidence do we have?</h2>
 <p><span class="math display">
 t=\frac{\bar{x}-\mu_0}{SE}
 </span></p>
 <ul>
 <li>Look familiar (Z and t!)</li>
-<li>Numerator: How different is our evidence from the benchmark?</li>
-<li>Denominator: How much sampling variability do we expect?</li>
-<li>The test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</li>
-<li>Hypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim.</li>
-<li>In a hypothesis test, we are assuming a particular population proportion is true and evaluating our evidence against it.</li>
+</ul>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<p>In a hypothesis test, we assume the null claim <span class="math inline">H_0</span> is true and evaluating our evidence against it.</p>
+</div>
+</div>
+</div>
+<ul>
+<li>Sample evidence to make an inference about a population parameter.</li>
+<li>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</li>
 </ul>
 </section>
 <section id="how-unusual-is-our-evidence" class="slide level2">
@@ -1157,6 +1175,9 @@ H1: \mu{} &lt; 855
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
+<blockquote>
+<p>Hypothesis testing is not about proving something is true. It is about <strong>determining whether the available evidence is sufficiently inconsistent with an existing claim</strong>.</p>
+</blockquote>
 </section>
 <section id="thank-you-susama-and-hannah" class="slide level2">
 <h2>Thank you Susama and Hannah 🎉</h2>
