@@ -1064,11 +1064,11 @@
     "text": "What are we suspicious of? (=, ≠, &lt;, &gt;)\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
   },
   {
-    "objectID": "week4/slides.html#bench-mark-and-suspicion",
-    "href": "week4/slides.html#bench-mark-and-suspicion",
+    "objectID": "week4/slides.html#benchmark-and-suspicion",
+    "href": "week4/slides.html#benchmark-and-suspicion",
     "title": "Testing business claims",
-    "section": "Bench mark and suspicion",
-    "text": "Bench mark and suspicion\nAre the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
+    "section": "Benchmark and suspicion",
+    "text": "Benchmark and suspicion\nAre the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
   },
   {
     "objectID": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
@@ -1110,14 +1110,28 @@
     "href": "week4/slides.html#how-unusual-is-our-evidence",
     "title": "Testing business claims",
     "section": "How unusual is our evidence?",
-    "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|)\\\\\n  &\\quad + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
+    "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|) + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
   },
   {
-    "objectID": "week4/slides.html#signficance-threshold",
-    "href": "week4/slides.html#signficance-threshold",
+    "objectID": "week4/slides.html#significance-threshold",
+    "href": "week4/slides.html#significance-threshold",
     "title": "Testing business claims",
-    "section": "Signficance threshold",
-    "text": "Signficance threshold\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?\nTwo approaches:\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\nAlpha is “significance level” or error rate\n\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis.\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Significance threshold",
+    "text": "Significance threshold\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?\n\nIn hypothesis testing, \\alpha is the significance threshold in the sampling distribution under the null hypothesis where we designate as the rejection region.\n\n\n\n\nIf H_0 is actually true\n\n\n\n\n\n\n\n\n\n\n\n\nWe determine \\alpha by asking how much risk of making a Type I error we are willing to tolerate?\n\n\n\n\\alpha = 0.05 means there is 5% probability of calling a false alarm if H_0 is true\n\\alpha = 0.05 defines our rejection regions. Values in here, we deem as “too unusual” under the H_0\n\n\n\n\n\n\n\nRecall: Type I error\n\n\nIf the H_0 is actually true, any test statistic that falls within rejection region would lead us to incorrectly reject H_0, making a Type I error."
+  },
+  {
+    "objectID": "week4/slides.html#high-risk-higher-type-i-error",
+    "href": "week4/slides.html#high-risk-higher-type-i-error",
+    "title": "Testing business claims",
+    "section": "High risk, higher type I error",
+    "text": "High risk, higher type I error"
+  },
+  {
+    "objectID": "week4/slides.html#section",
+    "href": "week4/slides.html#section",
+    "title": "Testing business claims",
+    "section": "",
+    "text": "Two approaches:\n\n\n\n\n\n\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",

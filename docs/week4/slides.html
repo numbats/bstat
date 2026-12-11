@@ -600,8 +600,8 @@ The average shoulder width is larger than 44 cm \(H_1:\mu>44\)
 </tbody>
 </table>
 </section>
-<section id="bench-mark-and-suspicion" class="slide level2" style="font-size=0.75em">
-<h2>Bench mark and suspicion</h2>
+<section id="benchmark-and-suspicion" class="slide level2" style="font-size=0.75em">
+<h2>Benchmark and suspicion</h2>
 <p><strong>Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
 <div class="columns">
 <div class="column">
@@ -879,8 +879,7 @@ P(T\le -2)+P(T\ge 2) \approx 0.0766
 <p><span class="math display">
 \begin{aligned}
 H_1 &amp;: \mu\ne44\\
-&amp;P(T\le -|t_{\mathrm{obs}}|)\\
-  &amp;\quad + P(T\ge |t_{\mathrm{obs}}|)
+&amp;P(T\le -|t_{\mathrm{obs}}|) + P(T\ge |t_{\mathrm{obs}}|)
 \end{aligned}
 </span></p>
 </div><div class="column fragment" style="width:33%;">
@@ -921,7 +920,8 @@ H_1 &amp;: \mu&gt;44\\
 </section></section>
 <section id="break" class="title-slide slide level1 section-slide center">
 <h1>Break</h1>
-
+<countdown-timer id="week3-top-quarter" minutes="10" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
 </section>
 
 <section>
@@ -929,10 +929,69 @@ H_1 &amp;: \mu&gt;44\\
 <h1>How unusual is “too unusual”</h1>
 
 </section>
-<section id="signficance-threshold" class="slide level2">
-<h2>Signficance threshold</h2>
+<section id="significance-threshold" class="slide level2 smaller">
+<h2>Significance threshold</h2>
 <p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
+<blockquote>
+<p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the <strong>significance threshold</strong> in the sampling distribution under the null hypothesis where we designate as the <strong>rejection region</strong>.</p>
+</blockquote>
+<div class="columns">
+<div class="column">
+<center>
+If <span class="math inline">H_0</span> is actually <strong>true</strong>
+</center>
+<!--
+- t distribution with 2.5% in tails shaded and dashed lines at 2.5%
+- x axis of 95% middle, shadedgreen, "Fail to reject"
+- x axis on either side, shaded pink with red text "Reject 0"
+- On the density plot middle region, labeled "Not unusual enough"
+- One density plot tails, above tails Too unusual
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column">
+<p>We determine <strong><span class="math inline">\alpha</span></strong> by asking <strong>how much risk of making a Type I error we are willing to tolerate?</strong><br>
+<br>
+</p>
+<ul>
+<li><span class="math inline">\alpha = 0.05</span> means there is 5% probability of calling a false alarm <strong>if <span class="math inline">H_0</span> is true</strong></li>
+<li><span class="math inline">\alpha = 0.05</span> defines our rejection regions. Values in here, we deem as “too unusual” under the <span class="math inline">H_0</span></li>
+</ul>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall: Type I error</strong></p>
+</div>
+<div class="callout-content">
+<p><strong>If the <span class="math inline">H_0</span> is actually true</strong>, any test statistic that falls within rejection region would lead us to incorrectly reject <span class="math inline">H_0</span>, making a <strong>Type I error</strong>.</p>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section id="high-risk-higher-type-i-error" class="slide level2">
+<h2>High risk, higher type I error</h2>
+
+<img data-src="slides_files/figure-revealjs/tshirt-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0." class="r-stretch"></section>
+<section id="section" class="slide level2">
+<h2></h2>
 <p>Two approaches:</p>
+<div class="columns">
+<div class="column">
+
+</div><div class="column">
+
+</div></div>
 <ul>
 <li>Critical value approach</li>
 </ul>
@@ -947,10 +1006,7 @@ H_1 &amp;: \mu&gt;44\\
 <p>(p=0.0245&lt;0.05)</p>
 <p>Reject (H_0).</p>
 <ul>
-<li>Alpha is “significance level” or error rate
-<ul>
-<li>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</li>
-</ul></li>
+<li></li>
 <li>Z distribution and a Z- statistic</li>
 </ul>
 <h3 id="step-process-in-hypothesis-testing">5 Step Process in Hypothesis Testing</h3>
