@@ -1005,7 +1005,7 @@
     "href": "week4/slides.html#todays-roadmap",
     "title": "Testing business claims",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nObserved effect size\nStandard error\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\nStatistical significance\n\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nObserved effect size\nStandard error\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\n\nMaking a decision\n\nCritical value approach\nP-value approach\n\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
   },
   {
     "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
@@ -1019,7 +1019,7 @@
     "href": "week4/slides.html#branches-of-statistics",
     "title": "Testing business claims",
     "section": "Branches of statistics",
-    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be (CI)\n\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing).\n\nSample evidence to make an inference about a population parameter."
+    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\n\nInferential\n\nTo make educated guess or test claims about the wider population\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be (CI)\n\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing)."
   },
   {
     "objectID": "week4/slides.html#sampling-variability-and-se",
@@ -1033,7 +1033,7 @@
     "href": "week4/slides.html#unknown-population-sd",
     "title": "Testing business claims",
     "section": "Unknown population SD",
-    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;\n  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class A choice;\n  class M,MS,MC mean;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\n\n\n\n\n\n\n\n\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)\n\n\n\n\n\n\n\n\n\n\n\nRecall CI last week\nInterval plot and with H0 in dash line"
+    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;\n  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class A choice;\n  class M,MS,MC mean;\n\n\n\n\n\n\n\n\nRecall CI last week\nInterval plot of a hypothetical CI\nInterval plot of a hypothetical CI and with H0 as dash line outside of interval"
   },
   {
     "objectID": "week4/slides.html#does-this-t-shirt-fit",
@@ -1047,35 +1047,35 @@
     "href": "week4/slides.html#customer-to-business-owner",
     "title": "Testing business claims",
     "section": "Customer to business owner",
-    "text": "Customer to business owner\nImagine you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective.\n\n\n\n\n\n\n\nWe cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡\n\n\n\nBut how much evidence is enough to challenge my manufacturer’s claim? 🧐"
+    "text": "Customer to business owner\nImagine you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective. (After the break)\n\n\n\n\n\n\n\nWe cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡\n\n\n\nBut how much evidence is enough to challenge my manufacturer’s claim? 🧐"
   },
   {
-    "objectID": "week4/slides.html#establish-competing-business-claims",
-    "href": "week4/slides.html#establish-competing-business-claims",
+    "objectID": "week4/slides.html#null-benchmark-and-alternative-suspicion",
+    "href": "week4/slides.html#null-benchmark-and-alternative-suspicion",
     "title": "Testing business claims",
-    "section": "Establish competing business claims",
-    "text": "Establish competing business claims\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n2. Are too many T-shirts incorrectly sized?\n\nClaim: Only 5% of order is defective\nTest if the proportion of defective shirts is more than 5%\n\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\\nH_1:\\pi&&gt;0.05\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_1: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
+    "section": "Null benchmark and alternative suspicion",
+    "text": "Null benchmark and alternative suspicion\n\nA hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data\n\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\n\nManufacturer’s claim: The average shoulder width is 44 cm.\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\end{aligned}\n\n\nOur suspicion: The average shoulder width is NOT 44 cm. \n\\begin{aligned}\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\nTip\n\n\n\nNull hypothesis H_0: The default assumption. The benchmark, stating that there is no effect, no difference, or no relationship in the population\nAlternative hypothesis H_1: The claim that contradicts the null hypothesis, our suspicion, proposing that an effect, difference, or relationship does exist."
   },
   {
     "objectID": "week4/slides.html#what-are-we-suspicious-of",
     "href": "week4/slides.html#what-are-we-suspicious-of",
     "title": "Testing business claims",
-    "section": "What are we suspicious of? (=, ≠, <, >)",
-    "text": "What are we suspicious of? (=, ≠, &lt;, &gt;)\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
+    "section": "What are we suspicious of? (≠, <, >)",
+    "text": "What are we suspicious of? (≠, &lt;, &gt;)\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
   },
   {
-    "objectID": "week4/slides.html#benchmark-and-suspicion",
-    "href": "week4/slides.html#benchmark-and-suspicion",
+    "objectID": "week4/slides.html#sampling-evidence",
+    "href": "week4/slides.html#sampling-evidence",
     "title": "Testing business claims",
-    "section": "Benchmark and suspicion",
-    "text": "Benchmark and suspicion\nAre the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
+    "section": "Sampling evidence",
+    "text": "Sampling evidence\n1. Are the T-shirts’ shoulder width correctly sized on average?\n\n\n\nClaim: The average shoulder width is 44 cm.\nTest if mean shoulder width is really 44 cm\n\n\n\\begin{aligned}\nH_0:\\mu&=44\\\\\n\\\nH_1:\\mu&\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhich sample raises the most suspicion about the manufacturer’s claim? 🤔"
   },
   {
-    "objectID": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
-    "href": "week4/slides.html#even-if-the-manufacturer-is-telling-the-truth",
+    "objectID": "week4/slides.html#business-decisions-under-uncertainty",
+    "href": "week4/slides.html#business-decisions-under-uncertainty",
     "title": "Testing business claims",
-    "section": "Even if the claim is true…",
-    "text": "Even if the claim is true…\nSample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error \\widehat{SE} measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
+    "section": "Business decisions under uncertainty",
+    "text": "Business decisions under uncertainty\nEven if the claim is true… sample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error \\widehat{SE} measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
   },
   {
     "objectID": "week4/slides.html#the-risk-for-a-business-owner",
@@ -1083,6 +1083,13 @@
     "title": "Testing business claims",
     "section": "The risk for a business owner",
     "text": "The risk for a business owner\n\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\n\n\n\n\n\n\n\n\n\nOur decision\n\n\nReality (unknown to us)\n\n\n\n\nH0 is trueμ = 44 cm\n\n\nH0 is falseμ ≠ 44 cm\n\n\n\n\n\n\nReject H0Challenge the manufacturer\n\n\nType I errorRaise a false alarm\n\n\nCorrect decisionDetect a genuine problem\n\n\n\n\nFail to reject H0Do not challenge the manufacturer\n\n\nCorrect decisionAvoid a false accusation\n\n\nType II errorMiss a genuine problem\n\n\n\n\nSo how do we decide if there is enough evidence then? ⚖️"
+  },
+  {
+    "objectID": "week4/slides.html#observed-effect-size-and-se",
+    "href": "week4/slides.html#observed-effect-size-and-se",
+    "title": "Testing business claims",
+    "section": "Observed effect size and SE",
+    "text": "Observed effect size and SE"
   },
   {
     "objectID": "week4/slides.html#test-statistic-what-evidence-do-we-have",
@@ -1106,18 +1113,18 @@
     "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded regions: probability of observing the test statistic!\n\n\\begin{aligned}\nP(T\\le -2)+P(T\\ge 2) \\approx 0.0766\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea behind the p-value! P for probability!\n\n\n\n\nRecognise these dashed lines and shaded regions from week 2 and 3? 😏"
   },
   {
-    "objectID": "week4/slides.html#how-unusual-is-our-evidence",
-    "href": "week4/slides.html#how-unusual-is-our-evidence",
+    "objectID": "week4/slides.html#p-value",
+    "href": "week4/slides.html#p-value",
     "title": "Testing business claims",
-    "section": "How unusual is our evidence?",
-    "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|) + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
+    "section": "p-value",
+    "text": "p-value\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|) + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
   },
   {
-    "objectID": "week4/slides.html#where-to-do-the-line",
-    "href": "week4/slides.html#where-to-do-the-line",
+    "objectID": "week4/slides.html#where-do-we-draw-the-line",
+    "href": "week4/slides.html#where-do-we-draw-the-line",
     "title": "Testing business claims",
-    "section": "Where to do the line?",
-    "text": "Where to do the line?\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?"
+    "section": "Where do we draw the line?",
+    "text": "Where do we draw the line?\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?"
   },
   {
     "objectID": "week4/slides.html#significance-threshold",
@@ -1127,18 +1134,18 @@
     "text": "Significance threshold\n\nIn hypothesis testing, \\alpha is the probability we incorrectly rejecting the null hypothesis when it is true\n\n\n\n\nIf H_0 is actually true\n\n\n5% tolerance of a false alarm\n\n\n\n\n\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\nWe choose \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\nEven when H_0 is true, sampling variability can produce unusually extreme test statistics.\nBy limiting the probability of falling within the rejection regions to 5%, we control our probability of making a Type I error."
   },
   {
-    "objectID": "week4/slides.html#high-risk-higher-type-i-error",
-    "href": "week4/slides.html#high-risk-higher-type-i-error",
+    "objectID": "week4/slides.html#critical-values-and-rejection-regions",
+    "href": "week4/slides.html#critical-values-and-rejection-regions",
     "title": "Testing business claims",
-    "section": "High risk, higher type I error",
-    "text": "High risk, higher type I error"
+    "section": "Critical values and rejection regions",
+    "text": "Critical values and rejection regions"
   },
   {
-    "objectID": "week4/slides.html#section",
-    "href": "week4/slides.html#section",
+    "objectID": "week4/slides.html#critical-values-and-p-values",
+    "href": "week4/slides.html#critical-values-and-p-values",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Two approaches:\n\n\n\n\n\n\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Critical values and p-values",
+    "text": "Critical values and p-values\nTwo approaches:\n\n\n\n\n\n\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",
@@ -1190,11 +1197,11 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 13\nP-Value Approach - 5 Step Process\n\nHypotheses: \nH0: \\mu{} = \\mu_0                          H0: \\mu{} = \\mu_0   H0: \\mu{} = \\mu_0\n \nH1: \\mu{} \\ne{} \\mu_0                          H1: \\mu{} &lt; \\mu_0   H1: \\mu{} &gt; \\mu_0\n\nCalculate Test Statistic (Zcalc or tcalc)\np-value\nDecision Rule: Reject H0 if p-value &lt; \\alpha\nConclusion\nHypotheses: \nH0: \\pi{} = \\pi_0                          H0: \\pi{} = \\pi_0   H0: \\pi{} = \\pi_0\n \nH1: \\pi{} \\ne{} \\pi_0                          H1: \\pi{} &lt; \\pi_0   H1: \\pi{} &gt; \\pi_0\n\nCalculate Test Statistic (Zcalc)\np-value\nDecision Rule: Reject H 0 if p-value &lt; \\alpha\nConclusion 13\n\n\nVisual from source page 17."
   },
   {
-    "objectID": "week4/slides.html#how-unusual-is-unusual",
-    "href": "week4/slides.html#how-unusual-is-unusual",
+    "objectID": "week4/slides.html#section",
+    "href": "week4/slides.html#section",
     "title": "Testing business claims",
-    "section": "How unusual is unusual?",
-    "text": "How unusual is unusual?"
+    "section": "",
+    "text": "Watch me\nYou try"
   },
   {
     "objectID": "week4/slides.html#source-page-014",
@@ -1208,7 +1215,7 @@
     "href": "week4/slides.html#source-page-015",
     "title": "Testing business claims",
     "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 15\nTask 1: Marketing Campaign\nLet X = click through rate per campaign (%) Since n=45 (&gt;30), we can invoke CLT and assume that \\bar X ~ N(\\mu, \\sigma^2/n) 1. Hypothesis \nH0: \\mu{} = 12\n \nH1: \\mu{} \\ne{} 12\n 2. Test statistic \n\\bar{X} - \\mu_0\n \nt=                  ~ tn-1\n \ns/\\sqrt{}{}n\n 10.8 - 12 -1.2 \ntcalc =                      =\n \n3.2/\\sqrt{}{}45           0.477028 = -2.51558\n 15\n\n\n\n\n\nVisual from source page 15.\n\n\n\n\n\n\nVisual from source page 15.\n\n\n\n\n\n\n\n\nVisual from source page 15."
+    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 15\nTask 1: Marketing Campaign\nLet X = click through rate per campaign (%) Since n=45 (&gt;30), we can invoke CLT and assume that \\bar X ~ N(\\mu, \\sigma^2/n) 1. Hypothesis \nH0: \\mu{} = 12\n \nH1: \\mu{} \\ne{} 12\n 2. Test statistic \n\\bar{X} - \\mu_0\n \nt=                  ~ tn-1\n \ns/\\sqrt{}{}n\n 10.8 - 12 -1.2 \ntcalc =                      =\n \n3.2/\\sqrt{}{}45           0.477028 = -2.51558\n 15"
   },
   {
     "objectID": "week4/slides.html#source-page-016",
@@ -1223,6 +1230,13 @@
     "title": "Testing business claims",
     "section": "",
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 17\nTask 1: Marketing Campaign\n\nDecision rule: \nReject H0 if p-value &lt; \\alpha{}\n Since 0.015609 &lt; 0.05, we can reject H0\nConclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17"
+  },
+  {
+    "objectID": "week4/slides.html#proportions-in-hypothesis-testing",
+    "href": "week4/slides.html#proportions-in-hypothesis-testing",
+    "title": "Testing business claims",
+    "section": "Proportions in hypothesis testing",
+    "text": "Proportions in hypothesis testing\n\nWatch me\nYou try"
   },
   {
     "objectID": "week4/slides.html#etf-proportion-page-009",
@@ -1309,13 +1323,6 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 28\nTask 4: Interpretation of Type I and II errors\nThe Glendale Steel Company manufactures steel bars. If the production process is working properly, it turns out steel bars with mean length of at least 855mm with a standard deviation of 65mm (as determined from engineering specifications on the production equipment involved). Longer steel bars can be used or altered, but shorter bars must be scrapped. You select a sample of 25 bars and the mean length is 832mm. Assume that the length of steel bars is normally distributed. The production manager claims that the production equipment needs to be adjusted. Formulate the hypotheses and interpret Type I and II errors in the context of the question. 28"
   },
   {
-    "objectID": "week4/slides.html#source-page-029",
-    "href": "week4/slides.html#source-page-029",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 29\nTask 4: Interpretation of Type 1 and II errors\nHypotheses: \nH0: \\mu{} = 855\n \nH1: \\mu{} &lt; 855\n Type I error: A Type 1 error is rejecting H0, when H0 is true. We find sufficient evidence the mean length of steel bars is less than 855mm when in fact it is not. Type II error: A Type II error is retaining the null, when the null is false. We find insufficient evidence the mean length of steel bars is less than 855mm when in fact it is. 29"
-  },
-  {
     "objectID": "week4/slides.html#summary",
     "href": "week4/slides.html#summary",
     "title": "Testing business claims",
@@ -1327,7 +1334,7 @@
     "href": "week4/slides.html#thank-you-susama-and-hannah",
     "title": "Testing business claims",
     "section": "Thank you Susama and Hannah 🎉",
-    "text": "Thank you Susama and Hannah 🎉\n\nTeam member photos\nFrom Jan we will have Zheng Fan\nLu will run 12-1 consultations\nZheng will run 4-5 consultations"
+    "text": "Thank you Susama and Hannah 🎉\n\nTeam member photos of Susama and Hannah\nLu will run 12-1 consultations\nTina will run 4-5 consultations\nFrom Jan we will have Javad"
   },
   {
     "objectID": "week4/slides.html#exercise---you-try",

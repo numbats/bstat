@@ -219,7 +219,11 @@
 <ul>
 <li>Significance level <span class="math inline">\alpha</span></li>
 <li>Critical values and rejection regions</li>
-<li>Statistical significance</li>
+</ul></li>
+<li>Making a decision
+<ul>
+<li>Critical value approach</li>
+<li>P-value approach</li>
 </ul></li>
 <li>Does the difference actually matter?
 <ul>
@@ -269,12 +273,10 @@
 <li>Descriptive
 <ul>
 <li>Summarise, describe, simplify <strong>data at hand</strong></li>
-<li>e.g Compute a sample mean fuel prices in Dec</li>
 </ul></li>
 <li>Inferential
 <ul>
 <li>To make educated guess or test claims about the wider <strong>population</strong></li>
-<li>e.g.&nbsp;Estimating CI for the population average for fuel prices in Australia</li>
 </ul></li>
 </ul>
 </div>
@@ -302,10 +304,7 @@ class C inferential;
 <ul>
 <li class="fragment">Last week, we asked <strong>what the population parameter could be</strong> (CI)<br>
 </li>
-<li class="fragment">This week, we ask <strong>whether it could reasonably be a particular value</strong> (Hypothesis testing).
-<ul>
-<li class="fragment">Sample evidence to make an inference about a population parameter.</li>
-</ul></li>
+<li class="fragment">This week, we ask <strong>whether it could reasonably be a particular value</strong> (Hypothesis testing).</li>
 </ul>
 </div>
 </section>
@@ -386,35 +385,12 @@ window.addEventListener("load", () => {
 </div>
 </div>
 <div class="columns" style="font-size: 0.8em;">
-<div class="column" style="width:50%;">
-<p><strong>Mean:</strong> <span class="math inline">s</span> is the sample SD; <span class="math inline">df=n-1</span>.</p>
-<p><span class="math inline">t^* =</span> <code>T.INV(1 - α/2, n - 1)</code></p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-3-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Blue dashed standard normal and solid golden orange t distribution with four degrees of freedom. The orange curve is visibly higher in both tails beyond two standardised units."></p>
-</figure>
-</div>
-</div>
-</div>
-</div><div class="column" style="width:50%;">
-<p><strong>Proportion:</strong> <span class="math inline">x</span> counts successes in <span class="math inline">n</span> trials.</p>
-<p><span class="math inline">z^* =</span> <code>NORM.S.INV(1 - α/2)</code></p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-4-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Two 95% confidence intervals centred at $10.95. The t interval runs from $9.46 to $12.44 and is wider than the Z interval from $9.90 to $12.00."></p>
-</figure>
-</div>
-</div>
-</div>
-</div></div>
 <ul>
 <li>Recall CI last week</li>
-<li>Interval plot and with H0 in dash line</li>
+<li>Interval plot of a hypothetical CI</li>
+<li>Interval plot of a hypothetical CI and with H0 as dash line outside of interval</li>
 </ul>
+</div>
 </section></section>
 <section>
 <section id="how-do-we-test-our-claims" class="title-slide slide level1 section-slide center">
@@ -503,7 +479,7 @@ You have outsourced the manufacturing of <strong>10,000</strong> medium-sized T-
 The manufacturer claims that:</p>
 <ul>
 <li>The average shoulder width is <strong>44 cm</strong>.</li>
-<li>Only <strong>5%</strong> of T-shirts are defective.</li>
+<li>Only <strong>5%</strong> of T-shirts are defective. (After the break)</li>
 </ul>
 </div><div class="column">
 <div class="quarto-figure quarto-figure-center">
@@ -517,37 +493,30 @@ The manufacturer claims that:</p>
 <div class="fragment">
 <p><strong>But how much evidence is enough to challenge my manufacturer’s claim?</strong> 🧐</p>
 </div>
+</section></section>
+<section>
+<section id="establish-competing-business-claims" class="title-slide slide level1 section-slide center">
+<h1>Establish competing business claims</h1>
+
 </section>
-<section id="establish-competing-business-claims" class="slide level2 smaller">
-<h2>Establish competing business claims</h2>
+<section id="null-benchmark-and-alternative-suspicion" class="slide level2 smaller">
+<h2>Null benchmark and alternative suspicion</h2>
 <blockquote style="font-size: 0.8em; line-height: 1.2; margin: 0.4em auto;">
 A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data
 </blockquote>
+<p><strong>1. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
 <div class="columns" style="font-size: 0.75em;">
 <div class="column fragment">
-<p><strong>1. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
-<ul>
-<li>Claim: The average shoulder width is <strong>44 cm</strong>.</li>
-<li>Test if <strong>mean</strong> shoulder width is really 44 cm</li>
-</ul>
+<p><strong>Manufacturer’s claim</strong>: The average shoulder width is <strong>44 cm</strong>.</p>
 <p><span class="math display">
 \begin{aligned}
 H_0:\mu&amp;=44\\
-\
-H_1:\mu&amp;\neq44
 \end{aligned}
 </span></p>
-</div><div class="column fragment">
-<p><strong>2. Are too many T-shirts incorrectly sized?</strong></p>
-<ul>
-<li>Claim: Only 5% of order is defective</li>
-<li>Test if the <strong>proportion</strong> of defective shirts is <strong>more than 5%</strong></li>
-</ul>
-<p><span class="math display">
+</div><div class="column">
+<p><strong>Our suspicion</strong>: The average shoulder width is <strong>NOT 44 cm</strong>. <span class="math display">
 \begin{aligned}
-H_0:\pi&amp;=0.05\\
-\
-H_1:\pi&amp;&gt;0.05
+H_1:\mu&amp;\neq44
 \end{aligned}
 </span></p>
 </div></div>
@@ -569,7 +538,7 @@ H_1:\pi&amp;&gt;0.05
 </div>
 </section>
 <section id="what-are-we-suspicious-of" class="slide level2">
-<h2>What are we suspicious of? (=, ≠, &lt;, &gt;)</h2>
+<h2>What are we suspicious of? (≠, &lt;, &gt;)</h2>
 <!--
 - Two column table containing following text
 Our suspicion           Alternative hypothesis
@@ -600,14 +569,14 @@ The average shoulder width is larger than 44 cm \(H_1:\mu>44\)
 </tbody>
 </table>
 </section>
-<section id="benchmark-and-suspicion" class="slide level2" style="font-size=0.75em">
-<h2>Benchmark and suspicion</h2>
-<p><strong>Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
+<section id="sampling-evidence" class="slide level2" style="font-size=0.75em">
+<h2>Sampling evidence</h2>
+<p><strong>1. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
 <div class="columns">
 <div class="column">
 <ul>
 <li>Claim: The average shoulder width is <strong>44 cm</strong>.</li>
-<li>Test if <strong>mean</strong> shoulder width is really 44 cm</li>
+<li>Test if <strong>mean</strong> shoulder width is <em>really</em> 44 cm</li>
 </ul>
 <p><span class="math display">
 \begin{aligned}
@@ -641,9 +610,9 @@ H_1:\mu&amp;\neq44
 <p><strong>Which sample raises the most suspicion about the manufacturer’s claim?</strong> 🤔</p>
 </div>
 </section>
-<section id="even-if-the-manufacturer-is-telling-the-truth" class="slide level2">
-<h2>Even if the claim is true…</h2>
-<p>Sample means vary even when the true mean is 44 cm.</p>
+<section id="business-decisions-under-uncertainty" class="slide level2">
+<h2>Business decisions under uncertainty</h2>
+<p>Even if the claim is true… sample means vary even when the true mean is 44 cm.</p>
 <!--
 - Two columns
 - Sampling distribution and showing the same means from dot plot
@@ -757,6 +726,9 @@ Reality (unknown to us)
 <h1>Anatomy of a hypothesis test</h1>
 
 </section>
+<section id="observed-effect-size-and-se" class="slide level2">
+<h2>Observed effect size and SE</h2>
+</section>
 <section id="test-statistic-what-evidence-do-we-have" class="slide level2">
 <h2>Test statistic: What evidence do we have?</h2>
 <blockquote>
@@ -806,6 +778,11 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 </div>
 </div></div>
 <p><strong>Does our sample raise even more suspicion or not? 😅</strong></p>
+</section></section>
+<section>
+<section id="how-unusual-is-our-evidence" class="title-slide slide level1 section-slide center">
+<h1>How unusual is our evidence?</h1>
+
 </section>
 <section id="difference-to-probability" class="slide level2 smaller">
 <h2>Difference to probability</h2>
@@ -852,8 +829,8 @@ P(T\le -2)+P(T\ge 2) \approx 0.0766
 </div></div>
 <p>Recognise these dashed lines and shaded regions from week 2 and 3? 😏</p>
 </section>
-<section id="how-unusual-is-our-evidence" class="slide level2 smaller">
-<h2>How unusual is our evidence?</h2>
+<section id="p-value" class="slide level2 smaller">
+<h2>p-value</h2>
 <blockquote>
 <p>The p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.</p>
 </blockquote>
@@ -929,8 +906,8 @@ H_1 &amp;: \mu&gt;44\\
 <h1>How unusual is “too unusual”</h1>
 
 </section>
-<section id="where-to-do-the-line" class="slide level2 smaller">
-<h2>Where to do the line?</h2>
+<section id="where-do-we-draw-the-line" class="slide level2 smaller">
+<h2>Where do we draw the line?</h2>
 <p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
 
 <img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></section>
@@ -978,11 +955,16 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 </div>
 </div></div>
 </section>
-<section id="high-risk-higher-type-i-error" class="slide level2">
-<h2>High risk, higher type I error</h2>
+<section id="critical-values-and-rejection-regions" class="slide level2">
+<h2>Critical values and rejection regions</h2>
+</section></section>
+<section>
+<section id="making-a-decision" class="title-slide slide level1 section-slide center">
+<h1>Making a decision</h1>
+
 </section>
-<section id="section" class="slide level2">
-<h2></h2>
+<section id="critical-values-and-p-values" class="slide level2">
+<h2>Critical values and p-values</h2>
 <p>Two approaches:</p>
 <div class="columns">
 <div class="column">
@@ -1175,19 +1157,14 @@ H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} 
 <li>Conclusion 13</li>
 </ol>
 
-<img data-src="figures/hypothesis-source/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 17.</p></section>
-<section id="how-unusual-is-unusual" class="slide level2">
-<h2>How unusual is unusual?</h2>
-</section></section>
-<section id="break-1" class="title-slide slide level1 section-slide center">
-<h1>Break</h1>
-<countdown-timer id="week3-top-quarter" minutes="10" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
- </countdown-timer>
-</section>
-
+<img data-src="figures/hypothesis-source/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 17.</p></section></section>
 <section>
 <section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
 <h1>Testing the population mean</h1>
+
+</section>
+<section id="section" class="slide level2">
+<h2></h2>
 <ul>
 <li>Watch me</li>
 <li>You try</li>
@@ -1218,31 +1195,6 @@ tcalc =                      =
 </span> <span class="math display">
 3.2/\sqrt{}{}45           0.477028 = -2.51558
 </span> 15</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image160.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 15.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image16.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 15.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image14.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 15.</figcaption>
-</figure>
-</div>
-</div></div>
 </section>
 <section id="source-page-016" class="slide level2">
 <h2></h2>
@@ -1270,8 +1222,14 @@ Reject H0 if p-value &lt; \alpha{}
 <section>
 <section id="testing-the-population-proportion" class="title-slide slide level1 section-slide center">
 <h1>Testing the population proportion</h1>
-<pre><code>* Watch me
-* You try</code></pre>
+
+</section>
+<section id="proportions-in-hypothesis-testing" class="slide level2">
+<h2>Proportions in hypothesis testing</h2>
+<ul>
+<li>Watch me</li>
+<li>You try</li>
+</ul>
 </section>
 <section id="etf-proportion-page-009" class="slide level2">
 <h2>Which proportion goes into the standard error?</h2>
@@ -1394,16 +1352,6 @@ H1: \mu{} &gt; 275
 <h3 id="task-4-interpretation-of-type-i-and-ii-errors">Task 4: Interpretation of Type I and II errors</h3>
 <p>The Glendale Steel Company manufactures steel bars. If the production process is working properly, it turns out steel bars with mean length of at least 855mm with a standard deviation of 65mm (as determined from engineering specifications on the production equipment involved). Longer steel bars can be used or altered, but shorter bars must be scrapped. You select a sample of 25 bars and the mean length is 832mm. Assume that the length of steel bars is normally distributed. The production manager claims that the production equipment needs to be adjusted. Formulate the hypotheses and interpret Type I and II errors in the context of the question. 28</p>
 </section>
-<section id="source-page-029" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=29">Workshop5_Hypothesis_Testing_II.pdf, page 29</a></em></p>
-<h3 id="task-4-interpretation-of-type-1-and-ii-errors">Task 4: Interpretation of Type 1 and II errors</h3>
-<p>Hypotheses: <span class="math display">
-H0: \mu{} = 855
-</span> <span class="math display">
-H1: \mu{} &lt; 855
-</span> Type I error: A Type 1 error is rejecting H0, when H0 is true. We find sufficient evidence the mean length of steel bars is less than 855mm when in fact it is not. Type II error: A Type II error is retaining the null, when the null is false. We find insufficient evidence the mean length of steel bars is less than 855mm when in fact it is. 29</p>
-</section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
 <blockquote>
@@ -1413,10 +1361,10 @@ H1: \mu{} &lt; 855
 <section id="thank-you-susama-and-hannah" class="slide level2">
 <h2>Thank you Susama and Hannah 🎉</h2>
 <ul>
-<li>Team member photos</li>
-<li>From Jan we will have Zheng Fan</li>
+<li>Team member photos of Susama and Hannah</li>
 <li>Lu will run 12-1 consultations</li>
-<li>Zheng will run 4-5 consultations</li>
+<li>Tina will run 4-5 consultations</li>
+<li>From Jan we will have Javad</li>
 </ul>
 </section>
 <section id="exercise---you-try" class="slide level2">
