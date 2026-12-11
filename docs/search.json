@@ -1113,11 +1113,18 @@
     "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|) + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
   },
   {
+    "objectID": "week4/slides.html#where-to-do-the-line",
+    "href": "week4/slides.html#where-to-do-the-line",
+    "title": "Testing business claims",
+    "section": "Where to do the line?",
+    "text": "Where to do the line?\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?"
+  },
+  {
     "objectID": "week4/slides.html#significance-threshold",
     "href": "week4/slides.html#significance-threshold",
     "title": "Testing business claims",
     "section": "Significance threshold",
-    "text": "Significance threshold\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?\n\nIn hypothesis testing, \\alpha is the significance threshold in the sampling distribution under the null hypothesis where we designate as the rejection region.\n\n\n\n\nIf H_0 is actually true\n\n\n\n\n\n\n\n\n\n\n\n\nWe determine \\alpha by asking how much risk of making a Type I error we are willing to tolerate?\n\n\n\n\\alpha = 0.05 means there is 5% probability of calling a false alarm if H_0 is true\n\\alpha = 0.05 defines our rejection regions. Values in here, we deem as “too unusual” under the H_0\n\n\n\n\n\n\n\nRecall: Type I error\n\n\nIf the H_0 is actually true, any test statistic that falls within rejection region would lead us to incorrectly reject H_0, making a Type I error."
+    "text": "Significance threshold\n\nIn hypothesis testing, \\alpha is the probability we incorrectly rejecting the null hypothesis when it is true\n\n\n\n\nIf H_0 is actually true\n\n\n5% tolerance of a false alarm\n\n\n\n\n\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\nWe choose \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\nEven when H_0 is true, sampling variability can produce unusually extreme test statistics.\nBy limiting the probability of falling within the rejection regions to 5%, we control our probability of making a Type I error."
   },
   {
     "objectID": "week4/slides.html#high-risk-higher-type-i-error",

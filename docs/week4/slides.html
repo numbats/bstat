@@ -929,40 +929,38 @@ H_1 &amp;: \mu&gt;44\\
 <h1>How unusual is “too unusual”</h1>
 
 </section>
+<section id="where-to-do-the-line" class="slide level2 smaller">
+<h2>Where to do the line?</h2>
+<p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
+
+<img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></section>
 <section id="significance-threshold" class="slide level2 smaller">
 <h2>Significance threshold</h2>
-<p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
 <blockquote>
-<p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the <strong>significance threshold</strong> in the sampling distribution under the null hypothesis where we designate as the <strong>rejection region</strong>.</p>
+<p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the probability we <strong>incorrectly rejecting the null hypothesis</strong> when it is <em>true</em></p>
 </blockquote>
 <div class="columns">
 <div class="column">
 <center>
 If <span class="math inline">H_0</span> is actually <strong>true</strong>
 </center>
-<!--
-- t distribution with 2.5% in tails shaded and dashed lines at 2.5%
-- x axis of 95% middle, shadedgreen, "Fail to reject"
-- x axis on either side, shaded pink with red text "Reject 0"
-- On the density plot middle region, labeled "Not unusual enough"
-- One density plot tails, above tails Too unusual
--->
+<center style="color: firebrick;">
+5% tolerance of a false alarm
+</center>
 <div class="cell">
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></p>
+<p><img data-src="slides_files/figure-revealjs/tshirt-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></p>
 </figure>
 </div>
 </div>
 </div>
 </div><div class="column">
-<p>We determine <strong><span class="math inline">\alpha</span></strong> by asking <strong>how much risk of making a Type I error we are willing to tolerate?</strong><br>
-<br>
-</p>
+<p><strong>How much risk of making a Type I error are we willing to tolerate?</strong></p>
+<p>This <em>risk</em> is our significance level, <span class="math inline">\alpha</span>.</p>
 <ul>
-<li><span class="math inline">\alpha = 0.05</span> means there is 5% probability of calling a false alarm <strong>if <span class="math inline">H_0</span> is true</strong></li>
-<li><span class="math inline">\alpha = 0.05</span> defines our rejection regions. Values in here, we deem as “too unusual” under the <span class="math inline">H_0</span></li>
+<li>We choose <span class="math inline">\alpha = 0.05</span>, accepting a 5% risk of incorrectly rejecting a true <span class="math inline">H_0</span>.</li>
 </ul>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -973,7 +971,8 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 <p><strong>Recall: Type I error</strong></p>
 </div>
 <div class="callout-content">
-<p><strong>If the <span class="math inline">H_0</span> is actually true</strong>, any test statistic that falls within rejection region would lead us to incorrectly reject <span class="math inline">H_0</span>, making a <strong>Type I error</strong>.</p>
+<p>Even when <span class="math inline">H_0</span> is true, sampling variability can produce unusually extreme test statistics.</p>
+<p>By limiting the probability of falling within the rejection regions to 5%, we control our probability of making a Type I error.</p>
 </div>
 </div>
 </div>
@@ -981,8 +980,7 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 </section>
 <section id="high-risk-higher-type-i-error" class="slide level2">
 <h2>High risk, higher type I error</h2>
-
-<img data-src="slides_files/figure-revealjs/tshirt-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0." class="r-stretch"></section>
+</section>
 <section id="section" class="slide level2">
 <h2></h2>
 <p>Two approaches:</p>
