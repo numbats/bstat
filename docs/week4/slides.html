@@ -484,13 +484,13 @@ The manufacturer claims that:</p>
 </div><div class="column">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="https://www.arlisman.com/wp-content/uploads/2020/04/T-shirt-manufacturers..-1.jpeg" class="quarto-figure quarto-figure-center" style="width:40.0%"></p>
+<p><img data-src="https://www.arlisman.com/wp-content/uploads/2020/04/T-shirt-manufacturers..-1.jpeg" class="quarto-figure quarto-figure-center" style="width:50.0%"></p>
 </figure>
 </div>
-<p>We cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡<br>
-</p>
 </div></div>
 <div class="fragment">
+<p>We cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡<br>
+</p>
 <p><strong>But how much evidence is enough to challenge my manufacturer’s claim?</strong> 🧐</p>
 </div>
 </section></section>
@@ -513,7 +513,7 @@ A hypothesis is a testable claim or assumption about a population parameter that
 H_0:\mu&amp;=44\\
 \end{aligned}
 </span></p>
-</div><div class="column">
+</div><div class="column fragment">
 <p><strong>Our suspicion</strong>: The average shoulder width is <strong>NOT 44 cm</strong>. <span class="math display">
 \begin{aligned}
 H_1:\mu&amp;\neq44
@@ -726,19 +726,16 @@ Reality (unknown to us)
 <h1>Anatomy of a hypothesis test</h1>
 
 </section>
-<section id="observed-effect-size-and-se" class="slide level2">
-<h2>Observed effect size and SE</h2>
-</section>
 <section id="test-statistic-what-evidence-do-we-have" class="slide level2">
 <h2>Test statistic: What evidence do we have?</h2>
 <blockquote>
 <p>A test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</p>
 </blockquote>
 <p><span class="math display">
-\text{Test statistic}=\frac{\text{Sample estimate}-\text{Hypothesised value}}{\text{Standard error}}
+\text{Test statistic}=\frac{\overbrace{\text{Sample estimate}-\text{Hypothesised value}}^{\text{Observed effect size}}}{\underbrace{\text{Standard error}}_{\text{sampling variability}}}
 </span></p>
 <ul>
-<li><strong>Numerator</strong>: How different is our evidence from the benchmark? (Observed effect size)</li>
+<li><strong>Numerator</strong>: How different is our evidence from the benchmark?</li>
 <li><strong>Denominator</strong>: How much sampling variability do we expect?</li>
 </ul>
 </section>
@@ -755,7 +752,7 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 -->
 <div class="columns">
 <div class="column" style="width:48%;">
-<p><strong>Difference in centimetres</strong></p>
+<p><strong>Observed effect size</strong></p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -777,7 +774,7 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 </div>
 </div>
 </div></div>
-<p><strong>Does our sample raise even more suspicion or not? 😅</strong></p>
+<p><strong>Does Sample C raise even more suspicion or not? 😅</strong></p>
 </section></section>
 <section>
 <section id="how-unusual-is-our-evidence" class="title-slide slide level1 section-slide center">
@@ -786,7 +783,7 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 </section>
 <section id="difference-to-probability" class="slide level2 smaller">
 <h2>Difference to probability</h2>
-<p>How <strong>likely</strong> is our test statistic this far from zero, in either direction, if <span class="math inline">H_0</span> is true?</p>
+<p>If <span class="math inline">H_0</span> is true, how <strong>likely</strong> is a test statistic this far below zero or further?</p>
 <!--
 - Density plot showing 2 SE test statistic away on a t distribution using dashed line and annotate 2 SE with a segment.
 - Shade in the probability at that test statisic  as the p value
@@ -799,18 +796,17 @@ two standard errors below the null benchmark.</p>
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/tshirt-illustrative-p-value-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom with both tails shaded beyond minus two and plus two. Dashed lines mark these cutoffs, and a segment from minus two to zero shows a distance of two standard errors."></p>
+<p><img data-src="slides_files/figure-revealjs/tshirt-illustrative-p-value-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom and only the left tail shaded up to minus two. A dashed line marks minus two, and a segment from minus two to zero shows a distance of two standard errors."></p>
 </figure>
 </div>
 </div>
 </div>
 </div><div class="column" style="width:38%;">
-<p>The <span style="color: firebrick;"><strong>red dashed lines</strong></span>: <span class="math inline">\pm</span> <strong>test statistic</strong><br>
-<br>
-The <span style="color: steelblue;"><strong>blue shaded regions</strong></span>: <strong>probability</strong> of observing the test statistic!</p>
+<p>The <span style="color: firebrick;"><strong>red dashed line</strong></span> marks the observed test statistic, <span class="math inline">t=-2</span>.</p>
+<p>The <span style="color: steelblue;"><strong>blue shaded region</strong></span> shows the probability of observing a test statistic of <span class="math inline">-2</span> or lower if <span class="math inline">H_0</span> is true.</p>
 <p><span class="math display">
 \begin{aligned}
-P(T\le -2)+P(T\ge 2) \approx 0.0766
+P(T\le -2) \approx 0.0383
 \end{aligned}
 </span></p>
 <div class="callout callout-tip callout-titled callout-style-default">
@@ -822,12 +818,12 @@ P(T\le -2)+P(T\ge 2) \approx 0.0766
 <p><strong>Logic</strong></p>
 </div>
 <div class="callout-content">
-<p>This is the core idea behind the p-value! <strong>P</strong> for <strong>probability!</strong></p>
+<p>This left-tail probability is the p-value when the alternative is <span class="math inline">H_1:\mu&lt;44</span>.</p>
 </div>
 </div>
 </div>
 </div></div>
-<p>Recognise these dashed lines and shaded regions from week 2 and 3? 😏</p>
+<p>Recognise the dashed line and shaded region from Weeks 2 and 3? 😏</p>
 </section>
 <section id="p-value" class="slide level2 smaller">
 <h2>p-value</h2>
@@ -914,7 +910,7 @@ H_1 &amp;: \mu&gt;44\\
 <section id="significance-threshold" class="slide level2 smaller">
 <h2>Significance threshold</h2>
 <blockquote>
-<p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the probability we <strong>incorrectly rejecting the null hypothesis</strong> when it is <em>true</em></p>
+<p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the probability we <strong>incorrectly rejecting the null hypothesis</strong> when it is actually <em>true</em></p>
 </blockquote>
 <div class="columns">
 <div class="column">
@@ -948,8 +944,10 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 <p><strong>Recall: Type I error</strong></p>
 </div>
 <div class="callout-content">
-<p>Even when <span class="math inline">H_0</span> is true, sampling variability can produce unusually extreme test statistics.</p>
-<p>By limiting the probability of falling within the rejection regions to 5%, we control our probability of making a Type I error.</p>
+<ul>
+<li><p>Sampling variability can produce unusually extreme test statistics, even when <span class="math inline">H_0</span> is true.</p></li>
+<li><p>E.g. <strong>Type I error</strong> is when we falsely challenge the manufacturer when the shirts are actually correctly sized.</p></li>
+</ul>
 </div>
 </div>
 </div>

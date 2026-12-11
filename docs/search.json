@@ -1047,7 +1047,7 @@
     "href": "week4/slides.html#customer-to-business-owner",
     "title": "Testing business claims",
     "section": "Customer to business owner",
-    "text": "Customer to business owner\nImagine you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective. (After the break)\n\n\n\n\n\n\n\nWe cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡\n\n\n\nBut how much evidence is enough to challenge my manufacturer’s claim? 🧐"
+    "text": "Customer to business owner\nImagine you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective. (After the break)\n\n\n\n\n\n\n\n\n\nWe cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡\n\nBut how much evidence is enough to challenge my manufacturer’s claim? 🧐"
   },
   {
     "objectID": "week4/slides.html#null-benchmark-and-alternative-suspicion",
@@ -1085,32 +1085,25 @@
     "text": "The risk for a business owner\n\nWe must decide whether there is enough evidence to challenge the manufacturer’s claim.\n\n\n\n\n\n\n\n\n\n\nOur decision\n\n\nReality (unknown to us)\n\n\n\n\nH0 is trueμ = 44 cm\n\n\nH0 is falseμ ≠ 44 cm\n\n\n\n\n\n\nReject H0Challenge the manufacturer\n\n\nType I errorRaise a false alarm\n\n\nCorrect decisionDetect a genuine problem\n\n\n\n\nFail to reject H0Do not challenge the manufacturer\n\n\nCorrect decisionAvoid a false accusation\n\n\nType II errorMiss a genuine problem\n\n\n\n\nSo how do we decide if there is enough evidence then? ⚖️"
   },
   {
-    "objectID": "week4/slides.html#observed-effect-size-and-se",
-    "href": "week4/slides.html#observed-effect-size-and-se",
-    "title": "Testing business claims",
-    "section": "Observed effect size and SE",
-    "text": "Observed effect size and SE"
-  },
-  {
     "objectID": "week4/slides.html#test-statistic-what-evidence-do-we-have",
     "href": "week4/slides.html#test-statistic-what-evidence-do-we-have",
     "title": "Testing business claims",
     "section": "Test statistic: What evidence do we have?",
-    "text": "Test statistic: What evidence do we have?\n\nA test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\n\n\n\\text{Test statistic}=\\frac{\\text{Sample estimate}-\\text{Hypothesised value}}{\\text{Standard error}}\n\n\nNumerator: How different is our evidence from the benchmark? (Observed effect size)\nDenominator: How much sampling variability do we expect?"
+    "text": "Test statistic: What evidence do we have?\n\nA test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\n\n\n\\text{Test statistic}=\\frac{\\overbrace{\\text{Sample estimate}-\\text{Hypothesised value}}^{\\text{Observed effect size}}}{\\underbrace{\\text{Standard error}}_{\\text{sampling variability}}}\n\n\nNumerator: How different is our evidence from the benchmark?\nDenominator: How much sampling variability do we expect?"
   },
   {
     "objectID": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
     "href": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
     "title": "Testing business claims",
     "section": "Test statistic: What evidence do we have?",
-    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm. Sample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nDifference in centimetres\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes our sample raise even more suspicion or not? 😅"
+    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm. Sample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes Sample C raise even more suspicion or not? 😅"
   },
   {
     "objectID": "week4/slides.html#difference-to-probability",
     "href": "week4/slides.html#difference-to-probability",
     "title": "Testing business claims",
     "section": "Difference to probability",
-    "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded regions: probability of observing the test statistic!\n\n\\begin{aligned}\nP(T\\le -2)+P(T\\ge 2) \\approx 0.0766\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea behind the p-value! P for probability!\n\n\n\n\nRecognise these dashed lines and shaded regions from week 2 and 3? 😏"
+    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis left-tail probability is the p-value when the alternative is H_1:\\mu&lt;44.\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
   },
   {
     "objectID": "week4/slides.html#p-value",
@@ -1131,7 +1124,7 @@
     "href": "week4/slides.html#significance-threshold",
     "title": "Testing business claims",
     "section": "Significance threshold",
-    "text": "Significance threshold\n\nIn hypothesis testing, \\alpha is the probability we incorrectly rejecting the null hypothesis when it is true\n\n\n\n\nIf H_0 is actually true\n\n\n5% tolerance of a false alarm\n\n\n\n\n\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\nWe choose \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\nEven when H_0 is true, sampling variability can produce unusually extreme test statistics.\nBy limiting the probability of falling within the rejection regions to 5%, we control our probability of making a Type I error."
+    "text": "Significance threshold\n\nIn hypothesis testing, \\alpha is the probability we incorrectly rejecting the null hypothesis when it is actually true\n\n\n\n\nIf H_0 is actually true\n\n\n5% tolerance of a false alarm\n\n\n\n\n\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\nWe choose \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\n\nSampling variability can produce unusually extreme test statistics, even when H_0 is true.\nE.g. Type I error is when we falsely challenge the manufacturer when the shirts are actually correctly sized."
   },
   {
     "objectID": "week4/slides.html#critical-values-and-rejection-regions",
