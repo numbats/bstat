@@ -302,7 +302,10 @@ class C inferential;
 <ul>
 <li class="fragment">Last week, we asked <strong>what the population parameter could be</strong> (CI)<br>
 </li>
-<li class="fragment">This week, we ask <strong>whether it could reasonably be a particular value</strong> (Hypothesis testing).</li>
+<li class="fragment">This week, we ask <strong>whether it could reasonably be a particular value</strong> (Hypothesis testing).
+<ul>
+<li class="fragment">Sample evidence to make an inference about a population parameter.</li>
+</ul></li>
 </ul>
 </div>
 </section>
@@ -408,6 +411,10 @@ window.addEventListener("load", () => {
 </div>
 </div>
 </div></div>
+<ul>
+<li>Recall CI last week</li>
+<li>Interval plot and with H0 in dash line</li>
+</ul>
 </section></section>
 <section>
 <section id="how-do-we-test-our-claims" class="title-slide slide level1 section-slide center">
@@ -829,41 +836,123 @@ The <span style="color: steelblue;"><strong>blue shaded regions</strong></span>:
 P(T\le -2)+P(T\ge 2) \approx 0.0766
 \end{aligned}
 </span></p>
-<p>Remember these dashed lines and shaded regions from week 2 and 3? 😏</p>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Logic</strong></p>
+</div>
+<div class="callout-content">
+<p>This is the core idea behind the p-value! <strong>P</strong> for <strong>probability!</strong></p>
+</div>
+</div>
+</div>
 </div></div>
+<p>Recognise these dashed lines and shaded regions from week 2 and 3? 😏</p>
 </section>
-<section id="how-unusual-is-our-evidence" class="slide level2">
+<section id="how-unusual-is-our-evidence" class="slide level2 smaller">
 <h2>How unusual is our evidence?</h2>
 <blockquote>
 <p>The p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.</p>
 </blockquote>
-<ul>
-<li><p>Sample evidence to make an inference about a population parameter.</p></li>
-<li><p>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</p></li>
-</ul>
+<p><strong>Where are we looking for evidence?</strong></p>
+<!--
+- Three columns, fragment each
+- Two tails shaded, density plot, H1 below, and P(T <= t) + (T => t)
+- Left tail shaded, density plot, H1 below P(T <= t)
+- Right tail shaded, density plot, H1 below (T => t)
+-->
+<div class="columns">
+<div class="column fragment" style="width:33%;">
+<p><strong>Two-sided</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-p-value-two-sided-1.png" style="width:100.0%" alt="A t density curve with both tails shaded, to the left of minus the absolute observed statistic and to the right of the absolute observed statistic."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+\begin{aligned}
+H_1 &amp;: \mu\ne44\\
+&amp;P(T\le -|t_{\mathrm{obs}}|)\\
+  &amp;\quad + P(T\ge |t_{\mathrm{obs}}|)
+\end{aligned}
+</span></p>
+</div><div class="column fragment" style="width:33%;">
+<p><strong>Left-tailed</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-p-value-left-1.png" style="width:100.0%" alt="A t density curve with only the tail to the left of the observed statistic shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+\begin{aligned}
+H_1 &amp;: \mu&lt;44\\
+&amp;P(T\le t_{\mathrm{obs}})
+\end{aligned}
+</span></p>
+</div><div class="column fragment" style="width:33%;">
+<p><strong>Right-tailed</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-p-value-right-1.png" style="width:100.0%" alt="A t density curve with only the tail to the right of the observed statistic shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+\begin{aligned}
+H_1 &amp;: \mu&gt;44\\
+&amp;P(T\ge t_{\mathrm{obs}})
+\end{aligned}
+</span></p>
+</div></div>
+</section></section>
+<section id="break" class="title-slide slide level1 section-slide center">
+<h1>Break</h1>
+
 </section>
-<section id="where-are-we-looking-for-evidence-one-vs-two-tails" class="slide level2">
-<h2>Where are we looking for evidence? (One vs two tails)</h2>
+
+<section>
+<section id="how-unusual-is-too-unusual" class="title-slide slide level1 section-slide center">
+<h1>How unusual is “too unusual”</h1>
+
 </section>
-<section id="how-unusual-is-too-unusual-signficance-level" class="slide level2">
-<h2>How unusual is too unusual? Signficance level</h2>
+<section id="signficance-threshold" class="slide level2">
+<h2>Signficance threshold</h2>
+<p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
+<p>Two approaches:</p>
 <ul>
-<li>Recall CI last week</li>
-<li>Interval plot and with H0 in dash line</li>
-<li>Rejection region</li>
-<li>Alpha is “significance level” or error rate</li>
-<li>Z distribution and a Z- statistic</li>
 <li>Critical value approach</li>
-<li>P value approach</li>
 </ul>
-<p>Critical value approach</p>
 <p>Compare the test statistic to the critical value.</p>
 <p>(|-2.4|&gt;2.064)</p>
 <p>Reject (H_0).</p>
-<p>P-value approach</p>
+<ul>
+<li>Rejection region</li>
+<li>P value approach</li>
+</ul>
 <p>Convert the test statistic into a tail probability.</p>
 <p>(p=0.0245&lt;0.05)</p>
 <p>Reject (H_0).</p>
+<ul>
+<li>Alpha is “significance level” or error rate
+<ul>
+<li>The significance level controls the probability of incorrectly rejecting a true null hypothesis.</li>
+</ul></li>
+<li>Z distribution and a Z- statistic</li>
+</ul>
 <h3 id="step-process-in-hypothesis-testing">5 Step Process in Hypothesis Testing</h3>
 <p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
 value of a population parameter (\mu_0 or \pi_0)
@@ -1036,7 +1125,7 @@ H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} 
 <section id="how-unusual-is-unusual" class="slide level2">
 <h2>How unusual is unusual?</h2>
 </section></section>
-<section id="break" class="title-slide slide level1 section-slide center">
+<section id="break-1" class="title-slide slide level1 section-slide center">
 <h1>Break</h1>
 <countdown-timer id="week3-top-quarter" minutes="10" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>

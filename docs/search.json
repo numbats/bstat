@@ -1019,7 +1019,7 @@
     "href": "week4/slides.html#branches-of-statistics",
     "title": "Testing business claims",
     "section": "Branches of statistics",
-    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be (CI)\n\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing)."
+    "text": "Branches of statistics\n\n\n\n\nDescriptive\n\nSummarise, describe, simplify data at hand\ne.g Compute a sample mean fuel prices in Dec\n\nInferential\n\nTo make educated guess or test claims about the wider population\ne.g. Estimating CI for the population average for fuel prices in Australia\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Statistics --&gt; B[Descriptive]\n  Statistics --&gt; C[Inferential]\n\nclassDef inferential fill:#FFD54F,stroke:#8A6D00,color:#000;\nclass C inferential;\n\n\n\n\n\n\n\n\n\nLast week, we asked what the population parameter could be (CI)\n\nThis week, we ask whether it could reasonably be a particular value (Hypothesis testing).\n\nSample evidence to make an inference about a population parameter."
   },
   {
     "objectID": "week4/slides.html#sampling-variability-and-se",
@@ -1033,7 +1033,7 @@
     "href": "week4/slides.html#unknown-population-sd",
     "title": "Testing business claims",
     "section": "Unknown population SD",
-    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;\n  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class A choice;\n  class M,MS,MC mean;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\n\n\n\n\n\n\n\n\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)"
+    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;\n  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class A choice;\n  class M,MS,MC mean;\n\n\n\n\n\n\n\n\nMean: s is the sample SD; df=n-1.\nt^* = T.INV(1 - α/2, n - 1)\n\n\n\n\n\n\n\n\n\n\nProportion: x counts successes in n trials.\nz^* = NORM.S.INV(1 - α/2)\n\n\n\n\n\n\n\n\n\n\n\nRecall CI last week\nInterval plot and with H0 in dash line"
   },
   {
     "objectID": "week4/slides.html#does-this-t-shirt-fit",
@@ -1103,28 +1103,21 @@
     "href": "week4/slides.html#difference-to-probability",
     "title": "Testing business claims",
     "section": "Difference to probability",
-    "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded regions: probability of observing the test statistic!\n\n\\begin{aligned}\nP(T\\le -2)+P(T\\ge 2) \\approx 0.0766\n\\end{aligned}\n\nRemember these dashed lines and shaded regions from week 2 and 3? 😏"
+    "text": "Difference to probability\nHow likely is our test statistic this far from zero, in either direction, if H_0 is true?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed lines: \\pm test statistic\n\nThe blue shaded regions: probability of observing the test statistic!\n\n\\begin{aligned}\nP(T\\le -2)+P(T\\ge 2) \\approx 0.0766\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea behind the p-value! P for probability!\n\n\n\n\nRecognise these dashed lines and shaded regions from week 2 and 3? 😏"
   },
   {
     "objectID": "week4/slides.html#how-unusual-is-our-evidence",
     "href": "week4/slides.html#how-unusual-is-our-evidence",
     "title": "Testing business claims",
     "section": "How unusual is our evidence?",
-    "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\nSample evidence to make an inference about a population parameter.\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis."
+    "text": "How unusual is our evidence?\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|)\\\\\n  &\\quad + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
   },
   {
-    "objectID": "week4/slides.html#where-are-we-looking-for-evidence-one-vs-two-tails",
-    "href": "week4/slides.html#where-are-we-looking-for-evidence-one-vs-two-tails",
+    "objectID": "week4/slides.html#signficance-threshold",
+    "href": "week4/slides.html#signficance-threshold",
     "title": "Testing business claims",
-    "section": "Where are we looking for evidence? (One vs two tails)",
-    "text": "Where are we looking for evidence? (One vs two tails)"
-  },
-  {
-    "objectID": "week4/slides.html#how-unusual-is-too-unusual-signficance-level",
-    "href": "week4/slides.html#how-unusual-is-too-unusual-signficance-level",
-    "title": "Testing business claims",
-    "section": "How unusual is too unusual? Signficance level",
-    "text": "How unusual is too unusual? Signficance level\n\nRecall CI last week\nInterval plot and with H0 in dash line\nRejection region\nAlpha is “significance level” or error rate\nZ distribution and a Z- statistic\nCritical value approach\nP value approach\n\nCritical value approach\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\nP-value approach\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Signficance threshold",
+    "text": "Signficance threshold\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?\nTwo approaches:\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\nAlpha is “significance level” or error rate\n\nThe significance level controls the probability of incorrectly rejecting a true null hypothesis.\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",
