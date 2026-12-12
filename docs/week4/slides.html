@@ -1175,182 +1175,81 @@ Both areas are too small to see!</p>
 Sample C provides evidence that the mean shoulder width differs from 44 cm.</p>
 </div></div>
 </section>
-<section id="recap-hypothesis-testing-steps" class="slide level2">
-<h2>Recap hypothesis testing steps</h2>
-<p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
-value of a population parameter (\mu_0 or \pi_0)
-</span> Note: Test for a mean (<span class="math inline">\mu_0</span>) when the data are numerical measurements. Test for a proportion (<span class="math inline">\pi_0</span>) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6</p>
-
-<img data-src="figures/hypothesis-source/image9.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 6.</p></section>
-<section id="source-page-007" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=7">Workshop5_Hypothesis_Testing_II.pdf, page 7</a></em></p>
-<h3 id="step-2-test-statistic">Step 2: Test Statistic</h3>
-<p>Compute Zcalc or tcalc (depends on whether the population standard deviation (<span class="math inline">\sigma</span>) is known or unknown). Calculating the test statistic for the mean: <span class="math display">
-\bar{X} - \mu{}
-</span> Z= the formula used when the population standard deviation <span class="math inline">\sigma</span> is known <span class="math display">
-\sigma{}/\sqrt{}{}n
-</span> <span class="math display">
-\bar{X} - \mu{}
-</span> t= the formula used when the sample standard deviation s is used (in most cases) <span class="math display">
-s/\sqrt{}{}n
-</span> Calculating the test statistic for the proportion: <span class="math display">
-p - \pi_0
-</span> <span class="math display">
-Z=
-</span> <span class="math display">
-\sqrt{}{}( \pi_0(1-\pi_0) / n )
-</span> 7</p>
-
-<img data-src="figures/hypothesis-source/image7.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 7.</p></section>
-<section id="source-page-008" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=8">Workshop5_Hypothesis_Testing_II.pdf, page 8</a></em></p>
-<h3 id="step-3-p-value">Step 3: p value</h3>
-<p>Determine the p-value by using the calculated test statistic. Find the appropriate tail area (according to H1) The p-value determines the area (p-value) in the tail beyond the calculated test-statistic and compares it to <span class="math inline">\alpha</span>, the area in the tail associated with the given significance level. Test Statistic (calculated value) 8</p>
-</section>
-<section id="source-page-009" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=9">Workshop5_Hypothesis_Testing_II.pdf, page 9</a></em></p>
-<h3 id="mechanics-of-hypothesis-testing-p-value">Mechanics of Hypothesis Testing: p-value</h3>
-<p>Judging whether or not the test statistic is outstandingly “far from zero” in the direction of the alternative. It is the probability of getting the test statistic assuming that H0 is true. p-value = P(Test statistic |H0 is true) If the p-value is small, then the test statistic is far from zero. (In the direction of the alternative hypothesis.) A smaller p-value means that there is stronger evidence in favor of the alternative hypothesis. 9</p>
-
-<img data-src="figures/hypothesis-source/image8.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 9.</p></section>
-<section id="source-page-010" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=10">Workshop5_Hypothesis_Testing_II.pdf, page 10</a></em></p>
+<section id="interpreting-our-results" class="slide level2">
+<h2>Interpreting our results</h2>
+<p>Our hypothesis test: [ H_0:H_1: ]</p>
+<p>At the 5% significance level: Critical value approach P-value approach What do we compare? Standardised distances Probabilities Reject (H_0) when… (t_{}) falls within a rejection region () Fail to reject (H_0) when… (t_{}) falls outside the rejection regions (&gt;)</p>
+<p>Interpreting our decision Decision Interpretation Reject (H_0) There is sufficient statistical evidence that the population mean shoulder width differs from 44 cm. Fail to reject (H_0) There is insufficient statistical evidence that the population mean shoulder width differs from 44 cm.</p>
 <h3 id="interpreting-the-p-value">Interpreting the p-value</h3>
 <p>P-value should be interpreted as the level of “evidence” in favour of the null hypothesis, when compared against the ALTERNATIVE hypothesis. A small p-value: Indicates little evidence in support of the H0; we have reason to reject H0 in favour of H1 A large p-value: Indicates considerable evidence in support of the H0; we do not have reason to reject H0 in favour of H1. Advantage: An advantage of p-values is that we can perform hypothesis tests at all significance levels without finding a new critical value. 10</p>
 </section>
-<section id="source-page-011" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=11">Workshop5_Hypothesis_Testing_II.pdf, page 11</a></em></p>
-<h3 id="steps-4-and-5">Steps 4 and 5</h3>
-<p>Step 4: Decision Rule and Decision: We either reject H0 or do not reject H0 <span class="math display">
-Reject H0 if p-value &lt; \alpha{}
-</span> <span class="math display">
-Don't reject H0 if p-value &gt; \alpha{}
-</span> (Note: <span class="math inline">\alpha</span> is usually set at 1%, 5% or 10%. The convention is 5%) Step 5: Conclusion State the conclusion within the context of the problem <span class="math display">
-P-value smaller than \alpha{}
-</span> There is sufficient evidence at 5% level of significance that the population mean IS ……(interpret H1 here). <span class="math display">
-P-value larger than \alpha{}
-</span> There is insufficient evidence at 5% level of significance that the population mean IS ……..(interpret H1 here). 11</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image12.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 11.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image13.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 11.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image90.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 11.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="mechanics-of-hypothesis-testing-p-value" class="slide level2">
+<h2>Mechanics of Hypothesis Testing: p-value</h2>
+<p>Judging whether or not the test statistic is outstandingly “far from zero” in the direction of the alternative. It is the probability of getting the test statistic assuming that H0 is true. p-value = P(Test statistic |H0 is true) If the p-value is small, then the test statistic is far from zero. (In the direction of the alternative hypothesis.) A smaller p-value means that there is stronger evidence in favor of the alternative hypothesis. 9</p>
 </section>
-<section id="source-page-012" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=12">Workshop5_Hypothesis_Testing_II.pdf, page 12</a></em></p>
-<h3 id="reject-h0-when-p-value-alpha">Reject H0 when p-value &lt; <span class="math inline">\alpha</span></h3>
-<p><span class="math display">
-If p-value &lt; \alpha{}, reject H0
-</span> to We still can tolerate the potential error and conclude that the p-value is small so we reject the H0. to The smaller the p-value, the more evidence there is in favour of H 1 therefore There is evidence to support the alternative hypothesis. <span class="math display">
-If p-value &gt; \alpha{}, fail to reject H0
-</span> to We no longer can tolerate the potential error as it is bigger than the tolerance level allowed, <span class="math inline">\alpha</span>. We conclude that the p-value is large so we fail to reject the H0. to The larger the p-value, the less evidence there is in favour of H1 therefore There is not enough evidence to support the alternative hypothesis. Notice: our final conclusion is about the alternative hypothesis! 12</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image60.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image70.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image80.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image100.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image110.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/hypothesis-source/image120.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div></div>
-</section>
-<section id="source-page-013" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=13">Workshop5_Hypothesis_Testing_II.pdf, page 13</a></em></p>
-<h3 id="p-value-approach---5-step-process">P-Value Approach - 5 Step Process</h3>
-<ol type="1">
-<li>Hypotheses: <span class="math display">
-H0: \mu{} = \mu_0                          H0: \mu{} = \mu_0   H0: \mu{} = \mu_0
-</span> <span class="math display">
-H1: \mu{} \ne{} \mu_0                          H1: \mu{} &lt; \mu_0   H1: \mu{} &gt; \mu_0
-</span></li>
-<li>Calculate Test Statistic (Zcalc or tcalc)</li>
-<li>p-value</li>
-<li>Decision Rule: Reject H0 if p-value &lt; <span class="math inline">\alpha</span></li>
-<li>Conclusion</li>
-<li>Hypotheses: <span class="math display">
-H0: \pi{} = \pi_0                          H0: \pi{} = \pi_0   H0: \pi{} = \pi_0
-</span> <span class="math display">
-H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} &gt; \pi_0
-</span></li>
-<li>Calculate Test Statistic (Zcalc)</li>
-<li>p-value</li>
-<li>Decision Rule: Reject H 0 if p-value &lt; <span class="math inline">\alpha</span></li>
-<li>Conclusion 13</li>
-</ol>
+<section id="recap-hypothesis-testing-steps" class="slide level2">
+<h2>Recap hypothesis testing steps</h2>
+<style>
+#recap-hypothesis-testing-steps .mermaid svg {
+  max-height: 440px;
+}
+</style>
+<!-- Original planning bullets:
+- Mermaid diagram, horizontal
+- State null and alternative
+- One tail or two tails test?
+- Choose $\alpha$ level
+- Calculate test statistic t_obs
+- Calculate critical value t*
+- Split, critical value approach
+  - Find rejection region using t*
+  - Compare t_obs with t*
+- Split, p-value approach
+  - Calculate p-value
+  - Compare p-value with alpha
+- Join split, Interpret evidence
+-->
+<div class="cell" data-reveal="true" data-fig-width="12" data-fig-height="3.7" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
 
-<img data-src="figures/hypothesis-source/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 17.</p></section></section>
+<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "22px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": true, "padding": 25, "nodeSpacing": 25, "rankSpacing": 35}}}%%
+flowchart LR
+  H["State&lt;br/&gt;H₀ and H₁"] --&gt; T["One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁"]
+  T --&gt; A["Choose&lt;br/&gt;α"]
+  A --&gt; S["Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;"]
+  S --&gt; C["&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare &lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;"]
+  S --&gt; P["&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α"]
+  C --&gt; I["&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject H₀&lt;br/&gt;Conclude&lt;br/&gt;in context"]
+  P --&gt; I
+  classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;
+  class H,T,A,S,I neutral;
+  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222
+  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div style="font-size: 0.8em;">
+<p><strong>Both approaches give the same decision</strong> for the same test and significance level.</p>
+</div>
+</section>
+<section id="section" class="slide level2">
+<h2></h2>
+<p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
+value of a population parameter (\mu_0 or \pi_0)
+</span> Note: Test for a mean (<span class="math inline">\mu_0</span>) when the data are numerical measurements. Test for a proportion (<span class="math inline">\pi_0</span>) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6</p>
+</section></section>
 <section>
 <section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
 <h1>Testing the population mean</h1>
 
 </section>
-<section id="section" class="slide level2">
+<section id="section-1" class="slide level2">
 <h2></h2>
 <ul>
 <li>Watch me</li>

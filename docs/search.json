@@ -1155,64 +1155,36 @@
     "text": "Making a decision with a p-value\nOur hypothesis test: H_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n1. Calculate test statistic\n\n\\begin{aligned}\nt_{\\mathrm{obs}} &= (40.5-44)/0.2836 \\\\\n&= -12.34\n\\end{aligned}\n\n2. Recall where \\alpha is allocated\n3. Calculate cumulative probability for tail(s)\n\np\n= T.DIST.2T(12.34,9)\n \n= 6.066 \\times 10^{-7}\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n4. Compare p to \\alpha\np &lt; 0.05, so reject H_0.\nSample C provides evidence that the mean shoulder width differs from 44 cm."
   },
   {
+    "objectID": "week4/slides.html#interpreting-our-results",
+    "href": "week4/slides.html#interpreting-our-results",
+    "title": "Testing business claims",
+    "section": "Interpreting our results",
+    "text": "Interpreting our results\nOur hypothesis test: [ H_0:H_1: ]\nAt the 5% significance level: Critical value approach P-value approach What do we compare? Standardised distances Probabilities Reject (H_0) when… (t_{}) falls within a rejection region () Fail to reject (H_0) when… (t_{}) falls outside the rejection regions (&gt;)\nInterpreting our decision Decision Interpretation Reject (H_0) There is sufficient statistical evidence that the population mean shoulder width differs from 44 cm. Fail to reject (H_0) There is insufficient statistical evidence that the population mean shoulder width differs from 44 cm.\nInterpreting the p-value\nP-value should be interpreted as the level of “evidence” in favour of the null hypothesis, when compared against the ALTERNATIVE hypothesis. A small p-value: Indicates little evidence in support of the H0; we have reason to reject H0 in favour of H1 A large p-value: Indicates considerable evidence in support of the H0; we do not have reason to reject H0 in favour of H1. Advantage: An advantage of p-values is that we can perform hypothesis tests at all significance levels without finding a new critical value. 10"
+  },
+  {
+    "objectID": "week4/slides.html#mechanics-of-hypothesis-testing-p-value",
+    "href": "week4/slides.html#mechanics-of-hypothesis-testing-p-value",
+    "title": "Testing business claims",
+    "section": "Mechanics of Hypothesis Testing: p-value",
+    "text": "Mechanics of Hypothesis Testing: p-value\nJudging whether or not the test statistic is outstandingly “far from zero” in the direction of the alternative. It is the probability of getting the test statistic assuming that H0 is true. p-value = P(Test statistic |H0 is true) If the p-value is small, then the test statistic is far from zero. (In the direction of the alternative hypothesis.) A smaller p-value means that there is stronger evidence in favor of the alternative hypothesis. 9"
+  },
+  {
     "objectID": "week4/slides.html#recap-hypothesis-testing-steps",
     "href": "week4/slides.html#recap-hypothesis-testing-steps",
     "title": "Testing business claims",
     "section": "Recap hypothesis testing steps",
-    "text": "Recap hypothesis testing steps\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-007",
-    "href": "week4/slides.html#source-page-007",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 7\nStep 2: Test Statistic\nCompute Zcalc or tcalc (depends on whether the population standard deviation (\\sigma) is known or unknown). Calculating the test statistic for the mean: \n\\bar{X} - \\mu{}\n Z= the formula used when the population standard deviation \\sigma is known \n\\sigma{}/\\sqrt{}{}n\n \n\\bar{X} - \\mu{}\n t= the formula used when the sample standard deviation s is used (in most cases) \ns/\\sqrt{}{}n\n Calculating the test statistic for the proportion: \np - \\pi_0\n \nZ=\n \n\\sqrt{}{}( \\pi_0(1-\\pi_0) / n )\n 7\n\nVisual from source page 7."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-008",
-    "href": "week4/slides.html#source-page-008",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 8\nStep 3: p value\nDetermine the p-value by using the calculated test statistic. Find the appropriate tail area (according to H1) The p-value determines the area (p-value) in the tail beyond the calculated test-statistic and compares it to \\alpha, the area in the tail associated with the given significance level. Test Statistic (calculated value) 8"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-009",
-    "href": "week4/slides.html#source-page-009",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 9\nMechanics of Hypothesis Testing: p-value\nJudging whether or not the test statistic is outstandingly “far from zero” in the direction of the alternative. It is the probability of getting the test statistic assuming that H0 is true. p-value = P(Test statistic |H0 is true) If the p-value is small, then the test statistic is far from zero. (In the direction of the alternative hypothesis.) A smaller p-value means that there is stronger evidence in favor of the alternative hypothesis. 9\n\nVisual from source page 9."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-010",
-    "href": "week4/slides.html#source-page-010",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 10\nInterpreting the p-value\nP-value should be interpreted as the level of “evidence” in favour of the null hypothesis, when compared against the ALTERNATIVE hypothesis. A small p-value: Indicates little evidence in support of the H0; we have reason to reject H0 in favour of H1 A large p-value: Indicates considerable evidence in support of the H0; we do not have reason to reject H0 in favour of H1. Advantage: An advantage of p-values is that we can perform hypothesis tests at all significance levels without finding a new critical value. 10"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-011",
-    "href": "week4/slides.html#source-page-011",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 11\nSteps 4 and 5\nStep 4: Decision Rule and Decision: We either reject H0 or do not reject H0 \nReject H0 if p-value &lt; \\alpha{}\n \nDon't reject H0 if p-value &gt; \\alpha{}\n (Note: \\alpha is usually set at 1%, 5% or 10%. The convention is 5%) Step 5: Conclusion State the conclusion within the context of the problem \nP-value smaller than \\alpha{}\n There is sufficient evidence at 5% level of significance that the population mean IS ……(interpret H1 here). \nP-value larger than \\alpha{}\n There is insufficient evidence at 5% level of significance that the population mean IS ……..(interpret H1 here). 11\n\n\n\n\n\nVisual from source page 11.\n\n\n\n\n\n\nVisual from source page 11.\n\n\n\n\n\n\n\n\nVisual from source page 11."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-012",
-    "href": "week4/slides.html#source-page-012",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 12\nReject H0 when p-value &lt; \\alpha\n\nIf p-value &lt; \\alpha{}, reject H0\n to We still can tolerate the potential error and conclude that the p-value is small so we reject the H0. to The smaller the p-value, the more evidence there is in favour of H 1 therefore There is evidence to support the alternative hypothesis. \nIf p-value &gt; \\alpha{}, fail to reject H0\n to We no longer can tolerate the potential error as it is bigger than the tolerance level allowed, \\alpha. We conclude that the p-value is large so we fail to reject the H0. to The larger the p-value, the less evidence there is in favour of H1 therefore There is not enough evidence to support the alternative hypothesis. Notice: our final conclusion is about the alternative hypothesis! 12\n\n\n\n\n\nVisual from source page 12.\n\n\n\n\n\n\nVisual from source page 12.\n\n\n\n\n\n\n\n\nVisual from source page 12.\n\n\n\n\n\n\nVisual from source page 12.\n\n\n\n\n\n\n\n\nVisual from source page 12.\n\n\n\n\n\n\nVisual from source page 12."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-013",
-    "href": "week4/slides.html#source-page-013",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 13\nP-Value Approach - 5 Step Process\n\nHypotheses: \nH0: \\mu{} = \\mu_0                          H0: \\mu{} = \\mu_0   H0: \\mu{} = \\mu_0\n \nH1: \\mu{} \\ne{} \\mu_0                          H1: \\mu{} &lt; \\mu_0   H1: \\mu{} &gt; \\mu_0\n\nCalculate Test Statistic (Zcalc or tcalc)\np-value\nDecision Rule: Reject H0 if p-value &lt; \\alpha\nConclusion\nHypotheses: \nH0: \\pi{} = \\pi_0                          H0: \\pi{} = \\pi_0   H0: \\pi{} = \\pi_0\n \nH1: \\pi{} \\ne{} \\pi_0                          H1: \\pi{} &lt; \\pi_0   H1: \\pi{} &gt; \\pi_0\n\nCalculate Test Statistic (Zcalc)\np-value\nDecision Rule: Reject H 0 if p-value &lt; \\alpha\nConclusion 13\n\n\nVisual from source page 17."
+    "text": "Recap hypothesis testing steps\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"22px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": true, \"padding\": 25, \"nodeSpacing\": 25, \"rankSpacing\": 35}}}%%\nflowchart LR\n  H[\"State&lt;br/&gt;H₀ and H₁\"] --&gt; T[\"One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁\"]\n  T --&gt; A[\"Choose&lt;br/&gt;α\"]\n  A --&gt; S[\"Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;\"]\n  S --&gt; C[\"&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare &lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;\"]\n  S --&gt; P[\"&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α\"]\n  C --&gt; I[\"&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject H₀&lt;br/&gt;Conclude&lt;br/&gt;in context\"]\n  P --&gt; I\n  classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;\n  class H,T,A,S,I neutral;\n  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222\n  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222\n\n\n\n\n\n\n\nBoth approaches give the same decision for the same test and significance level."
   },
   {
     "objectID": "week4/slides.html#section",
     "href": "week4/slides.html#section",
+    "title": "Testing business claims",
+    "section": "",
+    "text": "Step 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6"
+  },
+  {
+    "objectID": "week4/slides.html#section-1",
+    "href": "week4/slides.html#section-1",
     "title": "Testing business claims",
     "section": "",
     "text": "Watch me\nYou try"
