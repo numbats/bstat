@@ -1040,7 +1040,7 @@
     "href": "week4/slides.html#unknown-population-sd",
     "title": "Testing business claims",
     "section": "Unknown population SD",
-    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;\n  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class A choice;\n  class M,MS,MC mean;\n\n\n\n\n\n\n\n\nRecall CI last week\nInterval plot of a hypothetical CI\nInterval plot of a hypothetical CI and with H0 as dash line outside of interval"
+    "text": "Unknown population SD\n\nEstimate the standard error from the sample, then build a confidence interval.\n\n\n\n\n\n\n\nflowchart LR\n  A{What are we estimating?}\n  A --&gt; M[\"Mean μ&lt;br/&gt;Sample mean x̄\"]\n  A --&gt; P[\"Proportion π&lt;br/&gt;Sample proportion p̂ = x/n\"]\n  M --&gt; MS[\"$$\\mathrm{SE}=\\dfrac{s}{\\sqrt n}$$\"]\n  MS --&gt; MC[\"$$\\mathrm{CI}:\\ \\bar x\\pm t^*_{n-1}\\mathrm{SE}$$\"]\n  P --&gt; PS[\"$$\\mathrm{SE}=\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}$$\"]\n  PS --&gt; PC[\"$$\\mathrm{CI}:\\ \\hat p\\pm z^*\\mathrm{SE}$$\"]\n  classDef choice fill:#F0F0F0,stroke:#737373,color:#000;\n  classDef mean fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class A choice;\n  class M,MS,MC mean;\n\n\n\n\n\n\n\n\n\nLast week: estimate the population mean\n\n\n\n\n\n\n\n\n\n\nThis week: compare with a null benchmark"
   },
   {
     "objectID": "week4/slides.html#does-this-t-shirt-fit",
@@ -1110,7 +1110,7 @@
     "href": "week4/slides.html#difference-to-probability",
     "title": "Testing business claims",
     "section": "Difference to probability",
-    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea of a p-value! The *p stands for probability!\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
+    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea of a p-value! The p stands for probability!\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
   },
   {
     "objectID": "week4/slides.html#p-value",
@@ -1138,7 +1138,7 @@
     "href": "week4/slides.html#rejection-regions-and-critical-values",
     "title": "Testing business claims",
     "section": "Rejection regions and critical values",
-    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\nH_1 \\neq 44    two tails \\alpha/2\nH_1 &lt; 44    left tail\nH_1 &gt; 44    right tail\n\nFind the critical value t* of the \\alpha significance level\n\n=T.INV(alpha/2,n-1)    two tails, left tail\n=T.INV(alpha,n-1)    left tail\n=T.INV(1-alpha,n-1)    right tail\n\n\n\n\n\nAssuming H_0 is true\n\n\n\n\n\n\n\n\n\n\nNow we have defined where we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲"
+    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\n\nWith our choosen \\alpha:\n1. Based on H_1, allocate \\alpha probability - H_1 \\neq 44    two tails \\alpha/2 - H_1 &lt; 44    left tail - H_1 &gt; 44    right tail\n2. Find the critical value t* for the \\alpha level\n- =T.INV(alpha/2,n-1)    two tails, left tail - =T.INV(alpha,n-1)    left tail - =T.INV(1-alpha,n-1)    right tail\n\n\n\nAssuming H_0 is true\n\n\n\n\n\n\n\n\n\n\nNow we have defined where we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲"
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-critical-values",
