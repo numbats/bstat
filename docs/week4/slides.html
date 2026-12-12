@@ -818,7 +818,7 @@ P(T\le -2) \approx 0.0383
 <p><strong>Logic</strong></p>
 </div>
 <div class="callout-content">
-<p>This left-tail probability is the p-value when the alternative is <span class="math inline">H_1:\mu&lt;44</span>.</p>
+<p>This is the core idea of a <strong>p-value</strong>! The *<strong>p</strong> stands for <strong>probability</strong>!</p>
 </div>
 </div>
 </div>
@@ -982,32 +982,29 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 </div>
 </div></div>
 </section>
-<section id="rejection-regions-and-critical-values" class="slide level2">
+<section id="rejection-regions-and-critical-values" class="slide level2 smaller">
 <h2>Rejection regions and critical values</h2>
 <p><strong>Which test statistics would lead us to reject <span class="math inline">H_0</span>?</strong></p>
 <div class="columns">
-<div class="column">
+<div class="column" style="width:42%;">
+<div style="font-size: 0.85em">
 <p>With our choosen <span class="math inline">\alpha</span>:</p>
 <ol type="1">
-<li>Based on <span class="math inline">H_1</span>, allocate <span class="math inline">\alpha</span> probability</li>
-</ol>
+<li>Based on <span class="math inline">H_1</span>, allocate <span class="math inline">\alpha</span> probability
 <ul>
-<li><span class="math inline">H_1 \neq 44</span> &nbsp;two tails</li>
-<li><span class="math inline">H_1 &lt; 44</span> &nbsp;left tail <span class="math inline">H_1 &gt; 44</span> &nbsp;right tail</li>
-</ul>
-<ol start="2" type="1">
-<li>Find the critical values of the <span class="math inline">\alpha</span> significance level</li>
-</ol>
+<li><span class="math inline">H_1 \neq 44</span> &nbsp;&nbsp; two tails</li>
+<li><span class="math inline">H_1 &lt; 44</span> &nbsp;&nbsp; left tail</li>
+<li><span class="math inline">H_1 &gt; 44</span> &nbsp;&nbsp; right tail</li>
+</ul></li>
+<li>Find the critical value(s) of the <span class="math inline">\alpha</span> significance level
 <ul>
-<li>Boundary of the tail probabilities</li>
-</ul>
-<ol start="3" type="1">
+<li><code>=T.INV(alpha,n-1)</code> &nbsp;&nbsp; left tail</li>
+<li><code>=T.INV(1-alpha,n-1)</code> &nbsp;&nbsp; right tail</li>
+</ul></li>
 <li>Identify your rejection regions</li>
 </ol>
-<ul>
-<li>Exact range of test statistics that will reject <span class="math inline">H_0</span></li>
-</ul>
-</div><div class="column">
+</div>
+</div><div class="column" style="width:58%;">
 <center>
 Assuming <span class="math inline">H_0</span> is true
 </center>
@@ -1020,22 +1017,28 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 </div>
-</div></div>
+</div><p>Now we have defined <em>where</em> we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲</p>
+</div>
 </section></section>
 <section>
 <section id="making-a-decision" class="title-slide slide level1 section-slide center">
 <h1>Making a decision</h1>
 
 </section>
-<section id="critical-values-and-p-values" class="slide level2">
-<h2>Critical values and p-values</h2>
-<p>Two approaches:</p>
+<section id="applying-two-approaches-to-make-a-decisision" class="slide level2">
+<h2>Applying two approaches to make a decisision</h2>
+<p>Our Sample C:</p>
+<ul>
+<li><span class="math inline">\bar x =40.5</span>cm shoulder width</li>
+<li><span class="math inline">\widehat{SE} = 0.2836</span>cm</li>
+<li><span class="math inline">t</span> test statistic =</li>
+</ul>
 <div class="columns">
 <div class="column">
 <h3 id="critical-value-approach">Critical value approach</h3>
 <p><strong>Does our observed test statistic fall within the rejection region?</strong></p>
 </div><div class="column">
-<p>### p-value approach</p>
+<h3 id="p-value-approach">p-value approach</h3>
 <p><strong>Is our observed p-value smaller than or equal to (<span class="math inline">alpha</span>)?</strong></p>
 </div></div>
 <ul>

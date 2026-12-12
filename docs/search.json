@@ -1103,7 +1103,7 @@
     "href": "week4/slides.html#difference-to-probability",
     "title": "Testing business claims",
     "section": "Difference to probability",
-    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis left-tail probability is the p-value when the alternative is H_1:\\mu&lt;44.\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
+    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea of a p-value! The *p stands for probability!\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
   },
   {
     "objectID": "week4/slides.html#p-value",
@@ -1131,14 +1131,14 @@
     "href": "week4/slides.html#rejection-regions-and-critical-values",
     "title": "Testing business claims",
     "section": "Rejection regions and critical values",
-    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\n\nH_1 \\neq 44  two tails\nH_1 &lt; 44  left tail H_1 &gt; 44  right tail\n\n\nFind the critical values of the \\alpha significance level\n\n\nBoundary of the tail probabilities\n\n\nIdentify your rejection regions\n\n\nExact range of test statistics that will reject H_0\n\n\n\nAssuming H_0 is true"
+    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\nH_1 \\neq 44    two tails\nH_1 &lt; 44    left tail\nH_1 &gt; 44    right tail\n\nFind the critical value(s) of the \\alpha significance level\n\n=T.INV(alpha,n-1)    left tail\n=T.INV(1-alpha,n-1)    right tail\n\nIdentify your rejection regions\n\n\n\n\nAssuming H_0 is true\n\n\n\n\n\n\n\n\n\n\nNow we have defined where we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲"
   },
   {
-    "objectID": "week4/slides.html#critical-values-and-p-values",
-    "href": "week4/slides.html#critical-values-and-p-values",
+    "objectID": "week4/slides.html#applying-two-approaches-to-make-a-decisision",
+    "href": "week4/slides.html#applying-two-approaches-to-make-a-decisision",
     "title": "Testing business claims",
-    "section": "Critical values and p-values",
-    "text": "Critical values and p-values\nTwo approaches:\n\n\nCritical value approach\nDoes our observed test statistic fall within the rejection region?\n\n### p-value approach\nIs our observed p-value smaller than or equal to (alpha)?\n\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Applying two approaches to make a decisision",
+    "text": "Applying two approaches to make a decisision\nOur Sample C:\n\n\\bar x =40.5cm shoulder width\n\\widehat{SE} = 0.2836cm\nt test statistic =\n\n\n\nCritical value approach\nDoes our observed test statistic fall within the rejection region?\n\np-value approach\nIs our observed p-value smaller than or equal to (alpha)?\n\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",
