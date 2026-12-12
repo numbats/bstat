@@ -1032,13 +1032,10 @@ Assuming <span class="math inline">H_0</span> is true
 <p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
 </p>
 <p><strong>Sample C</strong> has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} = 0.2836</span> cm.</p>
-<ol type="1">
-<li><p>Calculate test statistic<br>
-<span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></p></li>
-<li><p>Calculate <span class="math inline">t^*</span><br>
-<span class="math inline">t^* =</span> <code>T.INV(0.05/2, 9)</code> <span class="math inline">= -2.262</span><br>
-</p></li>
-</ol>
+<p>**1. Calculate test statistic** <span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></p>
+<p><strong>2. Recall where <span class="math inline">\alpha</span> is allocated</strong></p>
+<p>**3. Calculate <span class="math inline">t^*</span>** <span class="math inline">t^* =</span> <code>T.INV(0.05/2, 9)</code> <span class="math inline">= -2.262</span><br>
+</p>
 </div><div class="column" style="width:64%;">
 <p><strong>Does the observed test statistic fall in a rejection region?</strong></p>
 <!--
@@ -1054,14 +1051,78 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 </div>
-<center>
-<ol start="3" type="1">
-<li>Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span>&nbsp; <span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.</li>
-</ol>
-</center>
+<div style="text-align: center;">
+<p>**4. Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span>** <span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.</p>
+</div>
 </div></div>
 </section>
 <section id="making-a-decision-with-a-p-value" class="slide level2 smaller">
+<h2>Making a decision with a p-value</h2>
+<h3 style="font-size: 0.95em;" id="calculating-p-values">Calculating p-values</h3>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Note</strong></p>
+</div>
+<div class="callout-content">
+<div style="font-size: 0.85em;">
+<p>The p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><strong>Two-sided</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/excel-p-value-two-sided-1.png" style="width:100.0%" alt="A t density curve with both tails shaded, to the left of minus the absolute observed statistic and to the right of the absolute observed statistic."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+H_1: \mu\ne44
+</span></p>
+<p><code>=T.DIST.2T(t_obs,df)</code></p>
+</div><div class="column" style="width:33%;">
+<p><strong>Left-tailed</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/excel-p-value-left-1.png" style="width:100.0%" alt="A t density curve with only the tail to the left of the observed statistic shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+H_1: \mu&lt;44
+</span></p>
+<p><code>=T.DIST(-t_obs,df,TRUE)</code></p>
+</div><div class="column" style="width:33%;">
+<p><strong>Right-tailed</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/excel-p-value-right-1.png" style="width:100.0%" alt="A t density curve with only the tail to the right of the observed statistic shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+H_1: \mu&gt;44
+</span></p>
+<p><code>=1-T.DIST(t_obs,df,TRUE)</code></p>
+</div></div>
+</section>
+<section id="making-a-decision-with-a-p-value-1" class="slide level2 smaller">
 <h2>Making a decision with a p-value</h2>
 <div class="columns">
 <div class="column" style="width:36%;">
@@ -1070,13 +1131,13 @@ Assuming <span class="math inline">H_0</span> is true
 <br>
 </p>
 <ol type="1">
-<li>Determine <span class="math inline">t_{\text{obs}}</span></li>
-<li>Calculate cumulative probability for tail(s)</li>
+<li><strong>Calculate test statistic</strong><br>
+<span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></li>
+<li><strong>Recall where <span class="math inline">\alpha</span> is allocated</strong></li>
+<li><strong>Calculate cumulative probability for tail(s)</strong></li>
 </ol>
 <div style="display: grid; grid-template-columns: max-content 1fr; column-gap: 0.3em; font-size: 0.9em;">
-<p><span class="math inline">p</span></p>
-<p><span class="math inline">=</span> <code>T.DIST(-12.34, 9, TRUE)</code> <span class="math inline">\times 2</span><br>
-<span class="math inline">= 6.07 \times 10^{-7}</span></p>
+<p><span class="math inline">p =</span> <code>=T.DIST.2T(12.34,9)</code> <span class="math inline">=  6.066 \times 10^-7</span></p>
 </div>
 </div><div class="column" style="width:64%;">
 <p><strong>Is the p-value less than or equal to <span class="math inline">\alpha</span>?</strong> <!--
@@ -1097,11 +1158,10 @@ Both areas are too small to see!</p>
 </div>
 </div>
 </div>
-<center>
-<span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>.<br>
-<br>
-Sample C provides evidence that the mean shoulder width differs from 44 cm.
-</center>
+<div style="text-align: center;">
+<p>**4. Compare <span class="math inline">p</span> to <span class="math inline">\alpha</span>** <span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>.<br>
+Sample C provides evidence that the mean shoulder width differs from 44 cm.</p>
+</div>
 </div></div>
 </section>
 <section id="recap-hypothesis-testing-steps" class="slide level2">

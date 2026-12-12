@@ -1138,14 +1138,21 @@
     "href": "week4/slides.html#making-a-decision-with-critical-values",
     "title": "Testing business claims",
     "section": "Making a decision with critical values",
-    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\nSample C has \\bar x = 40.5 cm and \\widehat{SE} = 0.2836 cm.\n\nCalculate test statistic\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\nCalculate t^*\nt^* = T.INV(0.05/2, 9) = -2.262\n\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\n\nCompare t_{obs} with t^*  -12.34 &lt; -2.262, so reject H_0."
+    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\nSample C has \\bar x = 40.5 cm and \\widehat{SE} = 0.2836 cm.\n**1. Calculate test statistic** t_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\n2. Recall where \\alpha is allocated\n**3. Calculate t^*** t^* = T.INV(0.05/2, 9) = -2.262\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\n**4. Compare t_{obs} with t^*** -12.34 &lt; -2.262, so reject H_0."
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-a-p-value",
     "href": "week4/slides.html#making-a-decision-with-a-p-value",
     "title": "Testing business claims",
     "section": "Making a decision with a p-value",
-    "text": "Making a decision with a p-value\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n\nDetermine t_{\\text{obs}}\nCalculate cumulative probability for tail(s)\n\n\np\n= T.DIST(-12.34, 9, TRUE) \\times 2\n= 6.07 \\times 10^{-7}\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\np &lt; 0.05, so reject H_0.\n\nSample C provides evidence that the mean shoulder width differs from 44 cm."
+    "text": "Making a decision with a p-value\nCalculating p-values\n\n\n\n\n\n\nNote\n\n\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\n\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu\\ne44\n\n=T.DIST.2T(t_obs,df)\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&lt;44\n\n=T.DIST(-t_obs,df,TRUE)\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&gt;44\n\n=1-T.DIST(t_obs,df,TRUE)"
+  },
+  {
+    "objectID": "week4/slides.html#making-a-decision-with-a-p-value-1",
+    "href": "week4/slides.html#making-a-decision-with-a-p-value-1",
+    "title": "Testing business claims",
+    "section": "Making a decision with a p-value",
+    "text": "Making a decision with a p-value\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n\nCalculate test statistic\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\nRecall where \\alpha is allocated\nCalculate cumulative probability for tail(s)\n\n\np = =T.DIST.2T(12.34,9) =  6.066 \\times 10^-7\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\n**4. Compare p to \\alpha** p &lt; 0.05, so reject H_0.\nSample C provides evidence that the mean shoulder width differs from 44 cm."
   },
   {
     "objectID": "week4/slides.html#recap-hypothesis-testing-steps",
