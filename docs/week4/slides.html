@@ -912,14 +912,29 @@ H_1 &amp;: \mu&gt;44\\
 <blockquote>
 <p>The significance level <strong><span class="math inline">\alpha</span></strong> is the probability of <strong>rejecting the null hypothesis when it is true</strong>.</p>
 </blockquote>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall: Type I error</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><p>Sampling variability can produce unusually extreme test statistics, even when <span class="math inline">H_0</span> is true.</p></li>
+<li><p>E.g. <strong>Type I error</strong> is when we <strong>falsely challenge</strong> the manufacturer when the shirts are actually correctly sized.</p></li>
+</ul>
+</div>
+</div>
+</div>
 <div class="columns">
 <div class="column">
 <p><strong>How much risk of making a Type I error are we willing to tolerate?</strong><br>
-This <em>risk</em> is our significance level, <span class="math inline">\alpha</span>.</p>
-<ul>
-<li>e.g.&nbsp;<span class="math inline">\alpha = 0.05</span>, accepting a 5% risk of incorrectly rejecting a true <span class="math inline">H_0</span>.</li>
-<li>1%, 5% or 10% risk are common values</li>
-</ul>
+<br>
+This <em>risk</em> is our significance level, <span class="math inline">\alpha</span>.<br>
+<br>
+<span class="math inline">\alpha = 0.05</span> means accepting a 5% risk of incorrectly rejecting a true <span class="math inline">H_0</span>.</p>
 </div><div class="column">
 <!--
 - Shinylive app, where we can click 1%, 5%, 10% as acceptable risk
@@ -928,7 +943,13 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 -->
 <iframe id="significance-level-app" data-src="../apps/boba/site/significance-level/index.html" title="Interactive two-tailed significance level" loading="lazy" hidden=""></iframe>
 <style>
-#significance-level-app { width: 100%; height: 425px; border: 0; }
+#risk-and-significance-level > h2 { line-height: 1.1; margin-bottom: 6px; }
+#risk-and-significance-level > blockquote { margin-block: 6px; padding-block: 4px; }
+#risk-and-significance-level > blockquote p { margin-block: 0; }
+#risk-and-significance-level > .callout { margin-block: 8px; }
+#risk-and-significance-level > .callout .callout-title p { margin-block: 4px; }
+#risk-and-significance-level > .callout .callout-content p { margin-block: 4px; }
+#significance-level-app { display: block; width: 100%; height: 425px; margin: 0; border: 0; }
 #significance-level-app[hidden] { display: none; }
 #significance-level-app[src] ~ .significance-level-static { display: none; }
 @media print {
@@ -959,23 +980,7 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 </div>
 <p>At 5% significance, each shaded tail contains 2.5%.</p>
 </div>
-</div><div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Recall: Type I error</strong></p>
-</div>
-<div class="callout-content">
-<ul>
-<li><p>Sampling variability can produce unusually extreme test statistics, even when <span class="math inline">H_0</span> is true.</p></li>
-<li><p>E.g. <strong>Type I error</strong> is when we falsely challenge the manufacturer when the shirts are actually correctly sized.</p></li>
-</ul>
-</div>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="section" class="slide level2">
 <h2></h2>

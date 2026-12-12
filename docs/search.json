@@ -1124,7 +1124,7 @@
     "href": "week4/slides.html#risk-and-significance-level",
     "title": "Testing business claims",
     "section": "Risk and significance level",
-    "text": "Risk and significance level\n\nThe significance level \\alpha is the probability of rejecting the null hypothesis when it is true.\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\ne.g. \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n1%, 5% or 10% risk are common values\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAt 5% significance, each shaded tail contains 2.5%.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\n\nSampling variability can produce unusually extreme test statistics, even when H_0 is true.\nE.g. Type I error is when we falsely challenge the manufacturer when the shirts are actually correctly sized."
+    "text": "Risk and significance level\n\nThe significance level \\alpha is the probability of rejecting the null hypothesis when it is true.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\n\nSampling variability can produce unusually extreme test statistics, even when H_0 is true.\nE.g. Type I error is when we falsely challenge the manufacturer when the shirts are actually correctly sized.\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\n\nThis risk is our significance level, \\alpha.\n\n\\alpha = 0.05 means accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAt 5% significance, each shaded tail contains 2.5%."
   },
   {
     "objectID": "week4/slides.html#section",
