@@ -1026,16 +1026,26 @@ Assuming <span class="math inline">H_0</span> is true
 </section>
 <section id="making-a-decision-with-critical-values" class="slide level2 smaller">
 <h2>Making a decision with critical values</h2>
+<p><strong>Our hypothesis test:</strong> <span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
+<strong>Sample C</strong> has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} = 0.2836</span> cm.</p>
 <div class="columns">
 <div class="column" style="width:36%;">
-<p><strong>Our hypothesis test:</strong></p>
-<p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
-</p>
-<p><strong>Sample C</strong> has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} = 0.2836</span> cm.</p>
-<p>**1. Calculate test statistic** <span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></p>
+<p><strong>1. Calculate test statistic</strong><br>
+<span class="math display">
+\begin{aligned}
+t_{\mathrm{obs}} &amp;= (40.5-44)/0.2836 \\
+&amp;= -12.34
+\end{aligned}
+</span></p>
 <p><strong>2. Recall where <span class="math inline">\alpha</span> is allocated</strong></p>
-<p>**3. Calculate <span class="math inline">t^*</span>** <span class="math inline">t^* =</span> <code>T.INV(0.05/2, 9)</code> <span class="math inline">= -2.262</span><br>
+<p><strong>3. Calculate <span class="math inline">t^*</span></strong><br>
 </p>
+<div style="display: grid; grid-template-columns: max-content max-content; column-gap: 0.3em; justify-content: center; align-items: baseline; line-height: 1;">
+<p><span class="math inline">t^*</span></p>
+<p><span class="math inline">=</span> <code>T.INV(0.05/2, 9)</code></p>
+<p>&nbsp;</p>
+<p><span class="math inline">= -2.262</span></p>
+</div>
 </div><div class="column" style="width:64%;">
 <p><strong>Does the observed test statistic fall in a rejection region?</strong></p>
 <!--
@@ -1051,9 +1061,8 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 </div>
-<div style="text-align: center;">
-<p>**4. Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span>** <span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.</p>
-</div>
+<p><strong>4. Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span></strong><br>
+<span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.</p>
 </div></div>
 </section>
 <section id="making-a-decision-with-a-p-value" class="slide level2 smaller">
@@ -1124,20 +1133,23 @@ H_1: \mu&gt;44
 </section>
 <section id="making-a-decision-with-a-p-value-1" class="slide level2 smaller">
 <h2>Making a decision with a p-value</h2>
+<p><strong>Our hypothesis test:</strong> <span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.</p>
 <div class="columns">
 <div class="column" style="width:36%;">
-<p><strong>Our hypothesis test:</strong></p>
-<p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
-<br>
-</p>
-<ol type="1">
-<li><strong>Calculate test statistic</strong><br>
-<span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></li>
-<li><strong>Recall where <span class="math inline">\alpha</span> is allocated</strong></li>
-<li><strong>Calculate cumulative probability for tail(s)</strong></li>
-</ol>
-<div style="display: grid; grid-template-columns: max-content 1fr; column-gap: 0.3em; font-size: 0.9em;">
-<p><span class="math inline">p =</span> <code>=T.DIST.2T(12.34,9)</code> <span class="math inline">=  6.066 \times 10^-7</span></p>
+<p><strong>1. Calculate test statistic</strong></p>
+<p><span class="math display">
+\begin{aligned}
+t_{\mathrm{obs}} &amp;= (40.5-44)/0.2836 \\
+&amp;= -12.34
+\end{aligned}
+</span></p>
+<p><strong>2. Recall where <span class="math inline">\alpha</span> is allocated</strong></p>
+<p><strong>3. Calculate cumulative probability for tail(s)</strong></p>
+<div style="display: grid; grid-template-columns: max-content max-content; column-gap: 0.3em; justify-content: center; align-items: baseline; line-height: 1;">
+<p><span class="math inline">p</span></p>
+<p><span class="math inline">=</span> <code>T.DIST.2T(12.34,9)</code></p>
+<p>&nbsp;</p>
+<p><span class="math inline">= 6.066 \times 10^{-7}</span></p>
 </div>
 </div><div class="column" style="width:64%;">
 <p><strong>Is the p-value less than or equal to <span class="math inline">\alpha</span>?</strong> <!--
@@ -1158,10 +1170,9 @@ Both areas are too small to see!</p>
 </div>
 </div>
 </div>
-<div style="text-align: center;">
-<p>**4. Compare <span class="math inline">p</span> to <span class="math inline">\alpha</span>** <span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>.<br>
+<p><strong>4. Compare <span class="math inline">p</span> to <span class="math inline">\alpha</span></strong><br>
+<span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>.<br>
 Sample C provides evidence that the mean shoulder width differs from 44 cm.</p>
-</div>
 </div></div>
 </section>
 <section id="recap-hypothesis-testing-steps" class="slide level2">
