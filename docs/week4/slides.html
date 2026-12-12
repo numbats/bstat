@@ -907,11 +907,78 @@ H_1 &amp;: \mu&gt;44\\
 <p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
 
 <img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="An unshaded t distribution with nine degrees of freedom. Two black dashed lines separate the centre, labelled Not unusual enough, from the tails, labelled Too unusual? The horizontal axis is titled Possible test statistics."></section>
-<section id="significance-level" class="slide level2 smaller">
-<h2>Significance level</h2>
+<section id="risk-and-significance-level" class="slide level2 smaller">
+<h2>Risk and significance level</h2>
 <blockquote>
-<p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the probability we <strong>incorrectly rejecting the null hypothesis</strong> when it is actually <em>true</em></p>
+<p>The significance level <strong><span class="math inline">\alpha</span></strong> is the probability of <strong>rejecting the null hypothesis when it is true</strong>.</p>
 </blockquote>
+<div class="columns">
+<div class="column">
+<p><strong>How much risk of making a Type I error are we willing to tolerate?</strong><br>
+This <em>risk</em> is our significance level, <span class="math inline">\alpha</span>.</p>
+<ul>
+<li>e.g.&nbsp;<span class="math inline">\alpha = 0.05</span>, accepting a 5% risk of incorrectly rejecting a true <span class="math inline">H_0</span>.</li>
+<li>1%, 5% or 10% risk are common values</li>
+</ul>
+</div><div class="column">
+<!--
+- Shinylive app, where we can click 1%, 5%, 10% as acceptable risk
+- Sample density plot, no x values, label is "Possible test statistics", title "If H_0 is actually true"
+- What changes is the shaded area under the curve. Two tail
+-->
+<iframe id="significance-level-app" data-src="../apps/boba/site/significance-level/index.html" title="Interactive two-tailed significance level" loading="lazy" hidden=""></iframe>
+<style>
+#significance-level-app { width: 100%; height: 425px; border: 0; }
+#significance-level-app[hidden] { display: none; }
+#significance-level-app[src] ~ .significance-level-static { display: none; }
+@media print {
+  #significance-level-app { display: none; }
+  #significance-level-app[src] ~ .significance-level-static { display: block; }
+}
+</style>
+<script>
+{
+  const app = document.getElementById("significance-level-app");
+  const canRunShiny = location.protocol === "https:" ||
+    ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+  if (canRunShiny && !new URLSearchParams(location.search).has("print-pdf")) {
+    app.src = app.dataset.src;
+    app.hidden = false;
+  }
+}
+</script>
+<div class="significance-level-static">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/significance-level-print-1.png" style="width:100.0%" alt="The null t density with both rejection tails shaded. At a 5% significance level, each tail contains 2.5% of the probability."></p>
+</figure>
+</div>
+</div>
+</div>
+<p>At 5% significance, each shaded tail contains 2.5%.</p>
+</div>
+</div><div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall: Type I error</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><p>Sampling variability can produce unusually extreme test statistics, even when <span class="math inline">H_0</span> is true.</p></li>
+<li><p>E.g. <strong>Type I error</strong> is when we falsely challenge the manufacturer when the shirts are actually correctly sized.</p></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="section" class="slide level2">
+<h2></h2>
 <div class="columns">
 <div class="column">
 <center>
@@ -929,38 +996,16 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 </div>
 </div>
 </div>
-</div><div class="column">
-<p><strong>How much risk of making a Type I error are we willing to tolerate?</strong></p>
-<p>This <em>risk</em> is our significance level, <span class="math inline">\alpha</span>.</p>
-<ul>
-<li>We choose <span class="math inline">\alpha = 0.05</span>, accepting a 5% risk of incorrectly rejecting a true <span class="math inline">H_0</span>.</li>
-</ul>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Recall: Type I error</strong></p>
-</div>
-<div class="callout-content">
-<ul>
-<li><p>Sampling variability can produce unusually extreme test statistics, even when <span class="math inline">H_0</span> is true.</p></li>
-<li><p>E.g. <strong>Type I error</strong> is when we falsely challenge the manufacturer when the shirts are actually correctly sized.</p></li>
-</ul>
-</div>
-</div>
-</div>
 </div></div>
 </section>
-<section id="critical-values-and-rejection-regions" class="slide level2">
-<h2>Critical values and rejection regions</h2>
+<section id="rejection-regions-and-critical-values" class="slide level2">
+<h2>Rejection regions and critical values</h2>
 <p><strong>Which test statistics would lead us to reject <span class="math inline">H_0</span>?</strong></p>
 <div class="columns">
 <div class="column">
 <p>With our choosen <span class="math inline">\alpha</span>:</p>
 <ol type="1">
-<li>Find the boundary of where</li>
+<li>Find the range of test statistic values where</li>
 </ol>
 </div><div class="column">
 <center>
@@ -1184,7 +1229,7 @@ H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} 
 <h1>Testing the population mean</h1>
 
 </section>
-<section id="section" class="slide level2">
+<section id="section-1" class="slide level2">
 <h2></h2>
 <ul>
 <li>Watch me</li>

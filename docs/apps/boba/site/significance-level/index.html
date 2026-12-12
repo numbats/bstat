@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two-tailed significance level</title>
+  <link rel="stylesheet" href="../shinylive/style-resets.css">
+  <link rel="stylesheet" href="../shinylive/shinylive.css">
+  <script type="module" src="../shinylive/load-shinylive-sw.js"></script>
+  <script type="module">
+    import { runApp } from "../shinylive/shinylive.js";
+
+    const root = document.getElementById("root");
+    try {
+      const startFiles = await Promise.all(["app.R", "plot.R"].map(async name => {
+        const response = await fetch(name);
+        if (!response.ok) throw new Error(`Could not load ${name}`);
+        return { name, content: await response.text(), type: "text" };
+      }));
+      await navigator.serviceWorker.ready;
+      if (navigator.serviceWorker.controller) {
+        runApp(root, "viewer", { startFiles }, "r");
+      }
+    } catch (error) {
+      root.textContent = "The interactive plot could not load.";
+      console.error(error);
+    }
+  </script>
+</head>
+<body>
+  <div id="root" style="height: 100vh;">Loading the interactive plot…</div>
+</body>
+</html>
