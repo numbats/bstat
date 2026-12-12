@@ -741,7 +741,8 @@ Reality (unknown to us)
 </section>
 <section id="test-statistic-what-evidence-do-we-have-1" class="slide level2 smaller">
 <h2>Test statistic: What evidence do we have?</h2>
-<p>The manufacturer claims <span class="math inline">\mu = 44</span> cm. Sample C has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} \approx 0.2836</span> cm.</p>
+<p>The manufacturer claims <span class="math inline">\mu = 44</span> cm.<br>
+Sample C has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} \approx 0.2836</span> cm.</p>
 <p><span class="math display">
 t=\frac{40.5-44}{0.2836} \approx -12.34
 </span></p>
@@ -1025,40 +1026,72 @@ Assuming <span class="math inline">H_0</span> is true
 <h1>Making a decision</h1>
 
 </section>
-<section id="applying-two-approaches-to-make-a-decisision" class="slide level2">
-<h2>Applying two approaches to make a decisision</h2>
-<p>Our Sample C:</p>
-<ul>
-<li><span class="math inline">\bar x =40.5</span>cm shoulder width</li>
-<li><span class="math inline">\widehat{SE} = 0.2836</span>cm</li>
-<li><span class="math inline">t</span> test statistic =</li>
-</ul>
+<section id="making-a-decision-with-critical-values" class="slide level2 smaller">
+<h2>Making a decision with critical values</h2>
 <div class="columns">
-<div class="column">
-<h3 id="critical-value-approach">Critical value approach</h3>
-<p><strong>Does our observed test statistic fall within the rejection region?</strong></p>
-</div><div class="column">
-<h3 id="p-value-approach">p-value approach</h3>
-<p><strong>Is our observed p-value smaller than or equal to (<span class="math inline">alpha</span>)?</strong></p>
+<div class="column" style="width:36%;">
+<p>Our hypothesis test:</p>
+<p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.</p>
+<p><strong>Our Sample C of 10 shirts</strong></p>
+<ul>
+<li>Mean shoulder width <span class="math inline">\bar{x}=40.5</span> cm</li>
+<li>Sample SD <span class="math inline">s = 0.8968</span> cm</li>
+<li><span class="math inline">\widehat{SE} = s/\sqrt{10} = 0.2836</span> cm</li>
+<li><span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></li>
+</ul>
+</div><div class="column" style="width:64%;">
+<p><strong>Does the observed test statistic fall in a rejection region?</strong></p>
+<!--
+- Density plot with t df = 9 and alpha = 0.05
+- Our test statistic in blue, thicker, labeled tobs
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-critical-value-decision-1.png" style="width:100.0%" alt="The t distribution with nine degrees of freedom. Pink rejection tails begin at minus and plus 2.262. A thick blue line marks the observed t statistic at minus 12.34, within the left rejection region."></p>
+</figure>
+</div>
+</div>
+</div>
+<center>
+<span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.
+</center>
 </div></div>
-<ul>
-<li>Critical value approach</li>
-</ul>
-<p>Compare the test statistic to the critical value.</p>
-<p>(|-2.4|&gt;2.064)</p>
-<p>Reject (H_0).</p>
-<ul>
-<li>Rejection region</li>
-<li>P value approach</li>
-</ul>
-<p>Convert the test statistic into a tail probability.</p>
-<p>(p=0.0245&lt;0.05)</p>
-<p>Reject (H_0).</p>
-<ul>
-<li></li>
-<li>Z distribution and a Z- statistic</li>
-</ul>
-<h3 id="step-process-in-hypothesis-testing">5 Step Process in Hypothesis Testing</h3>
+</section>
+<section id="making-a-decision-with-a-p-value" class="slide level2 smaller">
+<h2>Making a decision with a p-value</h2>
+<div class="columns">
+<div class="column" style="width:36%;">
+<p><strong>Is the p-value less than or equal to <span class="math inline">\alpha</span>?</strong></p>
+<p>Under <span class="math inline">H_0\colon \mu=44</span>, add the probabilities in both tails beyond <span class="math inline">\pm|t_{\mathrm{obs}}|</span>.</p>
+<p><span class="math display">
+\begin{aligned}
+p &amp;= 2P(T_9\le -|t_{\mathrm{obs}}|)\\
+  &amp;\approx 6.06\times10^{-7}
+\end{aligned}
+</span></p>
+<p><span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>. The data provide evidence that the mean shoulder width differs from 44 cm.</p>
+</div><div class="column" style="width:64%;">
+<!--
+- Density plot with t df = 9 and alpha = 0.05
+- shade alpha two tails, slightly transparent
+- Overlay our observed pvalue on top
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-p-value-decision-1.png" style="width:100.0%" alt="The t distribution with nine degrees of freedom. Translucent pink shading marks the two rejection tails from minus and plus 2.262. Beyond the blue markers at minus and plus 12.34, the two blue p-value tails are too small to see at this scale."></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The p-value is the total area beyond the two blue markers. Both areas are too small to see at this scale.</p>
+</div></div>
+</section>
+<section id="recap-hypothesis-testing-steps" class="slide level2">
+<h2>Recap hypothesis testing steps</h2>
 <p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
 value of a population parameter (\mu_0 or \pi_0)
 </span> Note: Test for a mean (<span class="math inline">\mu_0</span>) when the data are numerical measurements. Test for a proportion (<span class="math inline">\pi_0</span>) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6</p>

@@ -1096,7 +1096,7 @@
     "href": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
     "title": "Testing business claims",
     "section": "Test statistic: What evidence do we have?",
-    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm. Sample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes Sample C raise even more suspicion or not? 😅"
+    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm.\nSample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes Sample C raise even more suspicion or not? 😅"
   },
   {
     "objectID": "week4/slides.html#difference-to-probability",
@@ -1134,11 +1134,25 @@
     "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\nH_1 \\neq 44    two tails\nH_1 &lt; 44    left tail\nH_1 &gt; 44    right tail\n\nFind the critical value(s) of the \\alpha significance level\n\n=T.INV(alpha,n-1)    left tail\n=T.INV(1-alpha,n-1)    right tail\n\nIdentify your rejection regions\n\n\n\n\nAssuming H_0 is true\n\n\n\n\n\n\n\n\n\n\nNow we have defined where we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲"
   },
   {
-    "objectID": "week4/slides.html#applying-two-approaches-to-make-a-decisision",
-    "href": "week4/slides.html#applying-two-approaches-to-make-a-decisision",
+    "objectID": "week4/slides.html#making-a-decision-with-critical-values",
+    "href": "week4/slides.html#making-a-decision-with-critical-values",
     "title": "Testing business claims",
-    "section": "Applying two approaches to make a decisision",
-    "text": "Applying two approaches to make a decisision\nOur Sample C:\n\n\\bar x =40.5cm shoulder width\n\\widehat{SE} = 0.2836cm\nt test statistic =\n\n\n\nCritical value approach\nDoes our observed test statistic fall within the rejection region?\n\np-value approach\nIs our observed p-value smaller than or equal to (alpha)?\n\n\nCritical value approach\n\nCompare the test statistic to the critical value.\n(|-2.4|&gt;2.064)\nReject (H_0).\n\nRejection region\nP value approach\n\nConvert the test statistic into a tail probability.\n(p=0.0245&lt;0.05)\nReject (H_0).\n\n\nZ distribution and a Z- statistic\n\n5 Step Process in Hypothesis Testing\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
+    "section": "Making a decision with critical values",
+    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\nOur Sample C of 10 shirts\n\nMean shoulder width \\bar{x}=40.5 cm\nSample SD s = 0.8968 cm\n\\widehat{SE} = s/\\sqrt{10} = 0.2836 cm\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\n-12.34 &lt; -2.262, so reject H_0."
+  },
+  {
+    "objectID": "week4/slides.html#making-a-decision-with-a-p-value",
+    "href": "week4/slides.html#making-a-decision-with-a-p-value",
+    "title": "Testing business claims",
+    "section": "Making a decision with a p-value",
+    "text": "Making a decision with a p-value\n\n\nIs the p-value less than or equal to \\alpha?\nUnder H_0\\colon \\mu=44, add the probabilities in both tails beyond \\pm|t_{\\mathrm{obs}}|.\n\n\\begin{aligned}\np &= 2P(T_9\\le -|t_{\\mathrm{obs}}|)\\\\\n  &\\approx 6.06\\times10^{-7}\n\\end{aligned}\n\np &lt; 0.05, so reject H_0. The data provide evidence that the mean shoulder width differs from 44 cm.\n\n\n\n\n\n\n\n\n\n\n\nThe p-value is the total area beyond the two blue markers. Both areas are too small to see at this scale."
+  },
+  {
+    "objectID": "week4/slides.html#recap-hypothesis-testing-steps",
+    "href": "week4/slides.html#recap-hypothesis-testing-steps",
+    "title": "Testing business claims",
+    "section": "Recap hypothesis testing steps",
+    "text": "Recap hypothesis testing steps\nStep 1: Set up the null and the alternative hypotheses based on a benchmark \nvalue of a population parameter (\\mu_0 or \\pi_0)\n Note: Test for a mean (\\mu_0) when the data are numerical measurements. Test for a proportion (\\pi_0) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6\n\nVisual from source page 6."
   },
   {
     "objectID": "week4/slides.html#source-page-007",
