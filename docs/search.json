@@ -1127,18 +1127,11 @@
     "text": "Risk and significance level\n\nThe significance level \\alpha is the probability of rejecting the null hypothesis when it is true.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\n\nSampling variability can produce unusually extreme test statistics, even when H_0 is true.\nE.g. Type I error is when we falsely challenge the manufacturer when the shirts are actually correctly sized.\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\n\nThis risk is our significance level, \\alpha.\n\n\\alpha = 0.05 means accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAt 5% significance, each shaded tail contains 2.5%."
   },
   {
-    "objectID": "week4/slides.html#section",
-    "href": "week4/slides.html#section",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "If H_0 is actually true\n\n\n\\alpha = 5% tolerance of a false alarm"
-  },
-  {
     "objectID": "week4/slides.html#rejection-regions-and-critical-values",
     "href": "week4/slides.html#rejection-regions-and-critical-values",
     "title": "Testing business claims",
     "section": "Rejection regions and critical values",
-    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\nWith our choosen \\alpha:\n\nFind the range of test statistic values where\n\n\n\nAssuming H_0 is true"
+    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\n\nH_1 \\neq 44  two tails\nH_1 &lt; 44  left tail H_1 &gt; 44  right tail\n\n\nFind the critical values of the \\alpha significance level\n\n\nBoundary of the tail probabilities\n\n\nIdentify your rejection regions\n\n\nExact range of test statistics that will reject H_0\n\n\n\nAssuming H_0 is true"
   },
   {
     "objectID": "week4/slides.html#critical-values-and-p-values",
@@ -1197,8 +1190,8 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 13\nP-Value Approach - 5 Step Process\n\nHypotheses: \nH0: \\mu{} = \\mu_0                          H0: \\mu{} = \\mu_0   H0: \\mu{} = \\mu_0\n \nH1: \\mu{} \\ne{} \\mu_0                          H1: \\mu{} &lt; \\mu_0   H1: \\mu{} &gt; \\mu_0\n\nCalculate Test Statistic (Zcalc or tcalc)\np-value\nDecision Rule: Reject H0 if p-value &lt; \\alpha\nConclusion\nHypotheses: \nH0: \\pi{} = \\pi_0                          H0: \\pi{} = \\pi_0   H0: \\pi{} = \\pi_0\n \nH1: \\pi{} \\ne{} \\pi_0                          H1: \\pi{} &lt; \\pi_0   H1: \\pi{} &gt; \\pi_0\n\nCalculate Test Statistic (Zcalc)\np-value\nDecision Rule: Reject H 0 if p-value &lt; \\alpha\nConclusion 13\n\n\nVisual from source page 17."
   },
   {
-    "objectID": "week4/slides.html#section-1",
-    "href": "week4/slides.html#section-1",
+    "objectID": "week4/slides.html#section",
+    "href": "week4/slides.html#section",
     "title": "Testing business claims",
     "section": "",
     "text": "Watch me\nYou try"

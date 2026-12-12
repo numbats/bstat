@@ -982,27 +982,6 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 </div>
 </div></div>
 </section>
-<section id="section" class="slide level2">
-<h2></h2>
-<div class="columns">
-<div class="column">
-<center>
-If <span class="math inline">H_0</span> is actually <strong>true</strong>
-</center>
-<center style="color: firebrick;">
-<span class="math inline">\alpha</span> = 5% tolerance of a false alarm
-</center>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure>
-<p><img data-src="slides_files/figure-revealjs/tshirt-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. The shaded tails each contain 2.5 percent of the probability, and the centre contains 95 percent."></p>
-</figure>
-</div>
-</div>
-</div>
-</div></div>
-</section>
 <section id="rejection-regions-and-critical-values" class="slide level2">
 <h2>Rejection regions and critical values</h2>
 <p><strong>Which test statistics would lead us to reject <span class="math inline">H_0</span>?</strong></p>
@@ -1010,8 +989,24 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 <div class="column">
 <p>With our choosen <span class="math inline">\alpha</span>:</p>
 <ol type="1">
-<li>Find the range of test statistic values where</li>
+<li>Based on <span class="math inline">H_1</span>, allocate <span class="math inline">\alpha</span> probability</li>
 </ol>
+<ul>
+<li><span class="math inline">H_1 \neq 44</span> &nbsp;two tails</li>
+<li><span class="math inline">H_1 &lt; 44</span> &nbsp;left tail <span class="math inline">H_1 &gt; 44</span> &nbsp;right tail</li>
+</ul>
+<ol start="2" type="1">
+<li>Find the critical values of the <span class="math inline">\alpha</span> significance level</li>
+</ol>
+<ul>
+<li>Boundary of the tail probabilities</li>
+</ul>
+<ol start="3" type="1">
+<li>Identify your rejection regions</li>
+</ol>
+<ul>
+<li>Exact range of test statistics that will reject <span class="math inline">H_0</span></li>
+</ul>
 </div><div class="column">
 <center>
 Assuming <span class="math inline">H_0</span> is true
@@ -1234,7 +1229,7 @@ H1: \pi{} \ne{} \pi_0                          H1: \pi{} &lt; \pi_0   H1: \pi{} 
 <h1>Testing the population mean</h1>
 
 </section>
-<section id="section-1" class="slide level2">
+<section id="section" class="slide level2">
 <h2></h2>
 <ul>
 <li>Watch me</li>
