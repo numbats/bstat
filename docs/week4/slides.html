@@ -179,14 +179,78 @@
 <p>Click <strong>☰ (menu) &gt; Tools &gt; PDF export mode</strong>, then <strong>Ctrl/Cmd + P</strong> and choose <strong>Save as PDF</strong>.</p>
 </div>
 </section>
+<section id="our-team" class="slide level2">
+<h2>Our team</h2>
+<style>
+#our-team .team-pair {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+  text-align: center;
+}
+#our-team .team-person {
+  width: 46%;
+  font-size: 0.65em;
+}
+#our-team .team-person img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+  margin: 0 auto 0.4em;
+}
+#our-team h3 {
+  font-size: 0.85em;
+}
+</style>
+<!-- Original planning bullets:
+- Team member photos of SM and HC from team/
+- Include name between circle
+-->
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="thank-you-susama-and-hannah">Thank you Susama and Hannah 🎉</h3>
+<div class="team-pair">
+<div class="team-person">
+<p><img data-src="../team/SM.jpeg" alt="Susama Mahnaz"></p>
+<p><strong>Susama Mahnaz</strong></p>
+</div>
+<div class="team-person">
+<p><img data-src="../team/HC.jpeg" alt="Hannah Comiskey"></p>
+<p><strong>Hannah Comiskey</strong></p>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<h3 id="welcome-tina-and-javad">Welcome Tina and Javad! 👋</h3>
+<!-- Original planning bullets:
+- Team member photos of TJR and JVA from team/
+- Include name between circle
+-->
+<div class="team-pair">
+<div class="team-person">
+<p><img data-src="../team/TJR.jpg" alt="Tina Rashid Jafari"></p>
+<p><strong>Tina Rashid Jafari</strong></p>
+</div>
+<div class="team-person">
+<p><img data-src="../team/JVA.jpeg" alt="Javad Vahdat Atashgah"></p>
+<p><strong>Javad Vahdat Atashgah</strong></p>
+</div>
+</div>
+</div></div>
+<h3 id="consultations">Consultations</h3>
+<ul>
+<li>Lu will run 12-1 consultations</li>
+<li>Tina will run 4-5 consultations</li>
+</ul>
+</section>
 <section id="todays-roadmap" class="slide level2 scrollable" style="font-size: 0.75em;">
 <h2>Today’s roadmap</h2>
 <ul>
 <li>Assignment</li>
 <li>Recap
 <ul>
-<li>Sampling variability</li>
-<li>SE</li>
+<li>Sampling variability + SE</li>
 <li>t* for mean, unknown SD</li>
 <li>Z* for p, unknown pi</li>
 </ul></li>
@@ -222,10 +286,7 @@
 <ul>
 <li>Critical value approach</li>
 <li>P-value approach</li>
-</ul></li>
-<li>Does the difference actually matter?
-<ul>
-<li>Statistical vs practical significance</li>
+<li>Interpret results</li>
 </ul></li>
 <li>Testing the population mean
 <ul>
@@ -1252,6 +1313,9 @@ H_0:\mu=44\qquad\text{against}\qquad H_1:\mu\neq44
 #recap-hypothesis-testing-steps .mermaid svg {
   max-height: 440px;
 }
+#recap-hypothesis-testing-steps .mermaid .node > .label {
+  translate: -6px 0;
+}
 </style>
 <!-- Original planning bullets:
 - Mermaid diagram, horizontal
@@ -1279,9 +1343,9 @@ flowchart LR
   H["State&lt;br/&gt;H₀ and H₁"] --&gt; T["One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁"]
   T --&gt; A["Choose&lt;br/&gt;α"]
   A --&gt; S["Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;"]
-  S --&gt; C["&lt;div style='width:180px; padding:16px; box-sizing:border-box; text-align:center;'&gt;&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;/div&gt;"]
+  S --&gt; C["&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare &lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;"]
   S --&gt; P["&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α"]
-  C --&gt; I["&lt;div style='width:180px; padding:16px; box-sizing:border-box; text-align:center;'&gt;&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject&lt;br/&gt;H₀&lt;br/&gt;Conclude&lt;br/&gt;in context&lt;/div&gt;"]
+  C --&gt; I["&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject H₀&lt;br/&gt;Conclude&lt;br/&gt;in context"]
   P --&gt; I
   classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;
   class H,T,A,S,I neutral;
@@ -1438,72 +1502,14 @@ Reject H0 if p-value &lt; \alpha{}
 <p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
 <p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
 
-<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section></section>
-<section>
-<section id="type-i-and-ii-errors" class="title-slide slide level1 section-slide center">
-<h1>Type I and II errors</h1>
-
-</section>
-<section id="source-page-023" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=23">Workshop5_Hypothesis_Testing_II.pdf, page 23</a></em></p>
-<h3 id="errors-in-hypothesis-testing">Errors in Hypothesis Testing</h3>
-<ul>
-<li>Type I Error is directly related to the significance level: <span class="math display">
-Pr(Type I Error) = \alpha{}
-</span></li>
-<li>So, we can control the chance of this error by setting small <span class="math inline">\alpha</span></li>
-<li>Small <span class="math inline">\alpha</span> to we need more convincing evidence against H0 to reject it</li>
-<li>The smaller we make <span class="math inline">\alpha</span>, the bigger <span class="math inline">\beta</span> becomes. 23</li>
-</ul>
-
-<img data-src="figures/hypothesis-source/image32.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 23.</p></section>
-<section id="source-page-024" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=24">Workshop5_Hypothesis_Testing_II.pdf, page 24</a></em></p>
-<h3 id="type-i-and-ii-errors-1">Type I and II errors</h3>
-<p>Since the conclusions that we draw are based on sample data - using a decision rule, there is the chance of making two possible errors: Type I Error: Reject H0 when it’s actually true. Conclude guilty, when defendant is innocent. - The probability of a Type I error is denoted by <span class="math inline">\alpha</span>. - This value is also referred to as the “Level of Significance”. Type II Error: Do not reject H0 when it’s actually false. Conclude not guilty, when defendant is guilty. - The probability of making a Type II error is denoted by <span class="math inline">\beta</span>. - (1- <span class="math inline">\beta</span>) is referred to as the “Power of the Test”. NOTE: If we retain the null, we do not say it is true. We do not say we “accept” it; we simply do not reject it. 24</p>
-</section>
-<section id="source-page-025" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=25">Workshop5_Hypothesis_Testing_II.pdf, page 25</a></em></p>
-<h3 id="type-i-and-ii-errors-2">Type I and II errors</h3>
-<p>The smaller we make <span class="math inline">\alpha</span>, the bigger <span class="math inline">\beta</span> becomes. This inverse relationship must be considered when choosing the significance level <span class="math inline">\alpha</span>. (1-<span class="math inline">\beta</span>) is referred to as the “Power of the Test”. The true ‘state of the world’ Statistical Decision H0 TRUE H0 FALSE Type II error Do not reject H0 Correct decision <span class="math display">
-Pr(Type II error) = \beta{}
-</span> Type I error Reject H0 Correct decision <span class="math display">
-Pr(Type 1 error) = \alpha{}
-</span> 25</p>
-
-<img data-src="figures/hypothesis-source/image12.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 25.</p></section>
-<section id="source-page-026" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=26">Workshop5_Hypothesis_Testing_II.pdf, page 26</a></em></p>
-<h3 id="task-3-interpretation-of-type-i-and-ii-errors">Task 3: Interpretation of Type I and II errors</h3>
-<p>A recent newspaper article reported that, for 21 year old students, the mean amount spent per month on discretionary items (entertainment, dining out, etc) is at most $275. A researcher claims this is not the case. He surveyed a random sample of forty 21 year old students and obtained a mean of $283, with a standard deviation of $17.85. Formulate the hypotheses and interpret Type I and II errors in the context of the question. 26</p>
-</section>
-<section id="source-page-027" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=27">Workshop5_Hypothesis_Testing_II.pdf, page 27</a></em></p>
-<h3 id="task-3-interpretation-of-type-1-and-ii-errors">Task 3: Interpretation of Type 1 and II errors</h3>
-<p>Hypotheses: <span class="math display">
-H0: \mu{} = 275
-</span> <span class="math display">
-H1: \mu{} &gt; 275
-</span> Type I error: A Type 1 error is rejecting H0, when H0 is true. We find sufficient evidence the mean amount spent per month on discretionary items is higher than $275, when, in fact, it is not. Type II error: A Type II error is retaining H0, when H0 is false. We find insufficient evidence the mean amount spent per month on discretionary items is higher than $275 when, in fact, it is. 27</p>
-</section>
-<section id="source-page-028" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=28">Workshop5_Hypothesis_Testing_II.pdf, page 28</a></em></p>
-<h3 id="task-4-interpretation-of-type-i-and-ii-errors">Task 4: Interpretation of Type I and II errors</h3>
-<p>The Glendale Steel Company manufactures steel bars. If the production process is working properly, it turns out steel bars with mean length of at least 855mm with a standard deviation of 65mm (as determined from engineering specifications on the production equipment involved). Longer steel bars can be used or altered, but shorter bars must be scrapped. You select a sample of 25 bars and the mean length is 832mm. Assume that the length of steel bars is normally distributed. The production manager claims that the production equipment needs to be adjusted. Formulate the hypotheses and interpret Type I and II errors in the context of the question. 28</p>
-</section>
+<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
 <blockquote>
 <p>Hypothesis testing is not about proving something is true. It is about <strong>determining whether the available evidence is sufficiently inconsistent with an existing claim</strong>.</p>
 </blockquote>
 </section>
-<section id="thank-you-susama-and-hannah" class="slide level2">
+<section id="thank-you-susama-and-hannah-1" class="slide level2">
 <h2>Thank you Susama and Hannah 🎉</h2>
 <ul>
 <li>Team member photos of Susama and Hannah</li>

@@ -1001,11 +1001,18 @@
     "text": "Save these slides as a PDF\n\nPress E, then Ctrl/Cmd + P and choose Save as PDF.\nOR\nClick ☰ (menu) &gt; Tools &gt; PDF export mode, then Ctrl/Cmd + P and choose Save as PDF."
   },
   {
+    "objectID": "week4/slides.html#our-team",
+    "href": "week4/slides.html#our-team",
+    "title": "Testing business claims",
+    "section": "Our team",
+    "text": "Our team\n\n\n\n\nThank you Susama and Hannah 🎉\n\n\n\nSusama Mahnaz\n\n\n\nHannah Comiskey\n\n\n\nWelcome Tina and Javad! 👋\n\n\n\n\nTina Rashid Jafari\n\n\n\nJavad Vahdat Atashgah\n\n\n\nConsultations\n\nLu will run 12-1 consultations\nTina will run 4-5 consultations"
+  },
+  {
     "objectID": "week4/slides.html#todays-roadmap",
     "href": "week4/slides.html#todays-roadmap",
     "title": "Testing business claims",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\n\nMaking a decision\n\nCritical value approach\nP-value approach\n\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability + SE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\n\nMaking a decision\n\nCritical value approach\nP-value approach\nInterpret results\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
   },
   {
     "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
@@ -1166,7 +1173,7 @@
     "href": "week4/slides.html#recap-hypothesis-testing-steps",
     "title": "Testing business claims",
     "section": "Recap hypothesis testing steps",
-    "text": "Recap hypothesis testing steps\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"22px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": true, \"padding\": 25, \"nodeSpacing\": 25, \"rankSpacing\": 35}}}%%\nflowchart LR\n  H[\"State&lt;br/&gt;H₀ and H₁\"] --&gt; T[\"One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁\"]\n  T --&gt; A[\"Choose&lt;br/&gt;α\"]\n  A --&gt; S[\"Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;\"]\n  S --&gt; C[\"&lt;div style='width:180px; padding:16px; box-sizing:border-box; text-align:center;'&gt;&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;/div&gt;\"]\n  S --&gt; P[\"&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α\"]\n  C --&gt; I[\"&lt;div style='width:180px; padding:16px; box-sizing:border-box; text-align:center;'&gt;&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject&lt;br/&gt;H₀&lt;br/&gt;Conclude&lt;br/&gt;in context&lt;/div&gt;\"]\n  P --&gt; I\n  classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;\n  class H,T,A,S,I neutral;\n  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222\n  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222\n\n\n\n\n\n\n\nBoth approaches give the same decision for the same test and significance level."
+    "text": "Recap hypothesis testing steps\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"22px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": true, \"padding\": 25, \"nodeSpacing\": 25, \"rankSpacing\": 35}}}%%\nflowchart LR\n  H[\"State&lt;br/&gt;H₀ and H₁\"] --&gt; T[\"One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁\"]\n  T --&gt; A[\"Choose&lt;br/&gt;α\"]\n  A --&gt; S[\"Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;\"]\n  S --&gt; C[\"&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare &lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;\"]\n  S --&gt; P[\"&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α\"]\n  C --&gt; I[\"&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject H₀&lt;br/&gt;Conclude&lt;br/&gt;in context\"]\n  P --&gt; I\n  classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;\n  class H,T,A,S,I neutral;\n  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222\n  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222\n\n\n\n\n\n\n\nBoth approaches give the same decision for the same test and significance level."
   },
   {
     "objectID": "week4/slides.html#section",
@@ -1260,48 +1267,6 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 22\nTask 2: Online Transaction Success Rate\n\nInterpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22\n\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
   },
   {
-    "objectID": "week4/slides.html#source-page-023",
-    "href": "week4/slides.html#source-page-023",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 23\nErrors in Hypothesis Testing\n\nType I Error is directly related to the significance level: \nPr(Type I Error) = \\alpha{}\n\nSo, we can control the chance of this error by setting small \\alpha\nSmall \\alpha to we need more convincing evidence against H0 to reject it\nThe smaller we make \\alpha, the bigger \\beta becomes. 23\n\n\nVisual from source page 23."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-024",
-    "href": "week4/slides.html#source-page-024",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 24\nType I and II errors\nSince the conclusions that we draw are based on sample data - using a decision rule, there is the chance of making two possible errors: Type I Error: Reject H0 when it’s actually true. Conclude guilty, when defendant is innocent. - The probability of a Type I error is denoted by \\alpha. - This value is also referred to as the “Level of Significance”. Type II Error: Do not reject H0 when it’s actually false. Conclude not guilty, when defendant is guilty. - The probability of making a Type II error is denoted by \\beta. - (1- \\beta) is referred to as the “Power of the Test”. NOTE: If we retain the null, we do not say it is true. We do not say we “accept” it; we simply do not reject it. 24"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-025",
-    "href": "week4/slides.html#source-page-025",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 25\nType I and II errors\nThe smaller we make \\alpha, the bigger \\beta becomes. This inverse relationship must be considered when choosing the significance level \\alpha. (1-\\beta) is referred to as the “Power of the Test”. The true ‘state of the world’ Statistical Decision H0 TRUE H0 FALSE Type II error Do not reject H0 Correct decision \nPr(Type II error) = \\beta{}\n Type I error Reject H0 Correct decision \nPr(Type 1 error) = \\alpha{}\n 25\n\nVisual from source page 25."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-026",
-    "href": "week4/slides.html#source-page-026",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 26\nTask 3: Interpretation of Type I and II errors\nA recent newspaper article reported that, for 21 year old students, the mean amount spent per month on discretionary items (entertainment, dining out, etc) is at most $275. A researcher claims this is not the case. He surveyed a random sample of forty 21 year old students and obtained a mean of $283, with a standard deviation of $17.85. Formulate the hypotheses and interpret Type I and II errors in the context of the question. 26"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-027",
-    "href": "week4/slides.html#source-page-027",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 27\nTask 3: Interpretation of Type 1 and II errors\nHypotheses: \nH0: \\mu{} = 275\n \nH1: \\mu{} &gt; 275\n Type I error: A Type 1 error is rejecting H0, when H0 is true. We find sufficient evidence the mean amount spent per month on discretionary items is higher than $275, when, in fact, it is not. Type II error: A Type II error is retaining H0, when H0 is false. We find insufficient evidence the mean amount spent per month on discretionary items is higher than $275 when, in fact, it is. 27"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-028",
-    "href": "week4/slides.html#source-page-028",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 28\nTask 4: Interpretation of Type I and II errors\nThe Glendale Steel Company manufactures steel bars. If the production process is working properly, it turns out steel bars with mean length of at least 855mm with a standard deviation of 65mm (as determined from engineering specifications on the production equipment involved). Longer steel bars can be used or altered, but shorter bars must be scrapped. You select a sample of 25 bars and the mean length is 832mm. Assume that the length of steel bars is normally distributed. The production manager claims that the production equipment needs to be adjusted. Formulate the hypotheses and interpret Type I and II errors in the context of the question. 28"
-  },
-  {
     "objectID": "week4/slides.html#summary",
     "href": "week4/slides.html#summary",
     "title": "Testing business claims",
@@ -1309,8 +1274,8 @@
     "text": "Summary\n\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim."
   },
   {
-    "objectID": "week4/slides.html#thank-you-susama-and-hannah",
-    "href": "week4/slides.html#thank-you-susama-and-hannah",
+    "objectID": "week4/slides.html#thank-you-susama-and-hannah-1",
+    "href": "week4/slides.html#thank-you-susama-and-hannah-1",
     "title": "Testing business claims",
     "section": "Thank you Susama and Hannah 🎉",
     "text": "Thank you Susama and Hannah 🎉\n\nTeam member photos of Susama and Hannah\nLu will run 12-1 consultations\nTina will run 4-5 consultations\nFrom Jan we will have Javad"
