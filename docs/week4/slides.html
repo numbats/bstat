@@ -997,7 +997,7 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 <li><span class="math inline">H_1 &lt; 44</span> &nbsp;&nbsp; left tail</li>
 <li><span class="math inline">H_1 &gt; 44</span> &nbsp;&nbsp; right tail</li>
 </ul></li>
-<li>Find the critical value(s) of the <span class="math inline">\alpha</span> significance level
+<li>Find the critical value <span class="math inline">t*</span> of the <span class="math inline">\alpha</span> significance level
 <ul>
 <li><code>=T.INV(alpha,n-1)</code> &nbsp;&nbsp; left tail</li>
 <li><code>=T.INV(1-alpha,n-1)</code> &nbsp;&nbsp; right tail</li>
@@ -1030,10 +1030,13 @@ Assuming <span class="math inline">H_0</span> is true
 <h2>Making a decision with critical values</h2>
 <div class="columns">
 <div class="column" style="width:36%;">
-<p>Our hypothesis test:</p>
-<p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.</p>
-<p><strong>Our Sample C of 10 shirts</strong></p>
+<p><strong>Our hypothesis test:</strong></p>
+<p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
+<br>
+</p>
+<p><strong>Our Sample C</strong></p>
 <ul>
+<li><span class="math inline">n =</span> 10 shirts</li>
 <li>Mean shoulder width <span class="math inline">\bar{x}=40.5</span> cm</li>
 <li>Sample SD <span class="math inline">s = 0.8968</span> cm</li>
 <li><span class="math inline">\widehat{SE} = s/\sqrt{10} = 0.2836</span> cm</li>
@@ -1049,12 +1052,14 @@ Assuming <span class="math inline">H_0</span> is true
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/tshirt-critical-value-decision-1.png" style="width:100.0%" alt="The t distribution with nine degrees of freedom. Pink rejection tails begin at minus and plus 2.262. A thick blue line marks the observed t statistic at minus 12.34, within the left rejection region."></p>
+<p><img data-src="slides_files/figure-revealjs/tshirt-critical-value-decision-1.png" style="width:100.0%" alt="The t distribution with nine degrees of freedom. Red bands mark the rejection regions beyond minus and plus 2.262, and a green band marks the middle region labelled Fail to reject H0. A thick blue line marks the observed t statistic at minus 12.34 in the left rejection region."></p>
 </figure>
 </div>
 </div>
 </div>
 <center>
+<span class="math inline">t^* =</span> <code>T.INV(0.05, 9)</code> <span class="math inline">= -2.262</span><br>
+<br>
 <span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.
 </center>
 </div></div>
