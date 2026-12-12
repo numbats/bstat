@@ -906,9 +906,9 @@ H_1 &amp;: \mu&gt;44\\
 <h2>Where do we draw the line?</h2>
 <p><strong>But how do we decide if our evidence is unusual enough to challenge the manufacturer?</strong></p>
 
-<img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></section>
-<section id="significance-threshold" class="slide level2 smaller">
-<h2>Significance threshold</h2>
+<img data-src="slides_files/figure-revealjs/tshirt-threshold-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="An unshaded t distribution with nine degrees of freedom. Two black dashed lines separate the centre, labelled Not unusual enough, from the tails, labelled Too unusual? The horizontal axis is titled Possible test statistics."></section>
+<section id="significance-level" class="slide level2 smaller">
+<h2>Significance level</h2>
 <blockquote>
 <p>In hypothesis testing, <strong><span class="math inline">\alpha</span></strong> is the probability we <strong>incorrectly rejecting the null hypothesis</strong> when it is actually <em>true</em></p>
 </blockquote>
@@ -918,13 +918,13 @@ H_1 &amp;: \mu&gt;44\\
 If <span class="math inline">H_0</span> is actually <strong>true</strong>
 </center>
 <center style="color: firebrick;">
-5% tolerance of a false alarm
+<span class="math inline">\alpha</span> = 5% tolerance of a false alarm
 </center>
 <div class="cell">
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/tshirt-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. A green band labels the middle 95 percent Fail to reject H0, and pink bands label the tails Reject H0."></p>
+<p><img data-src="slides_files/figure-revealjs/tshirt-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Dashed lines at minus 2.262 and plus 2.262 mark the two 2.5 percent rejection tails. The shaded tails each contain 2.5 percent of the probability, and the centre contains 95 percent."></p>
 </figure>
 </div>
 </div>
@@ -955,10 +955,13 @@ If <span class="math inline">H_0</span> is actually <strong>true</strong>
 </section>
 <section id="critical-values-and-rejection-regions" class="slide level2">
 <h2>Critical values and rejection regions</h2>
-<p><strong>Which test statistics would lead us to reject (<span class="math inline">H_0</span>)?</strong></p>
+<p><strong>Which test statistics would lead us to reject <span class="math inline">H_0</span>?</strong></p>
 <div class="columns">
 <div class="column">
-<p>Depending on your <span class="math inline">\alpha</span></p>
+<p>With our choosen <span class="math inline">\alpha</span>:</p>
+<ol type="1">
+<li>Find the boundary of where</li>
+</ol>
 </div><div class="column">
 <center>
 Assuming <span class="math inline">H_0</span> is true

@@ -1120,18 +1120,18 @@
     "text": "Where do we draw the line?\nBut how do we decide if our evidence is unusual enough to challenge the manufacturer?"
   },
   {
-    "objectID": "week4/slides.html#significance-threshold",
-    "href": "week4/slides.html#significance-threshold",
+    "objectID": "week4/slides.html#significance-level",
+    "href": "week4/slides.html#significance-level",
     "title": "Testing business claims",
-    "section": "Significance threshold",
-    "text": "Significance threshold\n\nIn hypothesis testing, \\alpha is the probability we incorrectly rejecting the null hypothesis when it is actually true\n\n\n\n\nIf H_0 is actually true\n\n\n5% tolerance of a false alarm\n\n\n\n\n\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\nWe choose \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\n\nSampling variability can produce unusually extreme test statistics, even when H_0 is true.\nE.g. Type I error is when we falsely challenge the manufacturer when the shirts are actually correctly sized."
+    "section": "Significance level",
+    "text": "Significance level\n\nIn hypothesis testing, \\alpha is the probability we incorrectly rejecting the null hypothesis when it is actually true\n\n\n\n\nIf H_0 is actually true\n\n\n\\alpha = 5% tolerance of a false alarm\n\n\n\n\n\n\n\n\n\n\n\nHow much risk of making a Type I error are we willing to tolerate?\nThis risk is our significance level, \\alpha.\n\nWe choose \\alpha = 0.05, accepting a 5% risk of incorrectly rejecting a true H_0.\n\n\n\n\n\n\n\nRecall: Type I error\n\n\n\nSampling variability can produce unusually extreme test statistics, even when H_0 is true.\nE.g. Type I error is when we falsely challenge the manufacturer when the shirts are actually correctly sized."
   },
   {
     "objectID": "week4/slides.html#critical-values-and-rejection-regions",
     "href": "week4/slides.html#critical-values-and-rejection-regions",
     "title": "Testing business claims",
     "section": "Critical values and rejection regions",
-    "text": "Critical values and rejection regions\nWhich test statistics would lead us to reject (H_0)?\n\n\nDepending on your \\alpha\n\n\nAssuming H_0 is true"
+    "text": "Critical values and rejection regions\nWhich test statistics would lead us to reject H_0?\n\n\nWith our choosen \\alpha:\n\nFind the boundary of where\n\n\n\nAssuming H_0 is true"
   },
   {
     "objectID": "week4/slides.html#critical-values-and-p-values",
