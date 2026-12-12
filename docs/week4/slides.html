@@ -579,20 +579,20 @@ The manufacturer claims that:</p>
 <h1>Establish competing business claims</h1>
 
 </section>
-<section id="null-benchmark-and-alternative-suspicion" class="slide level2 smaller">
+<section id="null-benchmark-and-alternative-suspicion" class="slide level2 smaller claims-slide">
 <h2>Null benchmark and alternative suspicion</h2>
 <style>
-#null-benchmark-and-alternative-suspicion .claim-image {
+.claims-slide .claim-image {
   display: block;
   width: 170px;
   height: 170px;
   object-fit: cover;
   margin: 0.25em auto;
 }
-#null-benchmark-and-alternative-suspicion .columns p {
+.claims-slide .columns p {
   margin: 0.3em 0;
 }
-#null-benchmark-and-alternative-suspicion .math.display {
+.claims-slide .math.display {
   margin: 0.3em 0;
 }
 </style>
@@ -1397,10 +1397,7 @@ flowchart LR
 </section>
 <section id="proportions-in-hypothesis-testing" class="slide level2">
 <h2>Proportions in hypothesis testing</h2>
-</section>
-<section id="customer-to-business-owner-1" class="slide level2 smaller">
-<h2>Customer to business owner</h2>
-<p>Imagine you are launching your own clothing brand.<br>
+<p>Remember that you are launching your own clothing brand.<br>
 You have outsourced the manufacturing of <strong>10,000</strong> medium-sized T-shirts.</p>
 <div class="columns">
 <div class="column">
@@ -1408,7 +1405,7 @@ You have outsourced the manufacturing of <strong>10,000</strong> medium-sized T-
 <br>
 The manufacturer claims that:</p>
 <ul>
-<li>The average shoulder width is <strong>44 cm</strong>.</li>
+<li>~The average shoulder width is 44 cm.~</li>
 <li>Only <strong>5%</strong> of T-shirts are defective 👈</li>
 </ul>
 </div><div class="column">
@@ -1419,46 +1416,50 @@ The manufacturer claims that:</p>
 </div>
 </div></div>
 <div class="fragment">
-<p>We cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡<br>
+<p>We now have learned to use <strong>sample evidence</strong> to evaluate the manufacturer’s claim for means, let’s do it for <em>proportions</em>! 💡<br>
 </p>
 </div>
 </section>
-<section id="null-benchmark-and-alternative-suspicion-1" class="slide level2 smaller">
+<section id="null-benchmark-and-alternative-suspicion-1" class="slide level2 smaller claims-slide">
 <h2>Null benchmark and alternative suspicion</h2>
-<blockquote>
-<p>A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data</p>
-</blockquote>
-<p><strong>1. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
+<p><strong>2. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
 <div class="columns" style="font-size: 0.75em;">
 <div class="column fragment">
-<p><strong>Manufacturer’s claim</strong>: The average shoulder width is <strong>44 cm</strong>.</p>
+<p><strong>Manufacturer’s claim</strong>: The defective proportion is <strong>0.05</strong>.</p>
 <p><span class="math display">
 \begin{aligned}
-H_0:\mu&amp;=44\\
+H_0:\pi&amp;=0.05\\
 \end{aligned}
 </span></p>
-<p><img data-src="https://i.cbc.ca/ais/1.3279853,1532811538000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C41%2C832%2C468%29%3B"></p>
+<p><img class="claim-image" src="figures/hypothesis-claims/manufacturers-claim.jpg" alt="A person gesturing approval, illustrating the manufacturer's claim." style="object-position: right center;"></p>
 </div><div class="column fragment">
-<p><strong>Our suspicion</strong>: The average shoulder width is <strong>NOT 44 cm</strong>. <span class="math display">
+<p><strong>Our suspicion</strong>: The defective proportion is <strong>larger</strong> than <strong>0.05</strong>. <span class="math display">
 \begin{aligned}
-H_1:\mu&amp;\neq44
+H_1:\pi&amp;&gt;0.05\\
 \end{aligned}
 </span></p>
-<p><img data-src="https://i.imgflip.com/4hoa4t.jpg"></p>
+<p><img class="claim-image" src="figures/hypothesis-claims/alternative-suspicion.jpg" alt="A person gesturing rejection, illustrating the alternative suspicion."></p>
 </div></div>
-<div class="callout callout-tip callout-titled callout-style-default">
+<div style="font-size: 0.9em; line-height: 1.2;">
+<div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Tip</strong></p>
+<p><strong>Recall</strong></p>
 </div>
 <div class="callout-content">
 <ul>
-<li><strong>Null hypothesis <span class="math inline">H_0</span></strong>: The default assumption. The <strong>benchmark</strong>, stating that there is no effect, no difference, or no relationship in the population</li>
-<li><strong>Alternative hypothesis <span class="math inline">H_1</span></strong>: The claim that contradicts the null hypothesis, our <strong>suspicion</strong>, proposing that an effect, difference, or relationship does exist.</li>
+<li>The population proportion is represented by <span class="math inline">\pi</span></li>
+<li>The sample proportion is represented by <span class="math inline">\hat p</span></li>
+<li>In hypothesis testing, we make and test claims on the <strong>population parameters</strong></li>
 </ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 <section id="section" class="slide level2">
 <h2></h2>
 <ul>
@@ -1528,7 +1529,8 @@ Reject H0 if p-value &lt; \alpha{}
 <p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
 <p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
 
-<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section>
+<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section></section>
+<section>
 <section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
 <h1>Testing the population mean</h1>
 
@@ -1624,11 +1626,6 @@ Reject H0 if p-value &lt; \alpha{}
 </div>
 
 
-</section>
-
-</div>
-</div>
-</div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
