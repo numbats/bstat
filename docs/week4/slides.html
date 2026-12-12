@@ -1175,17 +1175,76 @@ Both areas are too small to see!</p>
 Sample C provides evidence that the mean shoulder width differs from 44 cm.</p>
 </div></div>
 </section>
-<section id="interpreting-our-results" class="slide level2">
+<section id="interpreting-our-results" class="slide level2 smaller">
 <h2>Interpreting our results</h2>
-<p>Our hypothesis test: [ H_0:H_1: ]</p>
-<p>At the 5% significance level: Critical value approach P-value approach What do we compare? Standardised distances Probabilities Reject (H_0) when… (t_{}) falls within a rejection region () Fail to reject (H_0) when… (t_{}) falls outside the rejection regions (&gt;)</p>
-<p>Interpreting our decision Decision Interpretation Reject (H_0) There is sufficient statistical evidence that the population mean shoulder width differs from 44 cm. Fail to reject (H_0) There is insufficient statistical evidence that the population mean shoulder width differs from 44 cm.</p>
-<h3 id="interpreting-the-p-value">Interpreting the p-value</h3>
-<p>P-value should be interpreted as the level of “evidence” in favour of the null hypothesis, when compared against the ALTERNATIVE hypothesis. A small p-value: Indicates little evidence in support of the H0; we have reason to reject H0 in favour of H1 A large p-value: Indicates considerable evidence in support of the H0; we do not have reason to reject H0 in favour of H1. Advantage: An advantage of p-values is that we can perform hypothesis tests at all significance levels without finding a new critical value. 10</p>
-</section>
-<section id="mechanics-of-hypothesis-testing-p-value" class="slide level2">
-<h2>Mechanics of Hypothesis Testing: p-value</h2>
-<p>Judging whether or not the test statistic is outstandingly “far from zero” in the direction of the alternative. It is the probability of getting the test statistic assuming that H0 is true. p-value = P(Test statistic |H0 is true) If the p-value is small, then the test statistic is far from zero. (In the direction of the alternative hypothesis.) A smaller p-value means that there is stronger evidence in favor of the alternative hypothesis. 9</p>
+<p><strong>Our hypothesis test:</strong> <span class="math display">
+H_0:\mu=44\qquad\text{against}\qquad H_1:\mu\neq44
+</span></p>
+<p><strong>At <span class="math inline">\alpha = 5\%</span> significance level:</strong></p>
+<!-- Original planning bullet:
+- Place content below in a 3 x 3 table
+-->
+<div style="font-size: 0.78em; line-height: 1.15;">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Critical value approach</th>
+<th style="text-align: left;">P-value approach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>What do we compare?</strong></td>
+<td style="text-align: left;">Standardised distances</td>
+<td style="text-align: left;">Probabilities</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Reject <span class="math inline">H_0</span> when…</strong></td>
+<td style="text-align: left;"><span class="math inline">t_{\mathrm{obs}}</span> falls within a rejection region</td>
+<td style="text-align: left;"><span class="math inline">\text{p-value}\leq\alpha</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Fail to reject <span class="math inline">H_0</span> when…</strong></td>
+<td style="text-align: left;"><span class="math inline">t_{\mathrm{obs}}</span> falls outside the rejection regions</td>
+<td style="text-align: left;"><span class="math inline">\text{p-value}&gt;\alpha</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Interpreting our decision</strong></p>
+<!-- Original planning bullet:
+- Place content below in a 2 x 2 table
+-->
+<div style="font-size: 0.78em; line-height: 1.15;">
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Decision</th>
+<th style="text-align: left;">Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Reject <span class="math inline">H_0</span></strong></td>
+<td style="text-align: left;">There is <strong>sufficient</strong> statistical evidence that the population mean shoulder width differs from 44 cm.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Fail to reject <span class="math inline">H_0</span></strong></td>
+<td style="text-align: left;">There is <strong>insufficient</strong> statistical evidence that the population mean shoulder width differs from 44 cm.</td>
+</tr>
+</tbody>
+</table>
+</div>
 </section>
 <section id="recap-hypothesis-testing-steps" class="slide level2">
 <h2>Recap hypothesis testing steps</h2>
@@ -1220,9 +1279,9 @@ flowchart LR
   H["State&lt;br/&gt;H₀ and H₁"] --&gt; T["One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁"]
   T --&gt; A["Choose&lt;br/&gt;α"]
   A --&gt; S["Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;"]
-  S --&gt; C["&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare &lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;"]
+  S --&gt; C["&lt;div style='width:180px; padding:16px; box-sizing:border-box; text-align:center;'&gt;&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;/div&gt;"]
   S --&gt; P["&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α"]
-  C --&gt; I["&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject H₀&lt;br/&gt;Conclude&lt;br/&gt;in context"]
+  C --&gt; I["&lt;div style='width:180px; padding:16px; box-sizing:border-box; text-align:center;'&gt;&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject&lt;br/&gt;H₀&lt;br/&gt;Conclude&lt;br/&gt;in context&lt;/div&gt;"]
   P --&gt; I
   classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;
   class H,T,A,S,I neutral;
