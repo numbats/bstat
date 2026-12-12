@@ -1131,21 +1131,21 @@
     "href": "week4/slides.html#rejection-regions-and-critical-values",
     "title": "Testing business claims",
     "section": "Rejection regions and critical values",
-    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\nH_1 \\neq 44    two tails\nH_1 &lt; 44    left tail\nH_1 &gt; 44    right tail\n\nFind the critical value t* of the \\alpha significance level\n\n=T.INV(alpha,n-1)    left tail\n=T.INV(1-alpha,n-1)    right tail\n\nIdentify your rejection regions\n\n\n\n\nAssuming H_0 is true\n\n\n\n\n\n\n\n\n\n\nNow we have defined where we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲"
+    "text": "Rejection regions and critical values\nWhich test statistics would lead us to reject H_0?\n\n\n\nWith our choosen \\alpha:\n\nBased on H_1, allocate \\alpha probability\n\nH_1 \\neq 44    two tails \\alpha/2\nH_1 &lt; 44    left tail\nH_1 &gt; 44    right tail\n\nFind the critical value t* of the \\alpha significance level\n\n=T.INV(alpha/2,n-1)    two tails, left tail\n=T.INV(alpha,n-1)    left tail\n=T.INV(1-alpha,n-1)    right tail\n\n\n\n\n\nAssuming H_0 is true\n\n\n\n\n\n\n\n\n\n\nNow we have defined where we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲"
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-critical-values",
     "href": "week4/slides.html#making-a-decision-with-critical-values",
     "title": "Testing business claims",
     "section": "Making a decision with critical values",
-    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\nOur Sample C\n\nn = 10 shirts\nMean shoulder width \\bar{x}=40.5 cm\nSample SD s = 0.8968 cm\n\\widehat{SE} = s/\\sqrt{10} = 0.2836 cm\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\nt^* = T.INV(0.05, 9) = -2.262\n\n-12.34 &lt; -2.262, so reject H_0."
+    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\nOur Sample C\n\nn = 10 shirts\nMean shoulder width \\bar{x}=40.5 cm\n\\widehat{SE}  = 0.2836 cm\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\nt^* = T.INV(0.05/2, 9) = -2.262\n\n-12.34 &lt; -2.262, so reject H_0."
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-a-p-value",
     "href": "week4/slides.html#making-a-decision-with-a-p-value",
     "title": "Testing business claims",
     "section": "Making a decision with a p-value",
-    "text": "Making a decision with a p-value\n\n\nIs the p-value less than or equal to \\alpha?\nUnder H_0\\colon \\mu=44, add the probabilities in both tails beyond \\pm|t_{\\mathrm{obs}}|.\n\n\\begin{aligned}\np &= 2P(T_9\\le -|t_{\\mathrm{obs}}|)\\\\\n  &\\approx 6.06\\times10^{-7}\n\\end{aligned}\n\np &lt; 0.05, so reject H_0. The data provide evidence that the mean shoulder width differs from 44 cm.\n\n\n\n\n\n\n\n\n\n\n\nThe p-value is the total area beyond the two blue markers. Both areas are too small to see at this scale."
+    "text": "Making a decision with a p-value\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n\nDetermine t^*\nCalculate cumulative probability for tail(s)\n\n\np\n= T.DIST(-12.34, 9, TRUE) \\times 2\n= 6.07 \\times 10^{-7}\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\np &lt; 0.05, so reject H_0.\n\nSample C provides evidence that the mean shoulder width differs from 44 cm."
   },
   {
     "objectID": "week4/slides.html#recap-hypothesis-testing-steps",

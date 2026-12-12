@@ -993,16 +993,16 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 <ol type="1">
 <li>Based on <span class="math inline">H_1</span>, allocate <span class="math inline">\alpha</span> probability
 <ul>
-<li><span class="math inline">H_1 \neq 44</span> &nbsp;&nbsp; two tails</li>
+<li><span class="math inline">H_1 \neq 44</span> &nbsp;&nbsp; two tails <span class="math inline">\alpha/2</span></li>
 <li><span class="math inline">H_1 &lt; 44</span> &nbsp;&nbsp; left tail</li>
 <li><span class="math inline">H_1 &gt; 44</span> &nbsp;&nbsp; right tail</li>
 </ul></li>
 <li>Find the critical value <span class="math inline">t*</span> of the <span class="math inline">\alpha</span> significance level
 <ul>
+<li><code>=T.INV(alpha/2,n-1)</code> &nbsp;&nbsp; two tails, left tail</li>
 <li><code>=T.INV(alpha,n-1)</code> &nbsp;&nbsp; left tail</li>
 <li><code>=T.INV(1-alpha,n-1)</code> &nbsp;&nbsp; right tail</li>
 </ul></li>
-<li>Identify your rejection regions</li>
 </ol>
 </div>
 </div><div class="column" style="width:58%;">
@@ -1038,8 +1038,7 @@ Assuming <span class="math inline">H_0</span> is true
 <ul>
 <li><span class="math inline">n =</span> 10 shirts</li>
 <li>Mean shoulder width <span class="math inline">\bar{x}=40.5</span> cm</li>
-<li>Sample SD <span class="math inline">s = 0.8968</span> cm</li>
-<li><span class="math inline">\widehat{SE} = s/\sqrt{10} = 0.2836</span> cm</li>
+<li><span class="math inline">\widehat{SE}  = 0.2836</span> cm</li>
 <li><span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></li>
 </ul>
 </div><div class="column" style="width:64%;">
@@ -1058,7 +1057,7 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 <center>
-<span class="math inline">t^* =</span> <code>T.INV(0.05, 9)</code> <span class="math inline">= -2.262</span><br>
+<span class="math inline">t^* =</span> <code>T.INV(0.05/2, 9)</code> <span class="math inline">= -2.262</span><br>
 <br>
 <span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.
 </center>
@@ -1068,21 +1067,29 @@ Assuming <span class="math inline">H_0</span> is true
 <h2>Making a decision with a p-value</h2>
 <div class="columns">
 <div class="column" style="width:36%;">
-<p><strong>Is the p-value less than or equal to <span class="math inline">\alpha</span>?</strong></p>
-<p>Under <span class="math inline">H_0\colon \mu=44</span>, add the probabilities in both tails beyond <span class="math inline">\pm|t_{\mathrm{obs}}|</span>.</p>
-<p><span class="math display">
-\begin{aligned}
-p &amp;= 2P(T_9\le -|t_{\mathrm{obs}}|)\\
-  &amp;\approx 6.06\times10^{-7}
-\end{aligned}
-</span></p>
-<p><span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>. The data provide evidence that the mean shoulder width differs from 44 cm.</p>
+<p><strong>Our hypothesis test:</strong></p>
+<p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
+<br>
+</p>
+<ol type="1">
+<li>Determine <span class="math inline">t^*</span></li>
+<li>Calculate cumulative probability for tail(s)</li>
+</ol>
+<div style="display: grid; grid-template-columns: max-content 1fr; column-gap: 0.3em; font-size: 0.9em;">
+<p><span class="math inline">p</span></p>
+<p><span class="math inline">=</span> <code>T.DIST(-12.34, 9, TRUE)</code> <span class="math inline">\times 2</span><br>
+<span class="math inline">= 6.07 \times 10^{-7}</span></p>
+</div>
 </div><div class="column" style="width:64%;">
-<!--
+<p><strong>Is the p-value less than or equal to <span class="math inline">\alpha</span>?</strong> <!--
 - Density plot with t df = 9 and alpha = 0.05
 - shade alpha two tails, slightly transparent
 - Overlay our observed pvalue on top
--->
+--></p>
+<div style="font-size: 0.8em;">
+<p>The p-value is the total area beyond the two blue markers.<br>
+Both areas are too small to see!</p>
+</div>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1092,7 +1099,11 @@ p &amp;= 2P(T_9\le -|t_{\mathrm{obs}}|)\\
 </div>
 </div>
 </div>
-<p>The p-value is the total area beyond the two blue markers. Both areas are too small to see at this scale.</p>
+<center>
+<span class="math inline">p &lt; 0.05</span>, so <strong>reject <span class="math inline">H_0</span></strong>.<br>
+<br>
+Sample C provides evidence that the mean shoulder width differs from 44 cm.
+</center>
 </div></div>
 </section>
 <section id="recap-hypothesis-testing-steps" class="slide level2">
