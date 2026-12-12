@@ -204,8 +204,6 @@
 </ul></li>
 <li>Anatomy of a hypothesis test
 <ul>
-<li>Observed effect size</li>
-<li>Standard error</li>
 <li>Test statistic</li>
 </ul></li>
 <li>How unusual is our evidence?
@@ -742,7 +740,7 @@ Reality (unknown to us)
 <section id="test-statistic-what-evidence-do-we-have-1" class="slide level2 smaller">
 <h2>Test statistic: What evidence do we have?</h2>
 <p>The manufacturer claims <span class="math inline">\mu = 44</span> cm.<br>
-Sample C has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} \approx 0.2836</span> cm.</p>
+Sample C has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} = 0.2836</span> cm.</p>
 <p><span class="math display">
 t=\frac{40.5-44}{0.2836} \approx -12.34
 </span></p>
@@ -1032,15 +1030,15 @@ Assuming <span class="math inline">H_0</span> is true
 <div class="column" style="width:36%;">
 <p><strong>Our hypothesis test:</strong></p>
 <p><span class="math inline">H_0\colon \mu=44</span> against <span class="math inline">H_1\colon \mu\neq44</span> at <span class="math inline">\alpha=0.05</span>.<br>
-<br>
 </p>
-<p><strong>Our Sample C</strong></p>
-<ul>
-<li><span class="math inline">n =</span> 10 shirts</li>
-<li>Mean shoulder width <span class="math inline">\bar{x}=40.5</span> cm</li>
-<li><span class="math inline">\widehat{SE}  = 0.2836</span> cm</li>
-<li><span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></li>
-</ul>
+<p><strong>Sample C</strong> has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} = 0.2836</span> cm.</p>
+<ol type="1">
+<li><p>Calculate test statistic<br>
+<span class="math inline">t_{\mathrm{obs}} = (40.5-44)/0.2836 = -12.34</span></p></li>
+<li><p>Calculate <span class="math inline">t^*</span><br>
+<span class="math inline">t^* =</span> <code>T.INV(0.05/2, 9)</code> <span class="math inline">= -2.262</span><br>
+</p></li>
+</ol>
 </div><div class="column" style="width:64%;">
 <p><strong>Does the observed test statistic fall in a rejection region?</strong></p>
 <!--
@@ -1057,9 +1055,9 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 <center>
-<span class="math inline">t^* =</span> <code>T.INV(0.05/2, 9)</code> <span class="math inline">= -2.262</span><br>
-<br>
-<span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.
+<ol start="3" type="1">
+<li>Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span>&nbsp; <span class="math inline">-12.34 &lt; -2.262</span>, so <strong>reject <span class="math inline">H_0</span></strong>.</li>
+</ol>
 </center>
 </div></div>
 </section>
@@ -1072,7 +1070,7 @@ Assuming <span class="math inline">H_0</span> is true
 <br>
 </p>
 <ol type="1">
-<li>Determine <span class="math inline">t^*</span></li>
+<li>Determine <span class="math inline">t_{\text{obs}}</span></li>
 <li>Calculate cumulative probability for tail(s)</li>
 </ol>
 <div style="display: grid; grid-template-columns: max-content 1fr; column-gap: 0.3em; font-size: 0.9em;">

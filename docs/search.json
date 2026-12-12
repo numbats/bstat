@@ -1005,7 +1005,7 @@
     "href": "week4/slides.html#todays-roadmap",
     "title": "Testing business claims",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nObserved effect size\nStandard error\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\n\nMaking a decision\n\nCritical value approach\nP-value approach\n\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nAssignment\nRecap\n\nSampling variability\nSE\nt* for mean, unknown SD\nZ* for p, unknown pi\n\nDoes this T-shirt fit?\nFrom customer to business owner\nEstablishing claims\n\nNull benchmark\nAlternative hypothesis\nSample evidence\n\nMaking decisions under uncertainty\n\nType I and II errors\n\nAnatomy of a hypothesis test\n\nTest statistic\n\nHow unusual is our evidence?\n\nSampling distribution under the null\np-value\nOne tail vs two tail\n\n10 MIN BREAK\nHow unusual is too unusual?\n\nSignificance level \\alpha\nCritical values and rejection regions\n\nMaking a decision\n\nCritical value approach\nP-value approach\n\nDoes the difference actually matter?\n\nStatistical vs practical significance\n\nTesting the population mean\n\nWatch me\nYou try\n\nTesting the population proportion\n\nWatch me\nYou try\n\nRecall\n\nConnection to confidence intervals\nConsequences of our decisions\n\nSummary\nExercises"
   },
   {
     "objectID": "week4/slides.html#assignment-work-that-can-now-be-completed",
@@ -1096,7 +1096,7 @@
     "href": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
     "title": "Testing business claims",
     "section": "Test statistic: What evidence do we have?",
-    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm.\nSample C has \\bar x = 40.5 cm and \\widehat{SE} \\approx 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes Sample C raise even more suspicion or not? 😅"
+    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm.\nSample C has \\bar x = 40.5 cm and \\widehat{SE} = 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes Sample C raise even more suspicion or not? 😅"
   },
   {
     "objectID": "week4/slides.html#difference-to-probability",
@@ -1138,14 +1138,14 @@
     "href": "week4/slides.html#making-a-decision-with-critical-values",
     "title": "Testing business claims",
     "section": "Making a decision with critical values",
-    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\nOur Sample C\n\nn = 10 shirts\nMean shoulder width \\bar{x}=40.5 cm\n\\widehat{SE}  = 0.2836 cm\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\nt^* = T.INV(0.05/2, 9) = -2.262\n\n-12.34 &lt; -2.262, so reject H_0."
+    "text": "Making a decision with critical values\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\nSample C has \\bar x = 40.5 cm and \\widehat{SE} = 0.2836 cm.\n\nCalculate test statistic\nt_{\\mathrm{obs}} = (40.5-44)/0.2836 = -12.34\nCalculate t^*\nt^* = T.INV(0.05/2, 9) = -2.262\n\n\n\nDoes the observed test statistic fall in a rejection region?\n\n\n\n\n\n\n\n\n\n\n\n\nCompare t_{obs} with t^*  -12.34 &lt; -2.262, so reject H_0."
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-a-p-value",
     "href": "week4/slides.html#making-a-decision-with-a-p-value",
     "title": "Testing business claims",
     "section": "Making a decision with a p-value",
-    "text": "Making a decision with a p-value\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n\nDetermine t^*\nCalculate cumulative probability for tail(s)\n\n\np\n= T.DIST(-12.34, 9, TRUE) \\times 2\n= 6.07 \\times 10^{-7}\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\np &lt; 0.05, so reject H_0.\n\nSample C provides evidence that the mean shoulder width differs from 44 cm."
+    "text": "Making a decision with a p-value\n\n\nOur hypothesis test:\nH_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n\nDetermine t_{\\text{obs}}\nCalculate cumulative probability for tail(s)\n\n\np\n= T.DIST(-12.34, 9, TRUE) \\times 2\n= 6.07 \\times 10^{-7}\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\np &lt; 0.05, so reject H_0.\n\nSample C provides evidence that the mean shoulder width differs from 44 cm."
   },
   {
     "objectID": "week4/slides.html#recap-hypothesis-testing-steps",
