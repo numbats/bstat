@@ -581,6 +581,21 @@ The manufacturer claims that:</p>
 </section>
 <section id="null-benchmark-and-alternative-suspicion" class="slide level2 smaller">
 <h2>Null benchmark and alternative suspicion</h2>
+<style>
+#null-benchmark-and-alternative-suspicion .claim-image {
+  display: block;
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  margin: 0.25em auto;
+}
+#null-benchmark-and-alternative-suspicion .columns p {
+  margin: 0.3em 0;
+}
+#null-benchmark-and-alternative-suspicion .math.display {
+  margin: 0.3em 0;
+}
+</style>
 <blockquote style="font-size: 0.8em; line-height: 1.2; margin: 0.4em auto;">
 A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data
 </blockquote>
@@ -593,13 +608,16 @@ A hypothesis is a testable claim or assumption about a population parameter that
 H_0:\mu&amp;=44\\
 \end{aligned}
 </span></p>
+<p><img class="claim-image" src="figures/hypothesis-claims/manufacturers-claim.jpg" alt="A person gesturing approval, illustrating the manufacturer's claim." style="object-position: right center;"></p>
 </div><div class="column fragment">
 <p><strong>Our suspicion</strong>: The average shoulder width is <strong>NOT 44 cm</strong>. <span class="math display">
 \begin{aligned}
 H_1:\mu&amp;\neq44
 \end{aligned}
 </span></p>
+<p><img class="claim-image" src="figures/hypothesis-claims/alternative-suspicion.jpg" alt="A person gesturing rejection, illustrating the alternative suspicion."></p>
 </div></div>
+<div style="font-size: 0.9em; line-height: 1.2;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -613,6 +631,7 @@ H_1:\mu&amp;\neq44
 <li><strong>Null hypothesis <span class="math inline">H_0</span></strong>: The default assumption. The <strong>benchmark</strong>, stating that there is no effect, no difference, or no relationship in the population</li>
 <li><strong>Alternative hypothesis <span class="math inline">H_1</span></strong>: The claim that contradicts the null hypothesis, our <strong>suspicion</strong>, proposing that an effect, difference, or relationship does exist.</li>
 </ul>
+</div>
 </div>
 </div>
 </div>
@@ -1317,8 +1336,8 @@ H_0:\mu=44\qquad\text{against}\qquad H_1:\mu\neq44
 </table>
 </div>
 </section>
-<section id="recap-hypothesis-testing-steps" class="slide level2">
-<h2>Recap hypothesis testing steps</h2>
+<section id="recap-hypothesis-testing-for-means" class="slide level2">
+<h2>Recap hypothesis testing for means</h2>
 <style>
 #recap-hypothesis-testing-steps .mermaid svg {
   max-height: 440px;
@@ -1370,73 +1389,6 @@ flowchart LR
 <div style="font-size: 0.8em;">
 <p><strong>Both approaches give the same decision</strong> for the same test and significance level.</p>
 </div>
-</section>
-<section id="section" class="slide level2">
-<h2></h2>
-<p>Step 1: Set up the null and the alternative hypotheses based on a benchmark <span class="math display">
-value of a population parameter (\mu_0 or \pi_0)
-</span> Note: Test for a mean (<span class="math inline">\mu_0</span>) when the data are numerical measurements. Test for a proportion (<span class="math inline">\pi_0</span>) when the data are yes/no or category outcomes. H0: A default statement/status quo (contains the equals sign: =) H1: A belief/claim that we aim to test (what we are searching evidence for, does not contain the equals sign: does not equal, &gt;, &lt;) 6</p>
-</section></section>
-<section>
-<section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
-<h1>Testing the population mean</h1>
-
-</section>
-<section id="section-1" class="slide level2">
-<h2></h2>
-<ul>
-<li>Watch me</li>
-<li>You try</li>
-</ul>
-</section>
-<section id="source-page-014" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=14">Workshop5_Hypothesis_Testing_II.pdf, page 14</a></em></p>
-<h3 id="task-1-marketing-campaign">Task 1: Marketing Campaign</h3>
-<p>The marketing team at an e-commerce company believes their email campaigns have an average click-through rate (CTR) of 12%. An analyst suspects that the CTR might be different from this benchmark. To investigate, the analyst randomly selects 45 recent email campaigns and finds an average CTR of 10.8% and standard deviation of 3.2% Use a 5% significance level to test whether the true average CTR differs from 12%. 14</p>
-</section>
-<section id="source-page-015" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=15">Workshop5_Hypothesis_Testing_II.pdf, page 15</a></em></p>
-<h3 id="task-1-marketing-campaign-1">Task 1: Marketing Campaign</h3>
-<p>Let X = click through rate per campaign (%) Since n=45 (&gt;30), we can invoke CLT and assume that <span class="math inline">\bar X</span> ~ N(<span class="math inline">\mu</span>, <span class="math inline">\sigma^2</span>/n) 1. Hypothesis <span class="math display">
-H0: \mu{} = 12
-</span> <span class="math display">
-H1: \mu{} \ne{} 12
-</span> 2. Test statistic <span class="math display">
-\bar{X} - \mu_0
-</span> <span class="math display">
-t=                  ~ tn-1
-</span> <span class="math display">
-s/\sqrt{}{}n
-</span> 10.8 - 12 -1.2 <span class="math display">
-tcalc =                      =
-</span> <span class="math display">
-3.2/\sqrt{}{}45           0.477028 = -2.51558
-</span> 15</p>
-</section>
-<section id="source-page-016" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=16">Workshop5_Hypothesis_Testing_II.pdf, page 16</a></em></p>
-<h3 id="task-1-marketing-campaign-2">Task 1: Marketing Campaign</h3>
-<p>Step 3: P-value <span class="math display">
-=P(t&lt; - 2.51558 )*2
-</span> <span class="math display">
-= 0.007804*2 = 0.015609
-</span> Since this is a two-tailed test: Excel function: = T.DIST(-2.51558,44,true)*2 <span class="math display">
-OR       = T.DIST.2T(2.51558,44,true)
-</span> 16</p>
-</section>
-<section id="source-page-017" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=17">Workshop5_Hypothesis_Testing_II.pdf, page 17</a></em></p>
-<h3 id="task-1-marketing-campaign-3">Task 1: Marketing Campaign</h3>
-<ol start="4" type="1">
-<li>Decision rule: <span class="math display">
-Reject H0 if p-value &lt; \alpha{}
-</span> Since 0.015609 &lt; 0.05, we can reject H0</li>
-<li>Conclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17</li>
-</ol>
 </section></section>
 <section>
 <section id="testing-the-population-proportion" class="title-slide slide level1 section-slide center">
@@ -1445,6 +1397,70 @@ Reject H0 if p-value &lt; \alpha{}
 </section>
 <section id="proportions-in-hypothesis-testing" class="slide level2">
 <h2>Proportions in hypothesis testing</h2>
+</section>
+<section id="customer-to-business-owner-1" class="slide level2 smaller">
+<h2>Customer to business owner</h2>
+<p>Imagine you are launching your own clothing brand.<br>
+You have outsourced the manufacturing of <strong>10,000</strong> medium-sized T-shirts.</p>
+<div class="columns">
+<div class="column">
+<p><br>
+<br>
+The manufacturer claims that:</p>
+<ul>
+<li>The average shoulder width is <strong>44 cm</strong>.</li>
+<li>Only <strong>5%</strong> of T-shirts are defective 👈</li>
+</ul>
+</div><div class="column">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://www.arlisman.com/wp-content/uploads/2020/04/T-shirt-manufacturers..-1.jpeg" class="quarto-figure quarto-figure-center" style="width:50.0%"></p>
+</figure>
+</div>
+</div></div>
+<div class="fragment">
+<p>We cannot realistically inspect every T-shirt, so we must rely on sample evidence 💡<br>
+</p>
+</div>
+</section>
+<section id="null-benchmark-and-alternative-suspicion-1" class="slide level2 smaller">
+<h2>Null benchmark and alternative suspicion</h2>
+<blockquote>
+<p>A hypothesis is a testable claim or assumption about a population parameter that we can evaluate using sample data</p>
+</blockquote>
+<p><strong>1. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
+<div class="columns" style="font-size: 0.75em;">
+<div class="column fragment">
+<p><strong>Manufacturer’s claim</strong>: The average shoulder width is <strong>44 cm</strong>.</p>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu&amp;=44\\
+\end{aligned}
+</span></p>
+<p><img data-src="https://i.cbc.ca/ais/1.3279853,1532811538000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C41%2C832%2C468%29%3B"></p>
+</div><div class="column fragment">
+<p><strong>Our suspicion</strong>: The average shoulder width is <strong>NOT 44 cm</strong>. <span class="math display">
+\begin{aligned}
+H_1:\mu&amp;\neq44
+\end{aligned}
+</span></p>
+<p><img data-src="https://i.imgflip.com/4hoa4t.jpg"></p>
+</div></div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><strong>Null hypothesis <span class="math inline">H_0</span></strong>: The default assumption. The <strong>benchmark</strong>, stating that there is no effect, no difference, or no relationship in the population</li>
+<li><strong>Alternative hypothesis <span class="math inline">H_1</span></strong>: The claim that contradicts the null hypothesis, our <strong>suspicion</strong>, proposing that an effect, difference, or relationship does exist.</li>
+</ul>
+<section id="section" class="slide level2">
+<h2></h2>
 <ul>
 <li>Watch me</li>
 <li>You try</li>
@@ -1513,6 +1529,62 @@ Reject H0 if p-value &lt; \alpha{}
 <p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
 
 <img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section>
+<section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
+<h1>Testing the population mean</h1>
+
+</section>
+<section id="section-1" class="slide level2">
+<h2></h2>
+<ul>
+<li>Watch me</li>
+<li>You try</li>
+</ul>
+<h3 id="task-1-marketing-campaign">Task 1: Marketing Campaign</h3>
+<p>The marketing team at an e-commerce company believes their email campaigns have an average click-through rate (CTR) of 12%. An analyst suspects that the CTR might be different from this benchmark. To investigate, the analyst randomly selects 45 recent email campaigns and finds an average CTR of 10.8% and standard deviation of 3.2% Use a 5% significance level to test whether the true average CTR differs from 12%.</p>
+</section>
+<section id="source-page-015" class="slide level2">
+<h2></h2>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=15">Workshop5_Hypothesis_Testing_II.pdf, page 15</a></em></p>
+<h3 id="task-1-marketing-campaign-1">Task 1: Marketing Campaign</h3>
+<p>Let X = click through rate per campaign (%) Since n=45 (&gt;30), we can invoke CLT and assume that <span class="math inline">\bar X</span> ~ N(<span class="math inline">\mu</span>, <span class="math inline">\sigma^2</span>/n) 1. Hypothesis <span class="math display">
+H0: \mu{} = 12
+</span> <span class="math display">
+H1: \mu{} \ne{} 12
+</span> 2. Test statistic <span class="math display">
+\bar{X} - \mu_0
+</span> <span class="math display">
+t=                  ~ tn-1
+</span> <span class="math display">
+s/\sqrt{}{}n
+</span> 10.8 - 12 -1.2 <span class="math display">
+tcalc =                      =
+</span> <span class="math display">
+3.2/\sqrt{}{}45           0.477028 = -2.51558
+</span> 15</p>
+</section>
+<section id="source-page-016" class="slide level2">
+<h2></h2>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=16">Workshop5_Hypothesis_Testing_II.pdf, page 16</a></em></p>
+<h3 id="task-1-marketing-campaign-2">Task 1: Marketing Campaign</h3>
+<p>Step 3: P-value <span class="math display">
+=P(t&lt; - 2.51558 )*2
+</span> <span class="math display">
+= 0.007804*2 = 0.015609
+</span> Since this is a two-tailed test: Excel function: = T.DIST(-2.51558,44,true)*2 <span class="math display">
+OR       = T.DIST.2T(2.51558,44,true)
+</span> 16</p>
+</section>
+<section id="source-page-017" class="slide level2">
+<h2></h2>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=17">Workshop5_Hypothesis_Testing_II.pdf, page 17</a></em></p>
+<h3 id="task-1-marketing-campaign-3">Task 1: Marketing Campaign</h3>
+<ol start="4" type="1">
+<li>Decision rule: <span class="math display">
+Reject H0 if p-value &lt; \alpha{}
+</span> Since 0.015609 &lt; 0.05, we can reject H0</li>
+<li>Conclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17</li>
+</ol>
+</section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>
 <blockquote>
@@ -1552,6 +1624,11 @@ Reject H0 if p-value &lt; \alpha{}
 </div>
 
 
+</section>
+
+</div>
+</div>
+</div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
