@@ -238,10 +238,11 @@
 </div>
 </div>
 </div></div>
-<h3 id="consultations">Consultations</h3>
+<h3 id="consultations-from-today">Consultations from today</h3>
 <ul>
 <li>Lu will run 12-1 consultations</li>
 <li>Tina will run 4-5 consultations</li>
+<li>No consults during break</li>
 </ul>
 </section>
 <section id="todays-roadmap" class="slide level2 scrollable" style="font-size: 0.75em;">
@@ -369,7 +370,7 @@ class C inferential;
 </section>
 <section id="sampling-variability-and-se" class="slide level2">
 <h2>Sampling variability and SE</h2>
-<!-- Planning note: Insert boba app means sample means tab -->
+<p><span class="math inline">\widehat{SE} = s/\sqrt(n)</span></p>
 <div class="boba-live" data-boba-tab="means" data-boba-mode="intro-se" data-boba-tabs="sample,means">
 <iframe id="boba-simulator" src="../apps/boba/site/index.html" title="Boba price sampling simulator" style="width:100%;height:100%;border:0;">
 </iframe>
@@ -637,7 +638,7 @@ H_1:\mu&amp;\neq44
 </div>
 </section>
 <section id="what-are-we-suspicious-of" class="slide level2">
-<h2>What are we suspicious of? (≠, &lt;, &gt;)</h2>
+<h2>What are we suspicious of? (≠, &lt;, &gt;) 🔍</h2>
 <!--
 - Two column table containing following text
 Our suspicion           Alternative hypothesis
@@ -646,6 +647,10 @@ The average shoulder width is smaller than 44 cm    \(H_1:\mu<44\)
 The average shoulder width is larger than 44 cm \(H_1:\mu>44\)
 -->
 <table class="caption-top">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 62%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Our suspicion</th>
@@ -654,15 +659,15 @@ The average shoulder width is larger than 44 cm \(H_1:\mu>44\)
 </thead>
 <tbody>
 <tr class="odd">
-<td>The average shoulder width is different from 44 cm</td>
+<td>The average shoulder width is <strong>different</strong> from 44 cm</td>
 <td style="text-align: center;"><span class="math inline">H_1:\mu\neq44</span></td>
 </tr>
 <tr class="even">
-<td>The average shoulder width is smaller than 44 cm</td>
+<td>The average shoulder width is <strong>smaller</strong> than 44 cm</td>
 <td style="text-align: center;"><span class="math inline">H_1:\mu&lt;44</span></td>
 </tr>
 <tr class="odd">
-<td>The average shoulder width is larger than 44 cm</td>
+<td>The average shoulder width is <strong>larger</strong> than 44 cm</td>
 <td style="text-align: center;"><span class="math inline">H_1:\mu&gt;44</span></td>
 </tr>
 </tbody>
@@ -843,7 +848,7 @@ Reality (unknown to us)
 <p>The manufacturer claims <span class="math inline">\mu = 44</span> cm.<br>
 Sample C has <span class="math inline">\bar x = 40.5</span> cm and <span class="math inline">\widehat{SE} = 0.2836</span> cm.</p>
 <p><span class="math display">
-t=\frac{40.5-44}{0.2836} \approx -12.34
+t=\frac{40.5-44}{0.2836} = -12.34
 </span></p>
 <!--
 - 2 columns, 
@@ -874,7 +879,7 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 </div>
 </div>
 </div></div>
-<p><strong>Does Sample C raise even more suspicion or not? 😅</strong></p>
+<p><strong>Does the observed effect size or difference in SE raise more suspicion? 🤨</strong></p>
 </section></section>
 <section>
 <section id="how-unusual-is-our-evidence" class="title-slide slide level1 section-slide center">
@@ -891,7 +896,7 @@ t=\frac{40.5-44}{0.2836} \approx -12.34
 <div class="columns">
 <div class="column" style="width:62%;">
 <p>Let’s say, we observed <span class="math inline">t=-2</span><br>
-two standard errors below the null benchmark.</p>
+2 standard errors below the null benchmark.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -903,7 +908,7 @@ two standard errors below the null benchmark.</p>
 </div>
 </div><div class="column" style="width:38%;">
 <p>The <span style="color: firebrick;"><strong>red dashed line</strong></span> marks the observed test statistic, <span class="math inline">t=-2</span>.</p>
-<p>The <span style="color: steelblue;"><strong>blue shaded region</strong></span> shows the probability of observing a test statistic of <span class="math inline">-2</span> or lower if <span class="math inline">H_0</span> is true.</p>
+<p>The <span style="color: steelblue;"><strong>blue shaded region</strong></span> shows the probability of observing a test statistic of <span class="math inline">-2</span> or lower <strong>if <span class="math inline">H_0</span> is true</strong>.</p>
 <p><span class="math display">
 \begin{aligned}
 P(T\le -2) \approx 0.0383
@@ -1115,7 +1120,7 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 </div>
-</div><p>Now we have defined <em>where</em> we draw the line (our decision rule) for an unusual value, we can finally make a decision! 😲</p>
+</div><p><strong>Now we have defined <em>where</em> we draw the line (our decision rule) for an unusual value, we can finally make a decision!</strong> 😲</p>
 </div>
 </section></section>
 <section>
@@ -1190,9 +1195,10 @@ t_{\mathrm{obs}} &amp;= (40.5-44)/0.2836 \\
 <p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<div style="font-size: 0.85em;">
+<section id="recall-1" class="slide level2" style="font-size: 0.90em;">
+<h2>Recall</h2>
 <p>The p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.</p>
-</div>
+</section>
 </div>
 </div>
 </div>
@@ -1464,7 +1470,7 @@ The manufacturer claims that:</p>
 </div>
 </div></div>
 <div class="fragment">
-<p>We now have learned to use <strong>sample evidence</strong> to evaluate the manufacturer’s claim for means, let’s do it for <em>proportions</em>! 💡<br>
+<p>We now have learned to use <strong>sample evidence</strong> to evaluate the manufacturer’s claim for means, let’s do it for <strong>proportions</strong>! 💡<br>
 </p>
 </div>
 </section>
@@ -1530,7 +1536,14 @@ H_1:\pi&amp;&gt;0.05\\
 <h2>What did we observe?</h2>
 <div class="columns">
 <div class="column" style="width:56%;">
-<p>We randomly inspect <strong>200 shirts</strong> and find <strong>18 defects</strong>. Our sample defect rate is <span class="math inline">\hat p = \frac{18}{200} = 9\%</span>.</p>
+<p><strong>Observed sample evidence</strong><br>
+</p>
+<ul>
+<li>We randomly inspect <strong>200 shirts</strong> and find <strong>18 defects</strong>.</li>
+<li>Our sample defect rate is <span class="math inline">\hat p = \frac{18}{200} = 9\%</span>.</li>
+</ul>
+<p><strong>Expected under <span class="math inline">H_0</span></strong><br>
+</p>
 <p>Under the manufacturer’s claim <span class="math inline">H_0\colon \pi = 0.05</span>, we expect:</p>
 <ul>
 <li><span class="math inline">0.05 \times 200 = 10</span> <span style="color: steelblue;"><strong>defective</strong></span> shirts</li>
@@ -1553,23 +1566,24 @@ H_1:\pi&amp;&gt;0.05\\
 <section id="what-changes-when-testing-proportions" class="slide level2 smaller">
 <h2>What changes when testing proportions?</h2>
 <div class="columns">
-<div class="column" style="width:43%;">
+<div class="column" style="width:50%;">
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Recall</strong></p>
+<p><strong>Recall: Check the counts</strong></p>
 </div>
 <div class="callout-content">
 <ul>
-<li>Check the counts for <span class="math inline">n \hat p</span> successes (defective) and <span class="math inline">n (1-\hat p)</span> failures (not defective) are above 5 so we can use the <strong>Normal approximation</strong> i.e.&nbsp;the <span class="math inline">Z</span> distribution.</li>
+<li>Are <span class="math inline">n \hat p</span> successes (defective) and <span class="math inline">n (1-\hat p)</span> failures (not defective) above 5?</li>
+<li>If yes, we can approximate our sample means to a <span class="math inline">Z</span> distribution.</li>
 </ul>
 </div>
 </div>
 </div>
-<p><strong>Under the manufacturer’s claim&nbsp; <span class="math inline">H_0\colon \pi = 0.05</span></strong><br>
+<p><strong>Under the manufacturer’s claim&nbsp; <span class="math inline">H_0\colon \pi_0 = 0.05</span></strong><br>
 <span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi_0, SE)</span>.</p>
 <p><span class="math display">
 \begin{aligned}
@@ -1577,7 +1591,7 @@ SE_0 &amp;= \sqrt{\frac{\pi_0(1-\pi_0)}{n}} \\
    &amp;= \sqrt{\frac{0.05(0.95)}{200}} = 0.01541
 \end{aligned}
 </span></p>
-</div><div class="column" style="width:54%;">
+</div><div class="column" style="width:50%;">
 <p><strong>Assuming <span class="math inline">H_0</span> is true</strong><br>
 Our sampling distribution looks like:</p>
 <!-- Original planning bullets:
@@ -1594,7 +1608,7 @@ Our sampling distribution looks like:</p>
 </div>
 </div>
 <ul>
-<li>Each time we draw a sample, its proportion would all somewhere in this curve</li>
+<li>Due to sampling variability, wach time we draw a sample proportion <span class="math inline">\hat p</span>, it would all somewhere in this curve</li>
 </ul>
 </div></div>
 </section>
@@ -1646,7 +1660,7 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 </div></div>
-<p>Is our sample proportion causing enough suspicion? 🧐</p>
+<p><strong>Is our sample proportion causing enough suspicion?</strong> 🧐</p>
 </section>
 <section id="defective-shirt-critical-value" class="slide level2 smaller">
 <h2>Critical value approach</h2>
@@ -1694,13 +1708,13 @@ There is <strong>sufficient</strong> statistical evidence that the population pr
 <section id="defective-shirt-p-value" class="slide level2 smaller">
 <h2>p-value approach</h2>
 <div class="columns">
-<div class="column" style="width:40%;">
+<div class="column" style="width:50%;">
 <p><strong>1. Find the one-sided <span class="math inline">p</span>-value</strong></p>
 <p><code>=1-NORM.S.DIST(2.60,TRUE)</code></p>
 <p>The blue shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})=0.0047</span>.</p>
 <p><strong>2. Compare <span class="math inline">p</span> with <span class="math inline">\alpha</span></strong></p>
 <p><span class="math inline">0.0047 &lt; 0.05</span></p>
-</div><div class="column" style="width:60%;">
+</div><div class="column" style="width:50%;">
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1733,15 +1747,6 @@ There is <strong>sufficient</strong> statistical evidence that the population pr
 <blockquote>
 <p>Hypothesis testing is not about proving something is true. It is about <strong>determining whether the available evidence is sufficiently inconsistent with an existing claim</strong>.</p>
 </blockquote>
-</section>
-<section id="thank-you-susama-and-hannah-1" class="slide level2">
-<h2>Thank you Susama and Hannah 🎉</h2>
-<ul>
-<li>Team member photos of Susama and Hannah</li>
-<li>Lu will run 12-1 consultations</li>
-<li>Tina will run 4-5 consultations</li>
-<li>From Jan we will have Javad</li>
-</ul>
 </section>
 <section id="exercise---you-try" class="slide level2">
 <h2>Exercise: - You try ✏️</h2>

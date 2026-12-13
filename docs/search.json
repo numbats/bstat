@@ -1005,7 +1005,7 @@
     "href": "week4/slides.html#our-team",
     "title": "Testing business claims",
     "section": "Our team",
-    "text": "Our team\n\n\n\n\nThank you Susama and Hannah 🎉\n\n\n\nSusama Mahnaz\n\n\n\nHannah Comiskey\n\n\n\nWelcome Tina and Javad! 👋\n\n\n\n\nTina Rashid Jafari\n\n\n\nJavad Vahdat Atashgah\n\n\n\nConsultations\n\nLu will run 12-1 consultations\nTina will run 4-5 consultations"
+    "text": "Our team\n\n\n\n\nThank you Susama and Hannah 🎉\n\n\n\nSusama Mahnaz\n\n\n\nHannah Comiskey\n\n\n\nWelcome Tina and Javad! 👋\n\n\n\n\nTina Rashid Jafari\n\n\n\nJavad Vahdat Atashgah\n\n\n\nConsultations from today\n\nLu will run 12-1 consultations\nTina will run 4-5 consultations\nNo consults during break"
   },
   {
     "objectID": "week4/slides.html#todays-roadmap",
@@ -1033,7 +1033,7 @@
     "href": "week4/slides.html#sampling-variability-and-se",
     "title": "Testing business claims",
     "section": "Sampling variability and SE",
-    "text": "Sampling variability and SE"
+    "text": "Sampling variability and SE\n\\widehat{SE} = s/\\sqrt(n)"
   },
   {
     "objectID": "week4/slides.html#unknown-population-sd",
@@ -1067,8 +1067,8 @@
     "objectID": "week4/slides.html#what-are-we-suspicious-of",
     "href": "week4/slides.html#what-are-we-suspicious-of",
     "title": "Testing business claims",
-    "section": "What are we suspicious of? (≠, <, >)",
-    "text": "What are we suspicious of? (≠, &lt;, &gt;)\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
+    "section": "What are we suspicious of? (≠, <, >) 🔍",
+    "text": "What are we suspicious of? (≠, &lt;, &gt;) 🔍\n\n\n\n\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
   },
   {
     "objectID": "week4/slides.html#sampling-evidence",
@@ -1103,14 +1103,14 @@
     "href": "week4/slides.html#test-statistic-what-evidence-do-we-have-1",
     "title": "Testing business claims",
     "section": "Test statistic: What evidence do we have?",
-    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm.\nSample C has \\bar x = 40.5 cm and \\widehat{SE} = 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} \\approx -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes Sample C raise even more suspicion or not? 😅"
+    "text": "Test statistic: What evidence do we have?\nThe manufacturer claims \\mu = 44 cm.\nSample C has \\bar x = 40.5 cm and \\widehat{SE} = 0.2836 cm.\n\nt=\\frac{40.5-44}{0.2836} = -12.34\n\n\n\n\nObserved effect size\n\n\n\n\n\n\n\n\n\n\nDifference in standard errors\n\n\n\n\n\n\n\n\n\n\nDoes the observed effect size or difference in SE raise more suspicion? 🤨"
   },
   {
     "objectID": "week4/slides.html#difference-to-probability",
     "href": "week4/slides.html#difference-to-probability",
     "title": "Testing business claims",
     "section": "Difference to probability",
-    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\ntwo standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea of a p-value! The p stands for probability!\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
+    "text": "Difference to probability\nIf H_0 is true, how likely is a test statistic this far below zero or further?\n\n\n\nLet’s say, we observed t=-2\n2 standard errors below the null benchmark.\n\n\n\n\n\n\n\n\n\n\nThe red dashed line marks the observed test statistic, t=-2.\nThe blue shaded region shows the probability of observing a test statistic of -2 or lower if H_0 is true.\n\n\\begin{aligned}\nP(T\\le -2) \\approx 0.0383\n\\end{aligned}\n\n\n\n\n\n\n\nLogic\n\n\nThis is the core idea of a p-value! The p stands for probability!\n\n\n\n\nRecognise the dashed line and shaded region from Weeks 2 and 3? 😏"
   },
   {
     "objectID": "week4/slides.html#p-value",
@@ -1152,7 +1152,14 @@
     "href": "week4/slides.html#making-a-decision-with-a-p-value",
     "title": "Testing business claims",
     "section": "Making a decision with a p-value",
-    "text": "Making a decision with a p-value\nCalculating p-values\n\n\n\n\n\n\nNote\n\n\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\n\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu\\ne44\n\n=T.DIST.2T(t_obs,df)\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&lt;44\n\n=T.DIST(-t_obs,df,TRUE)\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&gt;44\n\n=1-T.DIST(t_obs,df,TRUE)"
+    "text": "Making a decision with a p-value\nCalculating p-values\n\n\n\n\n\n\nNote\n\n\n\nRecall\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\n\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu\\ne44\n\n=T.DIST.2T(t_obs,df)\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&lt;44\n\n=T.DIST(-t_obs,df,TRUE)\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&gt;44\n\n=1-T.DIST(t_obs,df,TRUE)"
+  },
+  {
+    "objectID": "week4/slides.html#recall-1",
+    "href": "week4/slides.html#recall-1",
+    "title": "Testing business claims",
+    "section": "Recall",
+    "text": "Recall\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true."
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-a-p-value-1",
@@ -1201,14 +1208,14 @@
     "href": "week4/slides.html#what-did-we-observe",
     "title": "Testing business claims",
     "section": "What did we observe?",
-    "text": "What did we observe?\n\n\nWe randomly inspect 200 shirts and find 18 defects. Our sample defect rate is \\hat p = \\frac{18}{200} = 9\\%.\nUnder the manufacturer’s claim H_0\\colon \\pi = 0.05, we expect:\n\n0.05 \\times 200 = 10 defective shirts\n0.95 \\times 200 = 190 non-defective shirts\n\n\nEach tile is one shirt. The blue tiles show the 18 defective shirts.\n\n\n\n\n\n\n\n\n\n\nIf the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?"
+    "text": "What did we observe?\n\n\nObserved sample evidence\n\n\nWe randomly inspect 200 shirts and find 18 defects.\nOur sample defect rate is \\hat p = \\frac{18}{200} = 9\\%.\n\nExpected under H_0\n\nUnder the manufacturer’s claim H_0\\colon \\pi = 0.05, we expect:\n\n0.05 \\times 200 = 10 defective shirts\n0.95 \\times 200 = 190 non-defective shirts\n\n\nEach tile is one shirt. The blue tiles show the 18 defective shirts.\n\n\n\n\n\n\n\n\n\n\nIf the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?"
   },
   {
     "objectID": "week4/slides.html#what-changes-when-testing-proportions",
     "href": "week4/slides.html#what-changes-when-testing-proportions",
     "title": "Testing business claims",
     "section": "What changes when testing proportions?",
-    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nCheck the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation i.e. the Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi_0, SE).\n\n\\begin{aligned}\nSE_0 &= \\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nEach time we draw a sample, its proportion would all somewhere in this curve"
+    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall: Check the counts\n\n\n\nAre n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) above 5?\nIf yes, we can approximate our sample means to a Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi_0 = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi_0, SE).\n\n\\begin{aligned}\nSE_0 &= \\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nDue to sampling variability, wach time we draw a sample proportion \\hat p, it would all somewhere in this curve"
   },
   {
     "objectID": "week4/slides.html#defective-shirt-null-z",
@@ -1244,13 +1251,6 @@
     "title": "Testing business claims",
     "section": "Summary",
     "text": "Summary\n\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim."
-  },
-  {
-    "objectID": "week4/slides.html#thank-you-susama-and-hannah-1",
-    "href": "week4/slides.html#thank-you-susama-and-hannah-1",
-    "title": "Testing business claims",
-    "section": "Thank you Susama and Hannah 🎉",
-    "text": "Thank you Susama and Hannah 🎉\n\nTeam member photos of Susama and Hannah\nLu will run 12-1 consultations\nTina will run 4-5 consultations\nFrom Jan we will have Javad"
   },
   {
     "objectID": "week4/slides.html#exercise---you-try",
