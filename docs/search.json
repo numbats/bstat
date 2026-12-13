@@ -1208,14 +1208,14 @@
     "href": "week4/slides.html#what-changes-when-testing-proportions",
     "title": "Testing business claims",
     "section": "What changes when testing proportions?",
-    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nCheck the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation i.e. the Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi, SE).\n\n\\begin{aligned}\nSE &= \\sqrt{\\frac{\\pi(1-\\pi)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nEach time we draw a sample, its proportion would all somewhere in this curve, if H_0 is true"
+    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nCheck the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation i.e. the Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi_0, SE).\n\n\\begin{aligned}\nSE_0 &= \\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nEach time we draw a sample, its proportion would all somewhere in this curve, if H_0 is true"
   },
   {
     "objectID": "week4/slides.html#defective-shirt-null-z",
     "href": "week4/slides.html#defective-shirt-null-z",
     "title": "Testing business claims",
     "section": "How unusual is our evidence",
-    "text": "How unusual is our evidence\n\nOur test statistic z\n\n\\begin{aligned}\nz_{obs} &= \\frac{\\text{Sample estimate} - \\text{Hypothesised value}}{SE}\\\\\n  &= \\frac{0.09 - 0.05}{SE} = 2.60\n\\end{aligned}\n\nIs our sample proportion causing enough suspicion? 🧐"
+    "text": "How unusual is our evidence\n\n\nFormula from slide 20\n\n\n\nTesting against the H_0: \\pi = 0.05\nWe use \\pi_0 = 0.05 in our sampling distribution and SE \n\\begin{aligned}\nSE_0&= \\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}} \\\\\n    &= 0.01541\n\\end{aligned}\n\nOur test statistic z\n\n\\begin{aligned}\nz_{obs} &= \\frac{0.09 - 0.05}{0.01541} \\\\\n&= 2.60\n\\end{aligned}\n\n\n\nZ density from previous slide with alpha shaded and zobs dashed line\n\n\nIs our sample proportion causing enough suspicion? 🧐"
   },
   {
     "objectID": "week4/slides.html#section-1",

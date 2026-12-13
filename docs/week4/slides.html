@@ -1531,10 +1531,10 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 </div>
 <p><strong>Under the manufacturer’s claim&nbsp; <span class="math inline">H_0\colon \pi = 0.05</span></strong><br>
-<span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi, SE)</span>.</p>
+<span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi_0, SE)</span>.</p>
 <p><span class="math display">
 \begin{aligned}
-SE &amp;= \sqrt{\frac{\pi(1-\pi)}{n}} \\
+SE_0 &amp;= \sqrt{\frac{\pi_0(1-\pi_0)}{n}} \\
    &amp;= \sqrt{\frac{0.05(0.95)}{200}} = 0.01541
 \end{aligned}
 </span></p>
@@ -1566,13 +1566,30 @@ Our sampling distribution looks like:</p>
 - N~(pi, SE)
 - SE formula using $\pi = 0.05$
 -->
+<ul>
+<li>Formula from slide 20</li>
+</ul>
+<div class="columns">
+<div class="column">
+<p>Testing against the <span class="math inline">H_0: \pi = 0.05</span><br>
+We use <span class="math inline">\pi_0 = 0.05</span> in our sampling distribution and SE <span class="math display">
+\begin{aligned}
+SE_0&amp;= \sqrt{\frac{\pi_0(1-\pi_0)}{n}} \\
+    &amp;= 0.01541
+\end{aligned}
+</span></p>
 <p><strong>Our test statistic <span class="math inline">z</span></strong></p>
 <p><span class="math display">
 \begin{aligned}
-z_{obs} &amp;= \frac{\text{Sample estimate} - \text{Hypothesised value}}{SE}\\
-  &amp;= \frac{0.09 - 0.05}{SE} = 2.60
+z_{obs} &amp;= \frac{0.09 - 0.05}{0.01541} \\
+&amp;= 2.60
 \end{aligned}
 </span></p>
+</div><div class="column">
+<ul>
+<li>Z density from previous slide with alpha shaded and zobs dashed line</li>
+</ul>
+</div></div>
 <p>Is our sample proportion causing enough suspicion? 🧐</p>
 </section>
 <section id="section" class="slide level2">
