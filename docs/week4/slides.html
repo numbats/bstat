@@ -1089,9 +1089,18 @@ This <em>risk</em> is our significance level, <span class="math inline">\alpha</
 <div class="column" style="width:42%;">
 <div style="font-size: 0.85em">
 <p>With our choosen <span class="math inline">\alpha</span>:</p>
-<p><strong>1. Based on <span class="math inline">H_1</span>, allocate <span class="math inline">\alpha</span> probability</strong> - <span class="math inline">H_1 \neq 44</span> &nbsp;&nbsp; two tails <span class="math inline">\alpha/2</span> - <span class="math inline">H_1 &lt; 44</span> &nbsp;&nbsp; left tail - <span class="math inline">H_1 &gt; 44</span> &nbsp;&nbsp; right tail</p>
-<p><strong>2. Find the critical value <span class="math inline">t*</span> for the <span class="math inline">\alpha</span> level</strong><br>
-- <code>=T.INV(alpha/2,n-1)</code> &nbsp;&nbsp; two tails, left tail - <code>=T.INV(alpha,n-1)</code> &nbsp;&nbsp; left tail - <code>=T.INV(1-alpha,n-1)</code> &nbsp;&nbsp; right tail</p>
+<p><strong>1. Based on <span class="math inline">H_1</span>, allocate <span class="math inline">\alpha</span> probability</strong></p>
+<ul>
+<li><span class="math inline">H_1 \neq 44</span> &nbsp;&nbsp; two tails <span class="math inline">\alpha/2</span></li>
+<li><span class="math inline">H_1 &lt; 44</span> &nbsp;&nbsp; left tail</li>
+<li><span class="math inline">H_1 &gt; 44</span> &nbsp;&nbsp; right tail</li>
+</ul>
+<p><strong>2. Find the critical value <span class="math inline">t*</span> for the <span class="math inline">\alpha</span> level</strong></p>
+<ul>
+<li><code>=T.INV(alpha/2,n-1)</code> &nbsp;&nbsp; two tails, left tail</li>
+<li><code>=T.INV(alpha,n-1)</code> &nbsp;&nbsp; left tail</li>
+<li><code>=T.INV(1-alpha,n-1)</code> &nbsp;&nbsp; right tail</li>
+</ul>
 </div>
 </div><div class="column" style="width:58%;">
 <center>
@@ -1504,43 +1513,53 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 </section>
 <section id="defective-shirt-null-z" class="slide level2 smaller">
-<h2>One-proportion z-test for the defect rate</h2>
+<h2>Test statistic for proportions</h2>
 <!-- Original planning bullets:
 - Z Density plot with $\pi = 0.05$
 - N~(pi, SE)
 - SE formula using $\pi = 0.05$
 -->
 <div class="columns">
-<div class="column" style="width:50%;">
-<p>Under <span class="math inline">H_0</span>, <span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(0.05, SE)</span>.</p>
+<div class="column" style="width:54%;">
+<p><strong>Under the manufacturer’s claim <span class="math inline">H_0\colon \pi = 0.05</span></strong><br>
+<span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi, SE)</span>.</p>
 <p><span class="math display">
 \begin{aligned}
 SE &amp;= \sqrt{\frac{\pi(1-\pi)}{n}} \\
-   &amp;= \sqrt{\frac{0.05(0.95)}{200}} \approx 0.01541
+   &amp;= \sqrt{\frac{0.05(0.95)}{200}} = 0.01541
 \end{aligned}
 </span></p>
+<p><strong>Our test statistic <span class="math inline">z</span></strong></p>
 <p><span class="math display">
-z = \frac{0.09 - 0.05}{SE} \approx 2.60
+\begin{aligned}
+z &amp;= \frac{\text{Sample estimate} - \text{Hypothesised value}}{SE}\\
+  &amp;= \frac{0.09 - 0.05}{SE} = 2.60
+\end{aligned}
 </span></p>
-<p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
-In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
-</div><div class="column" style="width:50%;">
-<div class="cell" data-layout-align="center">
+</div><div class="column" style="width:43%;">
+<p><strong>Our suspicion <span class="math inline">H_1:\pi&gt;0.05</span></strong><br>
+<strong>= right tail test</strong></p>
+<!-- Original planning bullet:
+- Right tail density plot from slide 24
+-->
+<div class="cell">
 <div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
+<div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."></p>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-right-tail-1.png" style="width:100.0%" alt="A standard Normal curve with the right tail shaded steel blue beyond the observed z-score of 2.60, marked by a red dashed line."></p>
 </figure>
 </div>
 </div>
 </div>
-<p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
 </div></div>
-<p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The sample provides evidence that the true defect rate exceeds 5%.</p>
 </section>
-<section id="test-statistic-for-proportions" class="slide level2">
-<h2>Test statistic for proportions</h2>
-<p>Z</p>
+<section id="section" class="slide level2">
+<h2></h2>
+<p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
+In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
+
+<img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."><p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
+<p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The sample provides evidence that the true defect rate exceeds 5%.</p>
 </section>
 <section id="critical-value-approach" class="slide level2">
 <h2>Critical value approach</h2>
@@ -1615,7 +1634,7 @@ Reject H0 if p-value &lt; \alpha{}
 <h1>Testing the population mean</h1>
 
 </section>
-<section id="section" class="slide level2">
+<section id="section-1" class="slide level2">
 <h2></h2>
 <ul>
 <li>Watch me</li>
