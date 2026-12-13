@@ -1429,8 +1429,8 @@ The manufacturer claims that:</p>
 </p>
 </div>
 </section>
-<section id="null-benchmark-and-alternative-suspicion-1" class="slide level2 smaller claims-slide">
-<h2>Null benchmark and alternative suspicion</h2>
+<section id="establish-our-benchmark-and-suspicion" class="slide level2 smaller claims-slide">
+<h2>Establish our benchmark and suspicion</h2>
 <p><strong>2. Are the T-shirts’ shoulder width correctly sized on average?</strong></p>
 <div class="columns" style="font-size: 0.75em;">
 <div class="column fragment">
@@ -1469,7 +1469,50 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 </div>
 </section>
-<section id="defective-shirt-sample" class="slide level2 smaller">
+<section id="establish-where-we-draw-our-line" class="slide level2">
+<h2>Establish where we draw our line</h2>
+<div class="columns">
+<div class="column">
+<p><strong>Where are we looking for evidence?</strong></p>
+<ul>
+<li>Our suspicion <span class="math inline">H_1:\pi&gt;0.05</span></li>
+<li>Right-tailed test</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-right-tail-1.png" style="width:100.0%" alt="A standard Normal curve with the right tail shaded steel blue beyond the observed z-score of 2.60, marked by a red dashed line."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column">
+<p><strong>How much risk can we tolerate in making a false claim (Type I error)?</strong></p>
+<ul>
+<li><p>Choose your <span class="math inline">\alpha</span></p></li>
+<li><p><span class="math inline">\alpha = 0.05</span>, means accepting a 5% risk of incorrectly rejecting a true <span class="math inline">H_0</span></p></li>
+<li><p>Z density of 0.05% in right tail</p></li>
+</ul>
+</div></div>
+</section>
+<section id="section" class="slide level2">
+<h2></h2>
+<div class="columns">
+<div class="column" style="width:54%;">
+<p><strong>Under the manufacturer’s claim <span class="math inline">H_0\colon \pi = 0.05</span></strong><br>
+<span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi, SE)</span>.</p>
+<p><span class="math display">
+\begin{aligned}
+SE &amp;= \sqrt{\frac{\pi(1-\pi)}{n}} \\
+   &amp;= \sqrt{\frac{0.05(0.95)}{200}} = 0.01541
+\end{aligned}
+</span></p>
+<div class="column" style="width:43%;">
+<!-- Original planning bullet:
+- Right tail density plot from slide 24
+-->
+</div><section id="what-did-we-observe" class="slide level2 smaller">
 <h2>What did we observe?</h2>
 <!-- Original planning bullet:
 - Tile plot showing proportion
@@ -1513,52 +1556,38 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 </section>
 <section id="defective-shirt-null-z" class="slide level2 smaller">
-<h2>Test statistic for proportions</h2>
+<h2>Sampling distribution and type of test</h2>
 <!-- Original planning bullets:
 - Z Density plot with $\pi = 0.05$
 - N~(pi, SE)
 - SE formula using $\pi = 0.05$
 -->
-<div class="columns">
-<div class="column" style="width:54%;">
-<p><strong>Under the manufacturer’s claim <span class="math inline">H_0\colon \pi = 0.05</span></strong><br>
-<span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi, SE)</span>.</p>
-<p><span class="math display">
-\begin{aligned}
-SE &amp;= \sqrt{\frac{\pi(1-\pi)}{n}} \\
-   &amp;= \sqrt{\frac{0.05(0.95)}{200}} = 0.01541
-\end{aligned}
-</span></p>
+</section>
+<section id="section-1" class="slide level2">
+<h2></h2>
 <p><strong>Our test statistic <span class="math inline">z</span></strong></p>
 <p><span class="math display">
 \begin{aligned}
-z &amp;= \frac{\text{Sample estimate} - \text{Hypothesised value}}{SE}\\
+z_{obs} &amp;= \frac{\text{Sample estimate} - \text{Hypothesised value}}{SE}\\
   &amp;= \frac{0.09 - 0.05}{SE} = 2.60
 \end{aligned}
 </span></p>
-</div><div class="column" style="width:43%;">
-<p><strong>Our suspicion <span class="math inline">H_1:\pi&gt;0.05</span></strong><br>
-<strong>= right tail test</strong></p>
-<!-- Original planning bullet:
-- Right tail density plot from slide 24
--->
-<div class="cell">
+<p>Is our sample proportion causing enough suspicion? 🧐</p>
+</section>
+<section id="section-2" class="slide level2">
+<h2></h2>
+<p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
+In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
+<div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div>
+<div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/defective-shirt-right-tail-1.png" style="width:100.0%" alt="A standard Normal curve with the right tail shaded steel blue beyond the observed z-score of 2.60, marked by a red dashed line."></p>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."></p>
 </figure>
 </div>
 </div>
 </div>
-</div></div>
-</section>
-<section id="section" class="slide level2">
-<h2></h2>
-<p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
-In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
-
-<img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."><p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
+<p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
 <p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The sample provides evidence that the true defect rate exceeds 5%.</p>
 </section>
 <section id="critical-value-approach" class="slide level2">
@@ -1575,8 +1604,13 @@ In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
 </ul>
 <h3 id="task-2-online-transaction-success-rate">Task 2: Online Transaction Success Rate</h3>
 <p>A bank states that at least 95% of online credit card transactions are processed without error. A financial analyst claims that this success rate may have dropped and wants to test if the current system is underperforming. To investigate, the analyst reviews a random sample of 250 online transactions, and finds that 229 were processed without error. Is there evidence to support the financial analysts claim at the 10% level of significance? 18</p>
-
-<img data-src="figures/hypothesis-source/image27.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 18.</p></section>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="figures/hypothesis-source/image27.png" style="width:48.0%"></p>
+<figcaption>Visual from source page 18.</figcaption>
+</figure>
+</div>
+</section>
 <section id="source-page-019" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=19">Workshop5_Hypothesis_Testing_II.pdf, page 19</a></em></p>
@@ -1608,8 +1642,13 @@ Zcalc =
 </span> Step 3: p-Value: <span class="math display">
 =P(Z&lt; -2.46662) = 0.00682
 </span> Excel function: =NORM.S.DIST(-2.46662,true) 20</p>
-
-<img data-src="figures/hypothesis-source/image15.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 20.</p></section>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="figures/hypothesis-source/image15.png" style="width:48.0%"></p>
+<figcaption>Visual from source page 20.</figcaption>
+</figure>
+</div>
+</section>
 <section id="source-page-021" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=21">Workshop5_Hypothesis_Testing_II.pdf, page 21</a></em></p>
@@ -1627,14 +1666,18 @@ Reject H0 if p-value &lt; \alpha{}
 </ol>
 <p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
 <p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
-
-<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section></section>
-<section>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%"></p>
+<figcaption>Visual from source page 1.</figcaption>
+</figure>
+</div>
+</section>
 <section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
 <h1>Testing the population mean</h1>
 
 </section>
-<section id="section-1" class="slide level2">
+<section id="section-3" class="slide level2">
 <h2></h2>
 <ul>
 <li>Watch me</li>
@@ -1725,6 +1768,9 @@ Reject H0 if p-value &lt; \alpha{}
 </div>
 
 
+</section>
+
+</div></div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
