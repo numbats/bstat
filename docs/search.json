@@ -1208,7 +1208,7 @@
     "href": "week4/slides.html#what-changes-when-testing-proportions",
     "title": "Testing business claims",
     "section": "What changes when testing proportions?",
-    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nCheck the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation i.e. the Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi_0, SE).\n\n\\begin{aligned}\nSE_0 &= \\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nEach time we draw a sample, its proportion would all somewhere in this curve, if H_0 is true"
+    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nCheck the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation i.e. the Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi_0, SE).\n\n\\begin{aligned}\nSE_0 &= \\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nEach time we draw a sample, its proportion would all somewhere in this curve"
   },
   {
     "objectID": "week4/slides.html#defective-shirt-null-z",
@@ -1236,63 +1236,7 @@
     "href": "week4/slides.html#business-case",
     "title": "Testing business claims",
     "section": "Business case",
-    "text": "Business case\n\nWatch me\nYou try\n\nTask 2: Online Transaction Success Rate\nA bank states that at least 95% of online credit card transactions are processed without error. A financial analyst claims that this success rate may have dropped and wants to test if the current system is underperforming. To investigate, the analyst reviews a random sample of 250 online transactions, and finds that 229 were processed without error. Is there evidence to support the financial analysts claim at the 10% level of significance? 18\n\nVisual from source page 18."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-019",
-    "href": "week4/slides.html#source-page-019",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 19\nTask 2: Online Transaction Success Rate\nLet X = number of online transactions \nX=229 n=250 p= 229/250 = 0.916\n \nn \\pi{} = (250)(0.95) = 237.5 n(1- \\pi{})=(250)(1-0.95) = 12.5\n The assumption of normality is reasonable since they are both at least5. 19"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-020",
-    "href": "week4/slides.html#source-page-020",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 20\nTask 2: Online Transaction Success Rate\nStep 1: Hypotheses \nH0: \\pi{} = 0.95\n \nH1: \\pi{} &lt; 0.95\n Step 2: Test Statistic \np - \\pi_0\n \nZ=\n \n\\sqrt{}{}( \\pi_0(1 - \\pi_0) / n )\n 0.916 - 0.95 \nZcalc =\n \n\\sqrt{}{}( 0.95(1 - 0.95) / 250 )   = -2.46662\n Step 3: p-Value: \n=P(Z&lt; -2.46662) = 0.00682\n Excel function: =NORM.S.DIST(-2.46662,true) 20\n\nVisual from source page 20."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-021",
-    "href": "week4/slides.html#source-page-021",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 21\nTask 2: Online Transaction Success Rate\nStep 4: Decision Rule and Decision \nReject H0 if p-value &lt; \\alpha{}\n Since 0.00682&lt; 0.10, we can reject H0 Step 5: Conclusion There is sufficient evidence at the 10% level of significance that the true success rate of online credit card transactions is lower than 95%. There is evidence to support the financial analyst’s claim. 21"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-022",
-    "href": "week4/slides.html#source-page-022",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 22\nTask 2: Online Transaction Success Rate\n\nInterpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22\n\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
-  },
-  {
-    "objectID": "week4/slides.html#section",
-    "href": "week4/slides.html#section",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Watch me\nYou try\n\nTask 1: Marketing Campaign\nThe marketing team at an e-commerce company believes their email campaigns have an average click-through rate (CTR) of 12%. An analyst suspects that the CTR might be different from this benchmark. To investigate, the analyst randomly selects 45 recent email campaigns and finds an average CTR of 10.8% and standard deviation of 3.2% Use a 5% significance level to test whether the true average CTR differs from 12%."
-  },
-  {
-    "objectID": "week4/slides.html#source-page-015",
-    "href": "week4/slides.html#source-page-015",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 15\nTask 1: Marketing Campaign\nLet X = click through rate per campaign (%) Since n=45 (&gt;30), we can invoke CLT and assume that \\bar X ~ N(\\mu, \\sigma^2/n) 1. Hypothesis \nH0: \\mu{} = 12\n \nH1: \\mu{} \\ne{} 12\n 2. Test statistic \n\\bar{X} - \\mu_0\n \nt=                  ~ tn-1\n \ns/\\sqrt{}{}n\n 10.8 - 12 -1.2 \ntcalc =                      =\n \n3.2/\\sqrt{}{}45           0.477028 = -2.51558\n 15"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-016",
-    "href": "week4/slides.html#source-page-016",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 16\nTask 1: Marketing Campaign\nStep 3: P-value \n=P(t&lt; - 2.51558 )*2\n \n= 0.007804*2 = 0.015609\n Since this is a two-tailed test: Excel function: = T.DIST(-2.51558,44,true)*2 \nOR       = T.DIST.2T(2.51558,44,true)\n 16"
-  },
-  {
-    "objectID": "week4/slides.html#source-page-017",
-    "href": "week4/slides.html#source-page-017",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 17\nTask 1: Marketing Campaign\n\nDecision rule: \nReject H0 if p-value &lt; \\alpha{}\n Since 0.015609 &lt; 0.05, we can reject H0\nConclusion There is sufficient evidence at the 5% level of significance that the true average CTR differs from 12% 17"
+    "text": "Business case"
   },
   {
     "objectID": "week4/slides.html#summary",
