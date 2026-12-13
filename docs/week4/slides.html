@@ -1566,12 +1566,12 @@ Our sampling distribution looks like:</p>
 - N~(pi, SE)
 - SE formula using $\pi = 0.05$
 -->
-<ul>
-<li>Formula from slide 20</li>
-</ul>
+<!-- Original planning bullet:
+- Formula from slide 20
+-->
 <div class="columns">
-<div class="column">
-<p>Testing against the <span class="math inline">H_0: \pi = 0.05</span><br>
+<div class="column" style="width:49%;">
+<p><strong>Testing against the <span class="math inline">H_0: \pi = 0.05</span></strong><br>
 We use <span class="math inline">\pi_0 = 0.05</span> in our sampling distribution and SE <span class="math display">
 \begin{aligned}
 SE_0&amp;= \sqrt{\frac{\pi_0(1-\pi_0)}{n}} \\
@@ -1585,10 +1585,27 @@ z_{obs} &amp;= \frac{0.09 - 0.05}{0.01541} \\
 &amp;= 2.60
 \end{aligned}
 </span></p>
-</div><div class="column">
-<ul>
-<li>Z density from previous slide with alpha shaded and zobs dashed line</li>
-</ul>
+</div><div class="column" style="width:49%;">
+<div style="font-size: 0.72em;">
+<p><span class="math display">
+\text{Test statistic}=\frac{\overbrace{\text{Sample estimate}-\text{Hypothesised value}}^{\text{Observed effect size}}}{\underbrace{\text{Standard error}}_{\text{sampling variability}}}
+</span></p>
+</div>
+<!-- Original planning bullet:
+- Z density from previous slide with alpha shaded and zobs dashed line
+-->
+<center>
+Assuming <span class="math inline">H_0</span> is true
+</center>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-observed-z-1.png" style="width:100.0%" alt="A standard Normal curve with the upper 5% shaded light coral. The observed z-score of 2.60 is marked by a blue dashed line inside the shaded rejection region."></p>
+</figure>
+</div>
+</div>
+</div>
 </div></div>
 <p>Is our sample proportion causing enough suspicion? 🧐</p>
 </section>
