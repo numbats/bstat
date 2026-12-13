@@ -1460,44 +1460,83 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 </div>
 </section>
-<section id="defective-shirt-sample" class="slide level2">
+<section id="defective-shirt-sample" class="slide level2 smaller">
 <h2>What did we observe?</h2>
-<p>We inspect a <strong>50-shirt production run</strong> and find <strong>6 defective shirts</strong>. The observed defect rate is <span class="math inline">\hat p = \frac{6}{50} = 0.12</span>, or <strong>12%</strong>.</p>
 <!-- Original planning bullet:
 - Tile plot showing proportion
 -->
-<p>Each tile represents one shirt. <strong>1 = defective</strong>, <strong>0 = non-defective</strong>.</p>
-
-<img data-src="slides_files/figure-revealjs/defective-shirt-tiles-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:95.0%" alt="Fifty shirt tiles in two rows. Six blue tiles labelled 1 represent defective shirts and 44 grey tiles labelled 0 represent non-defective shirts."><p>Defect rates can vary from run to run. If the manufacturer’s <strong>long-run defect rate</strong> is 5%, how often would a run of 50 contain <strong>6 or more defects</strong>?</p>
+<div class="columns">
+<div class="column" style="width:56%;">
+<p>We randomly inspect <strong>200 shirts</strong> and find <strong>18 defects</strong>. Our sample defect rate is <span class="math inline">\hat p = \frac{18}{200} = 9\%</span>.</p>
+<p>Under the manufacturer’s claim <span class="math inline">H_0\colon \pi = 0.05</span>, we expect:</p>
+<ul>
+<li><span class="math inline">0.05 \times 200 = 10</span> <span style="color: steelblue;"><strong>defective</strong></span> shirts</li>
+<li><span class="math inline">0.95 \times 200 = 190</span> non-defective shirts</li>
+</ul>
+<p><strong>If the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?</strong></p>
+</div><div class="column" style="width:41%;">
+<p>Each tile is one shirt. The <span style="color: steelblue;"><strong>blue tiles</strong></span> show the 18 defective shirts.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-tiles-1.png" class="quarto-figure quarto-figure-center" style="width:86.0%" alt="A grid of 200 shirt tiles with 18 blue defective shirts scattered among 182 grey non-defective shirts."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>We check the counts for <span class="math inline">n \hat p</span> successes (blue) and <span class="math inline">n (1-\hat p)</span> failures (grey) are above 5 so we can use the <strong>Normal approximation</strong>.</li>
+<li><span class="math inline">n \hat p</span> and <span class="math inline">n (1-\hat p)</span> &gt; 5 so we can proceed with the <span class="math inline">Z</span> distribution</li>
+</ul>
+</div>
+</div>
+</div>
 </section>
-<section id="defective-shirt-null-binomial" class="slide level2 smaller">
-<h2>Exact binomial test for the defect rate</h2>
+<section id="defective-shirt-null-z" class="slide level2 smaller">
+<h2>One-proportion z-test for the defect rate</h2>
 <!-- Original planning bullets:
 - Z Density plot with $\pi = 0.05$
 - N~(pi, SE)
 - SE formula using $\pi = 0.05$
 -->
-<p>Under <span class="math inline">H_0\colon \pi = 0.05</span>, we expect <span class="math inline">50(0.05)=2.5</span> defective shirts. That is below 5, so we use the <strong>exact binomial test</strong>.</p>
 <div class="columns">
 <div class="column" style="width:50%;">
+<p>Under <span class="math inline">H_0</span>, <span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(0.05, SE)</span>.</p>
+<p><span class="math display">
+\begin{aligned}
+SE &amp;= \sqrt{\frac{\pi(1-\pi)}{n}} \\
+   &amp;= \sqrt{\frac{0.05(0.95)}{200}} \approx 0.01541
+\end{aligned}
+</span></p>
+<p><span class="math display">
+z = \frac{0.09 - 0.05}{SE} \approx 2.60
+</span></p>
+<p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
+In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
+</div><div class="column" style="width:50%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/defective-shirt-null-binomial-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="The binomial probabilities peak at two defective shirts. Red bars from six onwards mark the right tail."></p>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."></p>
 </figure>
 </div>
 </div>
 </div>
-<p>The red bars mark <strong>6 or more defects</strong>.</p>
-</div><div class="column" style="width:50%;">
-<p>If shirt outcomes are independent, the defective count <span class="math inline">X</span> follows <span class="math inline">\operatorname{Binomial}(50, 0.05)</span> under the null.</p>
-<p><span class="math display">
-\text{One-sided }p\text{-value} = P(X \geq 6) \approx 0.0378
-</span></p>
-<p>In Excel, use <code>=1-BINOM.DIST(5,50,0.05,TRUE)</code>.</p>
+<p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
 </div></div>
-<p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The run provides evidence that the long-run defect rate exceeds 5%.</p>
+<p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The sample provides evidence that the true defect rate exceeds 5%.</p>
 </section>
 <section id="test-statistic-for-proportions" class="slide level2">
 <h2>Test statistic for proportions</h2>

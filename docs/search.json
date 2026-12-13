@@ -1194,14 +1194,14 @@
     "href": "week4/slides.html#defective-shirt-sample",
     "title": "Testing business claims",
     "section": "What did we observe?",
-    "text": "What did we observe?\nWe inspect a 50-shirt production run and find 6 defective shirts. The observed defect rate is \\hat p = \\frac{6}{50} = 0.12, or 12%.\n\nEach tile represents one shirt. 1 = defective, 0 = non-defective.\n\nDefect rates can vary from run to run. If the manufacturer’s long-run defect rate is 5%, how often would a run of 50 contain 6 or more defects?"
+    "text": "What did we observe?\n\n\n\nWe randomly inspect 200 shirts and find 18 defects. Our sample defect rate is \\hat p = \\frac{18}{200} = 9\\%.\nUnder the manufacturer’s claim H_0\\colon \\pi = 0.05, we expect:\n\n0.05 \\times 200 = 10 defective shirts\n0.95 \\times 200 = 190 non-defective shirts\n\nIf the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?\n\nEach tile is one shirt. The blue tiles show the 18 defective shirts.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\n\nWe check the counts for n \\hat p successes (blue) and n (1-\\hat p) failures (grey) are above 5 so we can use the Normal approximation.\nn \\hat p and n (1-\\hat p) &gt; 5 so we can proceed with the Z distribution"
   },
   {
-    "objectID": "week4/slides.html#defective-shirt-null-binomial",
-    "href": "week4/slides.html#defective-shirt-null-binomial",
+    "objectID": "week4/slides.html#defective-shirt-null-z",
+    "href": "week4/slides.html#defective-shirt-null-z",
     "title": "Testing business claims",
-    "section": "Exact binomial test for the defect rate",
-    "text": "Exact binomial test for the defect rate\n\nUnder H_0\\colon \\pi = 0.05, we expect 50(0.05)=2.5 defective shirts. That is below 5, so we use the exact binomial test.\n\n\n\n\n\n\n\n\n\n\n\nThe red bars mark 6 or more defects.\n\nIf shirt outcomes are independent, the defective count X follows \\operatorname{Binomial}(50, 0.05) under the null.\n\n\\text{One-sided }p\\text{-value} = P(X \\geq 6) \\approx 0.0378\n\nIn Excel, use =1-BINOM.DIST(5,50,0.05,TRUE).\n\nReject H_0 at the 5% level. The run provides evidence that the long-run defect rate exceeds 5%."
+    "section": "One-proportion z-test for the defect rate",
+    "text": "One-proportion z-test for the defect rate\n\n\n\nUnder H_0, \\hat p is approximately \\mathcal{N}(0.05, SE).\n\n\\begin{aligned}\nSE &= \\sqrt{\\frac{\\pi(1-\\pi)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} \\approx 0.01541\n\\end{aligned}\n\n\nz = \\frac{0.09 - 0.05}{SE} \\approx 2.60\n\nThe one-sided p-value is 0.0047.\nIn Excel, use =1-NORM.S.DIST(2.59554,TRUE).\n\n\n\n\n\n\n\n\n\n\nThe shaded area is P(Z\\geq z_{\\mathrm{obs}}).\n\nReject H_0 at the 5% level. The sample provides evidence that the true defect rate exceeds 5%."
   },
   {
     "objectID": "week4/slides.html#test-statistic-for-proportions",
