@@ -1497,7 +1497,6 @@ H_1:\pi&amp;&gt;0.05\\
 <li><span class="math inline">0.05 \times 200 = 10</span> <span style="color: steelblue;"><strong>defective</strong></span> shirts</li>
 <li><span class="math inline">0.95 \times 200 = 190</span> non-defective shirts</li>
 </ul>
-<p><strong>If the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?</strong></p>
 </div><div class="column" style="width:41%;">
 <p>Each tile is one shirt. The <span style="color: steelblue;"><strong>blue tiles</strong></span> show the 18 defective shirts.</p>
 <div class="cell" data-layout-align="center">
@@ -1510,9 +1509,12 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 </div>
 </div></div>
+<p><strong>If the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?</strong></p>
 </section>
-<section id="what-changes-when-testing-proportions" class="slide level2">
+<section id="what-changes-when-testing-proportions" class="slide level2 smaller">
 <h2>What changes when testing proportions?</h2>
+<div class="columns">
+<div class="column" style="width:43%;">
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1523,14 +1525,11 @@ H_1:\pi&amp;&gt;0.05\\
 </div>
 <div class="callout-content">
 <ul>
-<li>We check the counts for <span class="math inline">n \hat p</span> successes (blue) and <span class="math inline">n (1-\hat p)</span> failures (grey) are above 5 so we can use the <strong>Normal approximation</strong>.</li>
-<li><span class="math inline">n \hat p</span> and <span class="math inline">n (1-\hat p)</span> &gt; 5 so we can proceed with the <span class="math inline">Z</span> distribution</li>
+<li>We check the counts for <span class="math inline">n \hat p</span> successes (defective) and <span class="math inline">n (1-\hat p)</span> failures (not defective) are above 5 so we can use the <strong>Normal approximation</strong>.</li>
 </ul>
 </div>
 </div>
 </div>
-<div class="columns">
-<div class="column" style="width:54%;">
 <p><strong>Under the manufacturer’s claim <span class="math inline">H_0\colon \pi = 0.05</span></strong><br>
 <span class="math inline">\hat p</span> is approximately <span class="math inline">\mathcal{N}(\pi, SE)</span>.</p>
 <p><span class="math display">
@@ -1539,11 +1538,24 @@ SE &amp;= \sqrt{\frac{\pi(1-\pi)}{n}} \\
    &amp;= \sqrt{\frac{0.05(0.95)}{200}} = 0.01541
 \end{aligned}
 </span></p>
-<div class="column" style="width:43%;">
-<!-- Original planning bullet:
-- Right tail density plot from slide 24
+</div><div class="column" style="width:54%;">
+<p><strong>Assuming <span class="math inline">H_0</span> is true</strong></p>
+<!-- Original planning bullets:
+- Z density plot, mu = pi, show on x axis
+- SE is 0.01541, show as a segment in the bell curve
 -->
-</div></div><section id="defective-shirt-null-z" class="slide level2 smaller">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-null-proportion-density-1.png" style="width:100.0%" alt="A Normal approximation for the sampling distribution of the sample proportion under the null. The curve is centred at pi equals 0.05. A horizontal segment extends from the centre to one standard error above it, a distance of 0.01541."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section id="defective-shirt-null-z" class="slide level2 smaller">
 <h2>How unusual is our evidence</h2>
 <!-- Original planning bullets:
 - Z Density plot with $\pi = 0.05$
@@ -1558,20 +1570,25 @@ z_{obs} &amp;= \frac{\text{Sample estimate} - \text{Hypothesised value}}{SE}\\
 \end{aligned}
 </span></p>
 <p>Is our sample proportion causing enough suspicion? 🧐</p>
-</section><section id="section" class="slide level2">
+</section>
+<section id="section" class="slide level2">
 <h2></h2>
-</section><section id="section-1" class="slide level2">
+</section>
+<section id="section-1" class="slide level2">
 <h2></h2>
 <p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
 In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
 
 <img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."><p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
 <p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The sample provides evidence that the true defect rate exceeds 5%.</p>
-</section><section id="critical-value-approach" class="slide level2">
+</section>
+<section id="critical-value-approach" class="slide level2">
 <h2>Critical value approach</h2>
-</section><section id="p-value-approach" class="slide level2">
+</section>
+<section id="p-value-approach" class="slide level2">
 <h2>p-value approach</h2>
-</section><section id="business-case" class="slide level2">
+</section>
+<section id="business-case" class="slide level2">
 <h2>Business case</h2>
 <ul>
 <li>Watch me</li>
@@ -1580,7 +1597,8 @@ In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
 <h3 id="task-2-online-transaction-success-rate">Task 2: Online Transaction Success Rate</h3>
 <p>A bank states that at least 95% of online credit card transactions are processed without error. A financial analyst claims that this success rate may have dropped and wants to test if the current system is underperforming. To investigate, the analyst reviews a random sample of 250 online transactions, and finds that 229 were processed without error. Is there evidence to support the financial analysts claim at the 10% level of significance? 18</p>
 
-<img data-src="figures/hypothesis-source/image27.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 18.</p></section><section id="source-page-019" class="slide level2">
+<img data-src="figures/hypothesis-source/image27.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 18.</p></section>
+<section id="source-page-019" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=19">Workshop5_Hypothesis_Testing_II.pdf, page 19</a></em></p>
 <h3 id="task-2-online-transaction-success-rate-1">Task 2: Online Transaction Success Rate</h3>
@@ -1589,7 +1607,8 @@ X=229 n=250 p= 229/250 = 0.916
 </span> <span class="math display">
 n \pi{} = (250)(0.95) = 237.5 n(1- \pi{})=(250)(1-0.95) = 12.5
 </span> The assumption of normality is reasonable since they are both at least5. 19</p>
-</section><section id="source-page-020" class="slide level2">
+</section>
+<section id="source-page-020" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=20">Workshop5_Hypothesis_Testing_II.pdf, page 20</a></em></p>
 <h3 id="task-2-online-transaction-success-rate-2">Task 2: Online Transaction Success Rate</h3>
@@ -1611,14 +1630,16 @@ Zcalc =
 =P(Z&lt; -2.46662) = 0.00682
 </span> Excel function: =NORM.S.DIST(-2.46662,true) 20</p>
 
-<img data-src="figures/hypothesis-source/image15.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 20.</p></section><section id="source-page-021" class="slide level2">
+<img data-src="figures/hypothesis-source/image15.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 20.</p></section>
+<section id="source-page-021" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=21">Workshop5_Hypothesis_Testing_II.pdf, page 21</a></em></p>
 <h3 id="task-2-online-transaction-success-rate-3">Task 2: Online Transaction Success Rate</h3>
 <p>Step 4: Decision Rule and Decision <span class="math display">
 Reject H0 if p-value &lt; \alpha{}
 </span> Since 0.00682&lt; 0.10, we can reject H0 Step 5: Conclusion There is sufficient evidence at the 10% level of significance that the true success rate of online credit card transactions is lower than 95%. There is evidence to support the financial analyst’s claim. 21</p>
-</section><section id="source-page-022" class="slide level2">
+</section>
+<section id="source-page-022" class="slide level2">
 <h2></h2>
 <p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop5_Hypothesis_Testing_II.pdf#page=22">Workshop5_Hypothesis_Testing_II.pdf, page 22</a></em></p>
 <h3 id="task-2-online-transaction-success-rate-4">Task 2: Online Transaction Success Rate</h3>
@@ -1628,7 +1649,9 @@ Reject H0 if p-value &lt; \alpha{}
 <p><strong>For a hypothesis test</strong>, use the null benchmark <span class="math inline">\pi_0</span>:</p>
 <p><span class="math display">\operatorname{SE}_0(\hat p)=\sqrt{\frac{\pi_0(1-\pi_0)}{n}},\qquad n\pi_0\geq5,\quad n(1-\pi_0)\geq5.</span></p>
 
-<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section><section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
+<img data-src="figures/hypothesis-source/image2.jpeg" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 1.</p></section></section>
+<section>
+<section id="testing-the-population-mean" class="title-slide slide level1 section-slide center">
 <h1>Testing the population mean</h1>
 
 </section>
@@ -1723,9 +1746,6 @@ Reject H0 if p-value &lt; \alpha{}
 </div>
 
 
-</section>
-
-</div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
