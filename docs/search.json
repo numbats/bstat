@@ -1190,8 +1190,8 @@
     "text": "Establish our benchmark and suspicion\n2. Are the T-shirts’ shoulder width correctly sized on average?\n\n\nManufacturer’s claim: The defective proportion is 0.05.\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\end{aligned}\n\n\n\nOur suspicion: The defective proportion is larger than 0.05. \n\\begin{aligned}\nH_1:\\pi&&gt;0.05\\\\\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\n\nThe population proportion is represented by \\pi\nThe sample proportion is represented by \\hat p\nIn hypothesis testing, we make and test claims on the population parameters"
   },
   {
-    "objectID": "week4/slides.html#establish-where-we-draw-our-line",
-    "href": "week4/slides.html#establish-where-we-draw-our-line",
+    "objectID": "week4/slides.html#defective-shirt-significance-level",
+    "href": "week4/slides.html#defective-shirt-significance-level",
     "title": "Testing business claims",
     "section": "Establish where we draw our line",
     "text": "Establish where we draw our line\n\n\nWhere are we looking for evidence?\n\nOur suspicion H_1:\\pi&gt;0.05\nRight-tailed test\n\n\nHow much risk can we tolerate in making a false claim (Type I error)?\n\nChoose your \\alpha\n\\alpha = 0.05, means accepting a 5% risk of incorrectly rejecting a true H_0"
