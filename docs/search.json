@@ -1180,7 +1180,7 @@
     "href": "week4/slides.html#proportions-in-hypothesis-testing",
     "title": "Testing business claims",
     "section": "Proportions in hypothesis testing",
-    "text": "Proportions in hypothesis testing\nRemember that you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\n~The average shoulder width is 44 cm.~\nOnly 5% of T-shirts are defective 👈\n\n\n\n\n\n\n\n\n\nWe now have learned to use sample evidence to evaluate the manufacturer’s claim for means, let’s do it for proportions! 💡"
+    "text": "Proportions in hypothesis testing\nRemember that you are launching your own clothing brand.\nYou have outsourced the manufacturing of 10,000 medium-sized T-shirts.\n\n\n\n\nThe manufacturer claims that:\n\nThe average shoulder width is 44 cm.\nOnly 5% of T-shirts are defective 👈\n\n\n\n\n\n\n\n\n\nWe now have learned to use sample evidence to evaluate the manufacturer’s claim for means, let’s do it for proportions! 💡"
   },
   {
     "objectID": "week4/slides.html#null-benchmark-and-alternative-suspicion-1",
@@ -1190,25 +1190,39 @@
     "text": "Null benchmark and alternative suspicion\n2. Are the T-shirts’ shoulder width correctly sized on average?\n\n\nManufacturer’s claim: The defective proportion is 0.05.\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\end{aligned}\n\n\n\nOur suspicion: The defective proportion is larger than 0.05. \n\\begin{aligned}\nH_1:\\pi&&gt;0.05\\\\\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\n\nThe population proportion is represented by \\pi\nThe sample proportion is represented by \\hat p\nIn hypothesis testing, we make and test claims on the population parameters"
   },
   {
-    "objectID": "week4/slides.html#section",
-    "href": "week4/slides.html#section",
+    "objectID": "week4/slides.html#sampling-distribution-under-null",
+    "href": "week4/slides.html#sampling-distribution-under-null",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Watch me\nYou try"
+    "section": "Sampling distribution under null",
+    "text": "Sampling distribution under null\nAssuming H_0: \\pi = 0.05, we use \\pi = 0.05 to create our sa\n\n\n\n\n\n\nRecall\n\n\nSampling distribution is N"
   },
   {
-    "objectID": "week4/slides.html#etf-proportion-page-009",
-    "href": "week4/slides.html#etf-proportion-page-009",
+    "objectID": "week4/slides.html#test-statistic",
+    "href": "week4/slides.html#test-statistic",
     "title": "Testing business claims",
-    "section": "Which proportion goes into the standard error?",
-    "text": "Which proportion goes into the standard error?\nSource: ETF1100 Week 7 seminar, page 9"
+    "section": "Test statistic",
+    "text": "Test statistic"
   },
   {
-    "objectID": "week4/slides.html#source-page-018",
-    "href": "week4/slides.html#source-page-018",
+    "objectID": "week4/slides.html#critical-value-approach",
+    "href": "week4/slides.html#critical-value-approach",
     "title": "Testing business claims",
-    "section": "",
-    "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 18\nTask 2: Online Transaction Success Rate\nA bank states that at least 95% of online credit card transactions are processed without error. A financial analyst claims that this success rate may have dropped and wants to test if the current system is underperforming. To investigate, the analyst reviews a random sample of 250 online transactions, and finds that 229 were processed without error. Is there evidence to support the financial analysts claim at the 10% level of significance? 18\n\nVisual from source page 18."
+    "section": "Critical value approach",
+    "text": "Critical value approach"
+  },
+  {
+    "objectID": "week4/slides.html#p-value-approach",
+    "href": "week4/slides.html#p-value-approach",
+    "title": "Testing business claims",
+    "section": "p-value approach",
+    "text": "p-value approach"
+  },
+  {
+    "objectID": "week4/slides.html#business-case",
+    "href": "week4/slides.html#business-case",
+    "title": "Testing business claims",
+    "section": "Business case",
+    "text": "Business case\n\nWatch me\nYou try\n\nTask 2: Online Transaction Success Rate\nA bank states that at least 95% of online credit card transactions are processed without error. A financial analyst claims that this success rate may have dropped and wants to test if the current system is underperforming. To investigate, the analyst reviews a random sample of 250 online transactions, and finds that 229 were processed without error. Is there evidence to support the financial analysts claim at the 10% level of significance? 18\n\nVisual from source page 18."
   },
   {
     "objectID": "week4/slides.html#source-page-019",
@@ -1239,8 +1253,8 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 22\nTask 2: Online Transaction Success Rate\n\nInterpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22\n\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
   },
   {
-    "objectID": "week4/slides.html#section-1",
-    "href": "week4/slides.html#section-1",
+    "objectID": "week4/slides.html#section",
+    "href": "week4/slides.html#section",
     "title": "Testing business claims",
     "section": "",
     "text": "Watch me\nYou try\n\nTask 1: Marketing Campaign\nThe marketing team at an e-commerce company believes their email campaigns have an average click-through rate (CTR) of 12%. An analyst suspects that the CTR might be different from this benchmark. To investigate, the analyst randomly selects 45 recent email campaigns and finds an average CTR of 10.8% and standard deviation of 3.2% Use a 5% significance level to test whether the true average CTR differs from 12%."
@@ -2636,7 +2650,7 @@
     "href": "week3/slides.html#proportions-are-actually-means",
     "title": "Sampling and estimation",
     "section": "Proportions are actually means!",
-    "text": "Proportions are actually means!\n\nIn a sample of n=10 customers, code recommends our store = 1 and does not recommend = 0.\n\n\n\n\n\n\n\n\n\n\n\nA proportion is really the mean of binary (0/1) outcome\n\n\\hat p=\\bar x=\\frac{1+1+1+1+1+1+1+0+0+0}{10}=\\frac{7}{10}=0.70\n\n\n\n\nFor individual observations X:\n\n\\mu_X=\\pi,\\qquad \\sigma_X=\\sqrt{\\pi(1-\\pi)}\n\n\nFor the sample proportion \\hat P=\\bar X:\n\n\\operatorname{SD}(\\hat P)=\\frac{\\sigma_X}{\\sqrt n}=\\sqrt{\\frac{\\pi(1-\\pi)}{n}}"
+    "text": "Proportions are actually means!\n\nIn a sample of n=10 customers, code recommends our store = 1 and does not recommend = 0.\n\n\n\n\n\n\n\n\n\n\n\nA proportion is really the mean of binary (0/1) outcome\n\n\\hat p=\\bar x=\\frac{1+1+1+1+1+1+1+0+0+0}{10}=\\frac{7}{10}=0.70"
   },
   {
     "objectID": "week3/slides.html#do-we-know-the-population-parameter",
