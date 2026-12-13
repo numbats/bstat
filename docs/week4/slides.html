@@ -1144,6 +1144,8 @@ t_{\mathrm{obs}} &amp;= (40.5-44)/0.2836 \\
 <p><span class="math inline">=</span> <code>T.INV(0.05/2, 9)</code></p>
 <p>&nbsp;</p>
 <p><span class="math inline">= -2.262</span></p>
+<p><strong>4. Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span></strong><br>
+</p>
 </div>
 </div><div class="column" style="width:64%;">
 <p><strong>Does the observed test statistic fall in a rejection region?</strong></p>
@@ -1160,8 +1162,6 @@ t_{\mathrm{obs}} &amp;= (40.5-44)/0.2836 \\
 </div>
 </div>
 </div>
-<p><strong>4. Compare <span class="math inline">t_{obs}</span> with <span class="math inline">t^*</span></strong><br>
-</p>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1265,6 +1265,8 @@ t_{\mathrm{obs}} &amp;= (40.5-44)/0.2836 \\
 <p><span class="math inline">=</span> <code>T.DIST.2T(12.34,9)</code></p>
 <p>&nbsp;</p>
 <p><span class="math inline">= 6.066 \times 10^{-7}</span></p>
+<p><strong>4. Compare <span class="math inline">p</span> to <span class="math inline">\alpha</span></strong><br>
+</p>
 </div>
 </div><div class="column" style="width:64%;">
 <p><strong>Is the p-value less than or equal to <span class="math inline">\alpha</span>?</strong> <!--
@@ -1285,8 +1287,6 @@ Both areas are too small to see!</p>
 </div>
 </div>
 </div>
-<p><strong>4. Compare <span class="math inline">p</span> to <span class="math inline">\alpha</span></strong><br>
-</p>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1353,7 +1353,7 @@ H_0:\mu=44\qquad\text{against}\qquad H_1:\mu\neq44
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Tip</strong></p>
+<p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
 <p><strong>Interpreting our decision</strong></p>
@@ -1679,16 +1679,28 @@ Assuming <span class="math inline">H_0</span> is true
 </div>
 </div>
 </div></div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
 <p><span class="math inline">z_\text{obs} &gt; z^*</span> = 2.60 &gt; 1.645<br>
 <br>
 There is <strong>sufficient</strong> statistical evidence that the population proportion of defective shirts exceeds 5%</p>
+</div>
+</div>
+</div>
 </section>
 <section id="defective-shirt-p-value" class="slide level2 smaller">
 <h2>p-value approach</h2>
 <div class="columns">
 <div class="column" style="width:40%;">
 <p><strong>1. Find the one-sided <span class="math inline">p</span>-value</strong></p>
-<p><code>=1-NORM.S.DIST(2.59554,TRUE)</code></p>
+<p><code>=1-NORM.S.DIST(2.60,TRUE)</code></p>
 <p>The blue shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})=0.0047</span>.</p>
 <p><strong>2. Compare <span class="math inline">p</span> with <span class="math inline">\alpha</span></strong></p>
 <p><span class="math inline">0.0047 &lt; 0.05</span></p>
@@ -1703,7 +1715,19 @@ There is <strong>sufficient</strong> statistical evidence that the population pr
 </div>
 </div>
 </div></div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
 <p><strong><span class="math inline">p &lt; 0.05</span>, reject <span class="math inline">H_0</span> at the 5% level.</strong> Our sample provides evidence that the population proportion of defective shirts exceeds 5%</p>
+</div>
+</div>
+</div>
 </section>
 <section id="business-case" class="slide level2">
 <h2>Business case</h2>
