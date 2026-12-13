@@ -1609,19 +1609,44 @@ Assuming <span class="math inline">H_0</span> is true
 </div></div>
 <p>Is our sample proportion causing enough suspicion? 🧐</p>
 </section>
-<section id="section" class="slide level2">
-<h2></h2>
+<section id="defective-shirt-critical-value" class="slide level2 smaller">
+<h2>Critical value approach</h2>
+<div class="columns">
+<div class="column" style="width:39%;">
+<p><strong>1. Find the critical value <span class="math inline">z^*</span> for <span class="math inline">\alpha</span> level</strong></p>
+<p>Boundary of the rejection region:</p>
+<ul>
+<li><code>=NORM.S.INV(alpha/2)</code> &nbsp;&nbsp; two tails, left tail</li>
+<li><code>=NORM.S.INV(alpha)</code> &nbsp;&nbsp; left tail</li>
+<li><code>=NORM.S.INV(1-alpha)</code> &nbsp;&nbsp; right tail</li>
+</ul>
+<p><strong>2. Compare <span class="math inline">z_{obs}</span> with <span class="math inline">z^*</span></strong></p>
+</div><div class="column" style="width:58%;">
+<!-- Original planning bullets:
+- Same density plot as previous slide, add rejection region in the x axis like slide 31, 
+- Show z obs similarly as 31
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/defective-shirt-critical-value-decision-1.png" style="width:100.0%" alt="A standard Normal curve with the upper 5% shaded light coral. A green band indicates where we fail to reject the null, and a pink band marks the rejection region to the right of 1.645. The thick blue line at the observed z-score of 2.60 falls inside the rejection region."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<p><span class="math inline">z_\text{obs} &gt; z^*</span> = 2.60 &gt; 1.645<br>
+<br>
+There is <strong>sufficient</strong> statistical evidence that the population proportion of defective shirts &gt; 5%</p>
 </section>
-<section id="section-1" class="slide level2">
+<section id="section" class="slide level2">
 <h2></h2>
 <p>The one-sided <span class="math inline">p</span>-value is <strong>0.0047</strong>.<br>
 In Excel, use <code>=1-NORM.S.DIST(2.59554,TRUE)</code>.</p>
 
 <img data-src="slides_files/figure-revealjs/defective-shirt-null-z-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="A standard Normal curve with the right tail shaded red from the observed z-score of 2.60. The shaded probability is 0.0047."><p>The shaded area is <span class="math inline">P(Z\geq z_{\mathrm{obs}})</span>.</p>
 <p><strong>Reject <span class="math inline">H_0</span> at the 5% level.</strong> The sample provides evidence that the true defect rate exceeds 5%.</p>
-</section>
-<section id="critical-value-approach" class="slide level2">
-<h2>Critical value approach</h2>
 </section>
 <section id="p-value-approach" class="slide level2">
 <h2>p-value approach</h2>
@@ -1693,7 +1718,7 @@ Reject H0 if p-value &lt; \alpha{}
 <h1>Testing the population mean</h1>
 
 </section>
-<section id="section-2" class="slide level2">
+<section id="section-1" class="slide level2">
 <h2></h2>
 <ul>
 <li>Watch me</li>
