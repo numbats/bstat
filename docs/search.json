@@ -1225,18 +1225,11 @@
     "text": "Critical value approach\n\n\n1. Find the critical value z^* for \\alpha level\nBoundary of the rejection region:\n\n=NORM.S.INV(alpha/2)    two tails, left tail\n=NORM.S.INV(alpha)    left tail\n=NORM.S.INV(1-alpha)    right tail\n\n2. Compare z_{obs} with z^*\n\n\n\n\n\n\n\n\n\n\n\n\nz_\\text{obs} &gt; z^* = 2.60 &gt; 1.645\n\nThere is sufficient statistical evidence that the population proportion of defective shirts &gt; 5%"
   },
   {
-    "objectID": "week4/slides.html#section",
-    "href": "week4/slides.html#section",
-    "title": "Testing business claims",
-    "section": "",
-    "text": "The one-sided p-value is 0.0047.\nIn Excel, use =1-NORM.S.DIST(2.59554,TRUE).\n\nThe shaded area is P(Z\\geq z_{\\mathrm{obs}}).\nReject H_0 at the 5% level. The sample provides evidence that the true defect rate exceeds 5%."
-  },
-  {
     "objectID": "week4/slides.html#p-value-approach",
     "href": "week4/slides.html#p-value-approach",
     "title": "Testing business claims",
     "section": "p-value approach",
-    "text": "p-value approach"
+    "text": "p-value approach\nThe one-sided p-value is 0.0047.\nIn Excel, use =1-NORM.S.DIST(2.59554,TRUE).\n\nThe shaded area is P(Z\\geq z_{\\mathrm{obs}}).\nReject H_0 at the 5% level. The sample provides evidence that the true defect rate exceeds 5%."
   },
   {
     "objectID": "week4/slides.html#business-case",
@@ -1274,8 +1267,8 @@
     "text": "Source: Workshop5_Hypothesis_Testing_II.pdf, page 22\nTask 2: Online Transaction Success Rate\n\nInterpret the p-value in the context of the question. If the true proportion were 0.95, then 0.682% of the time we would expect to get a sample proportion at least as small as the one we actually got (0.916). 22\n\nFor a hypothesis test, use the null benchmark \\pi_0:\n\\operatorname{SE}_0(\\hat p)=\\sqrt{\\frac{\\pi_0(1-\\pi_0)}{n}},\\qquad n\\pi_0\\geq5,\\quad n(1-\\pi_0)\\geq5.\n\nVisual from source page 1."
   },
   {
-    "objectID": "week4/slides.html#section-1",
-    "href": "week4/slides.html#section-1",
+    "objectID": "week4/slides.html#section",
+    "href": "week4/slides.html#section",
     "title": "Testing business claims",
     "section": "",
     "text": "Watch me\nYou try\n\nTask 1: Marketing Campaign\nThe marketing team at an e-commerce company believes their email campaigns have an average click-through rate (CTR) of 12%. An analyst suspects that the CTR might be different from this benchmark. To investigate, the analyst randomly selects 45 recent email campaigns and finds an average CTR of 10.8% and standard deviation of 3.2% Use a 5% significance level to test whether the true average CTR differs from 12%."
