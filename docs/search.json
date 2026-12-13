@@ -1190,18 +1190,25 @@
     "text": "Null benchmark and alternative suspicion\n2. Are the T-shirts’ shoulder width correctly sized on average?\n\n\nManufacturer’s claim: The defective proportion is 0.05.\n\n\\begin{aligned}\nH_0:\\pi&=0.05\\\\\n\\end{aligned}\n\n\n\nOur suspicion: The defective proportion is larger than 0.05. \n\\begin{aligned}\nH_1:\\pi&&gt;0.05\\\\\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\n\nThe population proportion is represented by \\pi\nThe sample proportion is represented by \\hat p\nIn hypothesis testing, we make and test claims on the population parameters"
   },
   {
-    "objectID": "week4/slides.html#sampling-distribution-under-null",
-    "href": "week4/slides.html#sampling-distribution-under-null",
+    "objectID": "week4/slides.html#defective-shirt-sample",
+    "href": "week4/slides.html#defective-shirt-sample",
     "title": "Testing business claims",
-    "section": "Sampling distribution under null",
-    "text": "Sampling distribution under null\nAssuming H_0: \\pi = 0.05, we use \\pi = 0.05 to create our sa\n\n\n\n\n\n\nRecall\n\n\nSampling distribution is N"
+    "section": "What did we observe?",
+    "text": "What did we observe?\nWe inspect a 50-shirt production run and find 6 defective shirts. The observed defect rate is \\hat p = \\frac{6}{50} = 0.12, or 12%.\n\nEach tile represents one shirt. 1 = defective, 0 = non-defective.\n\nDefect rates can vary from run to run. If the manufacturer’s long-run defect rate is 5%, how often would a run of 50 contain 6 or more defects?"
   },
   {
-    "objectID": "week4/slides.html#test-statistic",
-    "href": "week4/slides.html#test-statistic",
+    "objectID": "week4/slides.html#defective-shirt-null-binomial",
+    "href": "week4/slides.html#defective-shirt-null-binomial",
     "title": "Testing business claims",
-    "section": "Test statistic",
-    "text": "Test statistic"
+    "section": "Exact binomial test for the defect rate",
+    "text": "Exact binomial test for the defect rate\n\nUnder H_0\\colon \\pi = 0.05, we expect 50(0.05)=2.5 defective shirts. That is below 5, so we use the exact binomial test.\n\n\n\n\n\n\n\n\n\n\n\nThe red bars mark 6 or more defects.\n\nIf shirt outcomes are independent, the defective count X follows \\operatorname{Binomial}(50, 0.05) under the null.\n\n\\text{One-sided }p\\text{-value} = P(X \\geq 6) \\approx 0.0378\n\nIn Excel, use =1-BINOM.DIST(5,50,0.05,TRUE).\n\nReject H_0 at the 5% level. The run provides evidence that the long-run defect rate exceeds 5%."
+  },
+  {
+    "objectID": "week4/slides.html#test-statistic-for-proportions",
+    "href": "week4/slides.html#test-statistic-for-proportions",
+    "title": "Testing business claims",
+    "section": "Test statistic for proportions",
+    "text": "Test statistic for proportions\nZ"
   },
   {
     "objectID": "week4/slides.html#critical-value-approach",
