@@ -1208,7 +1208,7 @@
     "href": "week4/slides.html#what-changes-when-testing-proportions",
     "title": "Testing business claims",
     "section": "What changes when testing proportions?",
-    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nWe check the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation.\n\n\n\n\nUnder the manufacturer’s claim H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi, SE).\n\n\\begin{aligned}\nSE &= \\sqrt{\\frac{\\pi(1-\\pi)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true"
+    "text": "What changes when testing proportions?\n\n\n\n\n\n\n\n\nRecall\n\n\n\nCheck the counts for n \\hat p successes (defective) and n (1-\\hat p) failures (not defective) are above 5 so we can use the Normal approximation i.e. the Z distribution.\n\n\n\n\nUnder the manufacturer’s claim  H_0\\colon \\pi = 0.05\n\\hat p is approximately \\mathcal{N}(\\pi, SE).\n\n\\begin{aligned}\nSE &= \\sqrt{\\frac{\\pi(1-\\pi)}{n}} \\\\\n   &= \\sqrt{\\frac{0.05(0.95)}{200}} = 0.01541\n\\end{aligned}\n\n\nAssuming H_0 is true\nOur sampling distribution looks like:\n\n\n\n\n\n\n\n\n\n\n\nEach time we draw a sample, its proportion would all somewhere in this curve, if H_0 is true"
   },
   {
     "objectID": "week4/slides.html#defective-shirt-null-z",
