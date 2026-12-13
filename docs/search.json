@@ -1222,14 +1222,14 @@
     "href": "week4/slides.html#defective-shirt-critical-value",
     "title": "Testing business claims",
     "section": "Critical value approach",
-    "text": "Critical value approach\n\n\n1. Find the critical value z^* for \\alpha level\nBoundary of the rejection region:\n\n=NORM.S.INV(alpha/2)    two tails, left tail\n=NORM.S.INV(alpha)    left tail\n=NORM.S.INV(1-alpha)    right tail\n\n2. Compare z_{obs} with z^*\n\n\n\n\n\n\n\n\n\n\n\n\nz_\\text{obs} &gt; z^* = 2.60 &gt; 1.645\n\nThere is sufficient statistical evidence that the population proportion of defective shirts &gt; 5%"
+    "text": "Critical value approach\n\n\n1. Find the critical value z^* for \\alpha level\nBoundary of the rejection region:\n\n=NORM.S.INV(alpha/2)    two tails, left tail\n=NORM.S.INV(alpha)    left tail\n=NORM.S.INV(1-alpha)    right tail\n\n2. Compare z_{obs} with z^*\n\n\n\n\n\n\n\n\n\n\n\n\nz_\\text{obs} &gt; z^* = 2.60 &gt; 1.645\n\nThere is sufficient statistical evidence that the population proportion of defective shirts exceeds 5%"
   },
   {
-    "objectID": "week4/slides.html#p-value-approach",
-    "href": "week4/slides.html#p-value-approach",
+    "objectID": "week4/slides.html#defective-shirt-p-value",
+    "href": "week4/slides.html#defective-shirt-p-value",
     "title": "Testing business claims",
     "section": "p-value approach",
-    "text": "p-value approach\nThe one-sided p-value is 0.0047.\nIn Excel, use =1-NORM.S.DIST(2.59554,TRUE).\n\nThe shaded area is P(Z\\geq z_{\\mathrm{obs}}).\nReject H_0 at the 5% level. The sample provides evidence that the true defect rate exceeds 5%."
+    "text": "p-value approach\n\n\n1. Find the one-sided p-value\n=1-NORM.S.DIST(2.59554,TRUE)\nThe blue shaded area is P(Z\\geq z_{\\mathrm{obs}})=0.0047.\n2. Compare p with \\alpha\n0.0047 &lt; 0.05\n\n\n\n\n\n\n\n\n\n\n\np &lt; 0.05, reject H_0 at the 5% level. Our sample provides evidence that the population proportion of defective shirts exceeds 5%"
   },
   {
     "objectID": "week4/slides.html#business-case",
