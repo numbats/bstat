@@ -1891,8 +1891,7 @@ There is <strong>sufficient</strong> statistical evidence that the population pr
 <h2>Testing with proportions - You try ✏️</h2>
 <countdown-timer id="week4-shipment-b-practice" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
-<p>Use <strong>Shipment B</strong> in the <code>T shirts - defective %</code> worksheet of <a href="week4-data.xlsx"><code>week4-data.xlsx</code></a>. A <code>1</code> marks a defective shirt and a <code>0</code> marks a non-defective shirt.</p>
-<p>Let <span class="math inline">\pi</span> be the population proportion of defective shirts. Test the manufacturer’s 5% claim at <span class="math inline">\alpha=0.05</span>.</p>
+<p>Let <span class="math inline">\pi</span> be the population proportion of <strong>defective</strong> shirts. Test the manufacturer’s <strong>5%</strong> claim at <span class="math inline">\alpha=0.05</span> using Use <strong>Shipment B</strong> (1 = defective, 0 = non-defective )</p>
 <p><span class="math display">
 H_0:\pi=0.05 \qquad H_1:\pi&gt;0.05
 </span></p>
@@ -1938,7 +1937,7 @@ H_0:\pi=0.05 \qquad H_1:\pi&gt;0.05
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/shipment-b-proportion-decision-1.png" style="width:100.0%" alt="The standard Normal curve with shading to the right of the observed z-score of minus 0.649. A red dashed line marks the critical value of 1.645, to the right of the observed z-score."></p>
+<p><img data-src="slides_files/figure-revealjs/shipment-b-proportion-decision-1.png" style="width:100.0%" alt="The standard Normal curve with the p-value shaded to the right of the observed z-score of minus 0.649. The band beneath the curve labels the non-rejection region in green and the rejection region from 1.645 to the right in pink."></p>
 </figure>
 </div>
 </div>
@@ -1946,8 +1945,63 @@ H_0:\pi=0.05 \qquad H_1:\pi&gt;0.05
 <p>The blue area is the <strong>p-value</strong>. The rejection region starts at the red dashed line.</p>
 </div></div>
 </section>
-<section id="testing-with-proportions---own-time" class="slide level2">
+<section id="shipment-c-practice" class="slide level2 smaller">
 <h2>Testing with proportions - Own time ⌚️</h2>
+<countdown-timer id="week4-shipment-c-practice" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<p>Let <span class="math inline">\pi</span> be the population proportion of <strong>defective</strong> shirts. Test the manufacturer’s <strong>5%</strong> claim at <span class="math inline">\alpha=0.05</span> using Use <strong>Shipment C</strong> (1 = defective, 0 = non-defective )</p>
+<p><span class="math display">
+H_0:\pi=0.05 \qquad H_1:\pi&gt;0.05
+</span></p>
+<p><strong>Does Shipment C provide enough evidence that the defect rate exceeds 5%?</strong></p>
+<ol type="1">
+<li>Decide whether the test is one- or two-tailed and allocate <span class="math inline">\alpha</span>.</li>
+<li>Find the critical value <span class="math inline">z^*</span> and state the rejection region.</li>
+<li>Calculate <span class="math inline">\hat p</span>, <span class="math inline">SE_0</span> and <span class="math inline">z_{\mathrm{obs}}</span>. Compare <span class="math inline">z_{\mathrm{obs}}</span> with <span class="math inline">z^*</span>.</li>
+<li>Calculate the p-value, compare it with <span class="math inline">\alpha</span> and explain your decision in context.</li>
+</ol>
+<p><strong>Bonus:</strong> Suppose the true defect rate is <strong>8%</strong>. Did your decision result in an error? If so, which type?</p>
+</section>
+<section id="shipment-c-solution" class="slide level2 smaller">
+<h2>Testing with proportions - Own time ⌚️</h2>
+<p><strong>Shipment C</strong> &nbsp; <span class="math inline">H_0:\pi=0.05</span> &nbsp; <span class="math inline">H_1:\pi&gt;0.05</span> &nbsp; <span class="math inline">\alpha=0.05</span></p>
+<div class="columns">
+<div class="column" style="width:57%;">
+<div class="fragment">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><strong>Right-tailed test.</strong> Put all of <span class="math inline">\alpha=0.05</span> in the upper tail.</li>
+<li><strong>Critical value.</strong> <code>=NORM.S.INV(0.95)</code> gives <span class="math inline">z^*\approx1.645</span>. Reject if <span class="math inline">z_{\mathrm{obs}}\geq z^*</span>.</li>
+<li><strong>Sample and standard error.</strong> <code>=AVERAGE(C2:C201)</code> gives <span class="math inline">\hat p=14/200=0.07</span>. Under <span class="math inline">H_0</span>, <span class="math inline">SE_0=\sqrt{0.05(0.95)/200}\approx0.01541</span>.</li>
+<li><strong>Test statistic.</strong> <span class="math inline">z_{\mathrm{obs}}=(0.07-0.05)/SE_0\approx1.298</span>, below <span class="math inline">z^*</span>.</li>
+<li><strong>p-value.</strong> <code>=1-NORM.S.DIST(1.297771,TRUE)</code> gives <span class="math inline">p\approx0.0972&gt;0.05</span>.</li>
+</ul>
+<p><strong>Fail to reject <span class="math inline">H_0</span>.</strong> Shipment C provides insufficient evidence that the population defect rate exceeds 5%.</p>
+<p><strong>Bonus:</strong> If the true defect rate is 8%, <span class="math inline">H_0</span> is false. Failing to reject it is a <strong>Type II error</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+</div><div class="column fragment" style="width:43%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/shipment-c-proportion-decision-1.png" style="width:100.0%" alt="The standard Normal curve with the p-value shaded to the right of the observed z-score of 1.298. The band beneath the curve labels the non-rejection region in green and the rejection region from 1.645 to the right in pink."></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The blue area is the <strong>p-value</strong>. The observed <span class="math inline">z</span> falls short of the red cutoff.</p>
+</div></div>
 </section>
 <section id="summary" class="slide level2 smaller">
 <h2>Summary</h2>

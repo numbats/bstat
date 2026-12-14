@@ -2706,7 +2706,7 @@
     "href": "week4/slides.html#shipment-b-practice",
     "title": "Testing business claims",
     "section": "Testing with proportions - You try ✏️",
-    "text": "Testing with proportions - You try ✏️\n\n \nUse Shipment B in the T shirts - defective % worksheet of week4-data.xlsx. A 1 marks a defective shirt and a 0 marks a non-defective shirt.\nLet \\pi be the population proportion of defective shirts. Test the manufacturer’s 5% claim at \\alpha=0.05.\n\nH_0:\\pi=0.05 \\qquad H_1:\\pi&gt;0.05\n\nDoes Shipment B provide enough evidence that the defect rate exceeds 5%?\n\nDecide whether the test is one- or two-tailed and allocate \\alpha.\nFind the critical value z^* and state the rejection region.\nCalculate \\hat p, the null standard error SE_0 and z_{\\mathrm{obs}}. Compare z_{\\mathrm{obs}} with z^*.\nCalculate the p-value, compare it with \\alpha and explain your decision in context.\n\nBonus: If H_0 is true, did your decision result in an error? If so, which type?"
+    "text": "Testing with proportions - You try ✏️\n\n \nLet \\pi be the population proportion of defective shirts. Test the manufacturer’s 5% claim at \\alpha=0.05 using Use Shipment B (1 = defective, 0 = non-defective )\n\nH_0:\\pi=0.05 \\qquad H_1:\\pi&gt;0.05\n\nDoes Shipment B provide enough evidence that the defect rate exceeds 5%?\n\nDecide whether the test is one- or two-tailed and allocate \\alpha.\nFind the critical value z^* and state the rejection region.\nCalculate \\hat p, the null standard error SE_0 and z_{\\mathrm{obs}}. Compare z_{\\mathrm{obs}} with z^*.\nCalculate the p-value, compare it with \\alpha and explain your decision in context.\n\nBonus: If H_0 is true, did your decision result in an error? If so, which type?"
   },
   {
     "objectID": "week4/slides.html#shipment-b-solution",
@@ -2716,11 +2716,18 @@
     "text": "Testing with proportions - You try ✏️\nShipment B   H_0:\\pi=0.05   H_1:\\pi&gt;0.05   \\alpha=0.05\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nRight-tailed test. Put all of \\alpha=0.05 in the upper tail.\nCritical value. =NORM.S.INV(0.95) gives z^*\\approx1.645. Reject if z_{\\mathrm{obs}}\\geq z^*.\nSample and standard error. =AVERAGE(B2:B201) gives \\hat p=8/200=0.04. Under H_0, SE_0=\\sqrt{0.05(0.95)/200}\\approx0.01541.\nTest statistic. z_{\\mathrm{obs}}=(0.04-0.05)/SE_0\\approx-0.649, below z^*.\np-value. =1-NORM.S.DIST(-0.648886,TRUE) gives p\\approx0.7418&gt;0.05.\n\nFail to reject H_0. Shipment B provides insufficient evidence that the population defect rate exceeds 5%.\nBonus: If the true defect rate is 5%, failing to reject H_0 is the correct decision.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe blue area is the p-value. The rejection region starts at the red dashed line."
   },
   {
-    "objectID": "week4/slides.html#testing-with-proportions---own-time",
-    "href": "week4/slides.html#testing-with-proportions---own-time",
+    "objectID": "week4/slides.html#shipment-c-practice",
+    "href": "week4/slides.html#shipment-c-practice",
     "title": "Testing business claims",
     "section": "Testing with proportions - Own time ⌚️",
-    "text": "Testing with proportions - Own time ⌚️"
+    "text": "Testing with proportions - Own time ⌚️\n\n \nLet \\pi be the population proportion of defective shirts. Test the manufacturer’s 5% claim at \\alpha=0.05 using Use Shipment C (1 = defective, 0 = non-defective )\n\nH_0:\\pi=0.05 \\qquad H_1:\\pi&gt;0.05\n\nDoes Shipment C provide enough evidence that the defect rate exceeds 5%?\n\nDecide whether the test is one- or two-tailed and allocate \\alpha.\nFind the critical value z^* and state the rejection region.\nCalculate \\hat p, SE_0 and z_{\\mathrm{obs}}. Compare z_{\\mathrm{obs}} with z^*.\nCalculate the p-value, compare it with \\alpha and explain your decision in context.\n\nBonus: Suppose the true defect rate is 8%. Did your decision result in an error? If so, which type?"
+  },
+  {
+    "objectID": "week4/slides.html#shipment-c-solution",
+    "href": "week4/slides.html#shipment-c-solution",
+    "title": "Testing business claims",
+    "section": "Testing with proportions - Own time ⌚️",
+    "text": "Testing with proportions - Own time ⌚️\nShipment C   H_0:\\pi=0.05   H_1:\\pi&gt;0.05   \\alpha=0.05\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nRight-tailed test. Put all of \\alpha=0.05 in the upper tail.\nCritical value. =NORM.S.INV(0.95) gives z^*\\approx1.645. Reject if z_{\\mathrm{obs}}\\geq z^*.\nSample and standard error. =AVERAGE(C2:C201) gives \\hat p=14/200=0.07. Under H_0, SE_0=\\sqrt{0.05(0.95)/200}\\approx0.01541.\nTest statistic. z_{\\mathrm{obs}}=(0.07-0.05)/SE_0\\approx1.298, below z^*.\np-value. =1-NORM.S.DIST(1.297771,TRUE) gives p\\approx0.0972&gt;0.05.\n\nFail to reject H_0. Shipment C provides insufficient evidence that the population defect rate exceeds 5%.\nBonus: If the true defect rate is 8%, H_0 is false. Failing to reject it is a Type II error.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe blue area is the p-value. The observed z falls short of the red cutoff."
   },
   {
     "objectID": "week4/slides.html#summary",
