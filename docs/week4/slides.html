@@ -1552,7 +1552,7 @@ H_1:\pi&amp;&gt;0.05\\
 <p><strong>Observed sample evidence</strong><br>
 </p>
 <ul>
-<li>We randomly inspect <strong>200 shirts</strong> and find <strong>18 defects</strong>.</li>
+<li>In our shipment A of <strong>200 shirts</strong>, we found <strong>18 defects</strong>.</li>
 <li>Our sample defect rate is <span class="math inline">\hat p = \frac{18}{200} = 9\%</span>.</li>
 </ul>
 <p><strong>Expected under <span class="math inline">H_0</span></strong><br>
@@ -1758,8 +1758,86 @@ There is <strong>sufficient</strong> statistical evidence that the population pr
 </div>
 </div>
 </section>
-<section id="business-case" class="slide level2">
-<h2>Business case</h2>
+<section id="testing-with-means---you-try" class="slide level2 smaller">
+<h2>Testing with means - You try ✏️</h2>
+<countdown-timer id="week2-in-class-exercise" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<p>Using <strong>Sample B</strong>, test for following hypothees at <span class="math inline">\alpha = 5\%</span> significance level:</p>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu=44 \qquad H_1:\mu\neq44
+\end{aligned}
+</span></p>
+<p><strong>Can you reject the <span class="math inline">H_0</span>? Make an interpretation of your results </strong></p>
+<ol type="1">
+<li>Decided if this a one or two tail test?</li>
+<li>Allocate <span class="math inline">\alpha</span> to tail(s)</li>
+<li>Calculate your <span class="math inline">t^*</span>, state your rejection region</li>
+<li>Calculate your <span class="math inline">t_\text{obs}</span> and compare with <span class="math inline">t^*</span></li>
+<li>Calculate your <span class="math inline">p</span>-value and compare with <span class="math inline">\alpha</span></li>
+</ol>
+<p><strong>Bonus:</strong> If <span class="math inline">H_0</span> was <em>actually true</em>, based on your decision, did you make an error? If so, which type?</p>
+</section>
+<section id="sample-b-solution" class="slide level2 smaller">
+<h2>Testing with means — Sample B solution</h2>
+<p>Using <strong>Sample B</strong>, test for following hypothees at <span class="math inline">\alpha = 5\%</span> significance level:</p>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu=44 \qquad H_1:\mu\neq44
+\end{aligned}
+</span></p>
+<!-- Original planning bullets:
+- Solution of values, results and interpretation in a callout tip box
+- Use =T.DIST.2T
+- Density plot of a plot like Slide 32, but with p value shaded in blue as well
+- Two columns, solutions in Left and plot in Right
+-->
+<div class="columns">
+<div class="column" style="width:49%;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><strong>Two-tailed test:</strong> <span class="math inline">n=10</span>, so <span class="math inline">df=9</span>. Each tail has area <span class="math inline">0.025</span>.</li>
+<li><strong>Critical values:</strong> <span class="math inline">\pm 2.262</span> using <code>=T.INV(0.05/2,9)</code> for the positive cutoff.</li>
+<li><strong>Test statistic:</strong> <span class="math inline">t_{\mathrm{obs}} = (46.5-44)/(1.9829/\sqrt{10}) = 3.9869</span>, above <span class="math inline">2.262</span>.</li>
+<li><strong>p-value:</strong> <code>=T.DIST.2T(3.9869,9)</code> gives <span class="math inline">p = 0.00317 &lt; 0.05</span>.</li>
+</ul>
+<p><strong>Reject <span class="math inline">H_0</span>.</strong> Sample B provides evidence that the population mean shoulder width differs from 44 cm.</p>
+<p><strong>Bonus:</strong> If the true mean is 44 cm, rejecting <span class="math inline">H_0</span> is a <strong>Type I error</strong>.</p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:51%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-sample-b-decision-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Pink shading marks the 5% rejection region beyond ±2.262. Blue shading marks the two p-value tails beyond ±3.987, with the observed statistic on the right."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section id="testing-with-means---own-time" class="slide level2">
+<h2>Testing with means - Own time ⌚️</h2>
+<countdown-timer id="week2-in-class-exercise" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<p>Using Sample A</p>
+<p><strong>Bonus:</strong> If <span class="math inline">H_0</span> was actually true, what type of error did we make?</p>
+</section>
+<section id="testing-with-proportions---watch-me" class="slide level2">
+<h2>Testing with proportions - Watch me 👀</h2>
+</section>
+<section id="testing-with-proportions---own-time" class="slide level2">
+<h2>Testing with proportions - Own time ⌚️</h2>
 </section>
 <section id="summary" class="slide level2">
 <h2>Summary</h2>

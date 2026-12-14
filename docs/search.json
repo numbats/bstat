@@ -2643,7 +2643,7 @@
     "href": "week4/slides.html#what-did-we-observe",
     "title": "Testing business claims",
     "section": "What did we observe?",
-    "text": "What did we observe?\n\n\nObserved sample evidence\n\n\nWe randomly inspect 200 shirts and find 18 defects.\nOur sample defect rate is \\hat p = \\frac{18}{200} = 9\\%.\n\nExpected under H_0\n\nUnder the manufacturer’s claim H_0\\colon \\pi = 0.05, we expect:\n\n0.05 \\times 200 = 10 defective shirts\n0.95 \\times 200 = 190 non-defective shirts\n\n\nEach tile is one shirt. The blue tiles show the 18 defective shirts.\n\n\n\n\n\n\n\n\n\n\nIf the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?"
+    "text": "What did we observe?\n\n\nObserved sample evidence\n\n\nIn our shipment A of 200 shirts, we found 18 defects.\nOur sample defect rate is \\hat p = \\frac{18}{200} = 9\\%.\n\nExpected under H_0\n\nUnder the manufacturer’s claim H_0\\colon \\pi = 0.05, we expect:\n\n0.05 \\times 200 = 10 defective shirts\n0.95 \\times 200 = 190 non-defective shirts\n\n\nEach tile is one shirt. The blue tiles show the 18 defective shirts.\n\n\n\n\n\n\n\n\n\n\nIf the true defect rate is 5%, how unusual is a sample defect rate of 9% or higher?"
   },
   {
     "objectID": "week4/slides.html#what-changes-when-testing-proportions",
@@ -2674,11 +2674,39 @@
     "text": "p-value approach\n\n\n1. Find the one-sided p-value\n\n=1-NORM.S.DIST(2.60,TRUE)\nThe blue shaded area is P(Z\\geq z_{\\mathrm{obs}})=0.0047.\n\n2. Compare p with \\alpha\n\n0.0047 &lt; 0.05\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\np &lt; 0.05, reject H_0 at the 5% level. Our sample provides evidence that the population proportion of defective shirts exceeds 5%"
   },
   {
-    "objectID": "week4/slides.html#business-case",
-    "href": "week4/slides.html#business-case",
+    "objectID": "week4/slides.html#testing-with-means---you-try",
+    "href": "week4/slides.html#testing-with-means---you-try",
     "title": "Testing business claims",
-    "section": "Business case",
-    "text": "Business case"
+    "section": "Testing with means - You try ✏️",
+    "text": "Testing with means - You try ✏️\n\n \nUsing Sample B, test for following hypothees at \\alpha = 5\\% significance level:\n\n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\nCan you reject the H_0? Make an interpretation of your results \n\nDecided if this a one or two tail test?\nAllocate \\alpha to tail(s)\nCalculate your t^*, state your rejection region\nCalculate your t_\\text{obs} and compare with t^*\nCalculate your p-value and compare with \\alpha\n\nBonus: If H_0 was actually true, based on your decision, did you make an error? If so, which type?"
+  },
+  {
+    "objectID": "week4/slides.html#sample-b-solution",
+    "href": "week4/slides.html#sample-b-solution",
+    "title": "Testing business claims",
+    "section": "Testing with means — Sample B solution",
+    "text": "Testing with means — Sample B solution\nUsing Sample B, test for following hypothees at \\alpha = 5\\% significance level:\n\n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nTwo-tailed test: n=10, so df=9. Each tail has area 0.025.\nCritical values: \\pm 2.262 using =T.INV(0.05/2,9) for the positive cutoff.\nTest statistic: t_{\\mathrm{obs}} = (46.5-44)/(1.9829/\\sqrt{10}) = 3.9869, above 2.262.\np-value: =T.DIST.2T(3.9869,9) gives p = 0.00317 &lt; 0.05.\n\nReject H_0. Sample B provides evidence that the population mean shoulder width differs from 44 cm.\nBonus: If the true mean is 44 cm, rejecting H_0 is a Type I error."
+  },
+  {
+    "objectID": "week4/slides.html#testing-with-means---own-time",
+    "href": "week4/slides.html#testing-with-means---own-time",
+    "title": "Testing business claims",
+    "section": "Testing with means - Own time ⌚️",
+    "text": "Testing with means - Own time ⌚️\n\n \nUsing Sample A\nBonus: If H_0 was actually true, what type of error did we make?"
+  },
+  {
+    "objectID": "week4/slides.html#testing-with-proportions---watch-me",
+    "href": "week4/slides.html#testing-with-proportions---watch-me",
+    "title": "Testing business claims",
+    "section": "Testing with proportions - Watch me 👀",
+    "text": "Testing with proportions - Watch me 👀"
+  },
+  {
+    "objectID": "week4/slides.html#testing-with-proportions---own-time",
+    "href": "week4/slides.html#testing-with-proportions---own-time",
+    "title": "Testing business claims",
+    "section": "Testing with proportions - Own time ⌚️",
+    "text": "Testing with proportions - Own time ⌚️"
   },
   {
     "objectID": "week4/slides.html#summary",
