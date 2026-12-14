@@ -2649,8 +2649,8 @@
     "objectID": "week4/slides.html#sample-a-solution",
     "href": "week4/slides.html#sample-a-solution",
     "title": "Testing business claims",
-    "section": "Testing with means — Sample A solution",
-    "text": "Testing with means — Sample A solution\nUsing Sample A, test the following hypotheses at the 5% significance level.\n\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nTwo-tailed test: n=10, df=9, with area 0.025 in each tail.\nCritical values: \\pm t^*\\approx\\pm 2.262. =T.INV(0.05/2,9) gives the left cutoff.\nRejection region: t\\le -t^* or t\\ge t^*.\nTest statistic: t_{\\mathrm{obs}}=(44-44)/(0.8985/\\sqrt{10})=0, between the cutoffs.\np-value: =T.DIST.2T(0,9) gives p=1&gt;0.05.\n\nFail to reject H_0. Sample A provides insufficient evidence that the population mean shoulder width differs from 44 cm.\nBonus: If the true mean is 44 cm, failing to reject H_0 is the correct decision."
+    "section": "Testing with means — Own time ⌚️",
+    "text": "Testing with means — Own time ⌚️\nUsing Sample A, test the following hypotheses at the 5% significance level.\n\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nTwo-tailed test: n=10, df=9, with area 0.025 in each tail.\nCritical values: \\pm t^*\\approx\\pm 2.262. =T.INV(0.05/2,9) gives the left cutoff.\nRejection region: t\\le -t^* or t\\ge t^*.\nTest statistic: t_{\\mathrm{obs}}=(44-44)/(0.8985/\\sqrt{10})=0, between the cutoffs.\np-value: =T.DIST.2T(0,9) gives p=1&gt;0.05.\n\nFail to reject H_0. Sample A provides insufficient evidence that the population mean shoulder width differs from 44 cm.\nBonus: If the true mean is 44 cm, failing to reject H_0 is the correct decision."
   },
   {
     "objectID": "week4/slides.html#proportions-in-hypothesis-testing",
