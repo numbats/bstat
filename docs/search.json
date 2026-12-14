@@ -2702,11 +2702,11 @@
     "text": "p-value approach\n\n\n1. Find the one-sided p-value\n\n=1-NORM.S.DIST(2.60,TRUE)\nThe blue shaded area is P(Z\\geq z_{\\mathrm{obs}})=0.0047.\n\n2. Compare p with \\alpha\n\n0.0047 &lt; 0.05\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\np &lt; 0.05, reject H_0 at the 5% level. Our sample provides evidence that the population proportion of defective shirts exceeds 5%"
   },
   {
-    "objectID": "week4/slides.html#testing-with-proportions---watch-me",
-    "href": "week4/slides.html#testing-with-proportions---watch-me",
+    "objectID": "week4/slides.html#testing-with-proportions---you-try",
+    "href": "week4/slides.html#testing-with-proportions---you-try",
     "title": "Testing business claims",
-    "section": "Testing with proportions - Watch me 👀",
-    "text": "Testing with proportions - Watch me 👀"
+    "section": "Testing with proportions - You try ✏️",
+    "text": "Testing with proportions - You try ✏️"
   },
   {
     "objectID": "week4/slides.html#testing-with-proportions---own-time",
