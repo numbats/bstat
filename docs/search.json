@@ -2436,11 +2436,18 @@
     "text": "Save these slides as a PDF\n\nPress E, then Ctrl/Cmd + P and choose Save as PDF.\nOR\nClick ☰ (menu) &gt; Tools &gt; PDF export mode, then Ctrl/Cmd + P and choose Save as PDF."
   },
   {
+    "objectID": "week4/slides.html#ed-ie.com",
+    "href": "week4/slides.html#ed-ie.com",
+    "title": "Testing business claims",
+    "section": "ed-ie.com 💡",
+    "text": "ed-ie.com 💡\n\nSign into ed-ie.com via on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week4"
+  },
+  {
     "objectID": "week4/slides.html#our-team",
     "href": "week4/slides.html#our-team",
     "title": "Testing business claims",
     "section": "Our team",
-    "text": "Our team\n\n\n\n\nThank you Susama and Hannah 🎉\n\n\n\nSusama Mahnaz\n\n\n\nHannah Comiskey\n\n\n\nWelcome Tina and Javad! 👋\n\n\n\n\nTina Rashid Jafari\n\n\n\nJavad Vahdat Atashgah\n\n\n\nConsultations from today\n\nLu will run 12-1 consultations\nTina will run 4-5 consultations\nNo consults during break"
+    "text": "Our team\n\n\n\n\nThank you Susama and Hannah 🎉\n\n\n\nSusama Mahnaz\n\n\n\nHannah Comiskey\n\n\n\nWelcome Tina and Javad! 👋\n\n\n\n\nTina Rashid Jafari\n\n\n\nJavad Vahdat Atashgah\n\n\n\nConsultations from 2027\n\nLu will run 12-1\nTina will run 4-5\nFonti’s one unchanged\nNo consults during break"
   },
   {
     "objectID": "week4/slides.html#todays-roadmap",
@@ -2502,8 +2509,8 @@
     "objectID": "week4/slides.html#what-are-we-suspicious-of",
     "href": "week4/slides.html#what-are-we-suspicious-of",
     "title": "Testing business claims",
-    "section": "What are we suspicious of? (≠, <, >) 🔍",
-    "text": "What are we suspicious of? (≠, &lt;, &gt;) 🔍\n\n\n\n\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
+    "section": "What are we suspicious of? (≠, <, >) 🔍 💡",
+    "text": "What are we suspicious of? (≠, &lt;, &gt;) 🔍 💡\n\n\n\n\n\n\n\n\nOur suspicion\nAlternative hypothesis\n\n\n\n\nThe average shoulder width is different from 44 cm\nH_1:\\mu\\neq44\n\n\nThe average shoulder width is smaller than 44 cm\nH_1:\\mu&lt;44\n\n\nThe average shoulder width is larger than 44 cm\nH_1:\\mu&gt;44"
   },
   {
     "objectID": "week4/slides.html#sampling-evidence",
@@ -2516,8 +2523,8 @@
     "objectID": "week4/slides.html#business-decisions-under-uncertainty",
     "href": "week4/slides.html#business-decisions-under-uncertainty",
     "title": "Testing business claims",
-    "section": "Business decisions under uncertainty",
-    "text": "Business decisions under uncertainty\nEven if the claim is true… sample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error \\widehat{SE} measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
+    "section": "Business decisions under uncertainty 💡",
+    "text": "Business decisions under uncertainty 💡\nEven if the claim is true… sample means vary even when the true mean is 44 cm.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecall\n\n\nThe standard error \\widehat{SE} measures how much \\bar X varies across repeated samples of the same size.\n\n\n\n\n\n\nSampling distribution under H_0 = 44 \n\n\n\n\n\n\n\n\n\n\n\n\nIf the manufacturer’s claim were true, how unusual would our observed evidence be? 🤨"
   },
   {
     "objectID": "week4/slides.html#the-risk-for-a-business-owner",
@@ -2587,21 +2594,14 @@
     "href": "week4/slides.html#making-a-decision-with-a-p-value",
     "title": "Testing business claims",
     "section": "Making a decision with a p-value",
-    "text": "Making a decision with a p-value\nCalculating p-values\n\n\n\n\n\n\nNote\n\n\n\nRecall\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\n\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu\\ne44\n\n=T.DIST.2T(t_obs,df)\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&lt;44\n\n=T.DIST(-t_obs,df,TRUE)\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&gt;44\n\n=1-T.DIST(t_obs,df,TRUE)"
-  },
-  {
-    "objectID": "week4/slides.html#recall-1",
-    "href": "week4/slides.html#recall-1",
-    "title": "Testing business claims",
-    "section": "Recall",
-    "text": "Recall\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true."
+    "text": "Making a decision with a p-value\nCalculating p-values\n\n\n\n\n\n\n\nRecall\n\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\n\n\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu\\ne44\n\n=T.DIST.2T(t_obs,df)\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&lt;44\n\n=T.DIST(-t_obs,df,TRUE)\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\nH_1: \\mu&gt;44\n\n=1-T.DIST(t_obs,df,TRUE)"
   },
   {
     "objectID": "week4/slides.html#making-a-decision-with-a-p-value-1",
     "href": "week4/slides.html#making-a-decision-with-a-p-value-1",
     "title": "Testing business claims",
-    "section": "Making a decision with a p-value",
-    "text": "Making a decision with a p-value\nOur hypothesis test: H_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n1. Calculate test statistic\n\n\\begin{aligned}\nt_{\\mathrm{obs}} &= (40.5-44)/0.2836 \\\\\n&= -12.34\n\\end{aligned}\n\n2. Recall where \\alpha is allocated\n3. Calculate cumulative probability for tail(s)\n\np = T.DIST.2T(12.34,9)\np = 6.066 \\times 10^{-7}\n\n4. Compare p to \\alpha\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\np &lt; 0.05, so reject H_0.\nSample C provides evidence that the population mean shoulder width differs from 44 cm."
+    "section": "Making a decision with a p-value 💡",
+    "text": "Making a decision with a p-value 💡\nOur hypothesis test: H_0\\colon \\mu=44 against H_1\\colon \\mu\\neq44 at \\alpha=0.05.\n\n\n1. Calculate test statistic\n\n\\begin{aligned}\nt_{\\mathrm{obs}} &= (40.5-44)/0.2836 \\\\\n&= -12.34\n\\end{aligned}\n\n2. Recall where \\alpha is allocated\n3. Calculate cumulative probability for tail(s)\n\np = T.DIST.2T(12.34,9)\np = 6.066 \\times 10^{-7}\n\n4. Compare p to \\alpha\n\n\nIs the p-value less than or equal to \\alpha? \n\nThe p-value is the total area beyond the two blue markers.\nBoth areas are too small to see!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\np &lt; 0.05, so reject H_0.\nSample C provides evidence that the population mean shoulder width differs from 44 cm."
   },
   {
     "objectID": "week4/slides.html#interpreting-our-results",
