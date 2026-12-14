@@ -2429,11 +2429,11 @@
     "text": "Recommended reading\nFrom Berenson et al., Basic Business Statistics, Australian 5th edition (printed pages).\n\n\n\n\n\n\n\nBook reference\nTopic\n\n\n\n\nCh. 7, §7.3, pp. 259–262; Ch. 8, §8.3, pp. 291–293\nSample proportions and confidence intervals\n\n\nCh. 9, §9.1, pp. 316–321\nHypothesis-testing concepts and p-values\n\n\nCh. 9, §§9.2–9.5, pp. 322–343\nTests for means and one proportion\n\n\nCh. 9, §9.7, pp. 349–352 (skim)\nInterpreting statistical decisions in context\n\n\n\nSee reading and practice for recommended exercises and reading notes."
   },
   {
-    "objectID": "week4/slides.html#save-these-slides-as-a-pdf",
-    "href": "week4/slides.html#save-these-slides-as-a-pdf",
+    "objectID": "week4/slides.html#halfway-point-check-in",
+    "href": "week4/slides.html#halfway-point-check-in",
     "title": "Testing business claims",
-    "section": "Save these slides as a PDF",
-    "text": "Save these slides as a PDF\n\nPress E, then Ctrl/Cmd + P and choose Save as PDF.\nOR\nClick ☰ (menu) &gt; Tools &gt; PDF export mode, then Ctrl/Cmd + P and choose Save as PDF."
+    "section": "Halfway point check-in 🏁",
+    "text": "Halfway point check-in 🏁\n\nLink to Anonymous feedback 📩\nMoodle &gt; Learning &gt; Additional information and resources &gt; Feedback Questionnaire"
   },
   {
     "objectID": "week4/slides.html#ed-ie.com",
@@ -2741,7 +2741,7 @@
     "href": "week4/slides.html#summary",
     "title": "Testing business claims",
     "section": "Summary",
-    "text": "Summary\n\nState the hypotheses. H_0 sets the benchmark. H_1 determines whether the test uses one tail or two.\nChoose \\alpha. It limits the risk of rejecting a true H_0 (Type I error). Failing to reject a false H_0 is a Type II error.\nChoose the test. Use t for a mean with unknown population SD, and z for a proportion when the normal approximation is appropriate.\nMake the decision. Reject H_0 if the p-value is at most \\alpha or, equivalently, if the statistic falls in the rejection region.\nInterpret the result. Say whether the sample gives enough evidence for H_1 in the business context."
+    "text": "Summary\n\nState the hypotheses. H_0 sets the benchmark. H_1 determines whether the test uses one tail or two.\nChoose \\alpha. It limits the risk of rejecting a true H_0 (Type I error). Failing to reject a false H_0 is a Type II error.\nChoose the test. Use t for a mean with unknown population SD, and z for a proportion when the normal approximation is appropriate.\nMake the decision. Reject H_0 if the p-value is less than \\alpha or, equivalently, if your test statistic falls in the rejection region.\nInterpret the result. Say whether the sample gives enough evidence for H_1 in the business context."
   },
   {
     "objectID": "week4/slides.html#exercise---you-try",
