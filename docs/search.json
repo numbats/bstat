@@ -2636,7 +2636,7 @@
     "href": "week4/slides.html#testing-with-means---own-time",
     "title": "Testing business claims",
     "section": "Testing with means - Own time ⌚️",
-    "text": "Testing with means - Own time ⌚️\n\n \nUsing Sample A, test for following hypotheses at \\alpha = 5\\% significance level: \n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\nCan you reject the H_0? Make an interpretation of your results \n\nDecided if this a one or two tail test?\nAllocate \\alpha to tail(s)\nCalculate your t^*, state your rejection region\nCalculate your t_\\text{obs} and compare with t^*\nCalculate your p-value and compare with \\alpha\n\nBonus: If H_0 was actually true, based on your decision, did you make an error? If so, which type?"
+    "text": "Testing with means - Own time ⌚️\nUsing Sample A, test for following hypotheses at \\alpha = 5\\% significance level: \n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\nCan you reject the H_0? Make an interpretation of your results \n\nDecided if this a one or two tail test?\nAllocate \\alpha to tail(s)\nCalculate your t^*, state your rejection region\nCalculate your t_\\text{obs} and compare with t^*\nCalculate your p-value and compare with \\alpha\n\nBonus: If H_0 was actually true, based on your decision, did you make an error? If so, which type?"
   },
   {
     "objectID": "week4/slides.html#sample-a-solution",
@@ -2720,7 +2720,7 @@
     "href": "week4/slides.html#shipment-c-practice",
     "title": "Testing business claims",
     "section": "Testing with proportions - Own time ⌚️",
-    "text": "Testing with proportions - Own time ⌚️\n\n \nLet \\pi be the population proportion of defective shirts. Test the manufacturer’s 5% claim at \\alpha=0.05 using Use Shipment C (1 = defective, 0 = non-defective )\n\nH_0:\\pi=0.05 \\qquad H_1:\\pi&gt;0.05\n\nDoes Shipment C provide enough evidence that the defect rate exceeds 5%?\n\nDecide whether the test is one- or two-tailed and allocate \\alpha.\nFind the critical value z^* and state the rejection region.\nCalculate \\hat p, SE_0 and z_{\\mathrm{obs}}. Compare z_{\\mathrm{obs}} with z^*.\nCalculate the p-value, compare it with \\alpha and explain your decision in context.\n\nBonus: Suppose the true defect rate is 8%. Did your decision result in an error? If so, which type?"
+    "text": "Testing with proportions - Own time ⌚️\nLet \\pi be the population proportion of defective shirts. Test the manufacturer’s 5% claim at \\alpha=0.05 using Use Shipment C (1 = defective, 0 = non-defective )\n\nH_0:\\pi=0.05 \\qquad H_1:\\pi&gt;0.05\n\nDoes Shipment C provide enough evidence that the defect rate exceeds 5%?\n\nDecide whether the test is one- or two-tailed and allocate \\alpha.\nFind the critical value z^* and state the rejection region.\nCalculate \\hat p, SE_0 and z_{\\mathrm{obs}}. Compare z_{\\mathrm{obs}} with z^*.\nCalculate the p-value, compare it with \\alpha and explain your decision in context.\n\nBonus: Suppose the true defect rate is 8%. Did your decision result in an error? If so, which type?"
   },
   {
     "objectID": "week4/slides.html#shipment-c-solution",
