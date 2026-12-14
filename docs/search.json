@@ -2565,8 +2565,8 @@
     "objectID": "week4/slides.html#p-value",
     "href": "week4/slides.html#p-value",
     "title": "Testing business claims",
-    "section": "p-value",
-    "text": "p-value\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|) + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
+    "section": "p-value 💡",
+    "text": "p-value 💡\n\nThe p-value is the probability of observing a test statistic as extreme as, or more extreme than, the one we obtained, assuming the null hypothesis is true.\n\nWhere are we looking for evidence?\n\n\n\nTwo-sided\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu\\ne44\\\\\n&P(T\\le -|t_{\\mathrm{obs}}|) + P(T\\ge |t_{\\mathrm{obs}}|)\n\\end{aligned}\n\n\nLeft-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&lt;44\\\\\n&P(T\\le t_{\\mathrm{obs}})\n\\end{aligned}\n\n\nRight-tailed\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\nH_1 &: \\mu&gt;44\\\\\n&P(T\\ge t_{\\mathrm{obs}})\n\\end{aligned}"
   },
   {
     "objectID": "week4/slides.html#where-do-we-draw-the-line",
