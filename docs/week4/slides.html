@@ -1456,6 +1456,135 @@ flowchart LR
 <div style="font-size: 0.8em;">
 <p><strong>Both approaches give the same decision</strong> for the same test and significance level.</p>
 </div>
+</section>
+<section id="testing-with-means---you-try" class="slide level2 smaller">
+<h2>Testing with means - You try ✏️</h2>
+<countdown-timer id="week2-in-class-exercise" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<p>Using <strong>Sample B</strong>, test for following hypothees at <span class="math inline">\alpha = 5\%</span> significance level:</p>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu=44 \qquad H_1:\mu\neq44
+\end{aligned}
+</span></p>
+<p><strong>Can you reject the <span class="math inline">H_0</span>? Make an interpretation of your results </strong></p>
+<ol type="1">
+<li>Decided if this a one or two tail test?</li>
+<li>Allocate <span class="math inline">\alpha</span> to tail(s)</li>
+<li>Calculate your <span class="math inline">t^*</span>, state your rejection region</li>
+<li>Calculate your <span class="math inline">t_\text{obs}</span> and compare with <span class="math inline">t^*</span></li>
+<li>Calculate your <span class="math inline">p</span>-value and compare with <span class="math inline">\alpha</span></li>
+</ol>
+<p><strong>Bonus:</strong> If <span class="math inline">H_0</span> was <em>actually true</em>, based on your decision, did you make an error? If so, which type?</p>
+</section>
+<section id="sample-b-solution" class="slide level2 smaller">
+<h2>Testing with means — Sample B - You try ✏️</h2>
+<p>Using <strong>Sample B</strong>, test for following hypotheses at <span class="math inline">\alpha = 5\%</span> significance level:</p>
+<p><span class="math display">
+\begin{aligned}
+H_0:\mu=44 \qquad H_1:\mu\neq44
+\end{aligned}
+</span></p>
+<!-- Original planning bullets:
+- Solution of values, results and interpretation in a callout tip box
+- Use =T.DIST.2T
+- Density plot of a plot like Slide 32, but with p value shaded in blue as well
+- Two columns, solutions in Left and plot in Right
+-->
+<div class="columns">
+<div class="column" style="width:49%;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><strong>Two-tailed test:</strong> <span class="math inline">n=10</span>, so <span class="math inline">df=9</span>. Each tail has area <span class="math inline">0.025</span>.</li>
+<li><strong>Critical values:</strong> <span class="math inline">\pm t^*\approx\pm 2.262</span>. <code>=T.INV(0.05/2,9)</code> gives the left cutoff.</li>
+<li><strong>Rejection region:</strong> <span class="math inline">t\le -t^*</span> or <span class="math inline">t\ge t^*</span> (about <span class="math inline">t\le -2.262</span> or <span class="math inline">t\ge 2.262</span>).</li>
+<li><strong>Test statistic:</strong> <span class="math inline">t_{\mathrm{obs}} = (46.5-44)/(1.9829/\sqrt{10}) = 3.9869</span>, above <span class="math inline">2.262</span>.</li>
+<li><strong>p-value:</strong> <code>=T.DIST.2T(3.9869,9)</code> gives <span class="math inline">p = 0.00317 &lt; 0.05</span>.</li>
+</ul>
+<p><strong>Reject <span class="math inline">H_0</span>.</strong> Sample B provides evidence that the population mean shoulder width differs from 44 cm.</p>
+<p><strong>Bonus:</strong> If the true mean is 44 cm, rejecting <span class="math inline">H_0</span> is a <strong>Type I error</strong>.</p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:51%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-sample-b-decision-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Pink bands below the x-axis label the rejection regions at or below −2.262 and at or above 2.262. The green band between them is labelled Fail to reject H0. Blue shading marks the two p-value tails beyond ±3.987, with the observed statistic on the right."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section id="testing-with-means---own-time" class="slide level2 smaller">
+<h2>Testing with means - Own time ⌚️</h2>
+<countdown-timer id="week2-in-class-exercise" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<p>Using <strong>Sample A</strong>, test for following hypotheses at <span class="math inline">\alpha = 5\%</span> significance level: <span class="math display">
+\begin{aligned}
+H_0:\mu=44 \qquad H_1:\mu\neq44
+\end{aligned}
+</span></p>
+<p><strong>Can you reject the <span class="math inline">H_0</span>? Make an interpretation of your results </strong></p>
+<ol type="1">
+<li>Decided if this a one or two tail test?</li>
+<li>Allocate <span class="math inline">\alpha</span> to tail(s)</li>
+<li>Calculate your <span class="math inline">t^*</span>, state your rejection region</li>
+<li>Calculate your <span class="math inline">t_\text{obs}</span> and compare with <span class="math inline">t^*</span></li>
+<li>Calculate your <span class="math inline">p</span>-value and compare with <span class="math inline">\alpha</span></li>
+</ol>
+<p><strong>Bonus:</strong> If <span class="math inline">H_0</span> was <em>actually true</em>, based on your decision, did you make an error? If so, which type?</p>
+</section>
+<section id="sample-a-solution" class="slide level2 smaller">
+<h2>Testing with means — Sample A solution</h2>
+<p>Using <strong>Sample A</strong>, test the following hypotheses at the 5% significance level.</p>
+<p><span class="math display">
+H_0:\mu=44 \qquad H_1:\mu\neq44
+</span></p>
+<div class="columns">
+<div class="column" style="width:49%;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li><strong>Two-tailed test:</strong> <span class="math inline">n=10</span>, <span class="math inline">df=9</span>, with area <span class="math inline">0.025</span> in each tail.</li>
+<li><strong>Critical values:</strong> <span class="math inline">\pm t^*\approx\pm 2.262</span>. <code>=T.INV(0.05/2,9)</code> gives the left cutoff.</li>
+<li><strong>Rejection region:</strong> <span class="math inline">t\le -t^*</span> or <span class="math inline">t\ge t^*</span>.</li>
+<li><strong>Test statistic:</strong> <span class="math inline">t_{\mathrm{obs}}=(44-44)/(0.8985/\sqrt{10})=0</span>, between the cutoffs.</li>
+<li><strong>p-value:</strong> <code>=T.DIST.2T(0,9)</code> gives <span class="math inline">p=1&gt;0.05</span>.</li>
+</ul>
+<p><strong>Fail to reject <span class="math inline">H_0</span>.</strong> Sample A provides insufficient evidence that the population mean shoulder width differs from 44 cm.</p>
+<p><strong>Bonus:</strong> If the true mean is 44 cm, failing to reject <span class="math inline">H_0</span> is the correct decision.</p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:51%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/tshirt-sample-a-decision-1.png" style="width:100.0%" alt="The t density with nine degrees of freedom has pink 2.5% tails beyond the critical values of minus and plus 2.262, with the centre shaded blue. Both halves of the full curve count towards the two-sided p-value of one because the observed statistic is zero. Pink bands below the x-axis mark the rejection regions, and the green band is labelled Fail to reject H0."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
 </section></section>
 <section>
 <section id="testing-the-population-proportion" class="title-slide slide level1 section-slide center">
@@ -1758,92 +1887,21 @@ There is <strong>sufficient</strong> statistical evidence that the population pr
 </div>
 </div>
 </section>
-<section id="testing-with-means---you-try" class="slide level2 smaller">
-<h2>Testing with means - You try ✏️</h2>
-<countdown-timer id="week2-in-class-exercise" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
- </countdown-timer>
-<p>Using <strong>Sample B</strong>, test for following hypothees at <span class="math inline">\alpha = 5\%</span> significance level:</p>
-<p><span class="math display">
-\begin{aligned}
-H_0:\mu=44 \qquad H_1:\mu\neq44
-\end{aligned}
-</span></p>
-<p><strong>Can you reject the <span class="math inline">H_0</span>? Make an interpretation of your results </strong></p>
-<ol type="1">
-<li>Decided if this a one or two tail test?</li>
-<li>Allocate <span class="math inline">\alpha</span> to tail(s)</li>
-<li>Calculate your <span class="math inline">t^*</span>, state your rejection region</li>
-<li>Calculate your <span class="math inline">t_\text{obs}</span> and compare with <span class="math inline">t^*</span></li>
-<li>Calculate your <span class="math inline">p</span>-value and compare with <span class="math inline">\alpha</span></li>
-</ol>
-<p><strong>Bonus:</strong> If <span class="math inline">H_0</span> was <em>actually true</em>, based on your decision, did you make an error? If so, which type?</p>
-</section>
-<section id="sample-b-solution" class="slide level2 smaller">
-<h2>Testing with means — Sample B solution</h2>
-<p>Using <strong>Sample B</strong>, test for following hypothees at <span class="math inline">\alpha = 5\%</span> significance level:</p>
-<p><span class="math display">
-\begin{aligned}
-H_0:\mu=44 \qquad H_1:\mu\neq44
-\end{aligned}
-</span></p>
-<!-- Original planning bullets:
-- Solution of values, results and interpretation in a callout tip box
-- Use =T.DIST.2T
-- Density plot of a plot like Slide 32, but with p value shaded in blue as well
-- Two columns, solutions in Left and plot in Right
--->
-<div class="columns">
-<div class="column" style="width:49%;">
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Solution</strong></p>
-</div>
-<div class="callout-content">
-<ul>
-<li><strong>Two-tailed test:</strong> <span class="math inline">n=10</span>, so <span class="math inline">df=9</span>. Each tail has area <span class="math inline">0.025</span>.</li>
-<li><strong>Critical values:</strong> <span class="math inline">\pm 2.262</span> using <code>=T.INV(0.05/2,9)</code> for the positive cutoff.</li>
-<li><strong>Test statistic:</strong> <span class="math inline">t_{\mathrm{obs}} = (46.5-44)/(1.9829/\sqrt{10}) = 3.9869</span>, above <span class="math inline">2.262</span>.</li>
-<li><strong>p-value:</strong> <code>=T.DIST.2T(3.9869,9)</code> gives <span class="math inline">p = 0.00317 &lt; 0.05</span>.</li>
-</ul>
-<p><strong>Reject <span class="math inline">H_0</span>.</strong> Sample B provides evidence that the population mean shoulder width differs from 44 cm.</p>
-<p><strong>Bonus:</strong> If the true mean is 44 cm, rejecting <span class="math inline">H_0</span> is a <strong>Type I error</strong>.</p>
-</div>
-</div>
-</div>
-</div><div class="column" style="width:51%;">
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure>
-<p><img data-src="slides_files/figure-revealjs/tshirt-sample-b-decision-1.png" style="width:100.0%" alt="A t distribution with nine degrees of freedom. Pink shading marks the 5% rejection region beyond ±2.262. Blue shading marks the two p-value tails beyond ±3.987, with the observed statistic on the right."></p>
-</figure>
-</div>
-</div>
-</div>
-</div></div>
-</section>
-<section id="testing-with-means---own-time" class="slide level2">
-<h2>Testing with means - Own time ⌚️</h2>
-<countdown-timer id="week2-in-class-exercise" minutes="10" seconds="00" class="countdown" warn-when="300" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
- </countdown-timer>
-<p>Using Sample A</p>
-<p><strong>Bonus:</strong> If <span class="math inline">H_0</span> was actually true, what type of error did we make?</p>
-</section>
 <section id="testing-with-proportions---watch-me" class="slide level2">
 <h2>Testing with proportions - Watch me 👀</h2>
 </section>
 <section id="testing-with-proportions---own-time" class="slide level2">
 <h2>Testing with proportions - Own time ⌚️</h2>
 </section>
-<section id="summary" class="slide level2">
+<section id="summary" class="slide level2 smaller">
 <h2>Summary</h2>
-<blockquote>
-<p>Hypothesis testing is not about proving something is true. It is about <strong>determining whether the available evidence is sufficiently inconsistent with an existing claim</strong>.</p>
-</blockquote>
+<ul>
+<li><strong>State the hypotheses.</strong> <span class="math inline">H_0</span> sets the benchmark. <span class="math inline">H_1</span> determines whether the test uses one tail or two.</li>
+<li><strong>Choose <span class="math inline">\alpha</span>.</strong> It limits the risk of rejecting a true <span class="math inline">H_0</span> (Type I error). Failing to reject a false <span class="math inline">H_0</span> is a Type II error.</li>
+<li><strong>Choose the test.</strong> Use <span class="math inline">t</span> for a mean with unknown population SD, and <span class="math inline">z</span> for a proportion when the normal approximation is appropriate.</li>
+<li><strong>Make the decision.</strong> Reject <span class="math inline">H_0</span> if the p-value is at most <span class="math inline">\alpha</span> or, equivalently, if the statistic falls in the rejection region.</li>
+<li><strong>Interpret the result.</strong> Say whether the sample gives enough evidence for <span class="math inline">H_1</span> in the business context.</li>
+</ul>
 </section>
 <section id="exercise---you-try" class="slide level2">
 <h2>Exercise: - You try ✏️</h2>

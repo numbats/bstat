@@ -2618,6 +2618,34 @@
     "text": "Recap hypothesis testing for means\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"22px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": true, \"padding\": 25, \"nodeSpacing\": 25, \"rankSpacing\": 35}}}%%\nflowchart LR\n  H[\"State&lt;br/&gt;H₀ and H₁\"] --&gt; T[\"One tail&lt;br/&gt;or two tails?&lt;br/&gt;Use H₁\"]\n  T --&gt; A[\"Choose&lt;br/&gt;α\"]\n  A --&gt; S[\"Calculate&lt;br/&gt;&lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt;\"]\n  S --&gt; C[\"&lt;b&gt;Critical value&lt;br/&gt;approach&lt;/b&gt;&lt;br/&gt;Calculate &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;&lt;br/&gt;Find rejection&lt;br/&gt;region(s)&lt;br/&gt;Compare &lt;i&gt;t&lt;/i&gt;&lt;sub&gt;obs&lt;/sub&gt; with &lt;i&gt;t&lt;/i&gt;&lt;sup&gt;∗&lt;/sup&gt;\"]\n  S --&gt; P[\"&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Calculate&lt;br/&gt;the p-value&lt;br/&gt;Compare with α\"]\n  C --&gt; I[\"&lt;b&gt;Interpret&lt;br/&gt;the evidence&lt;/b&gt;&lt;br/&gt;Reject H₀ or&lt;br/&gt;fail to reject H₀&lt;br/&gt;Conclude&lt;br/&gt;in context\"]\n  P --&gt; I\n  classDef neutral fill:#F5F5F5,stroke:#737373,color:#222222;\n  class H,T,A,S,I neutral;\n  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222\n  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222\n\n\n\n\n\n\n\nBoth approaches give the same decision for the same test and significance level."
   },
   {
+    "objectID": "week4/slides.html#testing-with-means---you-try",
+    "href": "week4/slides.html#testing-with-means---you-try",
+    "title": "Testing business claims",
+    "section": "Testing with means - You try ✏️",
+    "text": "Testing with means - You try ✏️\n\n \nUsing Sample B, test for following hypothees at \\alpha = 5\\% significance level:\n\n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\nCan you reject the H_0? Make an interpretation of your results \n\nDecided if this a one or two tail test?\nAllocate \\alpha to tail(s)\nCalculate your t^*, state your rejection region\nCalculate your t_\\text{obs} and compare with t^*\nCalculate your p-value and compare with \\alpha\n\nBonus: If H_0 was actually true, based on your decision, did you make an error? If so, which type?"
+  },
+  {
+    "objectID": "week4/slides.html#sample-b-solution",
+    "href": "week4/slides.html#sample-b-solution",
+    "title": "Testing business claims",
+    "section": "Testing with means — Sample B - You try ✏️",
+    "text": "Testing with means — Sample B - You try ✏️\nUsing Sample B, test for following hypotheses at \\alpha = 5\\% significance level:\n\n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nTwo-tailed test: n=10, so df=9. Each tail has area 0.025.\nCritical values: \\pm t^*\\approx\\pm 2.262. =T.INV(0.05/2,9) gives the left cutoff.\nRejection region: t\\le -t^* or t\\ge t^* (about t\\le -2.262 or t\\ge 2.262).\nTest statistic: t_{\\mathrm{obs}} = (46.5-44)/(1.9829/\\sqrt{10}) = 3.9869, above 2.262.\np-value: =T.DIST.2T(3.9869,9) gives p = 0.00317 &lt; 0.05.\n\nReject H_0. Sample B provides evidence that the population mean shoulder width differs from 44 cm.\nBonus: If the true mean is 44 cm, rejecting H_0 is a Type I error."
+  },
+  {
+    "objectID": "week4/slides.html#testing-with-means---own-time",
+    "href": "week4/slides.html#testing-with-means---own-time",
+    "title": "Testing business claims",
+    "section": "Testing with means - Own time ⌚️",
+    "text": "Testing with means - Own time ⌚️\n\n \nUsing Sample A, test for following hypotheses at \\alpha = 5\\% significance level: \n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\nCan you reject the H_0? Make an interpretation of your results \n\nDecided if this a one or two tail test?\nAllocate \\alpha to tail(s)\nCalculate your t^*, state your rejection region\nCalculate your t_\\text{obs} and compare with t^*\nCalculate your p-value and compare with \\alpha\n\nBonus: If H_0 was actually true, based on your decision, did you make an error? If so, which type?"
+  },
+  {
+    "objectID": "week4/slides.html#sample-a-solution",
+    "href": "week4/slides.html#sample-a-solution",
+    "title": "Testing business claims",
+    "section": "Testing with means — Sample A solution",
+    "text": "Testing with means — Sample A solution\nUsing Sample A, test the following hypotheses at the 5% significance level.\n\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nTwo-tailed test: n=10, df=9, with area 0.025 in each tail.\nCritical values: \\pm t^*\\approx\\pm 2.262. =T.INV(0.05/2,9) gives the left cutoff.\nRejection region: t\\le -t^* or t\\ge t^*.\nTest statistic: t_{\\mathrm{obs}}=(44-44)/(0.8985/\\sqrt{10})=0, between the cutoffs.\np-value: =T.DIST.2T(0,9) gives p=1&gt;0.05.\n\nFail to reject H_0. Sample A provides insufficient evidence that the population mean shoulder width differs from 44 cm.\nBonus: If the true mean is 44 cm, failing to reject H_0 is the correct decision."
+  },
+  {
     "objectID": "week4/slides.html#proportions-in-hypothesis-testing",
     "href": "week4/slides.html#proportions-in-hypothesis-testing",
     "title": "Testing business claims",
@@ -2674,27 +2702,6 @@
     "text": "p-value approach\n\n\n1. Find the one-sided p-value\n\n=1-NORM.S.DIST(2.60,TRUE)\nThe blue shaded area is P(Z\\geq z_{\\mathrm{obs}})=0.0047.\n\n2. Compare p with \\alpha\n\n0.0047 &lt; 0.05\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\np &lt; 0.05, reject H_0 at the 5% level. Our sample provides evidence that the population proportion of defective shirts exceeds 5%"
   },
   {
-    "objectID": "week4/slides.html#testing-with-means---you-try",
-    "href": "week4/slides.html#testing-with-means---you-try",
-    "title": "Testing business claims",
-    "section": "Testing with means - You try ✏️",
-    "text": "Testing with means - You try ✏️\n\n \nUsing Sample B, test for following hypothees at \\alpha = 5\\% significance level:\n\n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\nCan you reject the H_0? Make an interpretation of your results \n\nDecided if this a one or two tail test?\nAllocate \\alpha to tail(s)\nCalculate your t^*, state your rejection region\nCalculate your t_\\text{obs} and compare with t^*\nCalculate your p-value and compare with \\alpha\n\nBonus: If H_0 was actually true, based on your decision, did you make an error? If so, which type?"
-  },
-  {
-    "objectID": "week4/slides.html#sample-b-solution",
-    "href": "week4/slides.html#sample-b-solution",
-    "title": "Testing business claims",
-    "section": "Testing with means — Sample B solution",
-    "text": "Testing with means — Sample B solution\nUsing Sample B, test for following hypothees at \\alpha = 5\\% significance level:\n\n\\begin{aligned}\nH_0:\\mu=44 \\qquad H_1:\\mu\\neq44\n\\end{aligned}\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\nTwo-tailed test: n=10, so df=9. Each tail has area 0.025.\nCritical values: \\pm 2.262 using =T.INV(0.05/2,9) for the positive cutoff.\nTest statistic: t_{\\mathrm{obs}} = (46.5-44)/(1.9829/\\sqrt{10}) = 3.9869, above 2.262.\np-value: =T.DIST.2T(3.9869,9) gives p = 0.00317 &lt; 0.05.\n\nReject H_0. Sample B provides evidence that the population mean shoulder width differs from 44 cm.\nBonus: If the true mean is 44 cm, rejecting H_0 is a Type I error."
-  },
-  {
-    "objectID": "week4/slides.html#testing-with-means---own-time",
-    "href": "week4/slides.html#testing-with-means---own-time",
-    "title": "Testing business claims",
-    "section": "Testing with means - Own time ⌚️",
-    "text": "Testing with means - Own time ⌚️\n\n \nUsing Sample A\nBonus: If H_0 was actually true, what type of error did we make?"
-  },
-  {
     "objectID": "week4/slides.html#testing-with-proportions---watch-me",
     "href": "week4/slides.html#testing-with-proportions---watch-me",
     "title": "Testing business claims",
@@ -2713,7 +2720,7 @@
     "href": "week4/slides.html#summary",
     "title": "Testing business claims",
     "section": "Summary",
-    "text": "Summary\n\nHypothesis testing is not about proving something is true. It is about determining whether the available evidence is sufficiently inconsistent with an existing claim."
+    "text": "Summary\n\nState the hypotheses. H_0 sets the benchmark. H_1 determines whether the test uses one tail or two.\nChoose \\alpha. It limits the risk of rejecting a true H_0 (Type I error). Failing to reject a false H_0 is a Type II error.\nChoose the test. Use t for a mean with unknown population SD, and z for a proportion when the normal approximation is appropriate.\nMake the decision. Reject H_0 if the p-value is at most \\alpha or, equivalently, if the statistic falls in the rejection region.\nInterpret the result. Say whether the sample gives enough evidence for H_1 in the business context."
   },
   {
     "objectID": "week4/slides.html#exercise---you-try",
