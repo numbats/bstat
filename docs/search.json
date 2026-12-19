@@ -21,6 +21,13 @@
     "text": "ed-ie.com 💡\n\nSign in to ed-ie.com on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week8"
   },
   {
+    "objectID": "week8/slides.html#todays-roadmap",
+    "href": "week8/slides.html#todays-roadmap",
+    "title": "Integrated business case, communication and revision",
+    "section": "Today’s roadmap",
+    "text": "Today’s roadmap\n\nRecap\n\n\n\n10 MIN BREAK\nSummary\nExercises"
+  },
+  {
     "objectID": "week8/slides.html#source-page-002",
     "href": "week8/slides.html#source-page-002",
     "title": "Integrated business case, communication and revision",
@@ -287,6 +294,13 @@
     "text": "3 ways to participate\n\nAccess SETU from Moodle, in the right-hand block under your units.\nUse the link in your email from evaluations@e19.e.monash.edu.\nAccess SETU via Learn HQ. Search “Access SETU Monash” via Google.\n\nShare anonymous unit feedback. Start the survey. Scan the QR code to complete the survey.\nSource: Workshop8_solutions.pdf, page 39\n\n\n\n\n\nVisual from source page 39."
   },
   {
+    "objectID": "week8/slides.html#summary",
+    "href": "week8/slides.html#summary",
+    "title": "Integrated business case, communication and revision",
+    "section": "Summary",
+    "text": "Summary"
+  },
+  {
     "objectID": "week8/index.html",
     "href": "week8/index.html",
     "title": "Week 8 - Integrated business case, communication and revision",
@@ -362,6 +376,13 @@
     "title": "Multiple regression and model evaluation",
     "section": "ed-ie.com 💡",
     "text": "ed-ie.com 💡\n\nSign in to ed-ie.com on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week6"
+  },
+  {
+    "objectID": "week6/slides.html#todays-roadmap",
+    "href": "week6/slides.html#todays-roadmap",
+    "title": "Multiple regression and model evaluation",
+    "section": "Today’s roadmap",
+    "text": "Today’s roadmap\n\nRecap\n\n\n\n10 MIN BREAK\nSummary\nExercises"
   },
   {
     "objectID": "week6/slides.html#sem-source-page-002",
@@ -698,6 +719,20 @@
     "title": "Multiple regression and model evaluation",
     "section": "Source tutorial quiz reminder (historical)",
     "text": "Source tutorial quiz reminder (historical)\nThe ETF1100 source directed students to a Week 9 tutorial quiz in Moodle and to complete a group-assignment task.\nThese are historical source activities. Use the current ETX1100/ETX5900 Week 6 schedule and Moodle for the live class exercise and quiz.\nSource: ETF1100 Week 9 tutorial solutions, page 15."
+  },
+  {
+    "objectID": "week6/slides.html#summary",
+    "href": "week6/slides.html#summary",
+    "title": "Multiple regression and model evaluation",
+    "section": "Summary",
+    "text": "Summary"
+  },
+  {
+    "objectID": "week6/slides.html#exercise---you-try",
+    "href": "week6/slides.html#exercise---you-try",
+    "title": "Multiple regression and model evaluation",
+    "section": "Exercise: - You try ✏️",
+    "text": "Exercise: - You try ✏️\n\n \n\n\n\n\n\n\nImportant\n\n\n\nAnswer the exercise questions in Moodle\n30 mins\nPassword protected\nWork together!"
   },
   {
     "objectID": "week6/index.html",
@@ -2583,13 +2618,6 @@
     "text": "Recommended reading\nFrom Berenson et al., Basic Business Statistics, Australian 5th edition (printed pages).\n\n\n\n\n\n\n\nBook reference\nTopic\n\n\n\n\nCh. 15, §15.3, pp. 622–626\nChi-square test of independence\n\n\nCh. 3, §3.5, pp. 123–128\nCovariance, correlation and scatterplots\n\n\nCh. 12, §§12.1–12.3, pp. 456–472\nFitting and interpreting simple linear regression\n\n\nCh. 12, §§12.4–12.5, pp. 473–477; §12.7, pp. 482–488 (selected parts)\nResidual checks and slope significance\n\n\n\nSee reading and practice for recommended exercises and reading notes."
   },
   {
-    "objectID": "week5/slides.html#chi-source-page-001",
-    "href": "week5/slides.html#chi-source-page-001",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 1\nETX1100/5900 Business Statistics\nThe Chi-Square Test for Independence: Assessing relationships between categorical variables\n\nVisual from source page 1."
-  },
-  {
     "objectID": "week5/slides.html#save-these-slides-as-a-pdf",
     "href": "week5/slides.html#save-these-slides-as-a-pdf",
     "title": "Chi-square, correlation and simple linear regression",
@@ -2604,18 +2632,25 @@
     "text": "ed-ie.com 💡\n\nSign in to ed-ie.com on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week5"
   },
   {
+    "objectID": "week5/slides.html#we-hear-you",
+    "href": "week5/slides.html#we-hear-you",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "We hear you 💜",
+    "text": "We hear you 💜\n\n## Assignment 🤳"
+  },
+  {
+    "objectID": "week5/slides.html#todays-roadmap",
+    "href": "week5/slides.html#todays-roadmap",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Today’s roadmap",
+    "text": "Today’s roadmap\n\nRecap\n\nHow many tails? Which one?\nSignificance level \\alpha\nVariable types (categorical and continuous)\n\nRelationships 💌\n10 MIN BREAK\nSummary\nExercises"
+  },
+  {
     "objectID": "week5/slides.html#chi-source-page-002",
     "href": "week5/slides.html#chi-source-page-002",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "",
     "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 2\nThe Chi-Square Test for Independence: Assessing relationships between categorical variables\nTextbook references: Berenson et al Basic Business Statistics 5th edition, Chapter 15, Section 15.3."
-  },
-  {
-    "objectID": "week5/slides.html#chi-source-page-003",
-    "href": "week5/slides.html#chi-source-page-003",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 3\nAssignment\nDue date: 19 December 2025, 11:55 pm Weighting: This assignment is worth 15% of the total assessment for this unit. Submission location: Submit via the Assignment submission link available under the Assessment tab on Moodle. Number of attempts: Only ONE (1) attempt is permitted. - Dataset: Use the Excel file titled “Assignment Data.xlsx”, available under the Assessment tab on Moodle."
   },
   {
     "objectID": "week5/slides.html#chi-source-page-004",
@@ -3206,6 +3241,20 @@
     "text": "Marketing: positive slope test\nAt \\alpha=0.05, test H_0:\\beta_1=0 versus H_1:\\beta_1&gt;0. Excel gives t=31.377 and two-sided p=1.1097\\times10^{-141}. The one-sided p is half of this. Reject H_0: there is evidence of a positive linear relationship between income and spend.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 53"
   },
   {
+    "objectID": "week5/slides.html#summary",
+    "href": "week5/slides.html#summary",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Summary",
+    "text": "Summary"
+  },
+  {
+    "objectID": "week5/slides.html#exercise---you-try",
+    "href": "week5/slides.html#exercise---you-try",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Exercise: - You try ✏️",
+    "text": "Exercise: - You try ✏️\n\n \n\n\n\n\n\n\nImportant\n\n\n\nAnswer the exercise questions in Moodle\n30 mins\nPassword protected\nWork together!"
+  },
+  {
     "objectID": "week6/reading/index.html",
     "href": "week6/reading/index.html",
     "title": "Week 6 reading and practice: multiple regression and model evaluation",
@@ -3288,6 +3337,13 @@
     "title": "Introduction to time series",
     "section": "ed-ie.com 💡",
     "text": "ed-ie.com 💡\n\nSign in to ed-ie.com on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week7"
+  },
+  {
+    "objectID": "week7/slides.html#todays-roadmap",
+    "href": "week7/slides.html#todays-roadmap",
+    "title": "Introduction to time series",
+    "section": "Today’s roadmap",
+    "text": "Today’s roadmap\n\nRecap\n\n\n\n10 MIN BREAK\nSummary\nExercises"
   },
   {
     "objectID": "week7/slides.html#source-page-002",
@@ -3491,6 +3547,20 @@
     "title": "Introduction to time series",
     "section": "Source closing reminders (historical)",
     "text": "Source closing reminders (historical)\nThe original seminar closed with these arrangements:\n\nWorkshop on Thursday at 11:30 am on Zoom.\nTutorial on Thursday at the student’s allocated time.\nSubmit the tutorial exercise and written assignment that week.\nAsk questions through the discussion forum, consultation hours or AllDayTA; use email for sensitive enquiries.\n\nThese were ETB1100 arrangements in October 2026. Check the current ETX1100/ETX5900 schedule and Moodle instead.\nSource: ETB1100 Seminar Week 11, page 33."
+  },
+  {
+    "objectID": "week7/slides.html#summary",
+    "href": "week7/slides.html#summary",
+    "title": "Introduction to time series",
+    "section": "Summary",
+    "text": "Summary"
+  },
+  {
+    "objectID": "week7/slides.html#exercise---you-try",
+    "href": "week7/slides.html#exercise---you-try",
+    "title": "Introduction to time series",
+    "section": "Exercise: - You try ✏️",
+    "text": "Exercise: - You try ✏️\n\n \n\n\n\n\n\n\nImportant\n\n\n\nAnswer the exercise questions in Moodle\n30 mins\nPassword protected\nWork together!"
   },
   {
     "objectID": "week8/reading/index.html",
