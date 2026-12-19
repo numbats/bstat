@@ -2643,7 +2643,7 @@
     "href": "week5/slides.html#todays-roadmap",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nRecap\n\nHow many tails? Which one?\nSignificance level \\alpha\nVariable types (categorical and continuous)\n\nRelationships 💌\n10 MIN BREAK\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nRecap\n\nHow many tails? Which one?\nSignificance level \\alpha\nCritical value, rejection region, p-value - Excel functions\nVariable types (categorical and continuous)\n\nRelationships in businesses 💌\nRelationship between catergorical variables\n\nFavourites example\nChi-square test of independence\nObserved vs Expected\n\\chi^2 distribution and test statisitic\nBusiness example\n\nWatch me\nYou try\nOwn time\n\n\n10 MIN BREAK\nRelationship between continuous variables\n\nSimple regression\nCorrelation\nResiduals, SSE, SSR, SST\nHypothesis testing on the slope\n\nBusiness example\nWatch me\n\nMake a scatterplot\n\nToolpak regression\nYou try\nOwn time\n\n\nSummary\nExercises"
   },
   {
     "objectID": "week5/slides.html#chi-source-page-002",
