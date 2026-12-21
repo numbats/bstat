@@ -2692,21 +2692,35 @@
     "href": "week5/slides.html#free-shipping-and-purchase-completion",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion",
-    "text": "Free shipping and purchase completion\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables are Free shipping and Purchase complete?\n\nHow do to determine whether there is an association between free shipping and customers making a purchase?"
-  },
-  {
-    "objectID": "week5/slides.html#chi-square-test-of-independence",
-    "href": "week5/slides.html#chi-square-test-of-independence",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Chi-square test of independence 💡",
-    "text": "Chi-square test of independence 💡\n\nH0\nH1"
+    "text": "Free shipping and purchase completion\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables are Free shipping and Purchase complete?\nIf two variables are independent they are…"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion-watch-me",
     "href": "week5/slides.html#free-shipping-and-purchase-completion-watch-me",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion — Watch me 👀",
-    "text": "Free shipping and purchase completion — Watch me 👀\nIs free shipping associated with completing a purchase? 📦\nLet’s summarise the data into a contingency table using Pivot Table\n\nOpen Week 5 data. On the E-commerce Carts worksheet, click any cell in the data and choose Insert &gt; PivotTable.\nCheck that the PivotTable source covers A1:G601, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Free Shipping to Rows and Purchase Completed to Columns.\nDrag Session ID to Values. In Value Field Settings, choose Summarize Values By &gt; Count.\n\nThe four inside cells are the observed counts. Check that the Grand Total is 600 sessions."
+    "text": "Free shipping and purchase completion — Watch me 👀\nIs free shipping associated with completing a purchase? 📦\nLet’s summarise the data into a contingency table using Pivot Table 👩‍💻\n\nOpen Week 5 data. On the E-commerce Carts worksheet, click any cell in the data and choose Insert &gt; PivotTable.\nCheck that the PivotTable source covers A1:G601, choose New Worksheet, then click OK.\nIn PivotTable Fields, drag Free Shipping to Rows and Purchase Completed to Columns.\nDrag Session ID to Values. In Value Field Settings, choose Summarize Values By &gt; Count."
+  },
+  {
+    "objectID": "week5/slides.html#free-shipping-and-purchase-completion-observed",
+    "href": "week5/slides.html#free-shipping-and-purchase-completion-observed",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Free shipping and purchase completion (observed)",
+    "text": "Free shipping and purchase completion (observed)\n\nThese are our observed counts\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nGrand Total\n359\n241\n600\n\n\n\nHow do to determine whether there is an association between free shipping and customers making a purchase?"
+  },
+  {
+    "objectID": "week5/slides.html#chi-square-test-of-independence",
+    "href": "week5/slides.html#chi-square-test-of-independence",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Chi-square test of independence",
+    "text": "Chi-square test of independence\n\nThe chi-square ((^2)) test of independence investigates whether there is a statistically significant association between two categorical variables.\n\nOur hypotheses\nH_0: The two categorical variables are independent (i.e. no association). H_1: The two categorical variables are not independent (i.e. there is an association)\nTo test for an association, we compare:\n\nObserved counts: What we actually see in our sample.\nExpected counts: What we would expect to see if the two variables were independent.\n\nWhat would our expected counts look like if the two variables were independent?"
+  },
+  {
+    "objectID": "week5/slides.html#free-shipping-and-purchase-completion-expected",
+    "href": "week5/slides.html#free-shipping-and-purchase-completion-expected",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Free shipping and purchase completion (expected)",
+    "text": "Free shipping and purchase completion (expected)\n\nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\ni identifies a row (Free Shipping) and j identifies a column (Purchase Completed). Under independence, the expected count E_{ij} is the row total R_i times the column total C_j, divided by the grand total N.\n\n\nObserved\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nGrand Total\n359\n241\n600\n\n\n\n\nExpected\n\nExpected count contingency table, show working in each cell"
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",

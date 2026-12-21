@@ -524,27 +524,128 @@ H_1: \mu \neq 12
 <ul>
 <li>What do you think?</li>
 <li>What type of variables are <code>Free shipping</code> and <code>Purchase complete</code>?</li>
-</ul>
-<p>How do to determine whether there is an <strong>association</strong> between free shipping and customers making a purchase?</p>
-</section>
-<section id="chi-square-test-of-independence" class="slide level2">
-<h2>Chi-square test of independence 💡</h2>
-<ul>
-<li>H0</li>
-<li>H1</li>
+<li>If two variables are independent they are…</li>
 </ul>
 </section>
-<section id="free-shipping-and-purchase-completion-watch-me" class="slide level2">
+<section id="free-shipping-and-purchase-completion-watch-me" class="slide level2 smaller">
 <h2>Free shipping and purchase completion — Watch me 👀</h2>
 <p><strong>Is free shipping associated with completing a purchase?</strong> 📦</p>
-<p>Let’s summarise the data into a <strong>contingency table</strong> using Pivot Table</p>
+<p>Let’s summarise the data into a <strong>contingency table</strong> using Pivot Table 👩‍💻</p>
 <ol type="1">
 <li>Open <a href="week5-data.xlsx">Week 5 data</a>. On the <code>E-commerce Carts</code> worksheet, click any cell in the data and choose <strong>Insert &gt; PivotTable</strong>.</li>
 <li>Check that the PivotTable source covers <code>A1:G601</code>, choose <strong>New Worksheet</strong>, then click <strong>OK</strong>.</li>
 <li>In <strong>PivotTable Fields</strong>, drag <code>Free Shipping</code> to <strong>Rows</strong> and <code>Purchase Completed</code> to <strong>Columns</strong>.</li>
 <li>Drag <code>Session ID</code> to <strong>Values</strong>. In <strong>Value Field Settings</strong>, choose <strong>Summarize Values By &gt; Count</strong>.</li>
 </ol>
-<p>The four inside cells are the <strong>observed counts</strong>. Check that the <strong>Grand Total</strong> is <strong>600 sessions</strong>.</p>
+</section>
+<section id="free-shipping-and-purchase-completion-observed" class="slide level2 smaller">
+<h2>Free shipping and purchase completion (observed)</h2>
+<!-- - Display the md version of contingency table here -->
+<p>These are our <strong>observed counts</strong></p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Free Shipping</th>
+<th style="text-align: right;">Purchase Completed (No)</th>
+<th style="text-align: right;">Purchase Completed (Yes)</th>
+<th style="text-align: right;">Grand Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">348</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yes</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">252</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Grand Total</strong></td>
+<td style="text-align: right;"><strong>359</strong></td>
+<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: right;"><strong>600</strong></td>
+</tr>
+</tbody>
+</table>
+<p>How do to determine whether there is an <strong>association</strong> between free shipping and customers making a purchase?</p>
+</section>
+<section id="chi-square-test-of-independence" class="slide level2 smaller">
+<h2>Chi-square test of independence</h2>
+<blockquote>
+<p>The chi-square ((^2)) test of independence investigates whether there is a statistically significant association between two categorical variables.</p>
+</blockquote>
+<p><strong>Our hypotheses</strong></p>
+<p><span class="math inline">H_0:</span> The two categorical variables are independent (i.e.&nbsp;no association). <span class="math inline">H_1:</span> The two categorical variables are not independent (i.e.&nbsp;there is an association)</p>
+<p>To test for an association, we compare:</p>
+<ul>
+<li><strong>Observed counts</strong>: What we actually see in our sample.</li>
+<li><strong>Expected counts</strong>: What we would expect to see if the two variables were independent.</li>
+</ul>
+<p>What would our expected counts look like if the <strong>two variables were independent</strong>?</p>
+</section>
+<section id="free-shipping-and-purchase-completion-expected" class="slide level2">
+<h2>Free shipping and purchase completion (expected)</h2>
+<p><span class="math display">
+E_{ij}=\frac{R_{i}\times C_{j}}{N}
+</span></p>
+<!-- - Explain formula what i and j means -->
+<p><span class="math inline">i</span> identifies a row (<code>Free Shipping</code>) and <span class="math inline">j</span> identifies a column (<code>Purchase Completed</code>). Under independence, the expected count <span class="math inline">E_{ij}</span> is the row total <span class="math inline">R_i</span> times the column total <span class="math inline">C_j</span>, divided by the grand total <span class="math inline">N</span>.</p>
+<div class="columns">
+<div class="column">
+<p><strong>Observed</strong></p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Free Shipping</th>
+<th style="text-align: right;">Purchase Completed (No)</th>
+<th style="text-align: right;">Purchase Completed (Yes)</th>
+<th style="text-align: right;">Grand Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">348</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yes</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">252</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Grand Total</strong></td>
+<td style="text-align: right;"><strong>359</strong></td>
+<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: right;"><strong>600</strong></td>
+</tr>
+</tbody>
+</table>
+</div><div class="column">
+<p><strong>Expected</strong></p>
+<ul>
+<li>Expected count contingency table, show working in each cell</li>
+</ul>
+</div></div>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
