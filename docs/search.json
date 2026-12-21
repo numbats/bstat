@@ -2713,14 +2713,14 @@
     "href": "week5/slides.html#chi-square-test-of-independence",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square test of independence",
-    "text": "Chi-square test of independence\n\nThe chi-square ((^2)) test of independence investigates whether there is a statistically significant association between two categorical variables.\n\nOur hypotheses\nH_0: The two categorical variables are independent (i.e. no association). H_1: The two categorical variables are not independent (i.e. there is an association)\nTo test for an association, we compare:\n\nObserved counts: What we actually see in our sample.\nExpected counts: What we would expect to see if the two variables were independent.\n\nWhat would our expected counts look like if the two variables were independent?"
+    "text": "Chi-square test of independence\n\nThe chi-square ((\\chi^2) test of independence investigates whether there is a statistically significant association between two categorical variables.\n\nOur hypotheses\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)\nTo test these hypotheses, we compare:\n\nObserved counts: What we actually see in our sample.\nExpected counts: What we would expect to see if the two variables were independent.\n\nWhat would our expected counts look like if the two variables were independent?"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion-expected",
     "href": "week5/slides.html#free-shipping-and-purchase-completion-expected",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion (expected)",
-    "text": "Free shipping and purchase completion (expected)\n\nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\ni identifies a row (Free Shipping) and j identifies a column (Purchase Completed). Under independence, the expected count E_{ij} is the row total R_i times the column total C_j, divided by the grand total N.\n\n\nObserved\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nGrand Total\n359\n241\n600\n\n\n\n\nExpected\n\nExpected count contingency table, show working in each cell"
+    "text": "Free shipping and purchase completion (expected)\n\n\n\nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\nThe expected count E_{ij} for a cell:\n\nR_i times the column total C_j, divided by the grand total N\ni identifies a row (Free Shipping)\nj identifies a column (Purchase Completed).\n\n\nThese are our expected counts\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nGrand Total\n359\n241\n600"
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",

@@ -583,27 +583,35 @@ H_1: \mu \neq 12
 <section id="chi-square-test-of-independence" class="slide level2 smaller">
 <h2>Chi-square test of independence</h2>
 <blockquote>
-<p>The chi-square ((^2)) test of independence investigates whether there is a statistically significant association between two categorical variables.</p>
+<p>The chi-square (<span class="math inline">(\chi^2</span>) test of independence investigates whether there is a statistically significant association between two categorical variables.</p>
 </blockquote>
 <p><strong>Our hypotheses</strong></p>
-<p><span class="math inline">H_0:</span> The two categorical variables are independent (i.e.&nbsp;no association). <span class="math inline">H_1:</span> The two categorical variables are not independent (i.e.&nbsp;there is an association)</p>
-<p>To test for an association, we compare:</p>
+<p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong> (i.e.no association).<br>
+<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong> (i.e.&nbsp;there is an association)</p>
+<p>To test these hypotheses, we compare:</p>
 <ul>
 <li><strong>Observed counts</strong>: What we actually see in our sample.</li>
 <li><strong>Expected counts</strong>: What we would expect to see if the two variables were independent.</li>
 </ul>
 <p>What would our expected counts look like if the <strong>two variables were independent</strong>?</p>
 </section>
-<section id="free-shipping-and-purchase-completion-expected" class="slide level2">
+<section id="free-shipping-and-purchase-completion-expected" class="slide level2 smaller">
 <h2>Free shipping and purchase completion (expected)</h2>
+<div class="columns">
+<div class="column">
 <p><span class="math display">
 E_{ij}=\frac{R_{i}\times C_{j}}{N}
 </span></p>
-<!-- - Explain formula what i and j means -->
-<p><span class="math inline">i</span> identifies a row (<code>Free Shipping</code>) and <span class="math inline">j</span> identifies a column (<code>Purchase Completed</code>). Under independence, the expected count <span class="math inline">E_{ij}</span> is the row total <span class="math inline">R_i</span> times the column total <span class="math inline">C_j</span>, divided by the grand total <span class="math inline">N</span>.</p>
-<div class="columns">
-<div class="column">
-<p><strong>Observed</strong></p>
+</div><div class="column">
+<p>The expected count <span class="math inline">E_{ij}</span> for a cell:</p>
+<ul>
+<li><span class="math inline">R_i</span> times the column total <span class="math inline">C_j</span>, divided by the grand total <span class="math inline">N</span></li>
+<li><span class="math inline">i</span> identifies a row (<code>Free Shipping</code>)</li>
+<li><span class="math inline">j</span> identifies a column (<code>Purchase Completed</code>).</li>
+</ul>
+</div></div>
+<p>These are our <strong>expected counts</strong></p>
+<!-- - Expected count contingency table, show working in each cell -->
 <table class="caption-top">
 <colgroup>
 <col style="width: 25%">
@@ -622,14 +630,14 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">No</td>
-<td style="text-align: right;">247</td>
-<td style="text-align: right;">101</td>
+<td style="text-align: right;"><span class="math inline">\frac{348\times359}{600}=208.22</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{348\times241}{600}=139.78</span></td>
 <td style="text-align: right;">348</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Yes</td>
-<td style="text-align: right;">112</td>
-<td style="text-align: right;">140</td>
+<td style="text-align: right;"><span class="math inline">\frac{252\times359}{600}=150.78</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{252\times241}{600}=101.22</span></td>
 <td style="text-align: right;">252</td>
 </tr>
 <tr class="odd">
@@ -640,12 +648,6 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 </tr>
 </tbody>
 </table>
-</div><div class="column">
-<p><strong>Expected</strong></p>
-<ul>
-<li>Expected count contingency table, show working in each cell</li>
-</ul>
-</div></div>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
