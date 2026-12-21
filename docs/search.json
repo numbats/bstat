@@ -2723,6 +2723,20 @@
     "text": "Free shipping and purchase completion (expected)\n\n\n\nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\nThe expected count E_{ij} for a cell:\n\nR_i times the column total C_j, divided by the grand total N\ni identifies a row (Free Shipping)\nj identifies a column (Purchase Completed).\n\n\nThese are our expected counts\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nGrand Total\n359\n241\n600"
   },
   {
+    "objectID": "week5/slides.html#chi-square-test-statistic",
+    "href": "week5/slides.html#chi-square-test-statistic",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Chi-square test statistic",
+    "text": "Chi-square test statistic\n\nForumla for test statistic and df\nChecks of expected count of &gt;= 5\nDistribution and notation"
+  },
+  {
+    "objectID": "week5/slides.html#hypothesis-testing-with-chi-square",
+    "href": "week5/slides.html#hypothesis-testing-with-chi-square",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Hypothesis testing with chi-square",
+    "text": "Hypothesis testing with chi-square\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)\n\nMermaid chart of testing"
+  },
+  {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",
     "href": "week5/slides.html#how-are-business-variables-related-1",
     "title": "Chi-square, correlation and simple linear regression",
