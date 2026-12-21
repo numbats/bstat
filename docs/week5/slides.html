@@ -205,7 +205,9 @@
 - There is a balance of pacing the entire ship and finding time to explain deeply
 - Understand the formulae, please come to our consults. 
 - Ask during the break -->
-<p>## Assignment 🤳</p>
+</section>
+<section id="assignment" class="slide level2">
+<h2>Assignment 🤳</h2>
 <p><!-- - Congratulation
  - Link to keynote
  - Aiming for 18 Jan marks back to you --></p>
@@ -256,11 +258,148 @@
 <li>Exercises</li>
 </ul>
 </section>
+<section>
 <section id="recap" class="title-slide slide level1 section-slide center">
 <h1>Recap</h1>
 
 </section>
-
+<section id="null-hypothesis-and-sampling-distribution" class="slide level2 smaller">
+<h2>Null hypothesis and sampling distribution</h2>
+<div class="columns">
+<div class="column" style="width:52%;">
+<p>Last week we learned about <strong>hypotheses</strong>, claims that we can statistically test againest</p>
+<p><strong>E.g.</strong> The marketing team at an e-commerce company claims their email campaigns has an <strong>average</strong> click-through rate <strong>(CTR) of 12%</strong></p>
+<p><span class="math display">
+H_0: \mu = 12
+</span></p>
+<p>Assuming <span class="math inline">H_0</span> is true, if we took repeated samples of CTR, the sampling distribution look like this:</p>
+</div><div class="column" style="width:44%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/ctr-null-density-1.png" style="width:100.0%" alt="An illustrative normal sampling density centred at a mean click-through rate of 12."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+\bar{X} \sim \mathcal{N}(12,\mathrm{SE}) \qquad \mathrm{SE} = \frac{\sigma}{\sqrt{n}}
+</span></p>
+</div></div>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p>Assuming <span class="math inline">H_0</span> is true, the mean of the sample distribution is <span class="math inline">\mu = 12</span>. Our benchmark.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="alternative-hypothesis-how-many-tails-which-one" class="slide level2 smaller">
+<h2>Alternative hypothesis, how many tails? which one?</h2>
+<div class="columns">
+<div class="column" style="width:32%;">
+<div style="min-height: 5.4em;">
+<p>An analyst suspects that the CTR might be <strong>lower</strong> than the benchmark.</p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/ctr-lower-tail-1.png" style="width:100.0%" alt="The sampling density centred at 12 with the lower tail shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+H_1: \mu &lt; 12
+</span></p>
+</div><div class="column" style="width:32%;">
+<div style="min-height: 5.4em;">
+<p>An analyst suspects that the CTR might be <strong>higher</strong> than the benchmark.</p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/ctr-upper-tail-1.png" style="width:100.0%" alt="The sampling density centred at 12 with the upper tail shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+H_1: \mu &gt; 12
+</span></p>
+</div><div class="column" style="width:32%;">
+<div style="min-height: 5.4em;">
+<p>An analyst suspects that the CTR might be <strong>different</strong> from this benchmark but don’t know if less or more.</p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/ctr-two-tails-1.png" style="width:100.0%" alt="The sampling density centred at 12 with both tails shaded."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="math display">
+H_1: \mu \neq 12
+</span></p>
+</div></div>
+</section>
+<section id="significance-level-alpha" class="slide level2 smaller">
+<h2>Significance level <span class="math inline">\alpha</span></h2>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<p>Think about <span class="math inline">\alpha</span> as the <strong>signficance level </strong> that defines how significant <em>your</em> observed test statistic needs to be in order to be deemed too unsual.</p>
+</div>
+</div>
+</div>
+<div class="columns">
+<div class="column fragment" style="width:55%;">
+<p>With <span class="math inline">\alpha = 0.05</span> or <span class="math inline">5\%</span> for a <strong>two-tailed</strong> test</p>
+<p><span class="math inline">H_1: \mu \neq 12</span></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/significance-level-rejection-regions-1.png" style="width:100.0%" alt="A t distribution with the central 95 percent and two 2.5 percent rejection regions marked at the critical values."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:45%;">
+<p>The significance level <span class="math inline">\alpha</span>:</p>
+<ul>
+<li>is the red shaded tail regions because it is the <strong>probability</strong> of observing a test statistic as signifiant or more significant
+<ul>
+<li>sets the boundaries of where our <strong>critical value <span class="math inline">t*</span></strong> should be</li>
+<li>defines our <strong>rejection regions</strong></li>
+</ul></li>
+<li>is the same cutoff for wrongly rejecting <span class="math inline">H_0</span> (Type I error)</li>
+</ul>
+</div></div>
+</section>
+<section id="critical-value-rejection-region-p-value---excel-functions" class="slide level2">
+<h2>Critical value, rejection region, p-value - Excel functions</h2>
+</section>
+<section id="variable-types-categorical-and-continuous" class="slide level2">
+<h2>Variable types (categorical and continuous)</h2>
+</section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
 <h1>Break</h1>
@@ -1252,6 +1391,44 @@ P(UsedCoupon = Yes) =
     // Move progress bar
     menu_div = document.querySelector(".progress");
     document.querySelector(".slides").appendChild(menu_div);
+    </script>
+
+    
+    <script>
+      // htmlwidgets need to know to resize themselves when slides are shown/hidden.
+      // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
+      // slide changes (different for each slide format).
+      (function () {
+        // dispatch for htmlwidgets
+        function fireSlideEnter() {
+          const event = window.document.createEvent("Event");
+          event.initEvent("slideenter", true, true);
+          window.document.dispatchEvent(event);
+        }
+
+        function fireSlideChanged(previousSlide, currentSlide) {
+          fireSlideEnter();
+
+          // dispatch for shiny
+          if (window.jQuery) {
+            if (previousSlide) {
+              window.jQuery(previousSlide).trigger("hidden");
+            }
+            if (currentSlide) {
+              window.jQuery(currentSlide).trigger("shown");
+            }
+          }
+        }
+
+        // hookup for slidy
+        if (window.w3c_slidy) {
+          window.w3c_slidy.add_observer(function (slide_num) {
+            // slide_num starts at position 1
+            fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
+          });
+        }
+
+      })();
     </script>
 
     <script id="quarto-html-after-body" type="application/javascript">
