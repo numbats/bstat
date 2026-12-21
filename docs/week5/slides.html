@@ -583,7 +583,7 @@ H_1: \mu \neq 12
 <section id="chi-square-test-of-independence" class="slide level2 smaller">
 <h2>Chi-square test of independence</h2>
 <blockquote>
-<p>The chi-square (<span class="math inline">(\chi^2</span>) test of independence investigates whether there is a statistically significant association between two categorical variables.</p>
+<p>The chi-square (<span class="math inline">\chi^2</span>) test of independence investigates whether there is a statistically significant association between two categorical variables.</p>
 </blockquote>
 <p><strong>Our hypotheses</strong></p>
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong> (i.e.no association).<br>
@@ -651,11 +651,30 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 </section>
 <section id="chi-square-test-statistic" class="slide level2">
 <h2>Chi-square test statistic</h2>
-<ul>
-<li>Forumla for test statistic and df</li>
-<li>Checks of expected count of &gt;= 5</li>
-<li>Distribution and notation</li>
-</ul>
+<!--
+- Two columns
+- left col Forumla for test statistic and df
+- top right col Check of expected count of >= 5 for 
+- bottom right col Chi-square distribution and notation
+-->
+<div class="columns" style="font-size: 0.7em;">
+<div class="column" style="width:49%;">
+<p><strong>Test statistic</strong></p>
+<p><span class="math display">
+X^2 = \sum_{i=1}^{r}\sum_{j=1}^{c}\frac{(O_{ij}-E_{ij})^2}{E_{ij}}
+</span></p>
+<p><span class="math inline">O_{ij}</span> and <span class="math inline">E_{ij}</span> are the observed and expected counts for cell <span class="math inline">(i,j)</span>.</p>
+<p><strong>Degrees of freedom</strong></p>
+<p><span class="math display">
+df=(r-1)(c-1)
+</span></p>
+<p>With <span class="math inline">r=2</span> row categories and <span class="math inline">c=2</span> column categories, <span class="math inline">df=1</span>.</p>
+</div><div class="column" style="width:49%;">
+<p><strong>Check the expected counts</strong></p>
+<p>For this <span class="math inline">2\times2</span> table, check that every expected count is at least 5. The smallest is <strong>101.22</strong>, so the condition is met.</p>
+<p><strong>Chi-square distribution</strong></p>
+<p>Under <span class="math inline">H_0</span>, <span class="math inline">X^2</span> approximately follows a chi-square distribution with <span class="math inline">df</span> degrees of freedom, written <span class="math inline">\chi^2_{df}</span>. Here we use <span class="math inline">\chi^2_1</span>.</p>
+</div></div>
 </section>
 <section id="hypothesis-testing-with-chi-square" class="slide level2">
 <h2>Hypothesis testing with chi-square</h2>
@@ -663,6 +682,7 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong> (i.e.&nbsp;there is an association)</p>
 <ul>
 <li>Mermaid chart of testing</li>
+<li>Edit mermaid chart on slide 37 for chi-square test statistic</li>
 </ul>
 </section></section>
 <section>

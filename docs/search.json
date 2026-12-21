@@ -2713,7 +2713,7 @@
     "href": "week5/slides.html#chi-square-test-of-independence",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square test of independence",
-    "text": "Chi-square test of independence\n\nThe chi-square ((\\chi^2) test of independence investigates whether there is a statistically significant association between two categorical variables.\n\nOur hypotheses\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)\nTo test these hypotheses, we compare:\n\nObserved counts: What we actually see in our sample.\nExpected counts: What we would expect to see if the two variables were independent.\n\nWhat would our expected counts look like if the two variables were independent?"
+    "text": "Chi-square test of independence\n\nThe chi-square (\\chi^2) test of independence investigates whether there is a statistically significant association between two categorical variables.\n\nOur hypotheses\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)\nTo test these hypotheses, we compare:\n\nObserved counts: What we actually see in our sample.\nExpected counts: What we would expect to see if the two variables were independent.\n\nWhat would our expected counts look like if the two variables were independent?"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion-expected",
@@ -2727,14 +2727,14 @@
     "href": "week5/slides.html#chi-square-test-statistic",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square test statistic",
-    "text": "Chi-square test statistic\n\nForumla for test statistic and df\nChecks of expected count of &gt;= 5\nDistribution and notation"
+    "text": "Chi-square test statistic\n\n\n\nTest statistic\n\nX^2 = \\sum_{i=1}^{r}\\sum_{j=1}^{c}\\frac{(O_{ij}-E_{ij})^2}{E_{ij}}\n\nO_{ij} and E_{ij} are the observed and expected counts for cell (i,j).\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nWith r=2 row categories and c=2 column categories, df=1.\n\nCheck the expected counts\nFor this 2\\times2 table, check that every expected count is at least 5. The smallest is 101.22, so the condition is met.\nChi-square distribution\nUnder H_0, X^2 approximately follows a chi-square distribution with df degrees of freedom, written \\chi^2_{df}. Here we use \\chi^2_1."
   },
   {
     "objectID": "week5/slides.html#hypothesis-testing-with-chi-square",
     "href": "week5/slides.html#hypothesis-testing-with-chi-square",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Hypothesis testing with chi-square",
-    "text": "Hypothesis testing with chi-square\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)\n\nMermaid chart of testing"
+    "text": "Hypothesis testing with chi-square\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)\n\nMermaid chart of testing\nEdit mermaid chart on slide 37 for chi-square test statistic"
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",
