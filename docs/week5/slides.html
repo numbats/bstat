@@ -518,25 +518,33 @@ H_1: \mu \neq 12
 <h1>Association between categorical variables</h1>
 
 </section>
-<section id="chi-square-test-of-independence" class="slide level2">
-<h2>Chi-square test of independence 💡</h2>
+<section id="free-shipping-and-purchase-completion" class="slide level2">
+<h2>Free shipping and purchase completion</h2>
 <p><strong>Does free shipping encourage customers to buy?</strong> 📦</p>
 <ul>
 <li>What do you think?</li>
 <li>What type of variables are <code>Free shipping</code> and <code>Purchase complete</code>?</li>
 </ul>
-<p>Let’s summarise the data into a contingency table using Pivot Table</p>
-<ul>
-<li>Instructions on how to create a 2 x 2 pivot table row col Purchase complete</li>
-</ul>
+<p>How do to determine whether there is an <strong>association</strong> between free shipping and customers making a purchase?</p>
 </section>
-<section id="chi-square-test-of-independence-1" class="slide level2">
-<h2>Chi-square test of independence</h2>
-<p><strong>Does free shipping encourage customers to buy?</strong> 📦</p>
+<section id="chi-square-test-of-independence" class="slide level2">
+<h2>Chi-square test of independence 💡</h2>
 <ul>
 <li>H0</li>
 <li>H1</li>
 </ul>
+</section>
+<section id="free-shipping-and-purchase-completion-watch-me" class="slide level2">
+<h2>Free shipping and purchase completion — Watch me 👀</h2>
+<p><strong>Is free shipping associated with completing a purchase?</strong> 📦</p>
+<p>Let’s summarise the data into a <strong>contingency table</strong> using Pivot Table</p>
+<ol type="1">
+<li>Open <a href="week5-data.xlsx">Week 5 data</a>. On the <code>E-commerce Carts</code> worksheet, click any cell in the data and choose <strong>Insert &gt; PivotTable</strong>.</li>
+<li>Check that the PivotTable source covers <code>A1:G601</code>, choose <strong>New Worksheet</strong>, then click <strong>OK</strong>.</li>
+<li>In <strong>PivotTable Fields</strong>, drag <code>Free Shipping</code> to <strong>Rows</strong> and <code>Purchase Completed</code> to <strong>Columns</strong>.</li>
+<li>Drag <code>Session ID</code> to <strong>Values</strong>. In <strong>Value Field Settings</strong>, choose <strong>Summarize Values By &gt; Count</strong>.</li>
+</ol>
+<p>The four inside cells are the <strong>observed counts</strong>. Check that the <strong>Grand Total</strong> is <strong>600 sessions</strong>.</p>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
