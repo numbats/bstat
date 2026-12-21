@@ -370,9 +370,11 @@ H_1: \mu \neq 12
 </div>
 </div>
 <div class="columns">
-<div class="column fragment" style="width:55%;">
-<p>With <span class="math inline">\alpha = 0.05</span> or <span class="math inline">5\%</span> for a <strong>two-tailed</strong> test</p>
-<p><span class="math inline">H_1: \mu \neq 12</span></p>
+<div class="column" style="width:55%;">
+<blockquote>
+<p>The significance level <span class="math inline">alpha</span> is the <strong>area under the curve</strong> corresponding to the rejection region <strong>under the null distribution</strong>.</p>
+</blockquote>
+<p>For a two-tailed test <span class="math inline">H_1: \mu \neq 12</span> with <span class="math inline">\alpha=0.05</span>, each red tail has area <span class="math inline">0.025</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -382,15 +384,12 @@ H_1: \mu \neq 12
 </div>
 </div>
 </div>
-</div><div class="column" style="width:45%;">
+</div><div class="column fragment" style="width:45%;">
 <p>The significance level <span class="math inline">\alpha</span>:</p>
 <ul>
-<li>is the red shaded tail regions because it is the <strong>probability</strong> of observing a test statistic as signifiant or more significant
-<ul>
-<li>sets the boundaries of where our <strong>critical value <span class="math inline">t*</span></strong> should be</li>
-<li>defines our <strong>rejection regions</strong></li>
-</ul></li>
-<li>is the same cutoff for wrongly rejecting <span class="math inline">H_0</span> (Type I error)</li>
+<li>Determines where we place the <strong>critical values</strong> <span class="math inline">-t^*</span> and <span class="math inline">+t^*</span>. These mark where the red tails begin.</li>
+<li>Serves as the cutoff for the <strong>p-value</strong>. Reject <span class="math inline">H_0</span> when <span class="math inline">p \le alpha</span>.</li>
+<li>Is the probability that the test statistic lands in a red region <strong>when <span class="math inline">H_0</span> is true</strong>. Rejecting <span class="math inline">H_0</span> in that situation is a <strong>Type I error</strong>.</li>
 </ul>
 </div></div>
 </section>

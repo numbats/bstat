@@ -2671,7 +2671,7 @@
     "href": "week5/slides.html#significance-level-alpha",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Significance level \\alpha",
-    "text": "Significance level \\alpha\n\n\n\n\n\n\nTip\n\n\nThink about \\alpha as the signficance level  that defines how significant your observed test statistic needs to be in order to be deemed too unsual.\n\n\n\n\n\nWith \\alpha = 0.05 or 5\\% for a two-tailed test\nH_1: \\mu \\neq 12\n\n\n\n\n\n\n\n\n\n\nThe significance level \\alpha:\n\nis the red shaded tail regions because it is the probability of observing a test statistic as signifiant or more significant\n\nsets the boundaries of where our critical value t* should be\ndefines our rejection regions\n\nis the same cutoff for wrongly rejecting H_0 (Type I error)"
+    "text": "Significance level \\alpha\n\n\n\n\n\n\nTip\n\n\nThink about \\alpha as the signficance level  that defines how significant your observed test statistic needs to be in order to be deemed too unsual.\n\n\n\n\n\n\nThe significance level alpha is the area under the curve corresponding to the rejection region under the null distribution.\n\nFor a two-tailed test H_1: \\mu \\neq 12 with \\alpha=0.05, each red tail has area 0.025.\n\n\n\n\n\n\n\n\n\n\nThe significance level \\alpha:\n\nDetermines where we place the critical values -t^* and +t^*. These mark where the red tails begin.\nServes as the cutoff for the p-value. Reject H_0 when p \\le alpha.\nIs the probability that the test statistic lands in a red region when H_0 is true. Rejecting H_0 in that situation is a Type I error."
   },
   {
     "objectID": "week5/slides.html#critical-value-rejection-region-p-value---excel-functions",
