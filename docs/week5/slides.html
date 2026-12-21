@@ -6,11 +6,11 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/quarto-contrib/qrcodejs-v1.0.0/qrcode.js"></script>
 <script src="../site_libs/quarto-contrib/countdown-0.6.0/countdown.js"></script>
 <link href="../site_libs/quarto-contrib/countdown-0.6.0/countdown.css" rel="stylesheet"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="dcterms.date" content="2027-01-05">
   <title>Business Statistics – Chi-square, correlation and simple linear regression</title>
@@ -587,8 +587,9 @@ H_1: \mu \neq 12
 </blockquote>
 <p><strong>Our hypotheses</strong></p>
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong> (i.e.no association).<br>
-<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong> (i.e.&nbsp;there is an association)</p>
-<p>To test these hypotheses, we compare:</p>
+<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong> (i.e.&nbsp;there is an association)<br>
+<br>
+To test these hypotheses, we compare:</p>
 <ul>
 <li><strong>Observed counts</strong>: What we actually see in our sample.</li>
 <li><strong>Expected counts</strong>: What we would expect to see if the two variables were independent.</li>
@@ -658,23 +659,68 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 - bottom right col Chi-square distribution and notation
 -->
 <div class="columns" style="font-size: 0.7em;">
-<div class="column" style="width:49%;">
+<div class="column" style="width:32%;">
 <p><strong>Test statistic</strong></p>
 <p><span class="math display">
-X^2 = \sum_{i=1}^{r}\sum_{j=1}^{c}\frac{(O_{ij}-E_{ij})^2}{E_{ij}}
+\chi^2 = \sum_{i=1}^{r}\sum_{j=1}^{c}\frac{(O_{ij}-E_{ij})^2}{E_{ij}}
 </span></p>
-<p><span class="math inline">O_{ij}</span> and <span class="math inline">E_{ij}</span> are the observed and expected counts for cell <span class="math inline">(i,j)</span>.</p>
+</div><div class="column" style="width:64%;">
+<p><strong>tl;dr</strong> Calculate the squared difference between <span class="math inline">O</span> and <span class="math inline">E</span> for every cell, divide it by <span class="math inline">E</span> and then add them all up&nbsp;<br>
+</p>
+<ul>
+<li><span class="math inline">O_{ij}</span> and <span class="math inline">E_{ij}</span> are the observed and expected counts for cell <span class="math inline">(i,j)</span>.</li>
+<li><span class="math inline">r</span> is the number of rows, <span class="math inline">c</span> is the number of columns</li>
+<li><span class="math inline">\sum_{i=1}^{r}\sum_{j=1}^{c}</span> Sum across every cell in the contingency table</li>
+</ul>
+</div></div>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Free Shipping</th>
+<th style="text-align: right;">Purchase Completed (No)</th>
+<th style="text-align: right;">Purchase Completed (Yes)</th>
+<th style="text-align: right;">Grand Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No</td>
+<td style="text-align: right;"><span class="math inline">\frac{348\times359}{600}=208.22</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{348\times241}{600}=139.78</span></td>
+<td style="text-align: right;">348</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yes</td>
+<td style="text-align: right;"><span class="math inline">\frac{252\times359}{600}=150.78</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{252\times241}{600}=101.22</span></td>
+<td style="text-align: right;">252</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Grand Total</strong></td>
+<td style="text-align: right;"><strong>359</strong></td>
+<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: right;"><strong>600</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="chi-square-test-statistic-1" class="slide level2">
+<h2>Chi-square test statistic</h2>
 <p><strong>Degrees of freedom</strong></p>
 <p><span class="math display">
 df=(r-1)(c-1)
 </span></p>
 <p>With <span class="math inline">r=2</span> row categories and <span class="math inline">c=2</span> column categories, <span class="math inline">df=1</span>.</p>
-</div><div class="column" style="width:49%;">
 <p><strong>Check the expected counts</strong></p>
 <p>For this <span class="math inline">2\times2</span> table, check that every expected count is at least 5. The smallest is <strong>101.22</strong>, so the condition is met.</p>
 <p><strong>Chi-square distribution</strong></p>
 <p>Under <span class="math inline">H_0</span>, <span class="math inline">X^2</span> approximately follows a chi-square distribution with <span class="math inline">df</span> degrees of freedom, written <span class="math inline">\chi^2_{df}</span>. Here we use <span class="math inline">\chi^2_1</span>.</p>
-</div></div>
 </section>
 <section id="hypothesis-testing-with-chi-square" class="slide level2">
 <h2>Hypothesis testing with chi-square</h2>
