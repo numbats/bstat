@@ -148,6 +148,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -219,13 +222,12 @@
 <ul>
 <li>How many tails? Which one?</li>
 <li>Significance level <span class="math inline">\alpha</span></li>
-<li>Critical value, rejection region, p-value - Excel functions</li>
 <li>Variable types (categorical and continuous)</li>
 </ul></li>
 <li>Relationships in businesses 💌</li>
-<li>Relationship between catergorical variables
+<li>Relationship between categorical variables
 <ul>
-<li>Favourites example</li>
+<li>Free shipping example</li>
 <li>Chi-square test of independence</li>
 <li>Observed vs Expected</li>
 <li><span class="math inline">\chi^2</span> distribution and test statisitic</li>
@@ -371,10 +373,12 @@ H_1: \mu \neq 12
 </div>
 <div class="columns">
 <div class="column" style="width:55%;">
+<div class="significance-definition" style="font-size: 0.85em;">
 <blockquote>
-<p>The significance level <span class="math inline">alpha</span> is the <strong>area under the curve</strong> corresponding to the rejection region <strong>under the null distribution</strong>.</p>
+<p>The significance level <span class="math inline">\alpha</span> is the <strong>area under the curve</strong> corresponding to the rejection region <strong>under the null distribution</strong>.</p>
 </blockquote>
 <p>For a two-tailed test <span class="math inline">H_1: \mu \neq 12</span> with <span class="math inline">\alpha=0.05</span>, each red tail has area <span class="math inline">0.025</span>.</p>
+</div>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -384,20 +388,152 @@ H_1: \mu \neq 12
 </div>
 </div>
 </div>
-</div><div class="column fragment" style="width:45%;">
+</div><div class="column" style="width:45%;">
 <p>The significance level <span class="math inline">\alpha</span>:</p>
 <ul>
-<li>Determines where we place the <strong>critical values</strong> <span class="math inline">-t^*</span> and <span class="math inline">+t^*</span>. These mark where the red tails begin.</li>
-<li>Serves as the cutoff for the <strong>p-value</strong>. Reject <span class="math inline">H_0</span> when <span class="math inline">p \le alpha</span>.</li>
-<li>Is the probability that the test statistic lands in a red region <strong>when <span class="math inline">H_0</span> is true</strong>. Rejecting <span class="math inline">H_0</span> in that situation is a <strong>Type I error</strong>.</li>
+<li class="fragment">Determines where we place the <strong>critical values</strong> <span class="math inline">-t^*</span> and <span class="math inline">+t^*</span>. These mark where the red tails begin.</li>
+<li class="fragment">Serves as the cutoff for the <strong>p-value</strong>. Reject <span class="math inline">H_0</span> when <span class="math inline">p \le alpha</span>.</li>
+<li class="fragment">Is the probability that the test statistic lands in a red region <strong>when <span class="math inline">H_0</span> is true</strong>. Rejecting <span class="math inline">H_0</span> in that situation is a <strong>Type I error</strong>.</li>
 </ul>
 </div></div>
+<style>
+  #significance-level-alpha .significance-definition blockquote {
+    margin-block: 0.2em 0.35em;
+    padding-block: 0.15em;
+  }
+
+  #significance-level-alpha .significance-definition blockquote p,
+  #significance-level-alpha figure p {
+    margin-block: 0;
+  }
+
+  #significance-level-alpha .significance-definition > p {
+    margin-block: 0.3em;
+  }
+
+  #significance-level-alpha figure img {
+    display: block;
+    margin-block: 0;
+  }
+</style>
 </section>
-<section id="critical-value-rejection-region-p-value---excel-functions" class="slide level2">
-<h2>Critical value, rejection region, p-value - Excel functions</h2>
+<section id="variable-types" class="slide level2 smaller">
+<h2>Variable types</h2>
+<div class="columns">
+<div class="column">
+<h3 id="categorical">Categorical</h3>
+<ul>
+<li>Qualitative (non-numerical) data organised in groups
+<ul>
+<li>Nominal, no natural order</li>
+<li>Ordinal, meaningful ordering</li>
+</ul></li>
+</ul>
+<h3 id="numerical">Numerical</h3>
+<ul>
+<li>Quantitative data organised in groups
+<ul>
+<li>Discrete, countable</li>
+<li>Continuous, requires a measuring process</li>
+</ul></li>
+</ul>
+</div><div class="column">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TD
+  Data --&gt; B[Categorical]
+  Data --&gt; C[Numerical]
+  B --&gt; D[Nominal]
+  B --&gt; E[Ordinal]
+  C[Numerical] --&gt; F[Discrete]
+  C --&gt; G[Continuous]
+
+  classDef categorical fill:#FFD54F,stroke:#8A6D00,color:#000;
+  class B,C categorical;
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>Today, we move from investigating individual variables to investigating <strong>relationships between variables</strong></p>
+</div></div>
+</section></section>
+<section>
+<section id="everything-is-connected-or-is-it" class="title-slide slide level1 section-slide center">
+<h1>Everything is connected… or is it? 🔗</h1>
+
 </section>
-<section id="variable-types-categorical-and-continuous" class="slide level2">
-<h2>Variable types (categorical and continuous)</h2>
+<section id="how-are-business-variables-related" class="slide level2 smaller">
+<h2>How are business variables related?</h2>
+<ul>
+<li>Does free shipping encourage customers to buy? 📦</li>
+<li>Do more followers translate into more sales? 🤑</li>
+<li>Does spending more on advertising generate more revenue? 📩</li>
+<li>Can we predict future business outcomes using another variable?</li>
+</ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Chi-square test of independence</th>
+<th>Correlation</th>
+<th>Simple linear regression</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Variable types</strong></td>
+<td>Categorical + categorical</td>
+<td>Numerical + numerical</td>
+<td>Numerical response + numerical predictor</td>
+</tr>
+<tr class="even">
+<td><strong>Key question</strong></td>
+<td>Are they associated?</td>
+<td>How strong is their linear relationship, and in which direction?</td>
+<td>How does one variable change with another?</td>
+</tr>
+<tr class="odd">
+<td><strong>Business purpose</strong></td>
+<td>Identify associations</td>
+<td>Understand relationships</td>
+<td>Explain and predict</td>
+</tr>
+</tbody>
+</table>
+</section></section>
+<section>
+<section id="association-between-categorical-variables" class="title-slide slide level1 section-slide center">
+<h1>Association between categorical variables</h1>
+
+</section>
+<section id="chi-square-test-of-independence" class="slide level2">
+<h2>Chi-square test of independence 💡</h2>
+<p><strong>Does free shipping encourage customers to buy?</strong> 📦</p>
+<ul>
+<li>What do you think?</li>
+<li>What type of variables is variable 1 and variable 2</li>
+<li>Excel, pivot table</li>
+</ul>
+</section>
+<section id="chi-square-test-of-independence-1" class="slide level2">
+<h2>Chi-square test of independence</h2>
+<p><strong>Does free shipping encourage customers to buy?</strong> 📦</p>
+<ul>
+<li>H0</li>
+<li>H1</li>
+</ul>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
@@ -405,85 +541,51 @@ H_1: \mu \neq 12
 <countdown-timer id="week5-break" minutes="10" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
 </section>
-<section id="chi-source-page-002" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=2">Workshop_slides_Week_4_with_solutions.pdf, page 2</a></em></p>
-<h3 id="the-chi-square-test-for-independence-assessing-relationships-between-categorical-variables">The Chi-Square Test for Independence: Assessing relationships between categorical variables</h3>
-<p>Textbook references: Berenson et al Basic Business Statistics 5th edition, Chapter 15, Section 15.3.</p>
-</section>
-<section id="chi-source-page-004" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=4">Workshop_slides_Week_4_with_solutions.pdf, page 4</a></em></p>
-<h3 id="hypothesis-test-for-evidence-based-decisions">Hypothesis Test for Evidence-based Decisions</h3>
-<p>A statistical framework for using data to derive evidence-based decisions. Define business problem and variables relevant to that problem Formulate a hypothesis around these variables that are relevant to business decisions Collect representative data Conduct hypothesis testing to establish the degree of evidence for the hypotheses Based on evidence, make business decisions</p>
-</section>
-<section id="chi-source-page-005" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=5">Workshop_slides_Week_4_with_solutions.pdf, page 5</a></em></p>
-<h3 id="h0-defendant-is-not-guilty-status-quo-default">H0: Defendant is not guilty (‘status quo’; default)</h3>
-<p>H1: Defendant is guilty (experimental/research hypothesis) Reject H0: There IS enough evidence against H0 GUILTY! Do not reject H0: There IS NOT enough evidence against H0 NOT GUILTY (INNOCENT!) 5 An hypothesis test is conducted to decide between two hypotheses: the null H0 and the alternative, H1. Hypothesis Testing ……..Is a familiar process</p>
-</section>
-<section id="chi-source-page-006" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=6">Workshop_slides_Week_4_with_solutions.pdf, page 6</a></em></p>
-<h3 id="please-download-and-install-the-slido-app-on-all-computers-you-use">Please download and install the Slido app on all computers you use</h3>
-<p>What types of variables are “Education Level” &amp; “Smoking Status”, respectively. Note: Start presenting to display the poll results on this slide.</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image8.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 6.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image10.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 6.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image12.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 6.</figcaption>
-</figure>
-</div>
-</div></div>
-</section>
-<section id="chi-source-page-007" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=7">Workshop_slides_Week_4_with_solutions.pdf, page 7</a></em></p>
-<h3 id="please-download-and-install-the-slido-app-on-all-computers-you-use-1">Please download and install the Slido app on all computers you use</h3>
-<p>If two variables are independent Note: Start presenting to display the poll results on this slide.</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image8.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 7.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image10.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 7.</figcaption>
-</figure>
-</div>
-</div></div>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image12.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 7.</figcaption>
-</figure>
-</div>
-</div></div>
+<section id="how-are-business-variables-related-1" class="slide level2">
+<h2>How are business variables related?</h2>
+<h3 id="simple-regression-and-correlation">Simple regression and correlation</h3>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Business question</th>
+<th>Variable 1</th>
+<th>Variable 2</th>
+<th>Variable type</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Do influencers with more followers receive more likes?</td>
+<td>Number of followers</td>
+<td>Number of likes</td>
+<td>Numerical</td>
+</tr>
+<tr class="even">
+<td>Are longer delivery times associated with lower customer satisfaction scores?</td>
+<td>Delivery time</td>
+<td>Satisfaction score</td>
+<td>Numerical</td>
+</tr>
+<tr class="odd">
+<td>How much additional revenue can we expect from increasing advertising expenditure?</td>
+<td>Advertising expenditure</td>
+<td>Revenue</td>
+<td>Numerical</td>
+</tr>
+<tr class="even">
+<td>Can Uber predict trip fares based on distance travelled?</td>
+<td>Distance</td>
+<td>Fare</td>
+<td>Numerical</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="chi-source-page-008" class="slide level2">
 <h2></h2>

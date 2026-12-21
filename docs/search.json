@@ -2650,7 +2650,7 @@
     "href": "week5/slides.html#todays-roadmap",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Today’s roadmap",
-    "text": "Today’s roadmap\n\nRecap\n\nHow many tails? Which one?\nSignificance level \\alpha\nCritical value, rejection region, p-value - Excel functions\nVariable types (categorical and continuous)\n\nRelationships in businesses 💌\nRelationship between catergorical variables\n\nFavourites example\nChi-square test of independence\nObserved vs Expected\n\\chi^2 distribution and test statisitic\nBusiness example\n\nWatch me\nYou try\nOwn time\n\n\n10 MIN BREAK\nRelationship between continuous variables\n\nSimple regression\nCorrelation\nResiduals, SSE, SSR, SST\nHypothesis testing on the slope\n\nBusiness example\nWatch me\n\nMake a scatterplot\n\nToolpak regression\nYou try\nOwn time\n\n\nSummary\nExercises"
+    "text": "Today’s roadmap\n\nRecap\n\nHow many tails? Which one?\nSignificance level \\alpha\nVariable types (categorical and continuous)\n\nRelationships in businesses 💌\nRelationship between categorical variables\n\nFree shipping example\nChi-square test of independence\nObserved vs Expected\n\\chi^2 distribution and test statisitic\nBusiness example\n\nWatch me\nYou try\nOwn time\n\n\n10 MIN BREAK\nRelationship between continuous variables\n\nSimple regression\nCorrelation\nResiduals, SSE, SSR, SST\nHypothesis testing on the slope\n\nBusiness example\nWatch me\n\nMake a scatterplot\n\nToolpak regression\nYou try\nOwn time\n\n\nSummary\nExercises"
   },
   {
     "objectID": "week5/slides.html#null-hypothesis-and-sampling-distribution",
@@ -2671,56 +2671,42 @@
     "href": "week5/slides.html#significance-level-alpha",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Significance level \\alpha",
-    "text": "Significance level \\alpha\n\n\n\n\n\n\nTip\n\n\nThink about \\alpha as the signficance level  that defines how significant your observed test statistic needs to be in order to be deemed too unsual.\n\n\n\n\n\n\nThe significance level alpha is the area under the curve corresponding to the rejection region under the null distribution.\n\nFor a two-tailed test H_1: \\mu \\neq 12 with \\alpha=0.05, each red tail has area 0.025.\n\n\n\n\n\n\n\n\n\n\nThe significance level \\alpha:\n\nDetermines where we place the critical values -t^* and +t^*. These mark where the red tails begin.\nServes as the cutoff for the p-value. Reject H_0 when p \\le alpha.\nIs the probability that the test statistic lands in a red region when H_0 is true. Rejecting H_0 in that situation is a Type I error."
+    "text": "Significance level \\alpha\n\n\n\n\n\n\nTip\n\n\nThink about \\alpha as the signficance level  that defines how significant your observed test statistic needs to be in order to be deemed too unsual.\n\n\n\n\n\n\n\nThe significance level \\alpha is the area under the curve corresponding to the rejection region under the null distribution.\n\nFor a two-tailed test H_1: \\mu \\neq 12 with \\alpha=0.05, each red tail has area 0.025.\n\n\n\n\n\n\n\n\n\n\n\nThe significance level \\alpha:\n\nDetermines where we place the critical values -t^* and +t^*. These mark where the red tails begin.\nServes as the cutoff for the p-value. Reject H_0 when p \\le alpha.\nIs the probability that the test statistic lands in a red region when H_0 is true. Rejecting H_0 in that situation is a Type I error."
   },
   {
-    "objectID": "week5/slides.html#critical-value-rejection-region-p-value---excel-functions",
-    "href": "week5/slides.html#critical-value-rejection-region-p-value---excel-functions",
+    "objectID": "week5/slides.html#variable-types",
+    "href": "week5/slides.html#variable-types",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Critical value, rejection region, p-value - Excel functions",
-    "text": "Critical value, rejection region, p-value - Excel functions"
+    "section": "Variable types",
+    "text": "Variable types\n\n\nCategorical\n\nQualitative (non-numerical) data organised in groups\n\nNominal, no natural order\nOrdinal, meaningful ordering\n\n\nNumerical\n\nQuantitative data organised in groups\n\nDiscrete, countable\nContinuous, requires a measuring process\n\n\n\n\n\n\n\n\n\nflowchart TD\n  Data --&gt; B[Categorical]\n  Data --&gt; C[Numerical]\n  B --&gt; D[Nominal]\n  B --&gt; E[Ordinal]\n  C[Numerical] --&gt; F[Discrete]\n  C --&gt; G[Continuous]\n\n  classDef categorical fill:#FFD54F,stroke:#8A6D00,color:#000;\n  class B,C categorical;\n\n\n\n\n\n\nToday, we move from investigating individual variables to investigating relationships between variables"
   },
   {
-    "objectID": "week5/slides.html#variable-types-categorical-and-continuous",
-    "href": "week5/slides.html#variable-types-categorical-and-continuous",
+    "objectID": "week5/slides.html#how-are-business-variables-related",
+    "href": "week5/slides.html#how-are-business-variables-related",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Variable types (categorical and continuous)",
-    "text": "Variable types (categorical and continuous)"
+    "section": "How are business variables related?",
+    "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nDo more followers translate into more sales? 🤑\nDoes spending more on advertising generate more revenue? 📩\nCan we predict future business outcomes using another variable?\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
-    "objectID": "week5/slides.html#chi-source-page-002",
-    "href": "week5/slides.html#chi-source-page-002",
+    "objectID": "week5/slides.html#chi-square-test-of-independence",
+    "href": "week5/slides.html#chi-square-test-of-independence",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 2\nThe Chi-Square Test for Independence: Assessing relationships between categorical variables\nTextbook references: Berenson et al Basic Business Statistics 5th edition, Chapter 15, Section 15.3."
+    "section": "Chi-square test of independence 💡",
+    "text": "Chi-square test of independence 💡\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables is variable 1 and variable 2\nExcel, pivot table"
   },
   {
-    "objectID": "week5/slides.html#chi-source-page-004",
-    "href": "week5/slides.html#chi-source-page-004",
+    "objectID": "week5/slides.html#chi-square-test-of-independence-1",
+    "href": "week5/slides.html#chi-square-test-of-independence-1",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 4\nHypothesis Test for Evidence-based Decisions\nA statistical framework for using data to derive evidence-based decisions. Define business problem and variables relevant to that problem Formulate a hypothesis around these variables that are relevant to business decisions Collect representative data Conduct hypothesis testing to establish the degree of evidence for the hypotheses Based on evidence, make business decisions"
+    "section": "Chi-square test of independence",
+    "text": "Chi-square test of independence\nDoes free shipping encourage customers to buy? 📦\n\nH0\nH1"
   },
   {
-    "objectID": "week5/slides.html#chi-source-page-005",
-    "href": "week5/slides.html#chi-source-page-005",
+    "objectID": "week5/slides.html#how-are-business-variables-related-1",
+    "href": "week5/slides.html#how-are-business-variables-related-1",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 5\nH0: Defendant is not guilty (‘status quo’; default)\nH1: Defendant is guilty (experimental/research hypothesis) Reject H0: There IS enough evidence against H0 GUILTY! Do not reject H0: There IS NOT enough evidence against H0 NOT GUILTY (INNOCENT!) 5 An hypothesis test is conducted to decide between two hypotheses: the null H0 and the alternative, H1. Hypothesis Testing ……..Is a familiar process"
-  },
-  {
-    "objectID": "week5/slides.html#chi-source-page-006",
-    "href": "week5/slides.html#chi-source-page-006",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 6\nPlease download and install the Slido app on all computers you use\nWhat types of variables are “Education Level” & “Smoking Status”, respectively. Note: Start presenting to display the poll results on this slide.\n\n\n\n\n\nVisual from source page 6.\n\n\n\n\n\n\nVisual from source page 6.\n\n\n\n\n\n\n\n\nVisual from source page 6."
-  },
-  {
-    "objectID": "week5/slides.html#chi-source-page-007",
-    "href": "week5/slides.html#chi-source-page-007",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "",
-    "text": "Source: Workshop_slides_Week_4_with_solutions.pdf, page 7\nPlease download and install the Slido app on all computers you use\nIf two variables are independent Note: Start presenting to display the poll results on this slide.\n\n\n\n\n\nVisual from source page 7.\n\n\n\n\n\n\nVisual from source page 7.\n\n\n\n\n\n\n\n\nVisual from source page 7."
+    "section": "How are business variables related?",
+    "text": "How are business variables related?\nSimple regression and correlation\n\n\n\n\n\n\n\n\n\nBusiness question\nVariable 1\nVariable 2\nVariable type\n\n\n\n\nDo influencers with more followers receive more likes?\nNumber of followers\nNumber of likes\nNumerical\n\n\nAre longer delivery times associated with lower customer satisfaction scores?\nDelivery time\nSatisfaction score\nNumerical\n\n\nHow much additional revenue can we expect from increasing advertising expenditure?\nAdvertising expenditure\nRevenue\nNumerical\n\n\nCan Uber predict trip fares based on distance travelled?\nDistance\nFare\nNumerical"
   },
   {
     "objectID": "week5/slides.html#chi-source-page-008",
