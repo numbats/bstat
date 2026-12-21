@@ -2692,7 +2692,7 @@
     "href": "week5/slides.html#chi-square-test-of-independence",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square test of independence 💡",
-    "text": "Chi-square test of independence 💡\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables is variable 1 and variable 2\nExcel, pivot table"
+    "text": "Chi-square test of independence 💡\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables are Free shipping and Purchase complete?\n\nLet’s summarise the data into a contingency table using Pivot Table\n\nInstructions on how to create a 2 x 2 pivot table row col Purchase complete"
   },
   {
     "objectID": "week5/slides.html#chi-square-test-of-independence-1",
