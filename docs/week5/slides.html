@@ -518,8 +518,8 @@ H_1: \mu \neq 12
 <h1>Association between categorical variables</h1>
 
 </section>
-<section id="free-shipping-and-purchase-completion-shopping" class="slide level2">
-<h2>Free shipping and purchase completion shopping 🛒</h2>
+<section id="free-shipping-and-purchase-completion" class="slide level2">
+<h2>Free shipping and purchase completion 🛒</h2>
 <p><strong>Does free shipping encourage customers to buy?</strong> 📦</p>
 <ul>
 <li>What do you think?</li>
@@ -811,8 +811,8 @@ flowchart LR
 </div>
 </div>
 </section>
-<section id="free-shipping-and-purchase-completion-shopping---watch-me" class="slide level2 smaller">
-<h2>Free shipping and purchase completion shopping 🛒 - Watch me 👀</h2>
+<section id="free-shipping-and-purchase-completion---watch-me" class="slide level2 smaller">
+<h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -851,8 +851,8 @@ Significance level <span class="math inline">\alpha = 0.05</span></p>
 </div>
 </div>
 </section>
-<section id="free-shipping-and-purchase-completion-shopping---watch-me-1" class="slide level2 smaller">
-<h2>Free shipping and purchase completion shopping 🛒 - Watch me 👀</h2>
+<section id="free-shipping-and-purchase-completion---watch-me-1" class="slide level2 smaller">
+<h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -893,6 +893,158 @@ We reject <span class="math inline">H_0</span> and conclude that there is <stron
 </div>
 </div>
 </div></div>
+</section>
+<section id="device-type-and-purchase-completion---you-try" class="slide level2 smaller">
+<h2><span style="font-size: 0.75em;">Device type and purchase completion 🛒 - You try ✏️</span></h2>
+<countdown-timer id="week5-break" minutes="05" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+ </countdown-timer>
+<p><strong>Is there an association between the device the customer is using and whether they may a purchase?</strong></p>
+<p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
+<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong>&nbsp;<br>
+</p>
+<ol type="1">
+<li>Make a PivotTable, rows <code>Device type</code> and columns <code>Purchase completion</code>, count <code>Session ID</code> (Observed counts)</li>
+<li>Make a table of expected counts</li>
+<li>Calculate your <span class="math inline">\chi^2</span> test statistic and <span class="math inline">df</span></li>
+<li>Calculate your p-value of observing your <span class="math inline">\chi^2</span> test statistic <code>=CHISQ.TEST(actual_range, expected_range)</code></li>
+<li>Interpret your result, can you reject <span class="math inline">H_0</span>?</li>
+</ol>
+</section>
+<section id="device-type-and-purchase-completion---you-try-1" class="slide level2 smaller">
+<h2><span style="font-size: 0.75em;">Device type and purchase completion 🛒 - You try ✏️</span></h2>
+<!--
+- Two columns
+- Left, observed counts, right expected counts
+- X^2 statistic and df below the right table
+- Below both columns, on the right solution call out, containing p value and reject or not and interpretation,
+- Below both columns, on the left, density plot with correct df, showing alpha and shaded p value and vlines 
+-->
+<style>
+.reveal .slides .device-test-solution table {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.device-test-solution table th,
+.device-test-solution table td {
+  padding: 0.1em 0.45em;
+}
+.device-test-solution .device-expected-counts {
+  text-align: center;
+}
+.device-test-solution p {
+  margin-block: 0.2em;
+}
+</style>
+<div class="device-test-solution" style="font-size: 0.8em;">
+<div class="columns">
+<div class="column" style="width:49%;">
+<p><strong>Observed counts</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Device</th>
+<th style="text-align: right;">No</th>
+<th style="text-align: right;">Yes</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Desktop</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">186</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mobile</td>
+<td style="text-align: right;">237</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">340</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tablet</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">74</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>359</strong></td>
+<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: right;"><strong>600</strong></td>
+</tr>
+</tbody>
+</table>
+</div><div class="column device-expected-counts" style="width:49%;">
+<p><strong>Expected counts</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Device</th>
+<th style="text-align: right;">No</th>
+<th style="text-align: right;">Yes</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Desktop</td>
+<td style="text-align: right;">111.29</td>
+<td style="text-align: right;">74.71</td>
+<td style="text-align: right;">186</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mobile</td>
+<td style="text-align: right;">203.43</td>
+<td style="text-align: right;">136.57</td>
+<td style="text-align: right;">340</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tablet</td>
+<td style="text-align: right;">44.28</td>
+<td style="text-align: right;">29.72</td>
+<td style="text-align: right;">74</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>359</strong></td>
+<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: right;"><strong>600</strong></td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\chi^2 = 43.67, \qquad df = (3-1)(2-1) = 2</span></p>
+</div></div>
+<div class="columns">
+<div class="column" style="width:52%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/device-chi-square-p-value-1.png" style="width:100.0%" alt="Chi-square density with two degrees of freedom. The dashed red line marks the 5% critical value at 5.99. The solid blue line marks the observed statistic 43.67. The inset magnifies the p-value tail shaded blue."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:46%;">
+<div class="fragment">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<p><span class="math inline">p = 3.29 \times 10^{-10} &lt; 0.05</span>. <strong>Reject <span class="math inline">H_0</span></strong>.</p>
+<p>There is sufficient statistical evidence that device type and purchase completion are associated.</p>
+</div>
+</div>
+</div>
+</div>
+</div></div>
+</div>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
