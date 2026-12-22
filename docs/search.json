@@ -2706,7 +2706,7 @@
     "href": "week5/slides.html#free-shipping-and-purchase-completion-observed",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion (observed)",
-    "text": "Free shipping and purchase completion (observed)\n\nThese are our observed counts\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nGrand Total\n359\n241\n600\n\n\n\nHow do to determine whether there is an association between free shipping and customers making a purchase?"
+    "text": "Free shipping and purchase completion (observed)\n\nThese are our observed counts\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nTotal\n359\n241\n600\n\n\n\nHow do to determine whether there is an association between free shipping and customers making a purchase?"
   },
   {
     "objectID": "week5/slides.html#chi-square-test-of-independence",
@@ -2720,21 +2720,21 @@
     "href": "week5/slides.html#free-shipping-and-purchase-completion-expected",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion (expected)",
-    "text": "Free shipping and purchase completion (expected)\n\n\n\nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\nThe expected count E_{ij} for a cell:\n\nR_i times the column total C_j, divided by the grand total N\ni identifies a row (Free Shipping)\nj identifies a column (Purchase Completed).\n\n\nThese are our expected counts\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nGrand Total\n359\n241\n600"
+    "text": "Free shipping and purchase completion (expected)\n\n\nExpected count \nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\nThe expected count E_{ij} for a cell:\n\nR_i times the column total C_j, divided by the grand total N\ni identifies a row (Free Shipping)\nj identifies a column (Purchase Completed).\n\n\nThese are our expected counts\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nTotal\n359\n241\n600"
   },
   {
     "objectID": "week5/slides.html#chi-square-test-statistic",
     "href": "week5/slides.html#chi-square-test-statistic",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square test statistic",
-    "text": "Chi-square test statistic\n\n\n\nTest statistic\n\n\\chi^2 = \\sum_{i=1}^{r}\\sum_{j=1}^{c}\\frac{(O_{ij}-E_{ij})^2}{E_{ij}}\n\n\ntl;dr Calculate the squared difference between O and E for every cell, divide it by E and then add them all up \n\n\nO_{ij} and E_{ij} are the observed and expected counts for cell (i,j).\nr is the number of rows, c is the number of columns\n\\sum_{i=1}^{r}\\sum_{j=1}^{c} Sum across every cell in the contingency table\n\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nGrand Total\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nGrand Total\n359\n241\n600"
+    "text": "Chi-square test statistic\n\n\n\nChi squared test statistic\n\n\\chi^2 = \\sum_{i=1}^{r}\\sum_{j=1}^{c}\\frac{(O_{ij}-E_{ij})^2}{E_{ij}}\n\n\ntl;dr Calculate the squared difference between O and E for every cell, divide it by E and then add them all up \n\n\nO_{ij} and E_{ij} are the observed and expected counts for cell (i,j).\nr is the number of rows, c is the number of columns\n\\sum_{i=1}^{r}\\sum_{j=1}^{c} Sum across every cell in the contingency table\n\n\n\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n\\frac{(247-208.22)^2}{208.22}=7.22\n\\frac{(101-139.78)^2}{139.78}=10.76\n348\n\n\nYes\n\\frac{(112-150.78)^2}{150.78}=9.97\n\\frac{(140-101.22)^2}{101.22}=14.86\n252\n\n\nTotal\n359\n241\n600\n\n\n\n\n\\chi^2 = 7.22 + 10.76 + 9.97 + 14.86 = 42.81"
   },
   {
-    "objectID": "week5/slides.html#chi-square-test-statistic-1",
-    "href": "week5/slides.html#chi-square-test-statistic-1",
+    "objectID": "week5/slides.html#chi-square-distribution",
+    "href": "week5/slides.html#chi-square-distribution",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Chi-square test statistic",
-    "text": "Chi-square test statistic\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nWith r=2 row categories and c=2 column categories, df=1.\nCheck the expected counts\nFor this 2\\times2 table, check that every expected count is at least 5. The smallest is 101.22, so the condition is met.\nChi-square distribution\nUnder H_0, X^2 approximately follows a chi-square distribution with df degrees of freedom, written \\chi^2_{df}. Here we use \\chi^2_1."
+    "section": "Chi-square distribution",
+    "text": "Chi-square distribution\n\n\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nr is the number of rows\nc is the number of columns\n\nThe sampling distribution of our test statistic \\chi^2 under H_0 is:\n\nX^2\\overset{\\text{approx.}}{\\sim}\\chi^2_{(r-1)(c-1)}\n\nCheck the expected counts first!\n\nFor our 2\\times2 table, check that every expected count is at least 5.\nThe lowest count is 101.22, so the condition is met ✅\n\n\n\n\nChi-square distribution\n\ndf = (2-1)(2-1) = 1\n\nChi-square distribution"
   },
   {
     "objectID": "week5/slides.html#hypothesis-testing-with-chi-square",

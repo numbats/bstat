@@ -554,7 +554,7 @@ H_1: \mu \neq 12
 <th style="text-align: left;">Free Shipping</th>
 <th style="text-align: right;">Purchase Completed (No)</th>
 <th style="text-align: right;">Purchase Completed (Yes)</th>
-<th style="text-align: right;">Grand Total</th>
+<th style="text-align: right;">Total</th>
 </tr>
 </thead>
 <tbody>
@@ -571,9 +571,9 @@ H_1: \mu \neq 12
 <td style="text-align: right;">252</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Grand Total</strong></td>
-<td style="text-align: right;"><strong>359</strong></td>
-<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">241</td>
 <td style="text-align: right;"><strong>600</strong></td>
 </tr>
 </tbody>
@@ -599,11 +599,11 @@ To test these hypotheses, we compare:</p>
 <section id="free-shipping-and-purchase-completion-expected" class="slide level2 smaller">
 <h2><span style="font-size: 0.75em;">Free shipping and purchase completion (expected)</span></h2>
 <div class="columns">
-<div class="column" style="width:24%;">
-<p><span class="math display">
+<div class="column" style="width:40%;">
+<p><strong>Expected count</strong> <span class="math display">
 E_{ij}=\frac{R_{i}\times C_{j}}{N}
 </span></p>
-</div><div class="column" style="width:76%;">
+</div><div class="column" style="width:60%;">
 <p>The expected count <span class="math inline">E_{ij}</span> for a cell:</p>
 <ul>
 <li><span class="math inline">R_i</span> times the column total <span class="math inline">C_j</span>, divided by the grand total <span class="math inline">N</span></li>
@@ -625,7 +625,7 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <th style="text-align: left;">Free Shipping</th>
 <th style="text-align: right;">Purchase Completed (No)</th>
 <th style="text-align: right;">Purchase Completed (Yes)</th>
-<th style="text-align: right;">Grand Total</th>
+<th style="text-align: right;">Total</th>
 </tr>
 </thead>
 <tbody>
@@ -642,15 +642,15 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <td style="text-align: right;">252</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Grand Total</strong></td>
-<td style="text-align: right;"><strong>359</strong></td>
-<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">241</td>
 <td style="text-align: right;"><strong>600</strong></td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="chi-square-test-statistic" class="slide level2">
+<section id="chi-square-test-statistic" class="slide level2 smaller">
 <h2>Chi-square test statistic</h2>
 <!--
 - Two columns
@@ -658,13 +658,13 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 - top right col Check of expected count of >= 5 for 
 - bottom right col Chi-square distribution and notation
 -->
-<div class="columns" style="font-size: 0.7em;">
-<div class="column" style="width:32%;">
-<p><strong>Test statistic</strong></p>
+<div class="columns">
+<div class="column" style="width:40%;">
+<p><strong>Chi squared test statistic</strong></p>
 <p><span class="math display">
 \chi^2 = \sum_{i=1}^{r}\sum_{j=1}^{c}\frac{(O_{ij}-E_{ij})^2}{E_{ij}}
 </span></p>
-</div><div class="column" style="width:64%;">
+</div><div class="column" style="font-size: 0.7em;">
 <p><strong>tl;dr</strong> Calculate the squared difference between <span class="math inline">O</span> and <span class="math inline">E</span> for every cell, divide it by <span class="math inline">E</span> and then add them all up&nbsp;<br>
 </p>
 <ul>
@@ -673,6 +673,8 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <li><span class="math inline">\sum_{i=1}^{r}\sum_{j=1}^{c}</span> Sum across every cell in the contingency table</li>
 </ul>
 </div></div>
+<p><br>
+</p>
 <table class="caption-top">
 <colgroup>
 <col style="width: 25%">
@@ -685,42 +687,62 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <th style="text-align: left;">Free Shipping</th>
 <th style="text-align: right;">Purchase Completed (No)</th>
 <th style="text-align: right;">Purchase Completed (Yes)</th>
-<th style="text-align: right;">Grand Total</th>
+<th style="text-align: right;">Total</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">No</td>
-<td style="text-align: right;"><span class="math inline">\frac{348\times359}{600}=208.22</span></td>
-<td style="text-align: right;"><span class="math inline">\frac{348\times241}{600}=139.78</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{(247-208.22)^2}{208.22}=7.22</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{(101-139.78)^2}{139.78}=10.76</span></td>
 <td style="text-align: right;">348</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Yes</td>
-<td style="text-align: right;"><span class="math inline">\frac{252\times359}{600}=150.78</span></td>
-<td style="text-align: right;"><span class="math inline">\frac{252\times241}{600}=101.22</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{(112-150.78)^2}{150.78}=9.97</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{(140-101.22)^2}{101.22}=14.86</span></td>
 <td style="text-align: right;">252</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Grand Total</strong></td>
-<td style="text-align: right;"><strong>359</strong></td>
-<td style="text-align: right;"><strong>241</strong></td>
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">241</td>
 <td style="text-align: right;"><strong>600</strong></td>
 </tr>
 </tbody>
 </table>
+<p><span class="math display">
+\chi^2 = 7.22 + 10.76 + 9.97 + 14.86 = 42.81
+</span></p>
 </section>
-<section id="chi-square-test-statistic-1" class="slide level2">
-<h2>Chi-square test statistic</h2>
+<section id="chi-square-distribution" class="slide level2 smaller">
+<h2>Chi-square distribution</h2>
+<div class="columns">
+<div class="column" style="width:40%;">
 <p><strong>Degrees of freedom</strong></p>
 <p><span class="math display">
 df=(r-1)(c-1)
 </span></p>
-<p>With <span class="math inline">r=2</span> row categories and <span class="math inline">c=2</span> column categories, <span class="math inline">df=1</span>.</p>
-<p><strong>Check the expected counts</strong></p>
-<p>For this <span class="math inline">2\times2</span> table, check that every expected count is at least 5. The smallest is <strong>101.22</strong>, so the condition is met.</p>
+<p><span class="math inline">r</span> is the number of rows<br>
+<span class="math inline">c</span> is the number of columns</p>
+<div class="column" style="width:60%;">
+<p>The sampling distribution of our test statistic <span class="math inline">\chi^2</span> under <span class="math inline">H_0</span> is:</p>
+<p><span class="math display">
+X^2\overset{\text{approx.}}{\sim}\chi^2_{(r-1)(c-1)}
+</span></p>
+</div><p><strong>Check the expected counts first!</strong></p>
+<ul>
+<li>For our <span class="math inline">2\times2</span> table, check that every expected count is at least 5.</li>
+<li>The lowest count is <strong>101.22</strong>, so the condition is met ✅</li>
+</ul>
+</div></div>
+<p><br>
+</p>
 <p><strong>Chi-square distribution</strong></p>
-<p>Under <span class="math inline">H_0</span>, <span class="math inline">X^2</span> approximately follows a chi-square distribution with <span class="math inline">df</span> degrees of freedom, written <span class="math inline">\chi^2_{df}</span>. Here we use <span class="math inline">\chi^2_1</span>.</p>
+<p><span class="math display">
+df = (2-1)(2-1) = 1
+</span></p>
+<p><strong>Chi-square distribution</strong></p>
 </section>
 <section id="hypothesis-testing-with-chi-square" class="slide level2">
 <h2>Hypothesis testing with chi-square</h2>
