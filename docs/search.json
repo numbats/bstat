@@ -2734,7 +2734,7 @@
     "href": "week5/slides.html#chi-square-distribution",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square distribution",
-    "text": "Chi-square distribution\n\n\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nr is the number of rows\nc is the number of columns\n\nThe sampling distribution of our test statistic \\chi^2 under H_0 is:\n\nX^2\\overset{\\text{approx.}}{\\sim}\\chi^2_{(r-1)(c-1)}\n\nCheck the expected counts first!\n\nFor our 2\\times2 table, check that every expected count is at least 5.\nThe lowest count is 101.22, so the condition is met ✅\n\n\n\n\nChi-square distribution\n\ndf = (2-1)(2-1) = 1\n\nChi-square distribution"
+    "text": "Chi-square distribution\n\n\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nr is the number of rows\nc is the number of columns\n\ndf = (2-1)(2-1) = 1\n\n\nThe sampling distribution of our test statistic \\chi^2 under H_0 is:\n\nX^2\\overset{\\text{approx.}}{\\sim}\\chi^2_{(r-1)(c-1)}\n\n\n\n\n\n\n\nCheck the expected counts first!\n\n\n\nFor our 2\\times2 table, check that every expected count is at least 5.\nThe lowest count is 101.22, so the condition is met ✅\n\n\n\n\n\nChi-square distribution"
   },
   {
     "objectID": "week5/slides.html#hypothesis-testing-with-chi-square",

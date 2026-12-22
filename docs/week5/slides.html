@@ -718,32 +718,41 @@ E_{ij}=\frac{R_{i}\times C_{j}}{N}
 <section id="chi-square-distribution" class="slide level2 smaller">
 <h2>Chi-square distribution</h2>
 <div class="columns">
-<div class="column" style="width:40%;">
+<div class="column" style="font-size: 0.8em;">
 <p><strong>Degrees of freedom</strong></p>
 <p><span class="math display">
 df=(r-1)(c-1)
 </span></p>
 <p><span class="math inline">r</span> is the number of rows<br>
 <span class="math inline">c</span> is the number of columns</p>
-<div class="column" style="width:60%;">
+<p><span class="math display">
+df = (2-1)(2-1) = 1
+</span></p>
+</div><div class="column" style="font-size: 0.75em;">
 <p>The sampling distribution of our test statistic <span class="math inline">\chi^2</span> under <span class="math inline">H_0</span> is:</p>
 <p><span class="math display">
 X^2\overset{\text{approx.}}{\sim}\chi^2_{(r-1)(c-1)}
 </span></p>
-</div><p><strong>Check the expected counts first!</strong></p>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Check the expected counts first!</strong></p>
+</div>
+<div class="callout-content">
 <ul>
 <li>For our <span class="math inline">2\times2</span> table, check that every expected count is at least 5.</li>
 <li>The lowest count is <strong>101.22</strong>, so the condition is met ✅</li>
 </ul>
+</div>
+</div>
+</div>
 </div></div>
-<p><br>
-</p>
 <p><strong>Chi-square distribution</strong></p>
-<p><span class="math display">
-df = (2-1)(2-1) = 1
-</span></p>
-<p><strong>Chi-square distribution</strong></p>
-</section>
+
+<img data-src="slides_files/figure-revealjs/chi-square-one-df-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:76.0%" alt="Chi-square density with one degree of freedom. The density rises without bound near zero, then falls rapidly and trails off to the right."></section>
 <section id="hypothesis-testing-with-chi-square" class="slide level2">
 <h2>Hypothesis testing with chi-square</h2>
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong> (i.e.no association).<br>
