@@ -752,15 +752,64 @@ X^2\overset{\text{approx.}}{\sim}\chi^2_{(r-1)(c-1)}
 </div></div>
 <p><strong>Chi-square distribution</strong></p>
 
-<img data-src="slides_files/figure-revealjs/chi-square-one-df-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:76.0%" alt="Chi-square density with one degree of freedom. The density rises without bound near zero, then falls rapidly and trails off to the right."></section>
-<section id="hypothesis-testing-with-chi-square" class="slide level2">
+<img data-src="slides_files/figure-revealjs/chi-square-one-df-density-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:76.0%" alt="Chi-square densities with 1, 3 and 6 degrees of freedom. The filled curve for 1 degree of freedom rises beyond the plot near zero. The unfilled curves for 3 and 6 degrees of freedom peak progressively farther to the right."></section>
+<section id="hypothesis-testing-with-chi-square" class="slide level2 smaller">
 <h2>Hypothesis testing with chi-square</h2>
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong> (i.e.no association).<br>
-<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong> (i.e.&nbsp;there is an association)</p>
+<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong> (i.e.&nbsp;there is an association)&nbsp; &nbsp;</p>
+<p><strong>The workflow</strong></p>
+<!-- - Edit mermaid chart on slide 37 for chi-square test statistic -->
+<style>
+#hypothesis-testing-with-chi-square > p {
+  font-size: 0.9em;
+}
+#hypothesis-testing-with-chi-square .cell svg {
+  max-height: 250px;
+}
+#hypothesis-testing-with-chi-square .callout {
+  font-size: 0.625em;
+  margin-top: 8px;
+}
+</style>
+<div class="cell" data-reveal="true" data-fig-width="12" data-fig-height="2.8" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "24px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": true, "padding": 22, "nodeSpacing": 16, "rankSpacing": 24, "wrappingWidth": 280}}}%%
+flowchart LR
+  H["State the&lt;br/&gt;hypotheses"] --&gt; E["Check expected&lt;br/&gt;counts"]
+  E --&gt; S["Calculate test&lt;br/&gt;statistic and df"]
+  S --&gt; A["Choose α"]
+  A --&gt; C["&lt;b&gt;Critical value approach&lt;/b&gt;&lt;br/&gt;Find χ²&lt;sub&gt;crit&lt;/sub&gt; with&lt;br/&gt;right-tail area α&lt;br/&gt;Reject H₀ if χ²&lt;sub&gt;obs&lt;/sub&gt; ≥ χ²&lt;sub&gt;crit&lt;/sub&gt;"]
+  A --&gt; P["&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Find the right-tail area&lt;br/&gt;beyond χ²&lt;sub&gt;obs&lt;/sub&gt;&lt;br/&gt;Reject H₀ if p ≤ α"]
+  C --&gt; I["&lt;b&gt;Interpret the evidence&lt;/b&gt;&lt;br/&gt;Reject or fail to reject H₀&lt;br/&gt;Conclude in context"]
+  P --&gt; I
+  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222
+  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Spot the difference</strong></p>
+</div>
+<div class="callout-content">
 <ul>
-<li>Mermaid chart of testing</li>
-<li>Edit mermaid chart on slide 37 for chi-square test statistic</li>
+<li>The alternative hypothesis reads like two-tailed test because it is non-directional. However, the chi-square test of independence is <strong>always a right-tailed test</strong></li>
+<li>This is because taking the square difference <span class="math inline">(O_{ij}-E_{ij})^2</span> always gives us a <strong>positive</strong> value!</li>
 </ul>
+</div>
+</div>
+</div>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">
