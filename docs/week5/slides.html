@@ -878,6 +878,7 @@ Significance level <span class="math inline">\alpha = 0.05</span><br>
 </div>
 </div>
 </div><div class="column">
+<div style="font-size: 1.2em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -887,8 +888,10 @@ Significance level <span class="math inline">\alpha = 0.05</span><br>
 <p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
-<p><span class="math inline">p &lt; \alpha =</span> Reject <span class="math inline">H_0</span><br>
-We reject <span class="math inline">H_0</span> and conclude that there is <strong>sufficient statistical evidence of an association</strong> between offering free shipping and purchase completion.</p>
+<p><span class="math inline">p  = 6.03 \times 10^{-11} &lt; \alpha.</span> <strong>Reject <span class="math inline">H_0</span></strong><br>
+<br>
+There is <strong>sufficient statistical evidence of an association</strong> between offering free shipping and purchase completion.</p>
+</div>
 </div>
 </div>
 </div>
@@ -906,7 +909,8 @@ We reject <span class="math inline">H_0</span> and conclude that there is <stron
 <li>Make a PivotTable, rows <code>Device type</code> and columns <code>Purchase completion</code>, count <code>Session ID</code> (Observed counts)</li>
 <li>Make a table of expected counts</li>
 <li>Calculate your <span class="math inline">\chi^2</span> test statistic and <span class="math inline">df</span></li>
-<li>Calculate your p-value of observing your <span class="math inline">\chi^2</span> test statistic <code>=CHISQ.TEST(actual_range, expected_range)</code></li>
+<li>Calculate your p-value of observing your <span class="math inline">\chi^2</span> test statistic<br>
+<code>=CHISQ.TEST(actual_range, expected_range)</code></li>
 <li>Interpret your result, can you reject <span class="math inline">H_0</span>?</li>
 </ol>
 </section>
@@ -1013,10 +1017,12 @@ We reject <span class="math inline">H_0</span> and conclude that there is <stron
 </tr>
 </tbody>
 </table>
-<p><span class="math inline">\chi^2 = 43.67, \qquad df = (3-1)(2-1) = 2</span></p>
+<p><br>
+<span class="math inline">\chi^2 = 43.67, \qquad df = (3-1)(2-1) = 2</span></p>
 </div></div>
 <div class="columns">
 <div class="column" style="width:52%;">
+<p><strong>Assume <span class="math inline">H_0</span> is true</strong></p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1027,7 +1033,7 @@ We reject <span class="math inline">H_0</span> and conclude that there is <stron
 </div>
 </div>
 </div><div class="column" style="width:46%;">
-<div class="fragment">
+<div class="fragment" style="font-size: 1.5em;">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1038,7 +1044,7 @@ We reject <span class="math inline">H_0</span> and conclude that there is <stron
 </div>
 <div class="callout-content">
 <p><span class="math inline">p = 3.29 \times 10^{-10} &lt; 0.05</span>. <strong>Reject <span class="math inline">H_0</span></strong>.</p>
-<p>There is sufficient statistical evidence that device type and purchase completion are associated.</p>
+<p>There is <strong>sufficient</strong> statistical evidence that device type and purchase completion are <strong>associated</strong>.</p>
 </div>
 </div>
 </div>
