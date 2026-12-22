@@ -2688,11 +2688,11 @@
     "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nDo more followers translate into more sales? 🤑\nDoes spending more on advertising generate more revenue? 📩\nCan we predict future business outcomes using another variable?\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
-    "objectID": "week5/slides.html#free-shipping-and-purchase-completion",
-    "href": "week5/slides.html#free-shipping-and-purchase-completion",
+    "objectID": "week5/slides.html#free-shipping-and-purchase-completion-shopping",
+    "href": "week5/slides.html#free-shipping-and-purchase-completion-shopping",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Free shipping and purchase completion",
-    "text": "Free shipping and purchase completion\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables are Free shipping and Purchase complete?\nIf two variables are independent they are…"
+    "section": "Free shipping and purchase completion shopping 🛒",
+    "text": "Free shipping and purchase completion shopping 🛒\nDoes free shipping encourage customers to buy? 📦\n\nWhat do you think?\nWhat type of variables are Free shipping and Purchase complete?\nIf two variables are independent they are…"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion-watch-me",
@@ -2705,8 +2705,8 @@
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion-observed",
     "href": "week5/slides.html#free-shipping-and-purchase-completion-observed",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Free shipping and purchase completion (observed)",
-    "text": "Free shipping and purchase completion (observed)\n\nThese are our observed counts\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nTotal\n359\n241\n600\n\n\n\nHow do to determine whether there is an association between free shipping and customers making a purchase?"
+    "section": "Free shipping and purchase completion (observed) 🛒",
+    "text": "Free shipping and purchase completion (observed) 🛒\n\nThese are our observed counts\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n247\n101\n348\n\n\nYes\n112\n140\n252\n\n\nTotal\n359\n241\n600\n\n\n\nHow do to determine whether there is an association between free shipping and customers making a purchase?"
   },
   {
     "objectID": "week5/slides.html#chi-square-test-of-independence",
@@ -2719,8 +2719,8 @@
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion-expected",
     "href": "week5/slides.html#free-shipping-and-purchase-completion-expected",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Free shipping and purchase completion (expected)",
-    "text": "Free shipping and purchase completion (expected)\n\n\nExpected count \nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\nThe expected count E_{ij} for a cell:\n\nR_i times the column total C_j, divided by the grand total N\ni identifies a row (Free Shipping)\nj identifies a column (Purchase Completed).\n\n\nThese are our expected counts\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nTotal\n359\n241\n600"
+    "section": "Free shipping and purchase completion (expected) 🛒",
+    "text": "Free shipping and purchase completion (expected) 🛒\n\n\nExpected count \nE_{ij}=\\frac{R_{i}\\times C_{j}}{N}\n\n\nThe expected count E_{ij} for a cell:\n\nR_i times the column total C_j, divided by the grand total N\ni identifies a row (Free Shipping)\nj identifies a column (Purchase Completed).\n\n\nThese are our expected counts\n\n\n\n\n\n\n\n\n\n\nFree Shipping\nPurchase Completed (No)\nPurchase Completed (Yes)\nTotal\n\n\n\n\nNo\n\\frac{348\\times359}{600}=208.22\n\\frac{348\\times241}{600}=139.78\n348\n\n\nYes\n\\frac{252\\times359}{600}=150.78\n\\frac{252\\times241}{600}=101.22\n252\n\n\nTotal\n359\n241\n600"
   },
   {
     "objectID": "week5/slides.html#chi-square-test-statistic",
@@ -2734,14 +2734,28 @@
     "href": "week5/slides.html#chi-square-distribution",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Chi-square distribution",
-    "text": "Chi-square distribution\n\n\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nr is the number of rows\nc is the number of columns\n\ndf = (2-1)(2-1) = 1\n\n\nThe sampling distribution of our test statistic \\chi^2 under H_0 is:\n\nX^2\\overset{\\text{approx.}}{\\sim}\\chi^2_{(r-1)(c-1)}\n\n\n\n\n\n\n\nCheck the expected counts first!\n\n\n\nFor our 2\\times2 table, check that every expected count is at least 5.\nThe lowest count is 101.22, so the condition is met ✅\n\n\n\n\n\nChi-square distribution"
+    "text": "Chi-square distribution\n\n\nDegrees of freedom\n\ndf=(r-1)(c-1)\n\nr is the number of rows\nc is the number of columns\n\ndf = (2-1)(2-1) = 1\n\n\nThe sampling distribution of our test statistic \\chi^2 under H_0 is:\n\n\\chi^2\\overset{\\text{approx.}}{\\sim}\\chi^2_{(r-1)(c-1)}\n\n\n\n\n\n\n\nCheck the expected counts first!\n\n\n\nFor our 2\\times2 table, check that every expected count is at least 5.\nThe lowest count is 101.22, so the condition is met ✅\n\n\n\n\n\nChi-square distribution"
   },
   {
     "objectID": "week5/slides.html#hypothesis-testing-with-chi-square",
     "href": "week5/slides.html#hypothesis-testing-with-chi-square",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Hypothesis testing with chi-square",
-    "text": "Hypothesis testing with chi-square\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)   \nThe workflow\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": true, \"padding\": 22, \"nodeSpacing\": 16, \"rankSpacing\": 24, \"wrappingWidth\": 280}}}%%\nflowchart LR\n  H[\"State the&lt;br/&gt;hypotheses\"] --&gt; E[\"Check expected&lt;br/&gt;counts\"]\n  E --&gt; S[\"Calculate test&lt;br/&gt;statistic and df\"]\n  S --&gt; A[\"Choose α\"]\n  A --&gt; C[\"&lt;b&gt;Critical value approach&lt;/b&gt;&lt;br/&gt;Find χ²&lt;sub&gt;crit&lt;/sub&gt; with&lt;br/&gt;right-tail area α&lt;br/&gt;Reject H₀ if χ²&lt;sub&gt;obs&lt;/sub&gt; ≥ χ²&lt;sub&gt;crit&lt;/sub&gt;\"]\n  A --&gt; P[\"&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Find the right-tail area&lt;br/&gt;beyond χ²&lt;sub&gt;obs&lt;/sub&gt;&lt;br/&gt;Reject H₀ if p ≤ α\"]\n  C --&gt; I[\"&lt;b&gt;Interpret the evidence&lt;/b&gt;&lt;br/&gt;Reject or fail to reject H₀&lt;br/&gt;Conclude in context\"]\n  P --&gt; I\n  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222\n  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222\n\n\n\n\n\n\n\n\n\n\n\n\nSpot the difference\n\n\n\nThe alternative hypothesis reads like two-tailed test because it is non-directional. However, the chi-square test of independence is always a right-tailed test\nThis is because taking the square difference (O_{ij}-E_{ij})^2 always gives us a positive value!"
+    "text": "Hypothesis testing with chi-square\nH_0: The two categorical variables are independent (i.e.no association).\nH_1: The two categorical variables are not independent (i.e. there is an association)   \nThe workflow\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": true, \"padding\": 22, \"nodeSpacing\": 16, \"rankSpacing\": 24, \"wrappingWidth\": 280}}}%%\nflowchart LR\n  H[\"State the&lt;br/&gt;hypotheses\"] --&gt; E[\"Check expected&lt;br/&gt;counts\"]\n  E --&gt; S[\"Calculate test&lt;br/&gt;statistic and df\"]\n  S --&gt; A[\"Choose α\"]\n  A --x C[\"&lt;s&gt;&lt;b&gt;Critical value approach&lt;/b&gt;&lt;/s&gt;\"]\n  A --&gt; P[\"&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Find the right-tail area&lt;br/&gt;beyond χ²&lt;sub&gt;obs&lt;/sub&gt;&lt;br/&gt;Reject H₀ if p ≤ α\"]\n  C --&gt; I[\"&lt;b&gt;Interpret the evidence&lt;/b&gt;&lt;br/&gt;Reject or fail to reject H₀&lt;br/&gt;Conclude in context\"]\n  P --&gt; I\n  style C fill:#E6E6E6,stroke:#777777,color:#595959\n  style P fill:#FFF8E1,stroke:#8A6D00,color:#222222\n\n\n\n\n\n\n\n\n\n\n\n\nSpot the difference\n\n\n\nThe alternative hypothesis reads like two-tailed test because it is non-directional. However, the chi-square test of independence is always a right-tailed test\nThis is because taking the square difference (O_{ij}-E_{ij})^2 always gives us a positive value!"
+  },
+  {
+    "objectID": "week5/slides.html#free-shipping-and-purchase-completion-shopping---watch-me",
+    "href": "week5/slides.html#free-shipping-and-purchase-completion-shopping---watch-me",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Free shipping and purchase completion shopping 🛒 - Watch me 👀",
+    "text": "Free shipping and purchase completion shopping 🛒 - Watch me 👀\n\n\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent   \n=CHISQ.TEST(actual_range, expected_range)\n\nExpected counts \\ge 5\n\\chi^2 = 42.81\ndf = 1\nSignificance level \\alpha = 0.05\n\nAssume H_0 is true"
+  },
+  {
+    "objectID": "week5/slides.html#free-shipping-and-purchase-completion-shopping---watch-me-1",
+    "href": "week5/slides.html#free-shipping-and-purchase-completion-shopping---watch-me-1",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Free shipping and purchase completion shopping 🛒 - Watch me 👀",
+    "text": "Free shipping and purchase completion shopping 🛒 - Watch me 👀\n\n\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent   \n=CHISQ.TEST(actual_range, expected_range)\np = 6.03 \\times 10^{-11}\n\n\n\\chi^2 = 42.81\nSignificance level \\alpha = 0.05\n\n\n\n\nAssume H_0 is true\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\np &lt; \\alpha = Reject H_0\nWe reject H_0 and conclude that there is sufficient statistical evidence of an association between offering free shipping and purchase completion."
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",
