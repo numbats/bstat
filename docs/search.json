@@ -2748,7 +2748,7 @@
     "href": "week5/slides.html#free-shipping-and-purchase-completion---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion 🛒 - Watch me 👀",
-    "text": "Free shipping and purchase completion 🛒 - Watch me 👀\nCritical value approach\n\n\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent   \n=CHISQ.INV.RT(probability, df)\n\\chi^2_\\text{crit} = 3.84\n\nExpected counts \\ge 5\n\\chi^2_\\text{obs} = 42.81\ndf = 1\nSignificance level \\alpha = 0.05\n\nAssume H_0 is true"
+    "text": "Free shipping and purchase completion 🛒 - Watch me 👀\n\nCritical value approach\n\n\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent   \n=CHISQ.INV.RT(probability, df)\n\\chi^2_\\text{crit} = 3.84\n\nExpected counts \\ge 5\n\\chi^2_\\text{obs} = 42.81\ndf = 1\nSignificance level \\alpha = 0.05\n\nAssume H_0 is true"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion---watch-me-1",
