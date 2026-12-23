@@ -814,16 +814,7 @@ flowchart LR
 </section>
 <section id="free-shipping-and-purchase-completion---watch-me" class="slide level2 smaller">
 <h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
-<style>
-.reveal h4.chi-square-approach {
-  display: table;
-  padding-inline: 0.35em;
-  border: 1px solid #8A6D00;
-  background-color: #FFF8E1;
-  color: #222222;
-}
-</style>
-<h4 class="chi-square-approach" id="critical-value-approach">Critical value approach</h4>
+<h4 id="critical-value-approach">Critical value approach</h4>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -865,7 +856,7 @@ Significance level <span class="math inline">\alpha = 0.05</span></p>
 </section>
 <section id="free-shipping-and-purchase-completion---watch-me-1" class="slide level2 smaller">
 <h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
-<h4 class="chi-square-approach" id="critical-value-approach-1">Critical value approach</h4>
+<h4 id="critical-value-approach-1">Critical value approach</h4>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -912,7 +903,7 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </section>
 <section id="free-shipping-and-purchase-completion---watch-me-2" class="slide level2 smaller">
 <h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
-<h4 class="chi-square-approach" id="p-value-approach">p-value approach</h4>
+<h4 id="p-value-approach">p-value approach</h4>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -953,7 +944,7 @@ Significance level <span class="math inline">\alpha = 0.05</span></p>
 </section>
 <section id="free-shipping-and-purchase-completion---watch-me-3" class="slide level2 smaller">
 <h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
-<h4 class="chi-square-approach" id="p-value-approach-1">p-value approach</h4>
+<h4 id="p-value-approach-1">p-value approach</h4>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -1008,9 +999,10 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </p>
 <ol type="1">
 <li>Make a PivotTable, rows <code>Device type</code> and columns <code>Purchase completion</code>, count <code>Session ID</code> (Observed counts)</li>
-<li>Make a table of expected counts</li>
-<li>Calculate your <span class="math inline">\chi^2</span> test statistic and <span class="math inline">df</span></li>
-<li>Calculate your p-value of observing your <span class="math inline">\chi^2</span> test statistic<br>
+<li>Make a table of <strong>expected counts</strong></li>
+<li>Calculate your <span class="math inline">\chi^2</span> <strong>test statistic</strong> and <span class="math inline">df</span></li>
+<li>Calculate the critical value <span class="math inline">\chi^2_\text{crit}</span> &nbsp; <code>=CHISQ.INV.RT(0.05, df)</code></li>
+<li>Calculate your <strong>p-value</strong> of observing your <span class="math inline">\chi^2</span> test statistic<br>
 <code>=CHISQ.TEST(actual_range, expected_range)</code></li>
 <li>Interpret your result, can you reject <span class="math inline">H_0</span>?</li>
 </ol>
@@ -1128,7 +1120,7 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/device-chi-square-p-value-1.png" style="width:100.0%" alt="Chi-square density with two degrees of freedom. The dashed red line marks the 5% critical value at 5.99. The solid blue line marks the observed statistic 43.67. The inset magnifies the p-value tail shaded blue."></p>
+<p><img data-src="slides_files/figure-revealjs/device-chi-square-p-value-1.png" style="width:100.0%" alt="Chi-square density with two degrees of freedom. The dashed red critical-value line at 5.99 is labelled chi-square crit. The solid blue line at 43.67 is labelled chi-square obs. The inset magnifies the p-value tail shaded blue."></p>
 </figure>
 </div>
 </div>
@@ -1144,7 +1136,9 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
-<p><span class="math inline">p = 3.29 \times 10^{-10} &lt; 0.05</span>. <strong>Reject <span class="math inline">H_0</span></strong>.</p>
+<p><span class="math inline">\chi^2_\text{obs} \ge \chi^2_\text{crit}</span> <strong>Reject <span class="math inline">H_0</span></strong><br>
+<br>
+<span class="math inline">p = 3.29 \times 10^{-10} &lt; 0.05</span>. <strong>Reject <span class="math inline">H_0</span></strong>.</p>
 <p>There is <strong>sufficient</strong> statistical evidence that device type and purchase completion are <strong>associated</strong>.</p>
 </div>
 </div>

@@ -2748,7 +2748,7 @@
     "href": "week5/slides.html#free-shipping-and-purchase-completion---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Free shipping and purchase completion 🛒 - Watch me 👀",
-    "text": "Free shipping and purchase completion 🛒 - Watch me 👀\n\nCritical value approach\n\n\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent   \n=CHISQ.INV.RT(probability, df)\n\\chi^2_\\text{crit} = 3.84\n\nExpected counts \\ge 5\n\\chi^2_\\text{obs} = 42.81\ndf = 1\nSignificance level \\alpha = 0.05\n\nAssume H_0 is true"
+    "text": "Free shipping and purchase completion 🛒 - Watch me 👀\nCritical value approach\n\n\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent   \n=CHISQ.INV.RT(probability, df)\n\\chi^2_\\text{crit} = 3.84\n\nExpected counts \\ge 5\n\\chi^2_\\text{obs} = 42.81\ndf = 1\nSignificance level \\alpha = 0.05\n\nAssume H_0 is true"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion---watch-me-1",
@@ -2776,14 +2776,14 @@
     "href": "week5/slides.html#device-type-and-purchase-completion---you-try",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Device type and purchase completion 🛒 - You try ✏️",
-    "text": "Device type and purchase completion 🛒 - You try ✏️\n\n \nIs there an association between the device the customer is using and whether they may a purchase?\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent \n\n\nMake a PivotTable, rows Device type and columns Purchase completion, count Session ID (Observed counts)\nMake a table of expected counts\nCalculate your \\chi^2 test statistic and df\nCalculate your p-value of observing your \\chi^2 test statistic\n=CHISQ.TEST(actual_range, expected_range)\nInterpret your result, can you reject H_0?"
+    "text": "Device type and purchase completion 🛒 - You try ✏️\n\n \nIs there an association between the device the customer is using and whether they may a purchase?\nH_0: The two categorical variables are independent.\nH_1: The two categorical variables are not independent \n\n\nMake a PivotTable, rows Device type and columns Purchase completion, count Session ID (Observed counts)\nMake a table of expected counts\nCalculate your \\chi^2 test statistic and df\nCalculate the critical value \\chi^2_\\text{crit}   =CHISQ.INV.RT(0.05, df)\nCalculate your p-value of observing your \\chi^2 test statistic\n=CHISQ.TEST(actual_range, expected_range)\nInterpret your result, can you reject H_0?"
   },
   {
     "objectID": "week5/slides.html#device-type-and-purchase-completion---you-try-1",
     "href": "week5/slides.html#device-type-and-purchase-completion---you-try-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Device type and purchase completion 🛒 - You try ✏️",
-    "text": "Device type and purchase completion 🛒 - You try ✏️\n\n\n\n\n\nObserved counts\n\n\n\nDevice\nNo\nYes\nTotal\n\n\n\n\nDesktop\n75\n111\n186\n\n\nMobile\n237\n103\n340\n\n\nTablet\n47\n27\n74\n\n\nTotal\n359\n241\n600\n\n\n\n\nExpected counts\n\n\n\nDevice\nNo\nYes\nTotal\n\n\n\n\nDesktop\n111.29\n74.71\n186\n\n\nMobile\n203.43\n136.57\n340\n\n\nTablet\n44.28\n29.72\n74\n\n\nTotal\n359\n241\n600\n\n\n\n\n\\chi^2 = 43.67, \\qquad df = (3-1)(2-1) = 2\n\n\n\nAssume H_0 is true\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\np = 3.29 \\times 10^{-10} &lt; 0.05. Reject H_0.\nThere is sufficient statistical evidence that device type and purchase completion are associated."
+    "text": "Device type and purchase completion 🛒 - You try ✏️\n\n\n\n\n\nObserved counts\n\n\n\nDevice\nNo\nYes\nTotal\n\n\n\n\nDesktop\n75\n111\n186\n\n\nMobile\n237\n103\n340\n\n\nTablet\n47\n27\n74\n\n\nTotal\n359\n241\n600\n\n\n\n\nExpected counts\n\n\n\nDevice\nNo\nYes\nTotal\n\n\n\n\nDesktop\n111.29\n74.71\n186\n\n\nMobile\n203.43\n136.57\n340\n\n\nTablet\n44.28\n29.72\n74\n\n\nTotal\n359\n241\n600\n\n\n\n\n\\chi^2 = 43.67, \\qquad df = (3-1)(2-1) = 2\n\n\n\nAssume H_0 is true\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\n\\chi^2_\\text{obs} \\ge \\chi^2_\\text{crit} Reject H_0\n\np = 3.29 \\times 10^{-10} &lt; 0.05. Reject H_0.\nThere is sufficient statistical evidence that device type and purchase completion are associated."
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",
