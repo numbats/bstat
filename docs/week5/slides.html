@@ -782,11 +782,12 @@ flowchart LR
   H["State the&lt;br/&gt;hypotheses"] --&gt; E["Check expected&lt;br/&gt;counts"]
   E --&gt; S["Calculate test&lt;br/&gt;statistic and df"]
   S --&gt; A["Choose α"]
-  A --x C["&lt;s&gt;&lt;b&gt;Critical value approach&lt;/b&gt;&lt;/s&gt;"]
+  A --&gt; C["&lt;b&gt;Critical value approach&lt;/b&gt;&lt;br/&gt;Find χ²&lt;sub&gt;crit&lt;/sub&gt; with&lt;br/&gt;right-tail area α&lt;br/&gt;Reject H₀ if χ²&lt;sub&gt;obs&lt;/sub&gt; ≥ χ²&lt;sub&gt;crit&lt;/sub&gt;"]
   A --&gt; P["&lt;b&gt;p-value approach&lt;/b&gt;&lt;br/&gt;Find the right-tail area&lt;br/&gt;beyond χ²&lt;sub&gt;obs&lt;/sub&gt;&lt;br/&gt;Reject H₀ if p ≤ α"]
   C --&gt; I["&lt;b&gt;Interpret the evidence&lt;/b&gt;&lt;br/&gt;Reject or fail to reject H₀&lt;br/&gt;Conclude in context"]
   P --&gt; I
-  style C fill:#E6E6E6,stroke:#777777,color:#595959
+
+  style C fill:#FFF8E1,stroke:#8A6D00,color:#222222
   style P fill:#FFF8E1,stroke:#8A6D00,color:#222222
 </pre>
 </div>
@@ -813,14 +814,16 @@ flowchart LR
 </section>
 <section id="free-shipping-and-purchase-completion---watch-me" class="slide level2 smaller">
 <h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
+<h4 id="critical-value-approach">Critical value approach</h4>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
 <span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong>&nbsp; &nbsp;</p>
-<p><code>=CHISQ.TEST(actual_range, expected_range)</code></p>
+<p><code>=CHISQ.INV.RT(probability, df)</code><br>
+<span class="math inline">\chi^2_\text{crit} = 3.84</span></p>
 </div><div class="column" style="width:40%;">
 <p>Expected counts <span class="math inline">\ge 5</span><br>
-<span class="math inline">\chi^2 = 42.81</span><br>
+<span class="math inline">\chi^2_\text{obs} = 42.81</span><br>
 <span class="math inline">df = 1</span><br>
 Significance level <span class="math inline">\alpha = 0.05</span></p>
 </div></div>
@@ -853,6 +856,95 @@ Significance level <span class="math inline">\alpha = 0.05</span></p>
 </section>
 <section id="free-shipping-and-purchase-completion---watch-me-1" class="slide level2 smaller">
 <h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
+<h4 id="critical-value-approach-1">Critical value approach</h4>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
+<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong>&nbsp; &nbsp;</p>
+<p><code>=CHISQ.INV.RT(probability, df)</code><br>
+<span class="math inline">\chi^2_\text{crit} = 3.84</span></p>
+</div><div class="column" style="width:40%;">
+<p>Expected counts <span class="math inline">\ge 5</span><br>
+<span class="math inline">\chi^2_\text{obs} = 42.81</span><br>
+<span class="math inline">df = 1</span><br>
+Significance level <span class="math inline">\alpha = 0.05</span></p>
+</div></div>
+<div class="columns">
+<div class="column">
+<p><strong>Assume <span class="math inline">H_0</span> is true</strong></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/unnamed-chunk-3-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Chi-square density with one degree of freedom. A solid steel-blue line marks the observed statistic at 42.81, and a dashed red line marks the critical value. The magnified inset shows the shaded p-value tail, approximately 6.03 times 10 to the power of minus 11."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column">
+<div style="font-size: 1.2em;">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<p><span class="math inline">\chi^2_\text{obs} \ge \chi^2_\text{crit}</span> <strong>Reject <span class="math inline">H_0</span></strong><br>
+<br>
+There is <strong>sufficient statistical evidence of an association</strong> between offering free shipping and purchase completion.</p>
+</div>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section id="free-shipping-and-purchase-completion---watch-me-2" class="slide level2 smaller">
+<h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
+<h4 id="p-value-approach">p-value approach</h4>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
+<span class="math inline">H_1:</span> The two categorical variables <strong>are not independent</strong>&nbsp; &nbsp;</p>
+<p><code>=CHISQ.TEST(actual_range, expected_range)</code></p>
+</div><div class="column" style="width:40%;">
+<p>Expected counts <span class="math inline">\ge 5</span><br>
+<span class="math inline">\chi^2 = 42.81</span><br>
+<span class="math inline">df = 1</span><br>
+Significance level <span class="math inline">\alpha = 0.05</span></p>
+</div></div>
+<p><strong>Assume <span class="math inline">H_0</span> is true</strong></p>
+<!-- - Density plot chi squared df 1 with 5% shaded in as alpha -->
+<style>
+.shipping-null-plot {
+  width: 76%;
+  margin-inline: auto;
+}
+.shipping-null-plot figure p {
+  margin-block: 0;
+}
+.shipping-null-plot img {
+  width: auto !important;
+  max-height: 235px;
+}
+</style>
+<div class="shipping-null-plot">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/free-shipping-chi-square-null-for-p-value-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Chi-square density with one degree of freedom. The right tail beyond the critical value 3.84 is shaded red and has area alpha equals 0.05."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="free-shipping-and-purchase-completion---watch-me-3" class="slide level2 smaller">
+<h2>Free shipping and purchase completion 🛒 - Watch me 👀</h2>
+<h4 id="p-value-approach-1">p-value approach</h4>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">H_0:</span> The two categorical variables are <strong>independent</strong>.<br>
@@ -1052,14 +1144,61 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </div></div>
 </div>
 </section></section>
-<section>
 <section id="break" class="title-slide slide level1 section-slide center">
 <h1>Break</h1>
 <countdown-timer id="week5-break" minutes="10" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
 </section>
-<section id="how-are-business-variables-related-1" class="slide level2">
+
+<section>
+<section id="relationship-between-continuous-variables" class="title-slide slide level1 section-slide center">
+<h1>Relationship between continuous variables</h1>
+
+</section>
+<section id="how-are-business-variables-related-1" class="slide level2 smaller">
 <h2>How are business variables related?</h2>
+<ul>
+<li>~Does free shipping encourage customers to buy?~ 📦</li>
+<li>Do more followers translate into more sales? 🤑</li>
+<li>Does spending more on advertising generate more revenue? 📩</li>
+<li>Can we predict future business outcomes using another variable?</li>
+</ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Chi-square test of independence ✅</th>
+<th>Correlation</th>
+<th>Simple linear regression</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Variable types</strong></td>
+<td>Categorical + categorical</td>
+<td>Numerical + numerical</td>
+<td>Numerical response + numerical predictor</td>
+</tr>
+<tr class="even">
+<td><strong>Key question</strong></td>
+<td>Are they associated?</td>
+<td>How strong is their linear relationship, and in which direction?</td>
+<td>How does one variable change with another?</td>
+</tr>
+<tr class="odd">
+<td><strong>Business purpose</strong></td>
+<td>Identify associations</td>
+<td>Understand relationships</td>
+<td>Explain and predict</td>
+</tr>
+</tbody>
+</table>
 <h3 id="simple-regression-and-correlation">Simple regression and correlation</h3>
 <table class="caption-top">
 <colgroup>
