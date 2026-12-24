@@ -2807,60 +2807,11 @@
     "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nIs delivery time related to customer satisfaction scores? ⭐️\nDoes spending more on advertising generate more revenue? 📩\nCan Uber predict trip fares based on distance travelled? 🤑\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence ✅\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
-    "objectID": "week5/slides.html#simple-linear-regression",
-    "href": "week5/slides.html#simple-linear-regression",
+    "objectID": "week5/slides.html#what-could-relationships-like",
+    "href": "week5/slides.html#what-could-relationships-like",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Simple linear regression",
-    "text": "Simple linear regression"
-  },
-  {
-    "objectID": "week5/slides.html#week5-intro",
-    "href": "week5/slides.html#week5-intro",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Week 5: relationships in business data",
-    "text": "Week 5: relationships in business data\n\nTwo categorical variables: chi-square test of independence.\nTwo numerical variables: scatterplot, correlation and simple linear regression.\nUse the linked source pages to check the original worked examples. Historical class instructions on those pages are superseded by the current schedule and Moodle."
-  },
-  {
-    "objectID": "week5/slides.html#corr-source-page-004",
-    "href": "week5/slides.html#corr-source-page-004",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Relationships between numerical variables",
-    "text": "Relationships between numerical variables\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 4\nThis section prepares you to:\n\nCharacterise relationships between variables.\nModel a relationship using simple linear regression.\nUnderstand how regression coefficients are estimated and interpret coefficients, predictions and confidence intervals.\nExtend the idea to multiple regression in Week 6."
-  },
-  {
-    "objectID": "week5/slides.html#corr-source-page-005",
-    "href": "week5/slides.html#corr-source-page-005",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Three ways to study a numerical relationship",
-    "text": "Three ways to study a numerical relationship\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 5\n\nScatterplot: visualise the relationship between two numerical variables.\nCorrelation: measure the direction and strength of their linear relationship on a common scale."
-  },
-  {
-    "objectID": "week5/slides.html#corr-source-page-006",
-    "href": "week5/slides.html#corr-source-page-006",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Start with a scatterplot",
-    "text": "Start with a scatterplot\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 6\nIn the real-estate example, area is the explanatory variable X and price is the response variable Y. The plot suggests a positive relationship.\n\nReal-estate price against area, cropped from the source slide."
-  },
-  {
-    "objectID": "week5/slides.html#corr-source-page-007",
-    "href": "week5/slides.html#corr-source-page-007",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Covariance: direction of movement",
-    "text": "Covariance: direction of movement\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 7\n\nPositive covariance: larger X values tend to occur with larger Y values.\nNegative covariance: larger X values tend to occur with smaller Y values.\n\nWe expect area and price to have positive covariance."
-  },
-  {
-    "objectID": "week5/slides.html#corr-source-page-008",
-    "href": "week5/slides.html#corr-source-page-008",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Calculate sample covariance in Excel",
-    "text": "Calculate sample covariance in Excel\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 8\ns_{XY}=\\frac{1}{n-1}\\sum_{i=1}^{n}(X_i-\\bar X)(Y_i-\\bar Y).\nIn the source RealEstate workbook, area is column K and price is column L. Excel =COVARIANCE.S(K:K,L:L) gives 51,447.661. Covariance has mixed units, which makes its size hard to interpret."
-  },
-  {
-    "objectID": "week5/slides.html#corr-source-page-009",
-    "href": "week5/slides.html#corr-source-page-009",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Standardise covariance: correlation",
-    "text": "Standardise covariance: correlation\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 9\nr=\\frac{s_{XY}}{s_Xs_Y},\\qquad -1\\le r\\le 1.\nDividing by the sample standard deviations makes correlation unit free. In Excel, =CORREL(K:K,L:L) gives 0.566 for area and price."
+    "section": "What could relationships like?",
+    "text": "What could relationships like?\n\nr = strength of relationship\n-1 to + 1\nScatterplot: visualise the relationship between two numerical variables.\nCorrelation: measure the direction and strength of their linear relationship on a common scale.\nThree columns\nSimulated data\nnegative, no relationship, Positive,\nFootnote, guess the correlation"
   },
   {
     "objectID": "week5/slides.html#corr-source-page-010",
@@ -2868,6 +2819,13 @@
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Interpret the sign and size of correlation",
     "text": "Interpret the sign and size of correlation\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 10\n\nThe sign gives direction: positive or negative.\nThe magnitude gives linear strength: values near -1 or +1 are stronger; values near 0 are weaker.\nFor area and price, r=0.566 suggests a moderate positive linear relationship."
+  },
+  {
+    "objectID": "week5/slides.html#what-does-a-relationship-look-like",
+    "href": "week5/slides.html#what-does-a-relationship-look-like",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "What does a relationship look like?",
+    "text": "What does a relationship look like?\nIs delivery time related to customer satisfaction scores? ⭐️\n\nScatterplot - Watch me\nSimulate data for e commerce\nShow me your scatterplot 💡\nWhat kind of relationship is it? 💡\n\nHow can we model relationships and make predictions? 🤔"
   },
   {
     "objectID": "week5/slides.html#corr-source-page-011-linear",
@@ -2881,35 +2839,14 @@
     "href": "week5/slides.html#corr-source-page-011-causation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Correlation does not imply causation",
-    "text": "Correlation does not imply causation\nSource: ETF1100 Week 8 seminar, page 11\nTwo series can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a spurious correlation in the source.\n\nSpurious correlation."
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-005",
-    "href": "week5/slides.html#reg-source-page-005",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Regression: purpose and variables",
-    "text": "Regression: purpose and variables\nRegression analysis uses sample data to model relationships and predict a numerical dependent variable (response, Y) from one or more independent variables (predictors, X).\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 5"
+    "text": "Correlation does not imply causation\nSource: ETF1100 Week 8 seminar, page 11\nTwo series can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a spurious correlation in the source.\n\nSpurious correlation.Simple linear regression\n\nRegression analysis uses sample data to model relationships and predict a numerical dependent variable (response, Y) from one or more independent variables (predictors, X).\nSimple linear regression: one numerical response and one predictor."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-006",
     "href": "week5/slides.html#reg-source-page-006",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Identify the variables",
-    "text": "Identify the variables\nA professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?\nAnswer: exam score is Y; hours studied is X.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 6"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-007",
-    "href": "week5/slides.html#reg-source-page-007",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Simple and multiple regression",
-    "text": "Simple and multiple regression\n\nSimple linear regression: one numerical response and one predictor.\nMultiple linear regression: one numerical response and several predictors.\n\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 7"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-008",
-    "href": "week5/slides.html#reg-source-page-008",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Choose the model",
-    "text": "Choose the model\nPredict exam score from hours studied. Is this simple or multiple regression?\nAnswer: simple linear regression, because there is one predictor.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 8"
+    "text": "Identify the variables\nA professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?\nAnswer: exam score is Y; hours studied is X."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-009",

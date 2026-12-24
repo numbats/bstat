@@ -1209,62 +1209,18 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </tbody>
 </table>
 </section>
-<section id="simple-linear-regression" class="slide level2">
-<h2>Simple linear regression</h2>
-</section>
-<section id="week5-intro" class="slide level2">
-<h2>Week 5: relationships in business data</h2>
+<section id="what-could-relationships-like" class="slide level2">
+<h2>What could relationships like?</h2>
 <ul>
-<li><strong>Two categorical variables:</strong> chi-square test of independence.</li>
-<li><strong>Two numerical variables:</strong> scatterplot, correlation and simple linear regression.</li>
-<li>Use the linked source pages to check the original worked examples. Historical class instructions on those pages are superseded by the current schedule and Moodle.</li>
-</ul>
-</section>
-<section id="corr-source-page-004" class="slide level2">
-<h2>Relationships between numerical variables</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=4">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 4</a></em></p>
-<p>This section prepares you to:</p>
-<ul>
-<li>Characterise relationships between variables.</li>
-<li>Model a relationship using simple linear regression.</li>
-<li>Understand how regression coefficients are estimated and interpret coefficients, predictions and confidence intervals.</li>
-<li>Extend the idea to multiple regression in Week 6.</li>
-</ul>
-</section>
-<section id="corr-source-page-005" class="slide level2">
-<h2>Three ways to study a numerical relationship</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=5">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 5</a></em></p>
-<ul>
+<li>r = strength of relationship</li>
+<li>-1 to + 1</li>
 <li><strong>Scatterplot:</strong> visualise the relationship between two numerical variables.</li>
 <li><strong>Correlation:</strong> measure the direction and strength of their <em>linear</em> relationship on a common scale.</li>
+<li>Three columns</li>
+<li>Simulated data</li>
+<li>negative, no relationship, Positive,</li>
+<li>Footnote, guess the correlation</li>
 </ul>
-</section>
-<section id="corr-source-page-006" class="slide level2">
-<h2>Start with a scatterplot</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=6">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 6</a></em></p>
-<p>In the real-estate example, <strong>area</strong> is the explanatory variable <span class="math inline">X</span> and <strong>price</strong> is the response variable <span class="math inline">Y</span>. The plot suggests a positive relationship.</p>
-
-<img data-src="figures/correlation-source/real-estate-scatter.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Real-estate price against area, cropped from the source slide.</p></section>
-<section id="corr-source-page-007" class="slide level2">
-<h2>Covariance: direction of movement</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=7">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 7</a></em></p>
-<ul>
-<li><strong>Positive covariance:</strong> larger <span class="math inline">X</span> values tend to occur with larger <span class="math inline">Y</span> values.</li>
-<li><strong>Negative covariance:</strong> larger <span class="math inline">X</span> values tend to occur with smaller <span class="math inline">Y</span> values.</li>
-</ul>
-<p>We expect area and price to have <strong>positive</strong> covariance.</p>
-</section>
-<section id="corr-source-page-008" class="slide level2">
-<h2>Calculate sample covariance in Excel</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=8">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 8</a></em></p>
-<p><span class="math display">s_{XY}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)(Y_i-\bar Y).</span></p>
-<p>In the <a href="../resources/ETF1100-S1-2026/Week 8/Week 8 Seminar Data.xlsx">source RealEstate workbook</a>, area is column K and price is column L. Excel <code>=COVARIANCE.S(K:K,L:L)</code> gives <strong>51,447.661</strong>. Covariance has mixed units, which makes its size hard to interpret.</p>
-</section>
-<section id="corr-source-page-009" class="slide level2">
-<h2>Standardise covariance: correlation</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=9">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 9</a></em></p>
-<p><span class="math display">r=\frac{s_{XY}}{s_Xs_Y},\qquad -1\le r\le 1.</span></p>
-<p>Dividing by the sample standard deviations makes correlation <strong>unit free</strong>. In Excel, <code>=CORREL(K:K,L:L)</code> gives <strong>0.566</strong> for area and price.</p>
 </section>
 <section id="corr-source-page-010" class="slide level2">
 <h2>Interpret the sign and size of correlation</h2>
@@ -1274,6 +1230,17 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <li>The <strong>magnitude</strong> gives linear strength: values near <span class="math inline">-1</span> or <span class="math inline">+1</span> are stronger; values near <span class="math inline">0</span> are weaker.</li>
 <li>For area and price, <span class="math inline">r=0.566</span> suggests a <strong>moderate positive</strong> linear relationship.</li>
 </ul>
+</section>
+<section id="what-does-a-relationship-look-like" class="slide level2">
+<h2>What does a relationship look like?</h2>
+<p><strong>Is delivery time related to customer satisfaction scores?</strong> ⭐️</p>
+<ul>
+<li>Scatterplot - Watch me</li>
+<li>Simulate data for e commerce</li>
+<li>Show me your scatterplot 💡</li>
+<li>What kind of relationship is it? 💡</li>
+</ul>
+<p><strong>How can we model relationships and make predictions?</strong> 🤔</p>
 </section>
 <section id="corr-source-page-011-linear" class="slide level2">
 <h2>Correlation misses curved patterns</h2>
@@ -1286,31 +1253,16 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=11">ETF1100 Week 8 seminar, page 11</a></em></p>
 <p>Two series can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a <strong>spurious correlation</strong> in the source.</p>
 
-<img data-src="figures/correlation-source/spurious-correlation.png" style="width:35.0%" class="r-stretch quarto-figure-center"><p class="caption">Spurious correlation.</p></section>
-<section id="reg-source-page-005" class="slide level2">
-<h2>Regression: purpose and variables</h2>
-<p>Regression analysis uses sample data to model relationships and predict a <strong>numerical dependent variable</strong> (response, <span class="math inline">Y</span>) from one or more <strong>independent variables</strong> (predictors, <span class="math inline">X</span>).</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=5">Workshop6_Regression_Analysis_and_Correlation.pdf, page 5</a></em></p>
+<img data-src="figures/correlation-source/spurious-correlation.png" style="width:35.0%" class="r-stretch quarto-figure-center"><p class="caption">Spurious correlation.</p><h4 id="simple-linear-regression">Simple linear regression</h4>
+<ul>
+<li>Regression analysis uses sample data to model relationships and predict a <strong>numerical dependent variable</strong> (response, <span class="math inline">Y</span>) from one or more <strong>independent variables</strong> (predictors, <span class="math inline">X</span>).</li>
+<li><strong>Simple linear regression:</strong> one numerical response and one predictor.</li>
+</ul>
 </section>
 <section id="reg-source-page-006" class="slide level2">
 <h2>Identify the variables</h2>
 <p>A professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?</p>
 <p><strong>Answer:</strong> exam score is <span class="math inline">Y</span>; hours studied is <span class="math inline">X</span>.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=6">Workshop6_Regression_Analysis_and_Correlation.pdf, page 6</a></em></p>
-</section>
-<section id="reg-source-page-007" class="slide level2">
-<h2>Simple and multiple regression</h2>
-<ul>
-<li><strong>Simple linear regression:</strong> one numerical response and one predictor.</li>
-<li><strong>Multiple linear regression:</strong> one numerical response and several predictors.</li>
-</ul>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=7">Workshop6_Regression_Analysis_and_Correlation.pdf, page 7</a></em></p>
-</section>
-<section id="reg-source-page-008" class="slide level2">
-<h2>Choose the model</h2>
-<p>Predict exam score from hours studied. Is this simple or multiple regression?</p>
-<p><strong>Answer:</strong> simple linear regression, because there is one predictor.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=8">Workshop6_Regression_Analysis_and_Correlation.pdf, page 8</a></em></p>
 </section>
 <section id="reg-source-page-009" class="slide level2">
 <h2>Focus for this section</h2>
