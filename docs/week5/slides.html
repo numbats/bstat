@@ -472,9 +472,9 @@ H_1: \mu \neq 12
 <h2>How are business variables related?</h2>
 <ul>
 <li>Does free shipping encourage customers to buy? 📦</li>
-<li>Do more followers translate into more sales? 🤑</li>
+<li>Is delivery time related to customer satisfaction scores? ⭐️</li>
 <li>Does spending more on advertising generate more revenue? 📩</li>
-<li>Can we predict future business outcomes using another variable?</li>
+<li>Can Uber predict trip fares based on distance travelled? 🤑</li>
 </ul>
 <table class="caption-top">
 <colgroup>
@@ -1120,7 +1120,7 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <div class="cell-output-display">
 <div>
 <figure>
-<p><img data-src="slides_files/figure-revealjs/device-chi-square-p-value-1.png" style="width:100.0%" alt="Chi-square density with two degrees of freedom. The dashed red critical-value line at 5.99 is labelled chi-square crit. The solid blue line at 43.67 is labelled chi-square obs. The inset magnifies the p-value tail shaded blue."></p>
+<p><img data-src="slides_files/figure-revealjs/device-chi-square-p-value-1.png" style="width:100.0%" alt="Chi-square density with two degrees of freedom. The dashed red line marks the 5% critical value at 5.99. The solid blue line marks the observed statistic 43.67. The inset magnifies the p-value tail shaded blue."></p>
 </figure>
 </div>
 </div>
@@ -1146,6 +1146,12 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </div>
 </div></div>
 </div>
+</section>
+<section id="own-time" class="slide level2">
+<h2>Own time ⌚️</h2>
+</section>
+<section id="own-time-1" class="slide level2">
+<h2>Own time ⌚️</h2>
 </section></section>
 <section id="break" class="title-slide slide level1 section-slide center">
 <h1>Break</h1>
@@ -1154,17 +1160,17 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </section>
 
 <section>
-<section id="relationship-between-continuous-variables" class="title-slide slide level1 section-slide center">
-<h1>Relationship between continuous variables</h1>
+<section id="relationship-between-numerical-variables" class="title-slide slide level1 section-slide center">
+<h1>Relationship between numerical variables</h1>
 
 </section>
 <section id="how-are-business-variables-related-1" class="slide level2 smaller">
 <h2>How are business variables related?</h2>
 <ul>
-<li>~Does free shipping encourage customers to buy?~ 📦</li>
-<li>Do more followers translate into more sales? 🤑</li>
+<li><del>Does free shipping encourage customers to buy? 📦</del></li>
+<li>Is delivery time related to customer satisfaction scores? ⭐️</li>
 <li>Does spending more on advertising generate more revenue? 📩</li>
-<li>Can we predict future business outcomes using another variable?</li>
+<li>Can Uber predict trip fares based on distance travelled? 🤑</li>
 </ul>
 <table class="caption-top">
 <colgroup>
@@ -1202,215 +1208,9 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </tr>
 </tbody>
 </table>
-<h3 id="simple-regression-and-correlation">Simple regression and correlation</h3>
-<table class="caption-top">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Business question</th>
-<th>Variable 1</th>
-<th>Variable 2</th>
-<th>Variable type</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Do influencers with more followers receive more likes?</td>
-<td>Number of followers</td>
-<td>Number of likes</td>
-<td>Numerical</td>
-</tr>
-<tr class="even">
-<td>Are longer delivery times associated with lower customer satisfaction scores?</td>
-<td>Delivery time</td>
-<td>Satisfaction score</td>
-<td>Numerical</td>
-</tr>
-<tr class="odd">
-<td>How much additional revenue can we expect from increasing advertising expenditure?</td>
-<td>Advertising expenditure</td>
-<td>Revenue</td>
-<td>Numerical</td>
-</tr>
-<tr class="even">
-<td>Can Uber predict trip fares based on distance travelled?</td>
-<td>Distance</td>
-<td>Fare</td>
-<td>Numerical</td>
-</tr>
-</tbody>
-</table>
 </section>
-<section id="chi-source-page-008" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=8">Workshop_slides_Week_4_with_solutions.pdf, page 8</a></em></p>
-<h3 id="we-conduct-a-hypothesis-test-when-we-consider-relationships-between-categorical-variables---chi-square-test-for-independence">We conduct a hypothesis test when we consider relationships between categorical variables - Chi Square Test For Independence</h3>
-<p>For a contingency table with <span class="math inline">r</span> rows and <span class="math inline">c</span> columns, use the <span class="math inline">\chi^2</span> test of independence for two categorical variables.</p>
-
-<img data-src="figures/chi-source/image6.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 8.</p></section>
-<section id="chi-source-page-009" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=9">Workshop_slides_Week_4_with_solutions.pdf, page 9</a></em></p>
-<h3 id="step-1">Step 1:</h3>
-<p>H0: The two categorical variables are independent (No relationship between variables) H1: The two categorical variables are dependent (i.e.&nbsp;there is a relationship). Note: We test on the assumption that the Null hypothesis (H0) is true i.e.&nbsp;that the attributes are independent. What we actually observe in the datavs What we would expect to see if the two variables were independent If the observed counts are very different from the expected counts, that’s evidence that the variables are related. 5 Steps</p>
-</section>
-<section id="chi-source-page-010" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=10">Workshop_slides_Week_4_with_solutions.pdf, page 10</a></em></p>
-<h3 id="step-2-test-statistic">Step 2: Test Statistic</h3>
-<p>The test statistic is <span class="math display">\chi^2=\sum\frac{(f_o-f_e)^2}{f_e},\qquad f_e=\frac{(\text{row total})(\text{column total})}{\text{overall total}}.</span> Here <span class="math inline">f_o</span> is an observed count and <span class="math inline">f_e</span> is its expected count if <span class="math inline">H_0</span> is true. Degrees of freedom are <span class="math inline">(r-1)(c-1)</span>. Expected counts below 5 make this approximation unreliable.</p>
-
-<img data-src="figures/chi-source/image14.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 10.</p></section>
-<section id="chi-source-page-011" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=11">Workshop_slides_Week_4_with_solutions.pdf, page 11</a></em></p>
-<h3 id="step-3-critical-value-or-p-value">Step 3: Critical Value or P-value</h3>
-<p>Critical value approach/ p-value approach Critical value approach: <span class="math display">
-Look up \chi{}2 table
-</span> OR P-value: Use Excel =chisq.test(actual range,expected range) 5 Steps</p>
-
-<img data-src="figures/chi-source/image15.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 11.</p></section>
-<section id="chi-source-page-012" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=12">Workshop_slides_Week_4_with_solutions.pdf, page 12</a></em></p>
-<h3 id="step-4-decision">Step 4: Decision</h3>
-<p>Reject <span class="math inline">H_0</span> when <span class="math inline">\chi^2_{\text{calc}}&gt;\chi^2_{\text{crit}}</span>, or when the <span class="math inline">p</span> value is below <span class="math inline">\alpha</span>. <span class="math display">
-Reject Ho when p-value &lt; \alpha{}
-</span> Step 5: Conclusion State the conclusion within the context of the problem. Always refer to H1 Eg: The sample provides sufficient evidence at the 5% level of significance that the variables xxx and xxx are dependent. Steps 4 and 5: Decision and Conclusion 0 alpha Reject H0 Do not Reject H0 chi-square critical value</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image16.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="figures/chi-source/image120.png" style="width:100.0%"></p>
-<figcaption>Visual from source page 12.</figcaption>
-</figure>
-</div>
-</div></div>
-</section>
-<section id="chi-source-page-013" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=13">Workshop_slides_Week_4_with_solutions.pdf, page 13</a></em></p>
-<h3 id="during-the-past-decade-many-smokers-have-attempted-to-quit.-unfortunately-nicotine-is-highly-addictive.-a-researcher-from-the-addiction-research-council-wanted-to-determine-why-some-people-quit-for-good-while-others-relapse.-he-surveyed-115-people-who-planned-to-quit-smoking-and-among-other-things-recorded-their-educational-level-and-whether-one-year-later-they-continued-to-smoke.-the-following-pivot-table-was-produced-which-shows-the-counts-for-the-various-combinations-of-categories">During the past decade many smokers have attempted to quit. Unfortunately, nicotine is highly addictive. A researcher from the Addiction Research Council wanted to determine why some people quit for good while others relapse. He surveyed 115 people who planned to quit smoking and, among other things, recorded their educational level and whether, one year later, they continued to smoke. The following pivot table was produced, which shows the counts for the various combinations of categories:</h3>
-<p>Task 1: Education Level vs Smoking Status Education Level Smoking Status Did not quit Quit Did not finish high school 9 16 High school graduate 26 21 TAFE graduate 4 15 University bachelors or postgraduate degree 7 17</p>
-</section>
-<section id="chi-source-page-014" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=14">Workshop_slides_Week_4_with_solutions.pdf, page 14</a></em></p>
-<h3 id="what-is-the-proportion-of-tafe-graduates">What is the proportion of TAFE graduates?</h3>
-<ol start="2" type="a">
-<li>We wish to test the hypothesis that Education Level and Smoking Status are independent at a 5% level of significance. What type of test is appropriate? Explain. c) State the hypotheses for the test stated above. d) State the test statistic and the p-value. e) Interpret the results in the context of the question. Task 1: Education Level vs Smoking Status</li>
-</ol>
-</section>
-<section id="chi-source-page-015" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=15">Workshop_slides_Week_4_with_solutions.pdf, page 15</a></em></p>
-<h3 id="what-is-the-proportion-of-tafe-graduates-1">What is the proportion of TAFE graduates?</h3>
-<p><span class="math display">
-Proportion of TAFE Graduates = 19/115 = 0.1652 or 16.52%
-</span> b) We wish to test the hypothesis that Education Level and Smoking Status are independent at a 5% level of significance. What type of test is appropriate? Explain. The Chi-square test of independence is an appropriate test since the variables “Smoking status” and “Education Level” are both categorical variables. c) State the hypotheses for the test stated above. H0: The variables Smoking Status and Education Level are independent H1: The variables Smoking Status and Education Level are dependent Task 1: Education Level vs Smoking Status</p>
-</section>
-<section id="chi-source-page-016" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=16">Workshop_slides_Week_4_with_solutions.pdf, page 16</a></em></p>
-<h3 id="d-state-the-test-statistic-and-the-p-value">d) State the test statistic and the p-value</h3>
-<ol start="5" type="a">
-<li>Interpret the results in the context of the question. Task 1: Education Level vs Smoking Status</li>
-</ol>
-</section>
-<section id="chi-source-page-017" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=17">Workshop_slides_Week_4_with_solutions.pdf, page 17</a></em></p>
-<h3 id="d-state-the-test-statistic-and-the-p-value-1">d) State the test statistic and the p-value</h3>
-<p>Test statistic = 8.778 (refer to Excel sheet for working or next slide for screenshot) <span class="math display">
-P-value = 0.032391
-</span> Task 1: Education Level vs Smoking Status</p>
-
-<img data-src="figures/chi-source/image17.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 17.</p></section>
-<section id="chi-source-page-018" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=18">Workshop_slides_Week_4_with_solutions.pdf, page 18</a></em></p>
-<h3 id="task-1-excel-formulas">Task 1: Excel formulas</h3>
-
-<img data-src="figures/chi-source/image18.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 18.</p></section>
-<section id="chi-source-page-019" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=19">Workshop_slides_Week_4_with_solutions.pdf, page 19</a></em></p>
-<h3 id="task-1-education-level-vs-smoking-status">Task 1: Education Level vs Smoking Status</h3>
-<ol start="5" type="a">
-<li>Interpret the results in the context of the question. Since the p-value (0.0324) is smaller than alpha (0.05), we reject the null hypothesis. The sample provides sufficient evidence at the 5% level of significance that the variables Smoking Status and Education Level are dependent.</li>
-</ol>
-</section>
-<section id="chi-source-page-020" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=20">Workshop_slides_Week_4_with_solutions.pdf, page 20</a></em></p>
-<h3 id="it-is-generally-agreed-that-convertibles-offer-freedom-and-excitement.-they-create-a-sensation-of-being-a-part-of-your-surroundings-that-no-sunroof-can-offer.-on-the-other-hand-sedans-are-stylish-yet-practical-for-small-families.-the-back-doors-are-also-handy-for-rear-seat-access-and-the-boot-is-a-secure-way-to-store-luggage-or-cargo.">It is generally agreed that convertibles offer freedom and excitement. They create a sensation of being a part of your surroundings that no sunroof can offer. On the other hand, sedans are stylish yet practical for small families. The back doors are also handy for rear seat access, and the boot is a secure way to store luggage or cargo.</h3>
-<p>A car importer believes that there is a relationship between buyers’ gender and their preference of sedans or convertibles. The importer gathered some information on the preference of male and female buyers and this is shown in below. Task 2: Convertibles</p>
-</section>
-<section id="chi-source-page-021" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=21">Workshop_slides_Week_4_with_solutions.pdf, page 21</a></em></p>
-<h3 id="task-2-convertibles">Task 2: Convertibles</h3>
-<p>TABLE 1 Gender Male Female Total Preference Convertibles 30 8 38 Sedans 56 38 94 Total 86 46 132 Calculate the test statistics and p-values for Tables 1 and 2 above TABLE 2 Gender Male Female Total Preference Convertibles 15 4 19 Sedans 28 19 47 Total 43 23 66 We created another contingency table, halved all observed frequencies, and labeled it as Table 2.</p>
-</section>
-<section id="chi-source-page-022" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=22">Workshop_slides_Week_4_with_solutions.pdf, page 22</a></em></p>
-<h3 id="task-2-convertibles-1">Task 2: Convertibles</h3>
-<p>Solutions for part a: Test statistic for Table 1: 4.47 p-value for Table 1: 0.0345 Test Statistic for Table 2: 2.23 p-value for Table 2: 0.1354</p>
-</section>
-<section id="chi-source-page-023" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=23">Workshop_slides_Week_4_with_solutions.pdf, page 23</a></em></p>
-<h3 id="task-2-convertibles-2">Task 2: Convertibles</h3>
-<ol start="2" type="a">
-<li>Point out why the formula for the <span class="math inline">\chi^2</span> value allows the test statistic and p-value to be different in the two cases even though all the observed and expected frequencies are proportional. The formula for the test statistic <span class="math inline">\chi^2</span> has a square of frequencies in the numerator and just a frequency in the denominator. So, if you double all the frequencies, you will double <span class="math inline">\chi^2</span>. Building on this idea: Doubling all observed and expected frequencies results in the numerator increasing by a factor of four (because of the square) and the denominator increasing by a factor of two. As a result, the overall <span class="math inline">\chi^2</span> value doubles. This explains why the test statistic is different, even though the tables are proportional.</li>
-</ol>
-</section>
-<section id="chi-source-page-024" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=24">Workshop_slides_Week_4_with_solutions.pdf, page 24</a></em></p>
-<h3 id="task-2-convertibles-3">Task 2: Convertibles</h3>
-<ol start="2" type="a">
-<li>Point out why the formula for the <span class="math inline">\chi^2</span> value allows the test statistic and p-value to be different in the two cases even though all the observed and expected frequencies are proportional. The formula for the test statistic <span class="math inline">\chi^2</span> has a square of frequencies in the numerator and just a frequency in the denominator. So, if you double all the frequencies, you will double <span class="math inline">\chi^2</span>. Building on this idea: Doubling all observed and expected frequencies results in the numerator increasing by a factor of four (because of the square) and the denominator increasing by a factor of two. As a result, the overall <span class="math inline">\chi^2</span> value doubles. This explains why the test statistic is different, even though the tables are proportional.</li>
-</ol>
-</section>
-<section id="chi-source-page-025" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=25">Workshop_slides_Week_4_with_solutions.pdf, page 25</a></em></p>
-<h3 id="task-3-the-missing-data-mystery">Task 3: The Missing Data Mystery</h3>
-
-<img data-src="figures/chi-source/image19.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Visual from source page 25.</p></section>
-<section id="chi-source-page-026" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=26">Workshop_slides_Week_4_with_solutions.pdf, page 26</a></em></p>
-<h3 id="task-3-the-missing-data-mystery-1">Task 3: The Missing Data Mystery</h3>
-<p>There are 4 statistical puzzles! Work in your group to crack each statistical puzzle level by level. Solve the statistical tasks correctly to unlock the next stage. After each level, solve a short riddle to collect a keyword. There are also some emojis to help you answer the riddles. Once all levels are completed, combine the collected words into a final answer. Accuracy matters more than speed. Good luck, detectives!</p>
-</section>
-<section id="chi-source-page-027" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=27">Workshop_slides_Week_4_with_solutions.pdf, page 27</a></em></p>
-<h3 id="task-3-the-missing-data-mystery-2">Task 3: The Missing Data Mystery</h3>
-<p><span class="math display">
-P(UsedCoupon = Yes) =
-</span> P(UsedCoupon = Yes | AgeGroup = Young) Using these probabilities, determine whether the two categories (UsedCoupon and AgeGroup) are dependent or not. Select the correct answer.</p>
-</section>
-<section id="chi-source-page-028" class="slide level2">
-<h2></h2>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop_slides_Week_4_with_solutions.pdf#page=28">Workshop_slides_Week_4_with_solutions.pdf, page 28</a></em></p>
-<h3 id="task-3-the-missing-data-mystery-3">Task 3: The Missing Data Mystery</h3>
-<p>Find the p-value The evidence has been laid out, and it’s time to make a decision. Is there enough evidence to send the Disruptor to jail? We reject the null at the 5% level of significance. The categories are dependent. We can send the Distorter to jail. We do not reject the null at the 5% level of significance. The categories are not dependent. The Distorter goes free.</p>
+<section id="simple-linear-regression" class="slide level2">
+<h2>Simple linear regression</h2>
 </section>
 <section id="week5-intro" class="slide level2">
 <h2>Week 5: relationships in business data</h2>
@@ -1436,7 +1236,6 @@ P(UsedCoupon = Yes) =
 <p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=5">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 5</a></em></p>
 <ul>
 <li><strong>Scatterplot:</strong> visualise the relationship between two numerical variables.</li>
-<li><strong>Covariance:</strong> measure whether the variables tend to move together or in opposite directions.</li>
 <li><strong>Correlation:</strong> measure the direction and strength of their <em>linear</em> relationship on a common scale.</li>
 </ul>
 </section>
