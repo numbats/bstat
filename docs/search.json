@@ -2811,21 +2811,21 @@
     "href": "week5/slides.html#can-we-see-a-relationship",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Can we see a relationship?",
-    "text": "Can we see a relationship?\n\nScatterplot visualises the relationship"
+    "text": "Can we see a relationship?\n\nScatterplot visualises the relationship between two numerical variables"
   },
   {
     "objectID": "week5/slides.html#describing-the-relationship",
     "href": "week5/slides.html#describing-the-relationship",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Describing the relationship",
-    "text": "Describing the relationship\n\nr = strength of relationship\n-1 to + 1\n\n\nCorrelation measures the direction and strength of a linear relationship between two numerical variables\n\n\nFootnote, guess the correlation"
+    "text": "Describing the relationship\n\nCorrelation r measures the direction and strength of a linear relationship between two numerical variables\n\n\nRepresented by r\nRanges from -1 to + 11\nTop row Repeat the scatterplots from slide 34, this time with r labeled next to the text description\nBottow row, three more simulated scatterplots, all positive but decreasing amount of noise and scatter, label r and it should increase\n\nGuess the Correlation game"
   },
   {
     "objectID": "week5/slides.html#corr-source-page-010",
     "href": "week5/slides.html#corr-source-page-010",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Interpret the sign and size of correlation",
-    "text": "Interpret the sign and size of correlation\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 10\n\nThe sign gives direction: positive or negative.\nThe magnitude gives linear strength: values near -1 or +1 are stronger; values near 0 are weaker.\nFor area and price, r=0.566 suggests a moderate positive linear relationship."
+    "section": "Interpret the sign and size $$of correlation",
+    "text": "Interpret the sign and size $$of correlation\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 10\n\nThe sign gives direction: positive or negative.\nThe magnitude gives linear strength: values near -1 or +1 are stronger; values near 0 are weaker.\nFor area and price, r=0.566 suggests a moderate positive linear relationship."
   },
   {
     "objectID": "week5/slides.html#what-does-a-relationship-look-like",
