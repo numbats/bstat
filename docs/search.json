@@ -2807,11 +2807,18 @@
     "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nIs delivery time related to customer satisfaction scores? ⭐️\nDoes spending more on advertising generate more revenue? 📩\nCan Uber predict trip fares based on distance travelled? 🤑\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence ✅\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
-    "objectID": "week5/slides.html#what-could-relationships-like",
-    "href": "week5/slides.html#what-could-relationships-like",
+    "objectID": "week5/slides.html#can-we-see-a-relationship",
+    "href": "week5/slides.html#can-we-see-a-relationship",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "What could relationships like?",
-    "text": "What could relationships like?\n\nr = strength of relationship\n-1 to + 1\nScatterplot: visualise the relationship between two numerical variables.\nCorrelation: measure the direction and strength of their linear relationship on a common scale.\nThree columns\nSimulated data\nnegative, no relationship, Positive,\nFootnote, guess the correlation"
+    "section": "Can we see a relationship?",
+    "text": "Can we see a relationship?\n\nScatterplot visualises the relationship"
+  },
+  {
+    "objectID": "week5/slides.html#describing-the-relationship",
+    "href": "week5/slides.html#describing-the-relationship",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Describing the relationship",
+    "text": "Describing the relationship\n\nr = strength of relationship\n-1 to + 1\n\n\nCorrelation measures the direction and strength of a linear relationship between two numerical variables\n\n\nFootnote, guess the correlation"
   },
   {
     "objectID": "week5/slides.html#corr-source-page-010",
@@ -2842,67 +2849,67 @@
     "text": "Correlation does not imply causation\nSource: ETF1100 Week 8 seminar, page 11\nTwo series can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a spurious correlation in the source.\n\nSpurious correlation.Simple linear regression\n\nRegression analysis uses sample data to model relationships and predict a numerical dependent variable (response, Y) from one or more independent variables (predictors, X).\nSimple linear regression: one numerical response and one predictor."
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-006",
-    "href": "week5/slides.html#reg-source-page-006",
+    "objectID": "week5/slides.html#identify-the-variables",
+    "href": "week5/slides.html#identify-the-variables",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Identify the variables",
-    "text": "Identify the variables\nA professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?\nAnswer: exam score is Y; hours studied is X."
+    "text": "Identify the variables\nIs delivery time related to customer satisfaction scores? ⭐️\n\nExplanatory variable y\nDependent variable x\n\nEd-ie 💡\nA professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?\nAnswer: exam score is Y; hours studied is X."
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-009",
-    "href": "week5/slides.html#reg-source-page-009",
+    "objectID": "week5/slides.html#represent-the-relationship-with-s-straight",
+    "href": "week5/slides.html#represent-the-relationship-with-s-straight",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Focus for this section",
-    "text": "Focus for this section\nWe focus on simple linear regression: the relationship between one numerical predictor and one numerical response. Multiple regression follows in Week 6.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 9"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-010",
-    "href": "week5/slides.html#reg-source-page-010",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Inspect the scatterplot first",
-    "text": "Inspect the scatterplot first\nPlot Y against X before fitting a line. A roughly linear pattern supports regression; curvature suggests another model. Compare plots A and B.\n \nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 10"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-011",
-    "href": "week5/slides.html#reg-source-page-011",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Scatterplot check",
-    "text": "Scatterplot check\nWhich source plot is more suitable for a straight-line model? Look for an approximately linear cloud rather than curvature. Return to the two plots before deciding.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 11"
+    "section": "Represent the relationship with s straight",
+    "text": "Represent the relationship with s straight\n\nIntercept\nSlope\nConstant\nShow on a scatterplot"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-012",
     "href": "week5/slides.html#reg-source-page-012",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "The population model",
-    "text": "The population model\nFor observation i, the population model is Y_i=\\beta_0+\\beta_1X_i+\\varepsilon_i. Here \\beta_0 is the population intercept, \\beta_1 is the population slope, and \\varepsilon_i is the random error.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 12"
+    "text": "The population model\nFor observation i, the population model is Y_i=\\beta_0+\\beta_1X_i+\\varepsilon_i. Here \\beta_0 is the population intercept, \\beta_1 is the population slope, and \\varepsilon_i is the random error."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-013",
     "href": "week5/slides.html#reg-source-page-013",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "The fitted sample line",
-    "text": "The fitted sample line\nWe estimate the unknown population coefficients from a sample: \\widehat{Y}_i=b_0+b_1X_i. The slope b_1 is the average change in predicted Y for a one-unit increase in X. Its sign gives the direction of the fitted relationship.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 13"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-014",
-    "href": "week5/slides.html#reg-source-page-014",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Least squares",
-    "text": "Least squares\nExcel estimates b_0 and b_1 using least squares. Choose the line that minimises the sum of squared residuals: SSE=\\sum_{i=1}^{n}(Y_i-\\widehat{Y}_i)^2. A residual is the observed value minus its fitted value.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 14"
+    "text": "The fitted sample line\nWe estimate the unknown population coefficients from a sample: \\widehat{Y}_i=b_0+b_1X_i. The slope b_1 is the average change in predicted Y for a one-unit increase in X. Its sign gives the direction of the fitted relationship."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-015",
     "href": "week5/slides.html#reg-source-page-015",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Residuals on a plot",
-    "text": "Residuals on a plot\nEach vertical distance from an observation (X_i,Y_i) to the fitted line is a residual e_i=Y_i-\\widehat{Y}_i. Least squares minimises \\sum e_i^2. See the source plot for the illustrated observations.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 15"
+    "text": "Residuals on a plot\nEach vertical distance from an observation (X_i,Y_i) to the fitted line is a residual e_i=Y_i-\\widehat{Y}_i. Least squares minimises \\sum e_i^2. See the source plot for the illustrated observations."
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-016",
-    "href": "week5/slides.html#reg-source-page-016",
+    "objectID": "week5/slides.html#explained-and-unexplained-variation",
+    "href": "week5/slides.html#explained-and-unexplained-variation",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Explained and unexplained variation",
+    "text": "Explained and unexplained variation"
+  },
+  {
+    "objectID": "week5/slides.html#reg-source-page-014",
+    "href": "week5/slides.html#reg-source-page-014",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Least squares",
+    "text": "Least squares\nExcel estimates b_0 and b_1 using least squares. Choose the line that minimises the sum of squared residuals: SSE=\\sum_{i=1}^{n}(Y_i-\\widehat{Y}_i)^2. A residual is the observed value minus its fitted value."
+  },
+  {
+    "objectID": "week5/slides.html#simple-regression-workflow",
+    "href": "week5/slides.html#simple-regression-workflow",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Simple regression workflow",
-    "text": "Simple regression workflow\n\nDraw a scatterplot and assess whether a line is reasonable.\nFit the line in Excel and interpret intercept and slope.\nDescribe correlation and make predictions.\nEvaluate R^2 and test the slope.\n\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 16"
+    "text": "Simple regression workflow\n\nDraw a scatterplot and assess whether a line is reasonable.\nFit the line in Excel and interpret intercept and slope.\nDescribe correlation and make predictions.\nEvaluate R^2 and test the slope."
+  },
+  {
+    "objectID": "week5/slides.html#watch-me",
+    "href": "week5/slides.html#watch-me",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Watch me",
+    "text": "Watch me"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-017",

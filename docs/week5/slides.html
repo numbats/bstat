@@ -1209,16 +1209,29 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </tbody>
 </table>
 </section>
-<section id="what-could-relationships-like" class="slide level2">
-<h2>What could relationships like?</h2>
+<section id="can-we-see-a-relationship" class="slide level2">
+<h2>Can we see a relationship?</h2>
+<blockquote>
+<p><strong>Scatterplot</strong> visualises the relationship</p>
+</blockquote>
+<!--
+- Three column>
+- Simulated data
+- negative, no relationship, Positive, 
+- Don't label with r yet, use theme minimal, no axis title or text
+-->
+
+<img data-src="slides_files/figure-revealjs/correlation-patterns-1.png" style="width:100.0%" alt="Three scatterplots show a downward trend, a cloud with no clear trend, and an upward trend." class="r-stretch"></section>
+<section id="describing-the-relationship" class="slide level2">
+<h2>Describing the relationship</h2>
 <ul>
 <li>r = strength of relationship</li>
 <li>-1 to + 1</li>
-<li><strong>Scatterplot:</strong> visualise the relationship between two numerical variables.</li>
-<li><strong>Correlation:</strong> measure the direction and strength of their <em>linear</em> relationship on a common scale.</li>
-<li>Three columns</li>
-<li>Simulated data</li>
-<li>negative, no relationship, Positive,</li>
+</ul>
+<blockquote>
+<p><strong>Correlation</strong> measures the direction and strength of a <em>linear</em> relationship between two numerical variables</p>
+</blockquote>
+<ul>
 <li>Footnote, guess the correlation</li>
 </ul>
 </section>
@@ -1259,48 +1272,46 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <li><strong>Simple linear regression:</strong> one numerical response and one predictor.</li>
 </ul>
 </section>
-<section id="reg-source-page-006" class="slide level2">
+<section id="identify-the-variables" class="slide level2">
 <h2>Identify the variables</h2>
+<p><strong>Is delivery time related to customer satisfaction scores?</strong> ⭐️</p>
+<ul>
+<li>Explanatory variable y</li>
+<li>Dependent variable x</li>
+</ul>
+<p>Ed-ie 💡</p>
 <p>A professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?</p>
 <p><strong>Answer:</strong> exam score is <span class="math inline">Y</span>; hours studied is <span class="math inline">X</span>.</p>
 </section>
-<section id="reg-source-page-009" class="slide level2">
-<h2>Focus for this section</h2>
-<p>We focus on <strong>simple linear regression</strong>: the relationship between one numerical predictor and one numerical response. Multiple regression follows in Week 6.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=9">Workshop6_Regression_Analysis_and_Correlation.pdf, page 9</a></em></p>
-</section>
-<section id="reg-source-page-010" class="slide level2">
-<h2>Inspect the scatterplot first</h2>
-<p>Plot <span class="math inline">Y</span> against <span class="math inline">X</span> before fitting a line. A roughly linear pattern supports regression; curvature suggests another model. Compare plots A and B.</p>
-<p><img data-src="figures/regression-source/image11.png" style="width:32.0%" alt="Source plot A."> <img data-src="figures/regression-source/image12.png" style="width:32.0%" alt="Source plot B."></p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=10">Workshop6_Regression_Analysis_and_Correlation.pdf, page 10</a></em></p>
-</section>
-<section id="reg-source-page-011" class="slide level2">
-<h2>Scatterplot check</h2>
-<p>Which source plot is more suitable for a straight-line model? Look for an approximately linear cloud rather than curvature. Return to the <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=10">two plots</a> before deciding.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=11">Workshop6_Regression_Analysis_and_Correlation.pdf, page 11</a></em></p>
+<section id="represent-the-relationship-with-s-straight" class="slide level2">
+<h2>Represent the relationship with s straight</h2>
+<ul>
+<li>Intercept</li>
+<li>Slope</li>
+<li>Constant</li>
+<li>Show on a scatterplot</li>
+</ul>
 </section>
 <section id="reg-source-page-012" class="slide level2">
 <h2>The population model</h2>
 <p>For observation <span class="math inline">i</span>, the population model is <span class="math display">Y_i=\beta_0+\beta_1X_i+\varepsilon_i.</span> Here <span class="math inline">\beta_0</span> is the population intercept, <span class="math inline">\beta_1</span> is the population slope, and <span class="math inline">\varepsilon_i</span> is the random error.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=12">Workshop6_Regression_Analysis_and_Correlation.pdf, page 12</a></em></p>
 </section>
 <section id="reg-source-page-013" class="slide level2">
 <h2>The fitted sample line</h2>
 <p>We estimate the unknown population coefficients from a sample: <span class="math display">\widehat{Y}_i=b_0+b_1X_i.</span> The slope <span class="math inline">b_1</span> is the average change in predicted <span class="math inline">Y</span> for a one-unit increase in <span class="math inline">X</span>. Its sign gives the direction of the fitted relationship.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=13">Workshop6_Regression_Analysis_and_Correlation.pdf, page 13</a></em></p>
-</section>
-<section id="reg-source-page-014" class="slide level2">
-<h2>Least squares</h2>
-<p>Excel estimates <span class="math inline">b_0</span> and <span class="math inline">b_1</span> using <strong>least squares</strong>. Choose the line that minimises the sum of squared residuals: <span class="math display">SSE=\sum_{i=1}^{n}(Y_i-\widehat{Y}_i)^2.</span> A residual is the observed value minus its fitted value.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=14">Workshop6_Regression_Analysis_and_Correlation.pdf, page 14</a></em></p>
 </section>
 <section id="reg-source-page-015" class="slide level2">
 <h2>Residuals on a plot</h2>
 <p>Each vertical distance from an observation <span class="math inline">(X_i,Y_i)</span> to the fitted line is a residual <span class="math inline">e_i=Y_i-\widehat{Y}_i</span>. Least squares minimises <span class="math inline">\sum e_i^2</span>. See the source plot for the illustrated observations.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=15">Workshop6_Regression_Analysis_and_Correlation.pdf, page 15</a></em></p>
 </section>
-<section id="reg-source-page-016" class="slide level2">
+<section id="explained-and-unexplained-variation" class="slide level2">
+<h2>Explained and unexplained variation</h2>
+</section>
+<section id="reg-source-page-014" class="slide level2">
+<h2>Least squares</h2>
+<p>Excel estimates <span class="math inline">b_0</span> and <span class="math inline">b_1</span> using <strong>least squares</strong>. Choose the line that minimises the sum of squared residuals: <span class="math display">SSE=\sum_{i=1}^{n}(Y_i-\widehat{Y}_i)^2.</span> A residual is the observed value minus its fitted value.</p>
+</section>
+<section id="simple-regression-workflow" class="slide level2">
 <h2>Simple regression workflow</h2>
 <ol type="1">
 <li>Draw a scatterplot and assess whether a line is reasonable.</li>
@@ -1308,7 +1319,9 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <li>Describe correlation and make predictions.</li>
 <li>Evaluate <span class="math inline">R^2</span> and test the slope.</li>
 </ol>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=16">Workshop6_Regression_Analysis_and_Correlation.pdf, page 16</a></em></p>
+</section>
+<section id="watch-me" class="slide level2">
+<h2>Watch me</h2>
 </section>
 <section id="reg-source-page-017" class="slide level2">
 <h2>Real estate: guided task</h2>
