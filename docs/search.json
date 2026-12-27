@@ -2814,11 +2814,11 @@
     "text": "Can we see a relationship?\n\nScatterplot visualises the relationship between two numerical variables"
   },
   {
-    "objectID": "week5/slides.html#describing-the-relationship",
-    "href": "week5/slides.html#describing-the-relationship",
+    "objectID": "week5/slides.html#describing-the-relationship1",
+    "href": "week5/slides.html#describing-the-relationship1",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Describing the relationship",
-    "text": "Describing the relationship\n\nCorrelation r measures the direction and strength of a linear relationship between two numerical variables\n\n\nRepresented by r\nRanges from -1 to + 11\nTop row Repeat the scatterplots from slide 34, this time with r labeled next to the text description\nBottow row, three more simulated scatterplots, all positive but decreasing amount of noise and scatter, label r and it should increase\n\nGuess the Correlation game"
+    "section": "Describing the relationship1",
+    "text": "Describing the relationship1\n\nCorrelation (r) measures the direction and strength of a linear relationship between two numerical variables. Ranges from -1 to + 1\n\n\n\n\n\n\n\n\n\n\n\nGuess the Correlation game"
   },
   {
     "objectID": "week5/slides.html#corr-source-page-010",
