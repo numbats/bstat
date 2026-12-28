@@ -2839,14 +2839,14 @@
     "href": "week5/slides.html#representing-linear-relationships",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Representing linear relationships",
-    "text": "Representing linear relationships\nIs delivery time related to customer satisfaction scores? ⭐️"
+    "text": "Representing linear relationships"
   },
   {
     "objectID": "week5/slides.html#identify-the-variables",
     "href": "week5/slides.html#identify-the-variables",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Identify the variables 💡",
-    "text": "Identify the variables 💡\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 55, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory and response variables\n  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.\n  X[\"Explanatory variable (X)&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"Response variable (Y)&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n\n\n\n\n\n\nResponse variable Y Explanatory variable X\n\nTabulate the following text but first column is Response variable\n\nExplanatory variable ((X)) Response variable ((Y)) Independent variable Dependent variable Predictor Outcome Used to explain or predict Variable being explained or predicted Horizontal axis Vertical axis"
+    "text": "Identify the variables 💡\nIs delivery time related to customer satisfaction scores? ⭐️\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 55, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory and response variables\n  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.\n  X[\"Explanatory variable (X)&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"Response variable (Y)&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n\n\n\n\n\n\n\n\n\n\n\nResponse variable (Y)\nExplanatory variable (X)\n\n\n\n\nDependent variable\nIndependent variable\n\n\nOutcome\nPredictor\n\n\nVariable being explained or predicted\nUsed to explain or predict\n\n\nVertical axis\nHorizontal axis"
   },
   {
     "objectID": "week5/slides.html#simple-linear-regression",
