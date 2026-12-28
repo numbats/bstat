@@ -2825,21 +2825,28 @@
     "href": "week5/slides.html#what-does-a-relationship-look-like---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "What does a relationship look like? - Watch me 👀",
-    "text": "What does a relationship look like? - Watch me 👀\nIs delivery time related to customer satisfaction scores? ⭐️\n\n\nOpen Week 5 data. On the E-commerce Carts worksheet, use Delivery Time (days) and Customer Satisfaction Score (out of 100). These cells are blank for carts without a completed purchase.\nScatterplot - Watch me\nCorrelation - Watch me\nShow me your scatterplot 💡\nWhat kind of relationship is it? 💡\n\nHow can we model relationships and make predictions? 🤔"
+    "text": "What does a relationship look like? - Watch me 👀\nIs delivery time related to customer satisfaction scores? ⭐️\nScatterplot\n\n1. Select the variables of interest 2. Insert &gt; Chart &gt; X Y (Scatter)\nCorrelation\n\n=CORREL(array1,array2)"
   },
   {
-    "objectID": "week5/slides.html#corr-source-page-011-linear",
-    "href": "week5/slides.html#corr-source-page-011-linear",
+    "objectID": "week5/slides.html#what-does-a-relationship-look-like---show-me",
+    "href": "week5/slides.html#what-does-a-relationship-look-like---show-me",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Correlation misses curved patterns",
-    "text": "Correlation misses curved patterns\nSource: ETF1100 Week 8 seminar, page 11\nCorrelation measures linear relationships. A strong curved pattern can have correlation near zero.\n\nCurved relationship."
+    "section": "What does a relationship look like? - Show me 👀",
+    "text": "What does a relationship look like? - Show me 👀\n\nShow me your scatterplot 💡\nWhat kind of relationship is it? 💡"
   },
   {
-    "objectID": "week5/slides.html#corr-source-page-011-causation",
-    "href": "week5/slides.html#corr-source-page-011-causation",
+    "objectID": "week5/slides.html#correlation-does-not-imply-causation",
+    "href": "week5/slides.html#correlation-does-not-imply-causation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Correlation does not imply causation",
-    "text": "Correlation does not imply causation\nSource: ETF1100 Week 8 seminar, page 11\nTwo series can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a spurious correlation in the source.\n\nSpurious correlation.Simple linear regression\n\nRegression analysis uses sample data to model relationships and predict a numerical dependent variable (response, Y) from one or more independent variables (predictors, X).\nSimple linear regression: one numerical response and one predictor."
+    "text": "Correlation does not imply causation\nTwo variables can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a spurious correlation in the source.\n\nHow can we model relationships and make predictions? 🤔"
+  },
+  {
+    "objectID": "week5/slides.html#representing-linear-relationships",
+    "href": "week5/slides.html#representing-linear-relationships",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Representing linear relationships",
+    "text": "Representing linear relationships\nSimple linear regression\n\nRegression analysis uses sample data to model relationships and predict a numerical dependent variable (response, Y) from one or more independent variables (predictors, X).\nSimple linear regression: one numerical response and one predictor."
   },
   {
     "objectID": "week5/slides.html#identify-the-variables",

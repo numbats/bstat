@@ -1254,30 +1254,29 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <section id="what-does-a-relationship-look-like---watch-me" class="slide level2">
 <h2>What does a relationship look like? - Watch me 👀</h2>
 <p><strong>Is delivery time related to customer satisfaction scores?</strong> ⭐️</p>
-<!--
-- Simulate delivery time and  to customer satisfaction data for e commerce company in week5/week5-data.xlsx in a new worksheet after the first one
--->
+<p><strong>Scatterplot</strong><br>
+<br>
+1. Select the variables of interest 2. Insert &gt; Chart &gt; X Y (Scatter)</p>
+<p><strong>Correlation</strong><br>
+<br>
+<code>=CORREL(array1,array2)</code></p>
+</section>
+<section id="what-does-a-relationship-look-like---show-me" class="slide level2">
+<h2>What does a relationship look like? - Show me 👀</h2>
 <ul>
-<li>Open <a href="week5-data.xlsx">Week 5 data</a>. On the <code>E-commerce Carts</code> worksheet, use <code>Delivery Time (days)</code> and <code>Customer Satisfaction Score (out of 100)</code>. These cells are blank for carts without a completed purchase.</li>
-<li>Scatterplot - Watch me</li>
-<li>Correlation - Watch me</li>
 <li>Show me your scatterplot 💡</li>
 <li>What kind of relationship is it? 💡</li>
 </ul>
+</section>
+<section id="correlation-does-not-imply-causation" class="slide level2">
+<h2>Correlation does not imply causation</h2>
+<p>Two variables can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a <strong>spurious correlation</strong> in the source.</p>
+<p><a href="https://preview.redd.it/correlation-does-not-mean-causation-v0-ct2cfgt8knta1.jpg?width=1080&amp;crop=smart&amp;auto=webp&amp;s=4990e3e94ced254fa151f4e8864d49a12c32be70"></a></p>
 <p><strong>How can we model relationships and make predictions?</strong> 🤔</p>
 </section>
-<section id="corr-source-page-011-linear" class="slide level2">
-<h2>Correlation misses curved patterns</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=11">ETF1100 Week 8 seminar, page 11</a></em></p>
-<p>Correlation measures <strong>linear</strong> relationships. A strong curved pattern can have correlation near zero.</p>
-
-<img data-src="figures/correlation-source/nonlinear-scatter.png" style="width:35.0%" class="r-stretch quarto-figure-center"><p class="caption">Curved relationship.</p></section>
-<section id="corr-source-page-011-causation" class="slide level2">
-<h2>Correlation does not imply causation</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=11">ETF1100 Week 8 seminar, page 11</a></em></p>
-<p>Two series can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a <strong>spurious correlation</strong> in the source.</p>
-
-<img data-src="figures/correlation-source/spurious-correlation.png" style="width:35.0%" class="r-stretch quarto-figure-center"><p class="caption">Spurious correlation.</p><h4 id="simple-linear-regression">Simple linear regression</h4>
+<section id="representing-linear-relationships" class="slide level2 section-slide">
+<h2>Representing linear relationships</h2>
+<h3 id="simple-linear-regression">Simple linear regression</h3>
 <ul>
 <li>Regression analysis uses sample data to model relationships and predict a <strong>numerical dependent variable</strong> (response, <span class="math inline">Y</span>) from one or more <strong>independent variables</strong> (predictors, <span class="math inline">X</span>).</li>
 <li><strong>Simple linear regression:</strong> one numerical response and one predictor.</li>
