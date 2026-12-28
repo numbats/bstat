@@ -1304,7 +1304,7 @@ The relationship between icecream consumption and shark attack rates is a <stron
 <section id="representing-linear-relationships" class="slide level2 section-slide">
 <h2>Representing linear relationships</h2>
 </section>
-<section id="identify-the-variables" class="slide level2">
+<section id="identify-the-variables" class="slide level2 smaller">
 <h2>Identify the variables 💡</h2>
 <p><strong>Is delivery time related to customer satisfaction scores?</strong> ⭐️</p>
 <!--
@@ -1323,7 +1323,7 @@ The relationship between icecream consumption and shark attack rates is a <stron
 flowchart RL
   accTitle: Explanatory and response variables
   accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.
-  X["Explanatory variable (X)&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["Response variable (Y)&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
+  X["**Explanatory variable (X)**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["**Response variable (Y)**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
   style Y fill:#DFF2DF,stroke:#36773C,color:#222222
 </pre>
 </div>
@@ -1331,6 +1331,8 @@ flowchart RL
 </div>
 </div>
 </div>
+<div class="columns">
+<div class="column" style="width:60%;">
 <!--
 - Tabulate the following text but first column is Response variable 
 Explanatory variable ($X$)  Response variable ($Y$)
@@ -1340,6 +1342,8 @@ Used to explain or predict  Variable being explained or predicted
 Horizontal axis Vertical axis
 -->
 <div style="font-size: 0.8em;">
+<p><br>
+</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1361,12 +1365,27 @@ Horizontal axis Vertical axis
 <td>Used to explain or predict</td>
 </tr>
 <tr class="even">
-<td>Vertical axis</td>
-<td>Horizontal axis</td>
+<td>Vertical axis ⬆️</td>
+<td>Horizontal axis ➡️</td>
 </tr>
 </tbody>
 </table>
 </div>
+</div><div class="column" style="width:40%;">
+<!--
+- Scatter plot of delivery time and customer satisfaction with X and Y in the axis labels as well as variable names
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-satisfaction-scatterplot-1.png" style="width:100.0%" alt="Scatterplot for completed purchases, with delivery time in days on the X axis and customer satisfaction score out of 100 on the Y axis. Longer delivery times tend to be associated with lower satisfaction scores."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<p>We use <strong>delivery time</strong> to explain and predict variation in <strong>cutomer satisfaction</strong></p>
 </section>
 <section id="simple-linear-regression" class="slide level2 smaller">
 <h2>Simple linear regression</h2>
