@@ -2835,32 +2835,25 @@
     "text": "Correlation does not imply causation\nTwo variables can move together without one causing the other.\n\n\n\n\n\n\n\n\n\nThe relationship between icecream consumption and shark attack rates is a spurious correlation\n\nHow can we model relationships and make predictions? 🤔"
   },
   {
-    "objectID": "week5/slides.html#representing-linear-relationships",
-    "href": "week5/slides.html#representing-linear-relationships",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Representing linear relationships",
-    "text": "Representing linear relationships"
-  },
-  {
     "objectID": "week5/slides.html#identify-the-variables",
     "href": "week5/slides.html#identify-the-variables",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Identify the variables 💡",
-    "text": "Identify the variables 💡\nIs delivery time related to customer satisfaction scores? ⭐️\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 55, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory and response variables\n  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.\n  X[\"**Explanatory variable (X)**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"**Response variable (Y)**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResponse variable (Y)\nExplanatory variable (X)\n\n\n\n\nDependent variable\nIndependent variable\n\n\nOutcome\nPredictor\n\n\nVariable being explained or predicted\nUsed to explain or predict\n\n\nVertical axis ⬆️\nHorizontal axis ➡️\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWe use delivery time to explain and predict variation in cutomer satisfaction"
+    "text": "Identify the variables 💡\nIs delivery time related to customer satisfaction scores? ⭐️\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 55, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory and response variables\n  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.\n  X[\"**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResponse variable (Y)\nExplanatory variable (X)\n\n\n\n\nDependent variable\nIndependent variable\n\n\nOutcome\nPredictor\n\n\nVariable being explained or predicted\nUsed to explain or predict\n\n\nVertical axis ⬆️\nHorizontal axis ➡️\n\n\n\n\n\n\nWe use delivery time to explain and predict variation in cutomer satisfaction\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ned-ie.com 💡\n\n\nWhich is the explanatory and dependent variable?"
   },
   {
-    "objectID": "week5/slides.html#simple-linear-regression",
-    "href": "week5/slides.html#simple-linear-regression",
+    "objectID": "week5/slides.html#a-linear-representation",
+    "href": "week5/slides.html#a-linear-representation",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Simple linear regression",
-    "text": "Simple linear regression\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\n\n\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\nY Reponse variable X Explanatory variable \\varepsilon \\beta_0 \\beta_1\n\n\n\n\n\n\n\n\n\ned-ie.com 💡\n\n\nWhich is the explanatory and dependent variables?"
+    "section": "A linear representation",
+    "text": "A linear representation\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\nPopulation model\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 55, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory and response variables\n  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.\n  X[\"**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n\n\n\n\n\n\n\n\n\n\\varepsilon Random error the variation in Y that is not accounted for by X"
   },
   {
-    "objectID": "week5/slides.html#represent-the-relationship-with-s-straight",
-    "href": "week5/slides.html#represent-the-relationship-with-s-straight",
+    "objectID": "week5/slides.html#represent-the-relationship-with-straight-line",
+    "href": "week5/slides.html#represent-the-relationship-with-straight-line",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Represent the relationship with s straight",
-    "text": "Represent the relationship with s straight\n\nIntercept\nSlope\nConstant\nShow on a scatterplot"
+    "section": "Represent the relationship with straight line",
+    "text": "Represent the relationship with straight line\n\n\\beta_0 Intercept of the linear relationship, when X = 0\n\\beta_1 Slope of the linear relationship\nShow on a scatterplot"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-012",

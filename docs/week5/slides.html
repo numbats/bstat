@@ -1300,9 +1300,11 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong></p>
 </div></div>
 <p><strong>How can we model relationships and make predictions?</strong> 🤔</p>
-</section>
-<section id="representing-linear-relationships" class="slide level2 section-slide">
-<h2>Representing linear relationships</h2>
+</section></section>
+<section>
+<section id="representing-linear-relationships" class="title-slide slide level1 section-slide center">
+<h1>Representing linear relationships</h1>
+
 </section>
 <section id="identify-the-variables" class="slide level2 smaller">
 <h2>Identify the variables 💡</h2>
@@ -1323,7 +1325,7 @@ The relationship between icecream consumption and shark attack rates is a <stron
 flowchart RL
   accTitle: Explanatory and response variables
   accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.
-  X["**Explanatory variable (X)**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["**Response variable (Y)**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
+  X["**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
   style Y fill:#DFF2DF,stroke:#36773C,color:#222222
 </pre>
 </div>
@@ -1375,6 +1377,7 @@ Horizontal axis Vertical axis
 <!--
 - Scatter plot of delivery time and customer satisfaction with X and Y in the axis labels as well as variable names
 -->
+<p>We use <strong>delivery time</strong> to explain and predict variation in <strong>cutomer satisfaction</strong></p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1385,22 +1388,6 @@ Horizontal axis Vertical axis
 </div>
 </div>
 </div></div>
-<p>We use <strong>delivery time</strong> to explain and predict variation in <strong>cutomer satisfaction</strong></p>
-</section>
-<section id="simple-linear-regression" class="slide level2 smaller">
-<h2>Simple linear regression</h2>
-<blockquote>
-<p>Simple linear regression represents the relationship between <strong>two numerical variables</strong> using a <strong>straight line</strong>, allowing us to <strong>explain</strong> or <strong>predict</strong> one variable using the other.</p>
-</blockquote>
-<div class="columns">
-<div class="column">
-<p><span class="math display">
-Y=\beta_0+\beta_1X+\varepsilon
-</span></p>
-<p><span class="math inline">Y</span> <strong>Reponse</strong> variable <span class="math inline">X</span> <strong>Explanatory</strong> variable <span class="math inline">\varepsilon</span> <span class="math inline">\beta_0</span> <span class="math inline">\beta_1</span></p>
-</div><div class="column">
-
-</div></div>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -1410,20 +1397,58 @@ Y=\beta_0+\beta_1X+\varepsilon
 <p><strong>ed-ie.com 💡</strong></p>
 </div>
 <div class="callout-content">
-<p>Which is the <strong>explanatory</strong> and <strong>dependent</strong> variables?</p>
+<p>Which is the <strong>explanatory</strong> and <strong>dependent</strong> variable?</p>
 </div>
 </div>
 </div>
 </section>
-<section id="represent-the-relationship-with-s-straight" class="slide level2">
-<h2>Represent the relationship with s straight</h2>
+<section id="a-linear-representation" class="slide level2 smaller">
+<h2>A linear representation</h2>
+<blockquote>
+<p><strong>Simple linear regression</strong> represents the <strong>relationship</strong> between <strong>two numerical variables</strong> using a <strong>straight line</strong>, allowing us to <strong>explain</strong> or <strong>predict</strong> one variable using the other.</p>
+</blockquote>
+<h4 id="population-model">Population model</h4>
+<p><span class="math display">
+Y=\beta_0+\beta_1X+\varepsilon
+</span></p>
+<div class="cell" data-reveal="true" data-layout-align="center">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "htmlLabels": false, "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "24px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": false, "rankSpacing": 55, "wrappingWidth": 440}}}%%
+flowchart RL
+  accTitle: Explanatory and response variables
+  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.
+  X["**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
+  style Y fill:#DFF2DF,stroke:#36773C,color:#222222
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="columns">
+<div class="column">
 <ul>
-<li>Intercept</li>
-<li>Slope</li>
-<li>Constant</li>
+<li><span class="math inline">\varepsilon</span> <strong>Random error</strong> the variation in <span class="math inline">Y</span> that is not accounted for by <span class="math inline">X</span></li>
+</ul>
+</div><div class="column">
+<!--
+- Use previous scatter plot (delivery time and customer satisfaction), and draw a trendline, indicate slope, and intercept
+-->
+</div></div>
+</section>
+<section id="represent-the-relationship-with-straight-line" class="slide level2">
+<h2>Represent the relationship with straight line</h2>
+<ul>
+<li><span class="math inline">\beta_0</span> <strong>Intercept</strong> of the linear relationship, when <span class="math inline">X = 0</span></li>
+<li><span class="math inline">\beta_1</span> <strong>Slope</strong> of the linear relationship</li>
 <li>Show on a scatterplot</li>
 </ul>
-</section>
+
+<img data-src="slides_files/figure-revealjs/delivery-satisfaction-trendline-1.png" style="width:100.0%" alt="The delivery time and customer satisfaction scatterplot with a downward fitted line. A right-angle marker illustrates the slope, and a dashed extension reaches the intercept at zero days." class="r-stretch"></section>
 <section id="reg-source-page-012" class="slide level2">
 <h2>The population model</h2>
 <p>For observation <span class="math inline">i</span>, the population model is <span class="math display">Y_i=\beta_0+\beta_1X_i+\varepsilon_i.</span> Here <span class="math inline">\beta_0</span> is the population intercept, <span class="math inline">\beta_1</span> is the population slope, and <span class="math inline">\varepsilon_i</span> is the random error.</p>
