@@ -2814,25 +2814,18 @@
     "text": "Can we see a relationship?\n\nScatterplot visualises the relationship between two numerical variables"
   },
   {
-    "objectID": "week5/slides.html#describing-the-relationship1",
-    "href": "week5/slides.html#describing-the-relationship1",
+    "objectID": "week5/slides.html#describing-the-relationship",
+    "href": "week5/slides.html#describing-the-relationship",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Describing the relationship1",
-    "text": "Describing the relationship1\n\nCorrelation (r) measures the direction and strength of a linear relationship between two numerical variables. Ranges from -1 to + 1\n\n\n\n\n\n\n\n\n\n\n\nGuess the Correlation game"
+    "text": "Describing the relationship1\n\nCorrelation (r) measures the direction and strength of a linear relationship between two numerical variables. Ranges from -1 to + 1\n\n\n\n\n\n\n\n\n\n\n\n\nGuess the Correlation game"
   },
   {
-    "objectID": "week5/slides.html#corr-source-page-010",
-    "href": "week5/slides.html#corr-source-page-010",
+    "objectID": "week5/slides.html#what-does-a-relationship-look-like---watch-me",
+    "href": "week5/slides.html#what-does-a-relationship-look-like---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Interpret the sign and size $$of correlation",
-    "text": "Interpret the sign and size $$of correlation\nSource: Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 10\n\nThe sign gives direction: positive or negative.\nThe magnitude gives linear strength: values near -1 or +1 are stronger; values near 0 are weaker.\nFor area and price, r=0.566 suggests a moderate positive linear relationship."
-  },
-  {
-    "objectID": "week5/slides.html#what-does-a-relationship-look-like",
-    "href": "week5/slides.html#what-does-a-relationship-look-like",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "What does a relationship look like?",
-    "text": "What does a relationship look like?\nIs delivery time related to customer satisfaction scores? ⭐️\n\nScatterplot - Watch me\nSimulate data for e commerce\nShow me your scatterplot 💡\nWhat kind of relationship is it? 💡\n\nHow can we model relationships and make predictions? 🤔"
+    "section": "What does a relationship look like? - Watch me 👀",
+    "text": "What does a relationship look like? - Watch me 👀\nIs delivery time related to customer satisfaction scores? ⭐️\n\n\nOpen Week 5 data. On the E-commerce Carts worksheet, use Delivery Time (days) and Customer Satisfaction Score (out of 100). These cells are blank for carts without a completed purchase.\nScatterplot - Watch me\nCorrelation - Watch me\nShow me your scatterplot 💡\nWhat kind of relationship is it? 💡\n\nHow can we model relationships and make predictions? 🤔"
   },
   {
     "objectID": "week5/slides.html#corr-source-page-011-linear",

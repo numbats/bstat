@@ -1221,8 +1221,8 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 - Don't label with r yet, use theme minimal, no axis title or text
 -->
 
-<img data-src="slides_files/figure-revealjs/correlation-patterns-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="Three scatterplots show a downward trend, a cloud with no clear trend, and an upward trend."></section>
-<section id="describing-the-relationship1" class="slide level2 smaller">
+<img data-src="slides_files/figure-revealjs/correlation-patterns-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%" alt="Three scatterplots of Variable B against Variable A show a downward trend, a cloud with no clear trend, and an upward trend."></section>
+<section id="describing-the-relationship" class="slide level2 smaller">
 <h2>Describing the relationship<sup>1</sup></h2>
 <blockquote>
 <p><strong>Correlation</strong> (<span class="math inline">r</span>) measures the direction and strength of a <em>linear</em> relationship between two numerical variables. Ranges from -1 to + 1</p>
@@ -1235,27 +1235,32 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/correlation-direction-and-strength-1.png" class="quarto-figure quarto-figure-center" style="width:72.0%" alt="The top row repeats the negative, near-zero and positive examples with their sample correlations. The bottom row shows three positive trends with progressively less scatter and higher correlations."></p>
+<p><img data-src="slides_files/figure-revealjs/correlation-direction-and-strength-1.png" class="quarto-figure quarto-figure-center" style="width:64.0%" alt="The scatterplots share Variable A on the horizontal axis and Variable B on the vertical axis. The top row repeats the negative, near-zero and positive examples with their sample correlations. The bottom row shows three positive trends with progressively less scatter and higher correlations."></p>
 </figure>
 </div>
 </div>
 </div>
+<style>
+.reveal #describing-the-relationship aside:has(> .aside-footnotes) {
+  right: 0;
+  font-size: 0.6em;
+}
+
+.print-pdf .reveal #describing-the-relationship aside:has(> .aside-footnotes) {
+  bottom: 45px;
+}
+</style>
 <aside><ol class="aside-footnotes"><li id="fn1"><p><a href="https://guessthecorrelation.com/">Guess the Correlation game</a></p></li></ol></aside></section>
-<section id="corr-source-page-010" class="slide level2">
-<h2>Interpret the sign and size $$of correlation</h2>
-<p><em>Source: <a href="../resources/ETF1100-S1-2026/Seminar Week 8 ETF1100 S1 2026 Updated.pdf#page=10">Seminar Week 8 ETF1100 S1 2026 Updated.pdf, page 10</a></em></p>
-<ul>
-<li>The <strong>sign</strong> gives direction: positive or negative.</li>
-<li>The <strong>magnitude</strong> gives linear strength: values near <span class="math inline">-1</span> or <span class="math inline">+1</span> are stronger; values near <span class="math inline">0</span> are weaker.</li>
-<li>For area and price, <span class="math inline">r=0.566</span> suggests a <strong>moderate positive</strong> linear relationship.</li>
-</ul>
-</section>
-<section id="what-does-a-relationship-look-like" class="slide level2">
-<h2>What does a relationship look like?</h2>
+<section id="what-does-a-relationship-look-like---watch-me" class="slide level2">
+<h2>What does a relationship look like? - Watch me 👀</h2>
 <p><strong>Is delivery time related to customer satisfaction scores?</strong> ⭐️</p>
+<!--
+- Simulate delivery time and  to customer satisfaction data for e commerce company in week5/week5-data.xlsx in a new worksheet after the first one
+-->
 <ul>
+<li>Open <a href="week5-data.xlsx">Week 5 data</a>. On the <code>E-commerce Carts</code> worksheet, use <code>Delivery Time (days)</code> and <code>Customer Satisfaction Score (out of 100)</code>. These cells are blank for carts without a completed purchase.</li>
 <li>Scatterplot - Watch me</li>
-<li>Simulate data for e commerce</li>
+<li>Correlation - Watch me</li>
 <li>Show me your scatterplot 💡</li>
 <li>What kind of relationship is it? 💡</li>
 </ul>
