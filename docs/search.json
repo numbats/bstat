@@ -2821,39 +2821,39 @@
     "text": "Describing the relationship1\n\nCorrelation (r) measures the direction and strength of a linear relationship between two numerical variables. Ranges from -1 to + 1\n\n\n\n\n\n\n\n\n\n\n\n\nGuess the Correlation game"
   },
   {
-    "objectID": "week5/slides.html#what-does-a-relationship-look-like---watch-me",
-    "href": "week5/slides.html#what-does-a-relationship-look-like---watch-me",
+    "objectID": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me",
+    "href": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "What does a relationship look like? - Watch me 👀",
-    "text": "What does a relationship look like? - Watch me 👀\nIs delivery time related to customer satisfaction scores? ⭐️\nScatterplot\n\n1. Select the variables of interest 2. Insert &gt; Chart &gt; X Y (Scatter)\nCorrelation\n\n=CORREL(array1,array2)"
-  },
-  {
-    "objectID": "week5/slides.html#what-does-a-relationship-look-like---show-me",
-    "href": "week5/slides.html#what-does-a-relationship-look-like---show-me",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "What does a relationship look like? - Show me 👀",
-    "text": "What does a relationship look like? - Show me 👀\n\nShow me your scatterplot 💡\nWhat kind of relationship is it? 💡"
+    "section": "Is delivery time related to customer satisfaction scores? - Watch me 👀",
+    "text": "Is delivery time related to customer satisfaction scores? - Watch me 👀\n\n\nScatterplot\n\n\nSelect the variables of interest\n\nInsert &gt; Chart &gt; X Y (Scatter)\n\nCorrelation (r)\n\nr =CORREL(array1,array2)\n\nYou try ✏️\n\n\n\n\n\n\ned-ie.com\n\n\n\nShare your scatterplot\nDescribe the correlation"
   },
   {
     "objectID": "week5/slides.html#correlation-does-not-imply-causation",
     "href": "week5/slides.html#correlation-does-not-imply-causation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Correlation does not imply causation",
-    "text": "Correlation does not imply causation\nTwo variables can move together without one causing the other. Margarine consumption and Maine’s divorce rate are a spurious correlation in the source.\n\nHow can we model relationships and make predictions? 🤔"
+    "text": "Correlation does not imply causation\nTwo variables can move together without one causing the other.\n\n\n\n\n\n\n\n\n\nThe relationship between icecream consumption and shark attack rates is a spurious correlation\n\nHow can we model relationships and make predictions? 🤔"
   },
   {
     "objectID": "week5/slides.html#representing-linear-relationships",
     "href": "week5/slides.html#representing-linear-relationships",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Representing linear relationships",
-    "text": "Representing linear relationships\nSimple linear regression\n\nRegression analysis uses sample data to model relationships and predict a numerical dependent variable (response, Y) from one or more independent variables (predictors, X).\nSimple linear regression: one numerical response and one predictor."
+    "text": "Representing linear relationships\nIs delivery time related to customer satisfaction scores? ⭐️"
   },
   {
     "objectID": "week5/slides.html#identify-the-variables",
     "href": "week5/slides.html#identify-the-variables",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Identify the variables",
-    "text": "Identify the variables\nIs delivery time related to customer satisfaction scores? ⭐️\n\nExplanatory variable y\nDependent variable x\n\nEd-ie 💡\nA professor predicts exam score from hours studied. Which is the dependent variable? Which is the independent variable?\nAnswer: exam score is Y; hours studied is X."
+    "section": "Identify the variables 💡",
+    "text": "Identify the variables 💡\n\nMermaid diagram, two boxes, connected by an arrow\nResponse variable (Y) &lt;- Explanatory variable (X)\nBelow Response variable (Y), Customer satisfaction, What we want to explain or predict\nBelow Explanatory variable (X), Delivery time, used to explain and predict\n\nResponse variable Y Explanatory variable X\n\nTabulate the following text but first column is Response variable\n\nExplanatory variable ((X)) Response variable ((Y)) Independent variable Dependent variable Predictor Outcome Used to explain or predict Variable being explained or predicted Horizontal axis Vertical axis"
+  },
+  {
+    "objectID": "week5/slides.html#simple-linear-regression",
+    "href": "week5/slides.html#simple-linear-regression",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Simple linear regression",
+    "text": "Simple linear regression\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\n\n\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\nY Reponse variable X Explanatory variable \\varepsilon \\beta_0 \\beta_1\n\n\n\n\n\n\n\n\n\ned-ie.com 💡\n\n\nWhich is the explanatory and dependent variables?"
   },
   {
     "objectID": "week5/slides.html#represent-the-relationship-with-s-straight",
