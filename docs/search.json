@@ -2846,21 +2846,14 @@
     "href": "week5/slides.html#a-linear-representation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "A linear representation",
-    "text": "A linear representation\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\nPopulation model\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 55, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory and response variables\n  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.\n  X[\"**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n\n\n\n\n\n\n\n\n\n\\varepsilon Random error the variation in Y that is not accounted for by X"
+    "text": "A linear representation\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\nPopulation linear model\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"rankSpacing\": 30, \"wrappingWidth\": 440}}}%%\nflowchart RL\n  accTitle: Explanatory variable, random error and response variable\n  accDescr: Customer satisfaction is the response. The model combines the contribution of delivery time with random error, epsilon.\n  X[\"**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"] --&gt; Y[\"**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  E[\"**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X\"] ~~~ Plus[\"+\"] ~~~ X\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n  style Plus fill:none,stroke:none,color:#222222"
   },
   {
     "objectID": "week5/slides.html#represent-the-relationship-with-straight-line",
     "href": "week5/slides.html#represent-the-relationship-with-straight-line",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Represent the relationship with straight line",
-    "text": "Represent the relationship with straight line\n\n\\beta_0 Intercept of the linear relationship, when X = 0\n\\beta_1 Slope of the linear relationship\nShow on a scatterplot"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-012",
-    "href": "week5/slides.html#reg-source-page-012",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "The population model",
-    "text": "The population model\nFor observation i, the population model is Y_i=\\beta_0+\\beta_1X_i+\\varepsilon_i. Here \\beta_0 is the population intercept, \\beta_1 is the population slope, and \\varepsilon_i is the random error."
+    "text": "Represent the relationship with straight line\nPopulation linear model\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\beta_0 Intercept of the linear relationship, when X = 0\n\n\n\n\n\n\n\n\n\n\n\n\\beta_1 Slope of the linear relationship\n\n\n\n\n\n\n\n\n\n\n\n\\frac{\\Delta\\widehat{Y}}{\\Delta X}=\\frac{79.55-83.24}{3-2}=-3.69 points per day."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-013",

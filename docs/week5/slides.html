@@ -1407,7 +1407,7 @@ Horizontal axis Vertical axis
 <blockquote>
 <p><strong>Simple linear regression</strong> represents the <strong>relationship</strong> between <strong>two numerical variables</strong> using a <strong>straight line</strong>, allowing us to <strong>explain</strong> or <strong>predict</strong> one variable using the other.</p>
 </blockquote>
-<h4 id="population-model">Population model</h4>
+<h4 id="population-linear-model">Population linear model</h4>
 <p><span class="math display">
 Y=\beta_0+\beta_1X+\varepsilon
 </span></p>
@@ -1417,41 +1417,71 @@ Y=\beta_0+\beta_1X+\varepsilon
 <p></p><figure class=""><p></p>
 <div>
 
-<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "htmlLabels": false, "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "24px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": false, "rankSpacing": 55, "wrappingWidth": 440}}}%%
+<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "htmlLabels": false, "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "24px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": false, "rankSpacing": 30, "wrappingWidth": 440}}}%%
 flowchart RL
-  accTitle: Explanatory and response variables
-  accDescr: The arrow points from delivery time, the explanatory variable, to customer satisfaction, the response variable.
+  accTitle: Explanatory variable, random error and response variable
+  accDescr: Customer satisfaction is the response. The model combines the contribution of delivery time with random error, epsilon.
   X["**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
+  E["**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X"] ~~~ Plus["+"] ~~~ X
   style Y fill:#DFF2DF,stroke:#36773C,color:#222222
+  style Plus fill:none,stroke:none,color:#222222
 </pre>
 </div>
 <p></p></figure><p></p>
 </div>
 </div>
 </div>
-<div class="columns">
-<div class="column">
-<ul>
-<li><span class="math inline">\varepsilon</span> <strong>Random error</strong> the variation in <span class="math inline">Y</span> that is not accounted for by <span class="math inline">X</span></li>
-</ul>
-</div><div class="column">
-<!--
-- Use previous scatter plot (delivery time and customer satisfaction), and draw a trendline, indicate slope, and intercept
--->
-</div></div>
 </section>
-<section id="represent-the-relationship-with-straight-line" class="slide level2">
+<section id="represent-the-relationship-with-straight-line" class="slide level2 smaller">
 <h2>Represent the relationship with straight line</h2>
-<ul>
-<li><span class="math inline">\beta_0</span> <strong>Intercept</strong> of the linear relationship, when <span class="math inline">X = 0</span></li>
-<li><span class="math inline">\beta_1</span> <strong>Slope</strong> of the linear relationship</li>
-<li>Show on a scatterplot</li>
-</ul>
-
-<img data-src="slides_files/figure-revealjs/delivery-satisfaction-trendline-1.png" style="width:100.0%" alt="The delivery time and customer satisfaction scatterplot with a downward fitted line. A right-angle marker illustrates the slope, and a dashed extension reaches the intercept at zero days." class="r-stretch"></section>
-<section id="reg-source-page-012" class="slide level2">
-<h2>The population model</h2>
-<p>For observation <span class="math inline">i</span>, the population model is <span class="math display">Y_i=\beta_0+\beta_1X_i+\varepsilon_i.</span> Here <span class="math inline">\beta_0</span> is the population intercept, <span class="math inline">\beta_1</span> is the population slope, and <span class="math inline">\varepsilon_i</span> is the random error.</p>
+<h4 id="population-linear-model-1">Population linear model</h4>
+<p><span class="math display">
+Y=\beta_0+\beta_1X+\varepsilon
+</span></p>
+<div class="columns">
+<div class="column" style="width:40%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-satisfaction-trendline-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="The delivery time and customer satisfaction scatterplot with a downward fitted line. A right-angle marker illustrates the slope, and a dashed extension reaches the intercept at zero days."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:30%;">
+<p><span class="math inline">\beta_0</span> <strong>Intercept</strong> of the linear relationship, when <span class="math inline">X = 0</span></p>
+<!--
+- Zoom in on x = 0 to show intercept
+-->
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-intercept-zoom-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Zoom around zero days. A highlighted point marks where the dashed extension of the fitted line meets the vertical axis."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:30%;">
+<p><span class="math inline">\beta_1</span> <strong>Slope</strong> of the linear relationship</p>
+<!--
+- Zoom in on x = 2 to 3, to calculate slope
+- Change in y over change in x
+-->
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-slope-zoom-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Zoom of the fitted line from two to three days. A right-angle marker shows the fitted score dropping as delivery time increases by one day."></p>
+</figure>
+</div>
+</div>
+</div>
+<div style="font-size: 0.8em;">
+<p><span class="math inline">\frac{\Delta\widehat{Y}}{\Delta X}=\frac{79.55-83.24}{3-2}=-3.69</span> points per day.</p>
+</div>
+</div></div>
 </section>
 <section id="reg-source-page-013" class="slide level2">
 <h2>The fitted sample line</h2>
