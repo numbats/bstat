@@ -2860,28 +2860,7 @@
     "href": "week5/slides.html#fitting-a-line-for-a-sample",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Fitting a line for a sample",
-    "text": "Fitting a line for a sample\nLeast squares\nExcel estimates b_0 and b_1 using least squares. Choose the line that minimises the sum of squared residuals: SSE=\\sum_{i=1}^{n}(Y_i-\\widehat{Y}_i)^2. A residual is the observed value minus its fitted value."
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-015",
-    "href": "week5/slides.html#reg-source-page-015",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Residuals on a plot",
-    "text": "Residuals on a plot\nEach vertical distance from an observation (X_i,Y_i) to the fitted line is a residual e_i=Y_i-\\widehat{Y}_i. Least squares minimises \\sum e_i^2. See the source plot for the illustrated observations."
-  },
-  {
-    "objectID": "week5/slides.html#explained-and-unexplained-variation",
-    "href": "week5/slides.html#explained-and-unexplained-variation",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Explained and unexplained variation",
-    "text": "Explained and unexplained variation"
-  },
-  {
-    "objectID": "week5/slides.html#watch-me",
-    "href": "week5/slides.html#watch-me",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Watch me",
-    "text": "Watch me"
+    "text": "Fitting a line for a sample\n\nThe method of least squares is how we find the best-fitting regression line for our observed data. It does so by minimising the sum of squared residuals: (SSE)\n\nResiduals\nEach vertical distance from an observation (X_i,Y_i) to the fitted line is a residual e_i=Y_i-\\widehat{Y}_i. Least squares minimises \\sum e_i^2."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-017",
