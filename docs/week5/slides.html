@@ -1407,10 +1407,18 @@ Horizontal axis Vertical axis
 <blockquote>
 <p><strong>Simple linear regression</strong> represents the <strong>relationship</strong> between <strong>two numerical variables</strong> using a <strong>straight line</strong>, allowing us to <strong>explain</strong> or <strong>predict</strong> one variable using the other.</p>
 </blockquote>
+<div class="columns">
+<div class="column">
 <h4 id="the-straight-line-for-the-population">The straight line for the <em>population</em>:</h4>
 <p><span class="math display">
 Y=\beta_0+\beta_1X+\varepsilon
 </span></p>
+</div><div class="column">
+<h4 id="the-estimated-straight-line-for-the-sample">The <em>estimated</em> straight line for the <em>sample</em>:</h4>
+<p><span class="math display">
+\boxed{\hat Y=\hat\beta_0+\hat\beta_1X+e}
+</span></p>
+</div></div>
 <!--
 - Revise the following mermaid diagram
 - Add two more mermaid boxes
@@ -1429,8 +1437,8 @@ flowchart RL
   accDescr: The response, customer satisfaction, is the intercept beta zero plus the slope beta one times delivery time plus random error epsilon.
   subgraph Terms[" "]
     direction RL
-    B0["**Intercept β₀**&lt;br/&gt;A constant value&lt;br/&gt;Estimated value"]
-    B1["**Slope β₁**&lt;br/&gt;A rate of change&lt;br/&gt;Estimated value"]
+    B0["**Intercept β₀**&lt;br/&gt;A constant value&lt;br/&gt;"]
+    B1["**Slope β₁**&lt;br/&gt;A rate of change&lt;br/&gt;"]
     X["**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"]
     E["**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X"]
     E ~~~ PlusError["+"] ~~~ X ~~~ Times["×"] ~~~ B1 ~~~ PlusIntercept["+"] ~~~ B0
@@ -1445,42 +1453,60 @@ flowchart RL
 </div>
 </div>
 </div>
+<p>We assume that an underlying linear relationship exists in the population. However, <strong>we do not know</strong> the true intercept <span class="math inline">\beta_0</span>, slope <span class="math inline">\beta_1</span>, or individual random errors <span class="math inline">\varepsilon_i</span>. That’s why we estimate it!</p>
 </section>
 <section id="represent-the-relationship-with-straight-line" class="slide level2 smaller">
-<h2>Represent the relationship with straight line</h2>
-<p>The coral straight line:</p>
+<h2><span style="font-size: 0.75em;">Represent the relationship with straight line</span></h2>
+<p>The <span style="color: lightcoral;">coral</span> straight line:</p>
 <p><span class="math display">
-Y=\beta_0+\beta_1X+\varepsilon
+\hat Y=\hat\beta_0+\hat\beta_1X+e
 </span></p>
-<div class="columns">
+<div class="columns delivery-regression-plots">
 <div class="column" style="width:50%;">
-<p><span class="math inline">\beta_0</span> <strong>Intercept</strong> of the linear relationship, when <span class="math inline">X = 0</span></p>
+<p><span class="math inline">\hat\beta_0</span> <strong>Intercept</strong> is the <span class="math inline">Y</span> value, when <span class="math inline">X = 0</span></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/delivery-satisfaction-trendline-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="The delivery time and customer satisfaction scatterplot with a downward fitted line. A right-angle marker illustrates the slope, and a dashed extension reaches the intercept at zero days."></p>
+<p><img data-src="slides_files/figure-revealjs/delivery-satisfaction-trendline-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Delivery time and customer satisfaction scatterplot with both axes starting at zero. A black dashed guide rises from the origin to the fitted intercept at zero days."></p>
 </figure>
 </div>
 </div>
 </div>
 </div><div class="column" style="width:50%;">
-<p><span class="math inline">\beta_1</span> <strong>Slope</strong> of the linear relationship</p>
+<p><span class="math inline">\hat\beta_1</span> <strong>Slope</strong> describes the average change in <span class="math inline">Y</span> for a one-unit increase in <span class="math inline">X</span><br>
+</p>
+<div style="font-size: 0.65em;">
+<p>A <strong>negative</strong> slope, as <span class="math inline">X</span> increases, <span class="math inline">Y</span> <strong>decreases</strong><br>
+A <strong>positive</strong> slope, as <span class="math inline">X</span> increases, <span class="math inline">Y</span> <strong>increase</strong></p>
+</div>
 <div class="cell" data-layout-align="center">
 <div class="quarto-figure quarto-figure-center">
 <figure>
 <p><img data-src="slides_files/figure-revealjs/delivery-slope-zoom-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Zoom of the downward fitted line from two to three days. ΔX marks the one-day increase, ΔY marks the drop in fitted satisfaction, and the triangle is labelled with the slope."></p>
 </figure>
 </div>
-<div style="font-size: 0.8em; text-align: center;">
+<div style="font-size: 0.75em; text-align: center;">
 <p><span class="math inline">\frac{\Delta Y}{\Delta X}=\frac{79.55-83.24}{3-2}=-3.69</span> points per day.</p>
 </div>
 </div>
 </div></div>
+<style>
+.reveal .delivery-regression-plots p {
+  margin-block: 0.3em;
+}
+
+.reveal .delivery-regression-plots .quarto-figure,
+.reveal .delivery-regression-plots figure,
+.reveal .delivery-regression-plots figure > p {
+  margin-block: 0;
+}
+</style>
 </section>
-<section id="reg-source-page-013" class="slide level2">
-<h2>The fitted sample line</h2>
-<p>We estimate the unknown population coefficients from a sample: <span class="math display">\widehat{Y}_i=b_0+b_1X_i.</span> The slope <span class="math inline">b_1</span> is the average change in predicted <span class="math inline">Y</span> for a one-unit increase in <span class="math inline">X</span>. Its sign gives the direction of the fitted relationship.</p>
+<section id="fitting-a-line-for-a-sample" class="slide level2">
+<h2><span style="font-size: 0.75em;">Fitting a line for a sample</span></h2>
+<p><strong>Least squares</strong></p>
+<p>Excel estimates <span class="math inline">b_0</span> and <span class="math inline">b_1</span> using <strong>least squares</strong>. Choose the line that minimises the sum of squared residuals: <span class="math display">SSE=\sum_{i=1}^{n}(Y_i-\widehat{Y}_i)^2.</span> A residual is the observed value minus its fitted value.</p>
 </section>
 <section id="reg-source-page-015" class="slide level2">
 <h2>Residuals on a plot</h2>
@@ -1488,19 +1514,6 @@ Y=\beta_0+\beta_1X+\varepsilon
 </section>
 <section id="explained-and-unexplained-variation" class="slide level2">
 <h2>Explained and unexplained variation</h2>
-</section>
-<section id="reg-source-page-014" class="slide level2">
-<h2>Least squares</h2>
-<p>Excel estimates <span class="math inline">b_0</span> and <span class="math inline">b_1</span> using <strong>least squares</strong>. Choose the line that minimises the sum of squared residuals: <span class="math display">SSE=\sum_{i=1}^{n}(Y_i-\widehat{Y}_i)^2.</span> A residual is the observed value minus its fitted value.</p>
-</section>
-<section id="simple-regression-workflow" class="slide level2">
-<h2>Simple regression workflow</h2>
-<ol type="1">
-<li>Draw a scatterplot and assess whether a line is reasonable.</li>
-<li>Fit the line in Excel and interpret intercept and slope.</li>
-<li>Describe correlation and make predictions.</li>
-<li>Evaluate <span class="math inline">R^2</span> and test the slope.</li>
-</ol>
 </section>
 <section id="watch-me" class="slide level2">
 <h2>Watch me</h2>

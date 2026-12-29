@@ -2846,21 +2846,21 @@
     "href": "week5/slides.html#a-linear-representation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "A linear representation",
-    "text": "A linear representation\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\nThe straight line for the population:\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"padding\": 10, \"rankSpacing\": 16, \"wrappingWidth\": 320}}}%%\nflowchart RL\n  accTitle: Terms of the population regression model\n  accDescr: The response, customer satisfaction, is the intercept beta zero plus the slope beta one times delivery time plus random error epsilon.\n  subgraph Terms[\" \"]\n    direction RL\n    B0[\"**Intercept β₀**&lt;br/&gt;A constant value&lt;br/&gt;Estimated value\"]\n    B1[\"**Slope β₁**&lt;br/&gt;A rate of change&lt;br/&gt;Estimated value\"]\n    X[\"**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"]\n    E[\"**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X\"]\n    E ~~~ PlusError[\"+\"] ~~~ X ~~~ Times[\"×\"] ~~~ B1 ~~~ PlusIntercept[\"+\"] ~~~ B0\n  end\n  Terms --&gt; Y[\"**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n  classDef transparent fill:none,stroke:none,color:#222222\n  class Terms,PlusError,PlusIntercept,Times transparent"
+    "text": "A linear representation\n\nSimple linear regression represents the relationship between two numerical variables using a straight line, allowing us to explain or predict one variable using the other.\n\n\n\nThe straight line for the population:\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\nThe estimated straight line for the sample:\n\n\\boxed{\\hat Y=\\hat\\beta_0+\\hat\\beta_1X+e}\n\n\n\n\n\n\n\n\n\n%%{init: {\"theme\": \"base\", \"htmlLabels\": false, \"themeVariables\": {\"fontFamily\": \"Fira Sans\", \"fontSize\": \"24px\", \"primaryColor\": \"#F5F5F5\", \"primaryTextColor\": \"#222222\", \"primaryBorderColor\": \"#737373\", \"lineColor\": \"#737373\"}, \"flowchart\": {\"htmlLabels\": false, \"padding\": 10, \"rankSpacing\": 16, \"wrappingWidth\": 320}}}%%\nflowchart RL\n  accTitle: Terms of the population regression model\n  accDescr: The response, customer satisfaction, is the intercept beta zero plus the slope beta one times delivery time plus random error epsilon.\n  subgraph Terms[\" \"]\n    direction RL\n    B0[\"**Intercept β₀**&lt;br/&gt;A constant value&lt;br/&gt;\"]\n    B1[\"**Slope β₁**&lt;br/&gt;A rate of change&lt;br/&gt;\"]\n    X[\"**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict\"]\n    E[\"**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X\"]\n    E ~~~ PlusError[\"+\"] ~~~ X ~~~ Times[\"×\"] ~~~ B1 ~~~ PlusIntercept[\"+\"] ~~~ B0\n  end\n  Terms --&gt; Y[\"**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict\"]\n  style Y fill:#DFF2DF,stroke:#36773C,color:#222222\n  classDef transparent fill:none,stroke:none,color:#222222\n  class Terms,PlusError,PlusIntercept,Times transparent\n\n\n\n\n\n\nWe assume that an underlying linear relationship exists in the population. However, we do not know the true intercept \\beta_0, slope \\beta_1, or individual random errors \\varepsilon_i. That’s why we estimate it!"
   },
   {
     "objectID": "week5/slides.html#represent-the-relationship-with-straight-line",
     "href": "week5/slides.html#represent-the-relationship-with-straight-line",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Represent the relationship with straight line",
-    "text": "Represent the relationship with straight line\nThe coral straight line:\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\\beta_0 Intercept of the linear relationship, when X = 0\n\n\n\n\n\n\n\n\n\n\n\\beta_1 Slope of the linear relationship\n\n\n\n\n\n\n\n\\frac{\\Delta Y}{\\Delta X}=\\frac{79.55-83.24}{3-2}=-3.69 points per day."
+    "text": "Represent the relationship with straight line\nThe coral straight line:\n\n\\hat Y=\\hat\\beta_0+\\hat\\beta_1X+e\n\n\n\n\\hat\\beta_0 Intercept is the Y value, when X = 0\n\n\n\n\n\n\n\n\n\n\n\\hat\\beta_1 Slope describes the average change in Y for a one-unit increase in X\n\n\nA negative slope, as X increases, Y decreases\nA positive slope, as X increases, Y increase\n\n\n\n\n\n\n\n\n\\frac{\\Delta Y}{\\Delta X}=\\frac{79.55-83.24}{3-2}=-3.69 points per day."
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-013",
-    "href": "week5/slides.html#reg-source-page-013",
+    "objectID": "week5/slides.html#fitting-a-line-for-a-sample",
+    "href": "week5/slides.html#fitting-a-line-for-a-sample",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "The fitted sample line",
-    "text": "The fitted sample line\nWe estimate the unknown population coefficients from a sample: \\widehat{Y}_i=b_0+b_1X_i. The slope b_1 is the average change in predicted Y for a one-unit increase in X. Its sign gives the direction of the fitted relationship."
+    "section": "Fitting a line for a sample",
+    "text": "Fitting a line for a sample\nLeast squares\nExcel estimates b_0 and b_1 using least squares. Choose the line that minimises the sum of squared residuals: SSE=\\sum_{i=1}^{n}(Y_i-\\widehat{Y}_i)^2. A residual is the observed value minus its fitted value."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-015",
@@ -2875,20 +2875,6 @@
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Explained and unexplained variation",
     "text": "Explained and unexplained variation"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-014",
-    "href": "week5/slides.html#reg-source-page-014",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Least squares",
-    "text": "Least squares\nExcel estimates b_0 and b_1 using least squares. Choose the line that minimises the sum of squared residuals: SSE=\\sum_{i=1}^{n}(Y_i-\\widehat{Y}_i)^2. A residual is the observed value minus its fitted value."
-  },
-  {
-    "objectID": "week5/slides.html#simple-regression-workflow",
-    "href": "week5/slides.html#simple-regression-workflow",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Simple regression workflow",
-    "text": "Simple regression workflow\n\nDraw a scatterplot and assess whether a line is reasonable.\nFit the line in Excel and interpret intercept and slope.\nDescribe correlation and make predictions.\nEvaluate R^2 and test the slope."
   },
   {
     "objectID": "week5/slides.html#watch-me",
