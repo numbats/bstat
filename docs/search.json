@@ -2853,7 +2853,7 @@
     "href": "week5/slides.html#represent-the-relationship-with-straight-line",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Represent the relationship with straight line",
-    "text": "Represent the relationship with straight line\nPopulation linear model\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\beta_0 Intercept of the linear relationship, when X = 0\n\n\n\n\n\n\n\n\n\n\n\n\\beta_1 Slope of the linear relationship\n\n\n\n\n\n\n\n\n\n\n\n\\frac{\\Delta\\widehat{Y}}{\\Delta X}=\\frac{79.55-83.24}{3-2}=-3.69 points per day."
+    "text": "Represent the relationship with straight line\nThe coral straight line:\n\nY=\\beta_0+\\beta_1X+\\varepsilon\n\n\n\n\\beta_0 Intercept of the linear relationship, when X = 0\n\n\n\n\n\n\n\n\n\n\n\\beta_1 Slope of the linear relationship\n\n\n\n\n\n\n\n\\frac{\\Delta Y}{\\Delta X}=\\frac{79.55-83.24}{3-2}=-3.69 points per day."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-013",

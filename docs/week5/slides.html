@@ -1448,12 +1448,13 @@ flowchart RL
 </section>
 <section id="represent-the-relationship-with-straight-line" class="slide level2 smaller">
 <h2>Represent the relationship with straight line</h2>
-<h4 id="population-linear-model">Population linear model</h4>
+<p>The coral straight line:</p>
 <p><span class="math display">
 Y=\beta_0+\beta_1X+\varepsilon
 </span></p>
 <div class="columns">
-<div class="column" style="width:40%;">
+<div class="column" style="width:50%;">
+<p><span class="math inline">\beta_0</span> <strong>Intercept</strong> of the linear relationship, when <span class="math inline">X = 0</span></p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1463,37 +1464,17 @@ Y=\beta_0+\beta_1X+\varepsilon
 </div>
 </div>
 </div>
-</div><div class="column" style="width:30%;">
-<p><span class="math inline">\beta_0</span> <strong>Intercept</strong> of the linear relationship, when <span class="math inline">X = 0</span></p>
-<!--
-- Zoom in on x = 0 to show intercept
--->
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="slides_files/figure-revealjs/delivery-intercept-zoom-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Zoom around zero days. A highlighted point marks where the dashed extension of the fitted line meets the vertical axis."></p>
-</figure>
-</div>
-</div>
-</div>
-</div><div class="column" style="width:30%;">
+</div><div class="column" style="width:50%;">
 <p><span class="math inline">\beta_1</span> <strong>Slope</strong> of the linear relationship</p>
-<!--
-- Zoom in on x = 2 to 3, to calculate slope
-- Change in y over change in x
--->
 <div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/delivery-slope-zoom-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Zoom of the fitted line from two to three days. A right-angle marker shows the fitted score dropping as delivery time increases by one day."></p>
+<p><img data-src="slides_files/figure-revealjs/delivery-slope-zoom-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Zoom of the downward fitted line from two to three days. ΔX marks the one-day increase, ΔY marks the drop in fitted satisfaction, and the triangle is labelled with the slope."></p>
 </figure>
 </div>
+<div style="font-size: 0.8em; text-align: center;">
+<p><span class="math inline">\frac{\Delta Y}{\Delta X}=\frac{79.55-83.24}{3-2}=-3.69</span> points per day.</p>
 </div>
-</div>
-<div style="font-size: 0.8em;">
-<p><span class="math inline">\frac{\Delta\widehat{Y}}{\Delta X}=\frac{79.55-83.24}{3-2}=-3.69</span> points per day.</p>
 </div>
 </div></div>
 </section>
