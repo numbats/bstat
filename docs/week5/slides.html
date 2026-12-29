@@ -1297,7 +1297,7 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </div>
 </div><div class="column">
 <p><br>
-The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong></p>
+- The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong> - Both variables related to summer months in the Northern hemisphere</p>
 </div></div>
 <p><strong>How can we model relationships and make predictions?</strong> 🤔</p>
 </section></section>
@@ -1333,6 +1333,7 @@ flowchart RL
 </div>
 </div>
 </div>
+<p>We use <strong>delivery time</strong> to explain and predict variation in <strong>cutomer satisfaction</strong></p>
 <div class="columns">
 <div class="column" style="width:60%;">
 <!--
@@ -1377,7 +1378,6 @@ Horizontal axis Vertical axis
 <!--
 - Scatter plot of delivery time and customer satisfaction with X and Y in the axis labels as well as variable names
 -->
-<p>We use <strong>delivery time</strong> to explain and predict variation in <strong>cutomer satisfaction</strong></p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1407,24 +1407,38 @@ Horizontal axis Vertical axis
 <blockquote>
 <p><strong>Simple linear regression</strong> represents the <strong>relationship</strong> between <strong>two numerical variables</strong> using a <strong>straight line</strong>, allowing us to <strong>explain</strong> or <strong>predict</strong> one variable using the other.</p>
 </blockquote>
-<h4 id="population-linear-model">Population linear model</h4>
+<h4 id="the-straight-line-for-the-population">The straight line for the <em>population</em>:</h4>
 <p><span class="math display">
 Y=\beta_0+\beta_1X+\varepsilon
 </span></p>
+<!--
+- Revise the following mermaid diagram
+- Add two more mermaid boxes
+- One of the intercept \beta_0 with a + after it
+- One for the slope \beta_1 with a x \times after it, below the Explanatory variable box
+-->
 <div class="cell" data-reveal="true" data-layout-align="center">
 <div class="cell-output-display">
 <div>
 <p></p><figure class=""><p></p>
 <div>
 
-<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "htmlLabels": false, "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "24px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": false, "rankSpacing": 30, "wrappingWidth": 440}}}%%
+<pre class="mermaid mermaid-js">%%{init: {"theme": "base", "htmlLabels": false, "themeVariables": {"fontFamily": "Fira Sans", "fontSize": "24px", "primaryColor": "#F5F5F5", "primaryTextColor": "#222222", "primaryBorderColor": "#737373", "lineColor": "#737373"}, "flowchart": {"htmlLabels": false, "padding": 10, "rankSpacing": 16, "wrappingWidth": 320}}}%%
 flowchart RL
-  accTitle: Explanatory variable, random error and response variable
-  accDescr: Customer satisfaction is the response. The model combines the contribution of delivery time with random error, epsilon.
-  X["**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"] --&gt; Y["**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
-  E["**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X"] ~~~ Plus["+"] ~~~ X
+  accTitle: Terms of the population regression model
+  accDescr: The response, customer satisfaction, is the intercept beta zero plus the slope beta one times delivery time plus random error epsilon.
+  subgraph Terms[" "]
+    direction RL
+    B0["**Intercept β₀**&lt;br/&gt;A constant value&lt;br/&gt;Estimated value"]
+    B1["**Slope β₁**&lt;br/&gt;A rate of change&lt;br/&gt;Estimated value"]
+    X["**Explanatory variable X**&lt;br/&gt;Delivery time&lt;br/&gt;Used to explain or predict"]
+    E["**Random error ε**&lt;br/&gt;Variation in Y that is not accounted for by X"]
+    E ~~~ PlusError["+"] ~~~ X ~~~ Times["×"] ~~~ B1 ~~~ PlusIntercept["+"] ~~~ B0
+  end
+  Terms --&gt; Y["**Response variable Y**&lt;br/&gt;Customer satisfaction&lt;br/&gt;What we want to explain or predict"]
   style Y fill:#DFF2DF,stroke:#36773C,color:#222222
-  style Plus fill:none,stroke:none,color:#222222
+  classDef transparent fill:none,stroke:none,color:#222222
+  class Terms,PlusError,PlusIntercept,Times transparent
 </pre>
 </div>
 <p></p></figure><p></p>
@@ -1434,7 +1448,7 @@ flowchart RL
 </section>
 <section id="represent-the-relationship-with-straight-line" class="slide level2 smaller">
 <h2>Represent the relationship with straight line</h2>
-<h4 id="population-linear-model-1">Population linear model</h4>
+<h4 id="population-linear-model">Population linear model</h4>
 <p><span class="math display">
 Y=\beta_0+\beta_1X+\varepsilon
 </span></p>
