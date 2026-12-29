@@ -1503,14 +1503,23 @@ A <strong>positive</strong> slope, as <span class="math inline">X</span> increas
 }
 </style>
 </section>
-<section id="fitting-a-line-for-a-sample" class="slide level2">
-<h2><span style="font-size: 0.75em;">Fitting a line for a sample</span></h2>
+<section id="fitting-the-best-line" class="slide level2">
+<h2><span style="font-size: 0.75em;">Fitting the best line</span></h2>
 <blockquote>
-<p>The method of <strong>least squares</strong> is how we find the best-fitting regression line for our observed data. It does so by <strong>minimising</strong> the sum of squared residuals: (<span class="math inline">SSE</span>)</p>
+<p>The <strong>least squares</strong> method finds the best-fitting regression line for our sample by <strong>minimising</strong> the sum of squared residuals: (<span class="math inline">SSE</span>)</p>
 </blockquote>
 <h4 id="residuals">Residuals</h4>
-<p>Each vertical distance from an observation <span class="math inline">(X_i,Y_i)</span> to the fitted line is a residual <span class="math inline">e_i=Y_i-\widehat{Y}_i</span>. Least squares minimises <span class="math inline">\sum e_i^2</span>.</p>
-</section>
+<p>Each vertical distance from an observation <span class="math inline">(Y_i)</span> to the fitted line is a residual <span class="math inline">e_i=Y_i-\widehat{Y}_i</span>. Least squares minimises <span class="math inline">\sum e_i^2</span>.</p>
+<!--
+- Simplified simulated data of n = 7, negative slope scatter plot
+- Simple X and Y axis labels, no axis number text
+- Steel blue geom points label one point as "Observed Y_i"
+- Line of best fit added - light coral 
+- Label a corresponding point on the line of best fit as "Predicted \hat Y_i" 
+- Dashed vertical line between Observed and Predicting showing residual, fire brick red, labelled as Residual e_i
+-->
+
+<img data-src="slides_files/figure-revealjs/least-squares-residual-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:64.0%" alt="Seven simulated observations with a downward-sloping least-squares line. A dashed vertical segment marks the residual between one observed point and its predicted value at the same X."></section>
 <section id="reg-source-page-017" class="slide level2">
 <h2>Real estate: guided task</h2>
 <p>Use the source workbook’s <strong>RealEstate</strong> sheet. Plot price (<span class="math inline">Y</span>, AUD thousands) against area (<span class="math inline">X</span>, sqm), fit a linear trend, and obtain Excel regression output. Interpret coefficients, correlation, predictions for 600 and 900 sqm, and the slope confidence interval.</p>
