@@ -2874,7 +2874,7 @@
     "href": "week5/slides.html#is-there-evidence-of-a-linear-relationship",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Is there evidence of a linear relationship?",
-    "text": "Is there evidence of a linear relationship?\n\n\n\\hat Y_i=\\overbrace{\\hat\\beta_0}^{\\text{intercept}}\n+\\underbrace{\\hat\\beta_1}_{\\text{slope}}X_i\n\nHypothesis testing of the slope \\beta_1\n\n\nH_0: \\beta_1=0\nThere is no linear relationship\n\n\n\n\n\n\n\n\n\n\n\nH_1: \\beta_1\\neq0"
+    "text": "Is there evidence of a linear relationship?\nOur fitted line from a sample:\n\n\\hat Y_i=\\overbrace{\\hat\\beta_0}^{\\text{intercept}}\n+\\underbrace{\\hat\\beta_1}_{\\text{slope}}X_i\n\n\n\nHypothesis testing of the population slope \\beta_1\n\n\nH_0: \\beta_1=0\nThere is no linear relationship\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTwo-tailed testOne-tailed positiveOne-tailed negative\n\n\nH_1: \\beta_1\\neq0\nThere is a linear relationship (can be positive or negative)\n\n\n\n\n\n\n\n\n\n\n\nH_1: \\beta_1&gt;0\nThere is a positive linear relationship\n\n\n\n\n\n\n\n\n\n\n\nH_1: \\beta_1&lt;0\nThere is a negative linear relationship\n\n\n\n\n\n\n\n\n\n\n\n\n\nOne-tailed positive H_1: \\beta_1&gt;0 · One-tailed negative H_1: \\beta_1&lt;0"
   },
   {
     "objectID": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1",
