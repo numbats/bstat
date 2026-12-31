@@ -2870,11 +2870,18 @@
     "text": "Fitting the best line\n\nThe least squares method finds the best-fitting regression line for our sample by minimising the sum of squared errors (SSE)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLeast-squares fit (minimum SSE = 25,951.07)."
   },
   {
-    "objectID": "week5/slides.html#is-there-evidence-of-a-linear-relationship",
-    "href": "week5/slides.html#is-there-evidence-of-a-linear-relationship",
+    "objectID": "week5/slides.html#is-there-evidence-of-a-linear-relationship-1",
+    "href": "week5/slides.html#is-there-evidence-of-a-linear-relationship-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Is there evidence of a linear relationship?",
     "text": "Is there evidence of a linear relationship?\nOur fitted line from a sample:\n\n\\hat Y_i=\\overbrace{\\hat\\beta_0}^{\\text{intercept}}\n+\\underbrace{\\hat\\beta_1}_{\\text{slope}}X_i\n\n\n\nHypothesis testing of the population slope \\beta_1\n\n\nH_0: \\beta_1=0\nThere is no linear relationship\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTwo-tailed testOne-tailed positiveOne-tailed negative\n\n\nH_1: \\beta_1\\neq0\nThere is a linear relationship (can be positive or negative)\n\n\n\n\n\n\n\n\n\n\n\nH_1: \\beta_1&gt;0\nThere is a positive linear relationship\n\n\n\n\n\n\n\n\n\n\n\nH_1: \\beta_1&lt;0\nThere is a negative linear relationship\n\n\n\n\n\n\n\n\n\n\n\n\n\nOne-tailed positive H_1: \\beta_1&gt;0 · One-tailed negative H_1: \\beta_1&lt;0"
+  },
+  {
+    "objectID": "week5/slides.html#hypothesis-testing-for-the-slope",
+    "href": "week5/slides.html#hypothesis-testing-for-the-slope",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Hypothesis testing for the slope",
+    "text": "Hypothesis testing for the slope\nTest statistic\n\nt_{\\text{obs}}= \\frac{\\text{Sample value} - \\text{hypothesised value}}{SE} = \\frac{\\hat\\beta_1-0}{SE(\\hat\\beta_1)}\n\n\n\n\n\n\n\nRecall\n\n\n\nA test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\nFor linear regression, use the t distribution because we don’t know the population SD of the sampling distribution for the slope!\n\n\n\n\nWe can calculate this by hand but thankfully ToolPak does it for us 😇"
   },
   {
     "objectID": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1",

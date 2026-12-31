@@ -1664,8 +1664,13 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 </div>
 <p>Least-squares fit (minimum SSE = 25,951.07).</p>
 </div>
+</section></section>
+<section>
+<section id="is-there-evidence-of-a-linear-relationship" class="title-slide slide level1 section-slide center">
+<h1>Is there evidence of a linear relationship?</h1>
+
 </section>
-<section id="is-there-evidence-of-a-linear-relationship" class="slide level2 smaller" style="font-size: 0.58em;">
+<section id="is-there-evidence-of-a-linear-relationship-1" class="slide level2 smaller" style="font-size: 0.58em;">
 <h2><span style="font-size: 0.75em;">Is there evidence of a linear relationship?</span></h2>
 <h4 id="our-fitted-line-from-a-sample">Our fitted line from a sample:</h4>
 <p><span class="math display">
@@ -1816,15 +1821,39 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 }
 </style>
 </section>
+<section id="hypothesis-testing-for-the-slope" class="slide level2 smaller">
+<h2>Hypothesis testing for the slope</h2>
+<h4 id="test-statistic">Test statistic</h4>
+<p><span class="math display">
+t_{\text{obs}}= \frac{\text{Sample value} - \text{hypothesised value}}{SE} = \frac{\hat\beta_1-0}{SE(\hat\beta_1)}
+</span></p>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>A test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</li>
+<li>For linear regression, use the t distribution because we don’t know the population SD of the sampling distribution for the slope!</li>
+</ul>
+</div>
+</div>
+</div>
+<p>We can calculate this by hand but thankfully ToolPak does it for us 😇</p>
+</section>
 <section id="is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1" class="slide level2">
 <h2>Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀</h2>
 <h4 id="run-a-simple-linear-regression-model">Run a simple linear regression model</h4>
 <ol type="1">
 <li>Apply a <strong>Filter</strong> and deselect blanks for delivery time and customer satisfaction</li>
 <li>Copy and paste the two variables in a new worksheet</li>
-<li>Data &gt; Data Analysis &gt; Regression</li>
-<li>Select input range for Y (response variable)</li>
-<li>Select input range for X (explanatory variable)</li>
+<li>Data &gt; Data Analysis &gt; <strong>Regression</strong></li>
+<li>Select input range for <strong>Y</strong> (response variable)</li>
+<li>Select input range for <strong>X</strong> (explanatory variable)</li>
 <li>Select output option &gt; OK</li>
 </ol>
 </section>
