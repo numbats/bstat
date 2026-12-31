@@ -1821,7 +1821,7 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 }
 </style>
 </section>
-<section id="hypothesis-testing-for-the-slope" class="slide level2 smaller">
+<section id="hypothesis-testing-for-the-slope" class="slide level2">
 <h2>Hypothesis testing for the slope</h2>
 <h4 id="test-statistic">Test statistic</h4>
 <p><span class="math display">
@@ -1847,7 +1847,7 @@ t_{\text{obs}}= \frac{\text{Sample value} - \text{hypothesised value}}{SE} = \fr
 </section>
 <section id="is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1" class="slide level2">
 <h2>Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀</h2>
-<h4 id="run-a-simple-linear-regression-model">Run a simple linear regression model</h4>
+<h4 class="smaller" id="run-a-simple-linear-regression-model">Run a simple linear regression model</h4>
 <ol type="1">
 <li>Apply a <strong>Filter</strong> and deselect blanks for delivery time and customer satisfaction</li>
 <li>Copy and paste the two variables in a new worksheet</li>
@@ -1884,21 +1884,21 @@ t_{\text{obs}}= \frac{\text{Sample value} - \text{hypothesised value}}{SE} = \fr
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Intercept</td>
-<td style="text-align: right;">90.62901086</td>
-<td style="text-align: right;">1.83148572</td>
-<td style="text-align: right;">49.48387524</td>
+<td style="text-align: right;">90.63</td>
+<td style="text-align: right;">1.83</td>
+<td style="text-align: right;">49.48</td>
 <td style="text-align: right;">1.3828E-127</td>
-<td style="text-align: right;">87.02109497</td>
-<td style="text-align: right;">94.23692675</td>
+<td style="text-align: right;">87.02</td>
+<td style="text-align: right;">94.24</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Delivery Time</td>
-<td style="text-align: right;">-3.693306955</td>
-<td style="text-align: right;">0.348888368</td>
-<td style="text-align: right;">-10.58592747</td>
+<td style="text-align: right;">-3.69</td>
+<td style="text-align: right;">0.35</td>
+<td style="text-align: right;">-10.59</td>
 <td style="text-align: right;">1.0039E-21</td>
-<td style="text-align: right;">-4.380595898</td>
-<td style="text-align: right;">-3.006018011</td>
+<td style="text-align: right;">-4.38</td>
+<td style="text-align: right;">-3.01</td>
 </tr>
 </tbody>
 </table>
@@ -1908,7 +1908,7 @@ t_{\text{obs}}= \frac{\text{Sample value} - \text{hypothesised value}}{SE} = \fr
 - Scatterplot from the left column on slide 41
 -->
 <div class="panel-tabset delivery-test-tabs">
-<ul id="tabset-3" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-3-1">Coefficients</a></li><li><a href="#tabset-3-2">t statistic</a></li><li><a href="#tabset-3-3">p-value</a></li></ul>
+<ul id="tabset-3" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-3-1">Coefficients</a></li><li><a href="#tabset-3-2">t statistic</a></li><li><a href="#tabset-3-3">p-value</a></li><li><a href="#tabset-3-4">Confidence interval</a></li></ul>
 <div class="tab-content delivery-test-tabs">
 <div id="tabset-3-1">
 <div class="columns delivery-regression-example">
@@ -1935,8 +1935,8 @@ $$
        &amp;= 90.63 - 3.69 X
 \end{aligned}
 </span></p>
-<h4 id="interpretation">Interpretation</h4>
-<p>For each additional day of delivery time, the model predicts a customer satisfaction score <strong>3.69 points lower</strong>, on average.</p>
+<h4 id="slope-interpretation">Slope interpretation</h4>
+<p>For each additional day of delivery time, the model predicts an average <strong>decrease</strong> of <strong>3.69 points</strong> in customer satisfaction score</p>
 </div></div>
 </div>
 <div id="tabset-3-2">
@@ -1980,6 +1980,42 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 </span></p>
 <p><strong>Reject <span class="math inline">H_0</span>.</strong> There is evidence of a negative linear relationship between delivery time and customer satisfaction.</p>
 </div></div>
+<div class="callout callout-warning callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Warning</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>Excel by defaut performs a two-tailed test</li>
+<li>If you are a <strong>one-tailed test</strong> <span class="math inline">H1: \hat \beta_1 &gt; 0</span> or <span class="math inline">H1: \hat \beta_1 &lt; 0</span>, you must divide the p-value by 2!</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-3-4">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:66%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-slope-confidence-interval-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="The estimated delivery-time slope is −3.69 points per day. Its 95% confidence interval runs from −4.38 to −3.01 points per day and lies to the left of the zero-slope reference line."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:34%;">
+<p>The <strong>95% confidence interval</strong> for the population slope is</p>
+<p><span class="math display">
+\boxed{(-4.38,\ -3.01)\ \text{points per day}}.
+</span></p>
+<p>We are 95% confident that each additional day of delivery time is associated with a <strong>3.01 to 4.38 point decrease</strong> in mean customer satisfaction.</p>
+</div></div>
 </div>
 </div>
 </div>
@@ -2004,7 +2040,7 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 
 .print-pdf .reveal .delivery-test-tabs > :is(.panel-tabset-tabby, .tab-content) {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.25em;
 }
 
