@@ -1505,20 +1505,15 @@ A <strong>positive</strong> slope, as <span class="math inline">X</span> increas
 </section>
 <section id="fitting-the-best-line" class="slide level2 smaller">
 <h2><span style="font-size: 0.75em;">Fitting the best line</span></h2>
+<h4 id="residuals-e_i">Residuals <span class="math inline">e_i</span></h4>
 <blockquote>
-<p>The <strong>least squares</strong> method finds the best-fitting regression line for our sample by <strong>minimising</strong> the sum of squared residuals</p>
+<p>A <strong>residual</strong> is the difference between what you observed and what your model (line of best fit) predicted <span class="math inline">e_i=Y_i-\widehat{Y}_i</span>.</p>
 </blockquote>
-<h4 id="residuals">Residuals</h4>
-<div class="columns">
-<div class="column">
-<p>Each vertical distance from an observation <span class="math inline">(Y_i)</span> to the fitted line is a residual <span class="math inline">e_i=Y_i-\widehat{Y}_i</span>.<br>
-<br>
-- A residual is calcualted for every observation - It tells us how far off our predicted value is different from the actual value</p>
-</div><div class="column">
 <div class="panel-tabset">
-<ul id="tabset-1" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-1-1">Residual</a></li><li><a href="#tabset-1-2">Values</a></li><li><a href="#tabset-1-3">Squared residual</a></li></ul>
+<ul id="tabset-1" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-1-1">Residual</a></li><li><a href="#tabset-1-2">Example</a></li><li><a href="#tabset-1-3">Squared residual</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1">
+<div style="width: 50%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1529,7 +1524,9 @@ A <strong>positive</strong> slope, as <span class="math inline">X</span> increas
 </div>
 </div>
 </div>
+</div>
 <div id="tabset-1-2">
+<div style="width: 50%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -1540,25 +1537,39 @@ A <strong>positive</strong> slope, as <span class="math inline">X</span> increas
 </div>
 </div>
 </div>
+</div>
 <div id="tabset-1-3">
+<div class="columns">
+<div class="column" style="width:50%;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="slides_files/figure-revealjs/least-squares-residual-square-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="A square uses the highlighted residual as one side. Its area, the squared residual, is written in its centre. The other observations are faded."></p>
+<p><img data-src="slides_files/figure-revealjs/least-squares-residual-square-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="A square uses the highlighted residual as its left side, labelled e sub i. The top and right sides are labelled 3. The centre shows the squared residual, 9, and the other observations are faded."></p>
 </figure>
 </div>
 </div>
 </div>
-</div>
-</div>
-</div>
+</div><div class="column" style="font-size: 0.8em;">
+<h4 id="sum-of-squared-errors-sse">Sum of Squared Errors (SSE)</h4>
+<p><span class="math display">
+SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
+</span></p>
+<ol type="1">
+<li>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></li>
+<li>The distance is then squared <span class="math inline">e^2_i</span> to eliminate negative signs so opposite distances don’t cancel out</li>
+<li>We then add all of them up! <span class="math inline">\sum</span></li>
+</ol>
 </div></div>
+</div>
+</div>
+</div>
 </section>
 <section id="fitting-the-best-line-1" class="slide level2 smaller">
 <h2><span style="font-size: 0.75em;">Fitting the best line</span></h2>
-<p>Least squares <strong>minimises</strong> the sum of squared residuals <span class="math inline">\sum e_i^2</span>.<br>
-</p>
+<blockquote>
+<p>The <strong>least squares</strong> method finds the best-fitting regression line for our sample by <strong>minimising</strong> the sum of squared residuals</p>
+</blockquote>
 <ul>
 <li>Interactive shinylive app</li>
 </ul>

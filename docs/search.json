@@ -2860,14 +2860,14 @@
     "href": "week5/slides.html#fitting-the-best-line",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Fitting the best line",
-    "text": "Fitting the best line\n\nThe least squares method finds the best-fitting regression line for our sample by minimising the sum of squared residuals\n\nResiduals\n\n\nEach vertical distance from an observation (Y_i) to the fitted line is a residual e_i=Y_i-\\widehat{Y}_i.\n\n- A residual is calcualted for every observation - It tells us how far off our predicted value is different from the actual value\n\n\nResidualValuesSquared residual"
+    "text": "Fitting the best line\nResiduals e_i\n\nA residual is the difference between what you observed and what your model (line of best fit) predicted e_i=Y_i-\\widehat{Y}_i.\n\n\nResidualExampleSquared residual\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSum of Squared Errors (SSE)\n\nSSE=\\sum_{i=1}^{n}(e_i)^2 \\qquad e_i = Y_i-\\hat Y_i\n\n\nFor every data point, the vertical distance from observation to the fitted line is calculated e_i=Y_i-\\widehat{Y}_i\nThe distance is then squared e^2_i to eliminate negative signs so opposite distances don’t cancel out\nWe then add all of them up! \\sum"
   },
   {
     "objectID": "week5/slides.html#fitting-the-best-line-1",
     "href": "week5/slides.html#fitting-the-best-line-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Fitting the best line",
-    "text": "Fitting the best line\nLeast squares minimises the sum of squared residuals \\sum e_i^2.\n\n\nInteractive shinylive app"
+    "text": "Fitting the best line\n\nThe least squares method finds the best-fitting regression line for our sample by minimising the sum of squared residuals\n\n\nInteractive shinylive app"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-017",
