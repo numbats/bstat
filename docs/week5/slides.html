@@ -1857,12 +1857,111 @@ t_{\text{obs}}= \frac{\text{Sample value} - \text{hypothesised value}}{SE} = \fr
 <li>Select output option &gt; OK</li>
 </ol>
 </section>
-<section id="is-delivery-time-related-to-customer-satisfaction-scores---watch-me-2" class="slide level2">
+<section id="is-delivery-time-related-to-customer-satisfaction-scores---watch-me-2" class="slide level2 smaller">
 <h2>Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀</h2>
-<ul>
-<li><p>md table of the excel linear regression output below</p>
-<p>Coefficients Standard Error t Stat P-value Lower 95% Upper 95% Lower 95.0% Upper 95.0% Intercept 90.62901086 1.83148572 49.48387524 1.3828E-127 87.02109497 94.23692675 87.02109497 94.23692675 Delivery Time -3.693306955 0.348888368 -10.58592747 1.0039E-21 -4.380595898 -3.006018011 -4.380595898 -3.006018011</p></li>
-</ul>
+<div class="delivery-regression-output">
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Coefficients</th>
+<th style="text-align: right;">Standard Error</th>
+<th style="text-align: right;">t Stat</th>
+<th style="text-align: right;">P-value</th>
+<th style="text-align: right;">Lower 95%</th>
+<th style="text-align: right;">Upper 95%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Intercept</td>
+<td style="text-align: right;">90.62901086</td>
+<td style="text-align: right;">1.83148572</td>
+<td style="text-align: right;">49.48387524</td>
+<td style="text-align: right;">1.3828E-127</td>
+<td style="text-align: right;">87.02109497</td>
+<td style="text-align: right;">94.23692675</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Delivery Time</td>
+<td style="text-align: right;">-3.693306955</td>
+<td style="text-align: right;">0.348888368</td>
+<td style="text-align: right;">-10.58592747</td>
+<td style="text-align: right;">1.0039E-21</td>
+<td style="text-align: right;">-4.380595898</td>
+<td style="text-align: right;">-3.006018011</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--
+- Two columns
+- Scatterplot from the left column on slide 41
+-->
+<div class="columns delivery-regression-example">
+<div class="column" style="width:52%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-satisfaction-trendline-1.png" class="quarto-figure quarto-figure-center" style="width:90.0%" alt="Delivery time and customer satisfaction scatterplot with a downward fitted line and a guide marking the intercept at zero days."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:48%;">
+<!--
+$$
+\hat Y=\hat\beta_0+\hat\beta_1X+e
+- align and add intercept and slpoe from output rounded to two dp
+$$
+-->
+<p><span class="math display">
+\begin{aligned}
+\hat Y &amp;= \hat\beta_0 + \hat\beta_1 X \\
+       &amp;= 90.63 - 3.69 X
+\end{aligned}
+</span></p>
+<h4 id="interpretation">Interpretation</h4>
+<p>For each additional day of delivery time, the model predicts a customer satisfaction score <strong>3.69 points lower</strong>, on average.</p>
+</div></div>
+<style>
+.reveal .slides section:has(> .delivery-regression-output) > h2 {
+  font-size: 1.15em;
+}
+
+.reveal .delivery-regression-example {
+  align-items: center;
+  font-size: 0.75em;
+}
+
+.reveal .delivery-regression-example .katex-display {
+  margin-block: 0.5em;
+}
+
+.reveal .delivery-regression-output table {
+  width: 100%;
+  font-size: 0.6em;
+  font-variant-numeric: tabular-nums;
+}
+
+.reveal .delivery-regression-output :is(th, td) {
+  padding: 0.4em;
+}
+
+.reveal .delivery-regression-output td {
+  white-space: nowrap;
+}
+</style>
 </section></section>
 <section id="making-predictions" class="title-slide slide level1 section-slide center">
 <h1>Making predictions</h1>

@@ -2895,7 +2895,7 @@
     "href": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me-2",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀",
-    "text": "Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀\n\nmd table of the excel linear regression output below\nCoefficients Standard Error t Stat P-value Lower 95% Upper 95% Lower 95.0% Upper 95.0% Intercept 90.62901086 1.83148572 49.48387524 1.3828E-127 87.02109497 94.23692675 87.02109497 94.23692675 Delivery Time -3.693306955 0.348888368 -10.58592747 1.0039E-21 -4.380595898 -3.006018011 -4.380595898 -3.006018011"
+    "text": "Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCoefficients\nStandard Error\nt Stat\nP-value\nLower 95%\nUpper 95%\n\n\n\n\nIntercept\n90.62901086\n1.83148572\n49.48387524\n1.3828E-127\n87.02109497\n94.23692675\n\n\nDelivery Time\n-3.693306955\n0.348888368\n-10.58592747\n1.0039E-21\n-4.380595898\n-3.006018011\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\begin{aligned}\n\\hat Y &= \\hat\\beta_0 + \\hat\\beta_1 X \\\\\n       &= 90.63 - 3.69 X\n\\end{aligned}\n\nInterpretation\nFor each additional day of delivery time, the model predicts a customer satisfaction score 3.69 points lower, on average."
   },
   {
     "objectID": "week5/slides.html#explained-and-unexplained",
