@@ -1907,6 +1907,10 @@ t_{\text{obs}}= \frac{\text{Sample value} - \text{hypothesised value}}{SE} = \fr
 - Two columns
 - Scatterplot from the left column on slide 41
 -->
+<div class="panel-tabset delivery-test-tabs">
+<ul id="tabset-3" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-3-1">Coefficients</a></li><li><a href="#tabset-3-2">t statistic</a></li><li><a href="#tabset-3-3">p-value</a></li></ul>
+<div class="tab-content delivery-test-tabs">
+<div id="tabset-3-1">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:52%;">
 <div class="cell" data-layout-align="center">
@@ -1934,6 +1938,51 @@ $$
 <h4 id="interpretation">Interpretation</h4>
 <p>For each additional day of delivery time, the model predicts a customer satisfaction score <strong>3.69 points lower</strong>, on average.</p>
 </div></div>
+</div>
+<div id="tabset-3-2">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:66%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-slope-test-statistic-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Null t distribution for the slope with 239 degrees of freedom. Red bands on the x-axis mark the rejection regions beyond the critical values −1.97 and 1.97. The blue line at −10.59 is inside the left rejection region."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:34%;">
+<p>Assume <span class="math inline">H_0: \beta_1 = 0</span>. For the two-tailed test, <span class="math inline">\alpha = 0.05</span> and <span class="math inline">df = 239</span>.</p>
+<p><span class="math display">
+t_{\text{obs}} = \frac{\hat\beta_1}{SE(\hat\beta_1)}
+= -10.59
+</span></p>
+<p><span class="math inline">t_{\text{obs}}</span> falls below <span class="math inline">-1.97</span>, the lower critical value. <strong>Reject <span class="math inline">H_0</span>.</strong></p>
+</div></div>
+</div>
+<div id="tabset-3-3">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:66%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-slope-p-value-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Null t distribution showing two red rejection tails with total area 0.05. The blue p-value tails lie beyond −10.59 and 10.59. A magnified inset shows the left p-value tail, which is half the two-sided p-value."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:34%;">
+<p>The <strong>red tails</strong> mark the rejection region, with total area <span class="math inline">\alpha = 0.05</span>.</p>
+<p>The <strong>blue tails</strong> beyond <span class="math inline">\pm 10.59</span> give the two-tailed p-value.</p>
+<p><span class="math display">
+p = 1.00 \times 10^{-21} &lt; 0.05
+</span></p>
+<p><strong>Reject <span class="math inline">H_0</span>.</strong> There is evidence of a negative linear relationship between delivery time and customer satisfaction.</p>
+</div></div>
+</div>
+</div>
+</div>
 <style>
 .reveal .slides section:has(> .delivery-regression-output) > h2 {
   font-size: 1.15em;
@@ -1946,6 +1995,35 @@ $$
 
 .reveal .delivery-regression-example .katex-display {
   margin-block: 0.5em;
+}
+
+.reveal .delivery-test-tabs a[role="tab"] {
+  color: #006DAE;
+  font-size: 0.65em;
+}
+
+.print-pdf .reveal .delivery-test-tabs > :is(.panel-tabset-tabby, .tab-content) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25em;
+}
+
+.print-pdf .reveal .delivery-test-tabs > .tab-content > div {
+  display: block !important;
+  min-width: 0;
+}
+
+.print-pdf .reveal .delivery-test-tabs .delivery-regression-example {
+  display: block;
+  font-size: 0.50em;
+}
+
+.print-pdf .reveal .delivery-test-tabs .delivery-regression-example > .column {
+  width: 100% !important;
+}
+
+.print-pdf .reveal .delivery-test-tabs .delivery-regression-example :is(figure, p, h4) {
+  margin-block: 0.25em;
 }
 
 .reveal .delivery-regression-output table {
