@@ -1525,7 +1525,7 @@ A <strong>positive</strong> slope, as <span class="math inline">X</span> increas
 e_i = Y_i-\hat Y_i
 </span></p>
 <ol type="1">
-<li>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></li>
+<li><strong>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></strong></li>
 </ol>
 <p>It tells us how far off our predicted value is from what we observed</p>
 </div></div>
@@ -1547,7 +1547,7 @@ e_i = Y_i-\hat Y_i
 e_i = Y_i-\hat Y_i
 </span></p>
 <ol type="1">
-<li>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></li>
+<li><strong>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></strong></li>
 </ol>
 <p>It tells us how far off our predicted value is from what we observed</p>
 </div></div>
@@ -1570,7 +1570,7 @@ e_i^2 = (Y_i-\hat Y_i)^2
 </span></p>
 <ol type="1">
 <li>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></li>
-<li>The vertical distance is then squared <span class="math inline">e^2_i</span> to eliminate negative signs so opposite distances don’t cancel out</li>
+<li><strong>The vertical distance is then squared <span class="math inline">e^2_i</span> to eliminate negative signs so opposite distances don’t cancel out</strong></li>
 </ol>
 </div></div>
 </div>
@@ -1593,7 +1593,7 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 <ol type="1">
 <li>For every data point, the vertical distance from observation to the fitted line is calculated <span class="math inline">e_i=Y_i-\widehat{Y}_i</span></li>
 <li>The vertical distance is then squared <span class="math inline">e^2_i</span> to eliminate negative signs so opposite distances don’t cancel out</li>
-<li>We then add all of them up to get SSE!</li>
+<li><strong>We then add all of them up to get SSE!</strong></li>
 </ol>
 </div></div>
 </div>
@@ -1619,9 +1619,51 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 <blockquote>
 <p>The <strong>least squares</strong> method finds the best-fitting regression line for our sample by <strong>minimising</strong> the sum of squared residuals</p>
 </blockquote>
-<ul>
-<li>Interactive shinylive app</li>
-</ul>
+<!--
+- Interactive shinylive app 
+- Interactive shinylive app so Customer Satisfaction and Delivery day time data
+- Inputs are a slider for intercept and slope, button for line of best fit (minimised SSE), check boxes of geometric square, or just the residual line
+- Card showing SSE
+- Display the scatter plot and line of best line that is changing
+- If checkbox yes for geometric square, show each points square
+- If checkbox yes for residual line, just show vertical distance
+-->
+<iframe id="delivery-least-squares-app" data-src="../apps/boba/site/least-squares/index.html#days%2Cscore%0A4.4%2C70.1%0A4.7%2C73.2%0A4.7%2C79.2%0A6.2%2C63.8%0A3.5%2C75.8%0A5.5%2C72%0A3.7%2C80.9%0A2.9%2C73.5%0A1.9%2C78.7%0A4%2C72.2%0A4.5%2C74.5%0A2.4%2C67.1%0A2%2C89.8%0A2.6%2C87.5%0A5.1%2C71.6%0A6.6%2C69%0A5.8%2C83%0A6.7%2C86.2%0A3.7%2C74.9%0A3.4%2C97.2%0A3%2C73%0A3.7%2C91%0A3.6%2C51.6%0A3%2C89.7%0A4.4%2C50.3%0A6.8%2C60.2%0A4%2C79.9%0A7.8%2C69.4%0A3.5%2C64.2%0A5.4%2C79%0A3.2%2C80.9%0A7.1%2C83.6%0A3.8%2C86.1%0A3.9%2C93.2%0A3.6%2C67.6%0A7.2%2C68.4%0A6.3%2C76.9%0A3.3%2C87.9%0A3.6%2C57.2%0A5.5%2C66.6%0A2.9%2C90.9%0A4.1%2C76.3%0A8.4%2C67.4%0A7.1%2C76.9%0A6.3%2C82.4%0A7.2%2C84.9%0A3.8%2C72.1%0A5.7%2C76.3%0A5.6%2C71.6%0A4%2C81.2%0A3.9%2C84.3%0A4.7%2C89.9%0A6.6%2C57.8%0A5.7%2C69.9%0A6%2C69.6%0A6.3%2C70.7%0A8.4%2C74.4%0A6.4%2C78.9%0A2.6%2C70.8%0A3.7%2C77.9%0A2.6%2C63.6%0A4.6%2C71.2%0A2.8%2C87.5%0A2.2%2C89%0A1.4%2C94.5%0A7.5%2C27.9%0A2.6%2C80.2%0A3.3%2C81.3%0A8.2%2C40.9%0A4.2%2C84.5%0A4.9%2C75.3%0A6%2C68%0A3.5%2C74.4%0A5.1%2C72.2%0A5.1%2C89%0A4.1%2C66.1%0A9.9%2C48.3%0A2.6%2C82.8%0A4.7%2C80.3%0A6.3%2C56.7%0A7%2C40.8%0A2.8%2C78.9%0A4.3%2C68.7%0A3.4%2C87.5%0A5%2C83.8%0A4.5%2C80.6%0A6.6%2C57%0A8.8%2C67.3%0A1.3%2C81.6%0A2.4%2C67.6%0A6%2C55.7%0A3%2C86%0A7.6%2C74.6%0A6.3%2C62.3%0A4.1%2C58.2%0A2.2%2C82.4%0A1.7%2C89.8%0A2.4%2C80.1%0A4.3%2C59.5%0A9%2C49.9%0A4.2%2C60.9%0A7.2%2C65.6%0A7.9%2C52.8%0A9.1%2C47.1%0A7.8%2C71.2%0A2.7%2C59.6%0A4.4%2C62%0A1.5%2C98.9%0A5.3%2C68%0A6.5%2C69.9%0A6.2%2C55.2%0A3.8%2C87.2%0A6.7%2C75.7%0A7.6%2C71.3%0A5.7%2C77.8%0A3%2C83%0A4.4%2C69.3%0A3.3%2C71.8%0A5.3%2C64.5%0A2.3%2C87.7%0A4.2%2C69.2%0A3.9%2C69.2%0A5.2%2C93.1%0A4.2%2C78.7%0A7%2C46.2%0A6.4%2C73.1%0A3.5%2C70.1%0A5.1%2C76.2%0A8.5%2C28.7%0A5.6%2C72.5%0A3.5%2C84.7%0A3.3%2C82.5%0A4.3%2C84.6%0A7.7%2C73%0A2.6%2C77.8%0A4.4%2C70%0A3.2%2C80.9%0A3.6%2C75.1%0A3%2C80.2%0A5%2C75.3%0A4.2%2C78.9%0A3.3%2C71.3%0A8.5%2C56.8%0A9.4%2C61%0A6.5%2C73.2%0A4.9%2C73.7%0A5.7%2C81.1%0A4.9%2C65.2%0A5.4%2C62.4%0A3%2C87%0A2.1%2C77.1%0A2.2%2C85.2%0A6.8%2C64.9%0A6.8%2C62%0A2.4%2C90.1%0A9.3%2C57.7%0A6.3%2C70.6%0A2.5%2C71.8%0A5.4%2C62.5%0A1.7%2C92.5%0A3.9%2C79.3%0A3.8%2C48.3%0A3.7%2C94.2%0A4.4%2C73.8%0A4%2C89.1%0A5.9%2C54.5%0A4.1%2C83.5%0A9.4%2C57.1%0A9.3%2C44.6%0A4.8%2C94.8%0A2.5%2C75.5%0A3.1%2C71.3%0A4.1%2C73.5%0A3.4%2C69.1%0A2.3%2C93.2%0A4.1%2C74.4%0A6.4%2C59%0A7.5%2C51.8%0A5.5%2C66.1%0A6.1%2C76.9%0A6%2C63.6%0A4.5%2C80.7%0A4%2C76%0A6.1%2C53.3%0A4.7%2C69.8%0A7.7%2C62%0A3.7%2C70.3%0A4%2C62.2%0A3.8%2C85.7%0A4.4%2C98.2%0A5.4%2C53.7%0A7.8%2C71%0A5.7%2C69.6%0A6.8%2C74.7%0A2.7%2C75.9%0A7.2%2C68.4%0A7.1%2C59.7%0A5.6%2C81.5%0A3.3%2C80.6%0A4.4%2C92.9%0A5.9%2C67.5%0A2.7%2C86.5%0A3.3%2C77.8%0A3.1%2C82.1%0A5.9%2C67.3%0A3.7%2C76.5%0A9.4%2C66%0A7.2%2C76.3%0A6.6%2C75%0A3%2C78.2%0A2.5%2C75%0A4.6%2C58.8%0A5.5%2C67.9%0A2.8%2C66.8%0A5.5%2C60.3%0A2.5%2C69%0A4.4%2C53%0A3.1%2C73.9%0A5.4%2C51.2%0A2.7%2C96.8%0A2.4%2C75.8%0A8.5%2C65.3%0A6.3%2C83.3%0A8.1%2C47.4%0A3.8%2C79.1%0A3.9%2C69.8%0A6.2%2C56.1%0A8.8%2C68.7%0A3.5%2C81%0A2.7%2C91.1%0A5.8%2C57.9%0A4.7%2C73.6%0A3.1%2C94%0A9.4%2C45.8%0A4%2C74.4%0A4.8%2C70%0A3.4%2C76.6%0A4.3%2C81.5%0A5.4%2C74.5%0A6.8%2C51%0A7.1%2C78.9" title="Interactive least-squares fit for delivery time and satisfaction" loading="lazy" hidden="">
+</iframe>
+<style>
+#delivery-least-squares-app { display: block; width: 100%; height: 455px; border: 0; }
+#delivery-least-squares-app[hidden],
+#delivery-least-squares-app[src] ~ .delivery-least-squares-static { display: none; }
+.print-pdf #delivery-least-squares-app { display: none; }
+.print-pdf #delivery-least-squares-app[src] ~ .delivery-least-squares-static { display: block; }
+@media print {
+  #delivery-least-squares-app { display: none; }
+  #delivery-least-squares-app[src] ~ .delivery-least-squares-static { display: block; }
+}
+</style>
+<script>
+{
+  const app = document.getElementById("delivery-least-squares-app");
+  const canRunShiny = location.protocol !== "file:" && window.isSecureContext &&
+    "serviceWorker" in navigator;
+  if (canRunShiny && !new URLSearchParams(location.search).has("print-pdf")) {
+    app.src = app.dataset.src;
+    app.hidden = false;
+  }
+}
+</script>
+<div class="delivery-least-squares-static" style="text-align: center;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/delivery-least-squares-print-1.png" class="quarto-figure quarto-figure-center" style="width:74.0%" alt="Delivery time and customer satisfaction for completed purchases, with the least-squares line and vertical residuals."></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Least-squares fit (minimum SSE = 25,951.07).</p>
+</div>
 </section>
 <section id="reg-source-page-017" class="slide level2">
 <h2>Real estate: guided task</h2>

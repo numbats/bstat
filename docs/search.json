@@ -2867,7 +2867,7 @@
     "href": "week5/slides.html#fitting-the-best-line",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Fitting the best line",
-    "text": "Fitting the best line\n\nThe least squares method finds the best-fitting regression line for our sample by minimising the sum of squared residuals\n\n\nInteractive shinylive app"
+    "text": "Fitting the best line\n\nThe least squares method finds the best-fitting regression line for our sample by minimising the sum of squared residuals\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLeast-squares fit (minimum SSE = 25,951.07)."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-017",

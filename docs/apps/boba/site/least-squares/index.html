@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit the delivery satisfaction line</title>
+  <link rel="stylesheet" href="../shinylive/style-resets.css">
+  <link rel="stylesheet" href="../shinylive/shinylive.css">
+  <script type="module" src="../shinylive/load-shinylive-sw.js"></script>
+  <script type="module">
+    import { runApp } from "../shinylive/shinylive.js";
+
+    const root = document.getElementById("root");
+    try {
+      const data = decodeURIComponent(location.hash.slice(1));
+      if (!data) throw new Error("Open this app from the Week 5 interactive deck.");
+
+      const startFiles = await Promise.all(["app.R", "plot.R"].map(async name => {
+        const response = await fetch(name);
+        if (!response.ok) throw new Error(`Could not load ${name}`);
+        return { name, type: "text", content: await response.text() };
+      }));
+      startFiles.push({ name: "deliveries.csv", type: "text", content: data });
+
+      await navigator.serviceWorker.ready;
+      if (navigator.serviceWorker.controller) {
+        runApp(root, "viewer", { startFiles }, "r");
+      }
+    } catch (error) {
+      root.textContent = "The interactive plot could not load. Open it from the Week 5 interactive deck.";
+      console.error(error);
+    }
+  </script>
+</head>
+<body>
+  <div id="root" style="height: 100vh;">Loading the interactive plot…</div>
+</body>
+</html>
