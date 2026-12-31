@@ -2856,15 +2856,15 @@
     "text": "Represent the relationship with straight line\nThe coral straight line:\n\n\\hat Y=\\hat\\beta_0+\\hat\\beta_1X+e\n\n\n\n\\hat\\beta_0 Intercept is the Y value, when X = 0\n\n\n\n\n\n\n\n\n\n\n\\hat\\beta_1 Slope describes the average change in Y for a one-unit increase in X\n\n\nA negative slope, as X increases, Y decreases\nA positive slope, as X increases, Y increase\n\n\n\n\n\n\n\n\n\\frac{\\Delta Y}{\\Delta X}=\\frac{79.55-83.24}{3-2}=-3.69 points per day."
   },
   {
-    "objectID": "week5/slides.html#fitting-the-best-line",
-    "href": "week5/slides.html#fitting-the-best-line",
+    "objectID": "week5/slides.html#how-far-off-is-our-line-of-best-fit",
+    "href": "week5/slides.html#how-far-off-is-our-line-of-best-fit",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Fitting the best line",
-    "text": "Fitting the best line\nResiduals e_i\n\nA residual is the difference between what you observed and what your model (line of best fit) predicted e_i=Y_i-\\widehat{Y}_i.\n\n\nResidualExampleSquared residual\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSum of Squared Errors (SSE)\n\nSSE=\\sum_{i=1}^{n}(e_i)^2 \\qquad e_i = Y_i-\\hat Y_i\n\n\nFor every data point, the vertical distance from observation to the fitted line is calculated e_i=Y_i-\\widehat{Y}_i\nThe distance is then squared e^2_i to eliminate negative signs so opposite distances don’t cancel out\nWe then add all of them up! \\sum"
+    "section": "How far off is our line of best fit?",
+    "text": "How far off is our line of best fit?\n\nResidual e_iExampleSquared residual e_i^2Sum of Squared Errors (SSE)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ne_i = Y_i-\\hat Y_i\n\n\nFor every data point, the vertical distance from observation to the fitted line is calculated e_i=Y_i-\\widehat{Y}_i\n\nIt tells us how far off our predicted value is from what we observed\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ne_i = Y_i-\\hat Y_i\n\n\nFor every data point, the vertical distance from observation to the fitted line is calculated e_i=Y_i-\\widehat{Y}_i\n\nIt tells us how far off our predicted value is from what we observed\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ne_i^2 = (Y_i-\\hat Y_i)^2\n\n\nFor every data point, the vertical distance from observation to the fitted line is calculated e_i=Y_i-\\widehat{Y}_i\nThe vertical distance is then squared e^2_i to eliminate negative signs so opposite distances don’t cancel out\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSSE=\\sum_{i=1}^{n}(e_i)^2 \\qquad e_i = Y_i-\\hat Y_i\n\n\nFor every data point, the vertical distance from observation to the fitted line is calculated e_i=Y_i-\\widehat{Y}_i\nThe vertical distance is then squared e^2_i to eliminate negative signs so opposite distances don’t cancel out\nWe then add all of them up to get SSE!"
   },
   {
-    "objectID": "week5/slides.html#fitting-the-best-line-1",
-    "href": "week5/slides.html#fitting-the-best-line-1",
+    "objectID": "week5/slides.html#fitting-the-best-line",
+    "href": "week5/slides.html#fitting-the-best-line",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Fitting the best line",
     "text": "Fitting the best line\n\nThe least squares method finds the best-fitting regression line for our sample by minimising the sum of squared residuals\n\n\nInteractive shinylive app"
