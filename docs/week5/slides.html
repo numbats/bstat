@@ -2081,19 +2081,189 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 <h2>Does spending more on advertising generate more revenue - You try ✏️</h2>
 <countdown-timer id="week5-break" minutes="07" seconds="00" class="countdown" warn-when="30" update-every="1" play-sound="false" blink-colon="false" start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
  </countdown-timer>
-<ul>
-<li>Simulate data in a new worksheet after e-Commerce carts call Advertising campaign</li>
-<li>Tabset for instructions, first is Scatterplot, second is for Simple linear regression</li>
-<li>Write out excel instructions to make a scatter plot</li>
-<li>Write out excel instructions to use Toolpak to do a simple linear regression</li>
-</ul>
+<!--
+- Simulate data in a new worksheet after e-Commerce carts call Advertising campaign
+- Tabset for instructions, first is Scatterplot, second is for Simple linear regression
+- Write out excel instructions to make a scatter plot
+- Write out excel instructions to use Toolpak to do a simple linear regression
+-->
+<p>Open the <strong>Advertising campaign</strong> worksheet in <a href="week5-data.xlsx">Week 5 data</a>. Each row is a simulated campaign. Advertising spend and revenue are in thousands of Australian dollars.</p>
+<div class="panel-tabset delivery-test-tabs advertising-instructions">
+<ul id="tabset-4" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-4-1">Scatterplot</a></li><li><a href="#tabset-4-2">Simple linear regression</a></li></ul>
+<div class="tab-content delivery-test-tabs advertising-instructions">
+<div id="tabset-4-1">
+<ol type="1">
+<li>Select <code>A1:B33</code> and choose <strong>Insert &gt; Scatter (X, Y) &gt; Scatter</strong>.</li>
+<li>Label the horizontal axis <strong>Advertising Spend ($000s)</strong> and the vertical axis <strong>Revenue ($000s)</strong>.</li>
+<li>Describe the direction and form of the relationship.</li>
+</ol>
+</div>
+<div id="tabset-4-2">
+<ol type="1">
+<li>Choose <strong>Data &gt; Data Analysis &gt; Regression</strong>.</li>
+<li>Set <strong>Input Y Range</strong> to <code>B1:B33</code> (Revenue) and <strong>Input X Range</strong> to <code>A1:A33</code> (Advertising Spend).</li>
+<li>Tick <strong>Labels</strong>, choose <strong>New Worksheet Ply</strong>, and select <strong>OK</strong>.</li>
+<li>At the 5% level, test whether the population slope differs from zero. Interpret the fitted slope and its 95% confidence interval.</li>
+</ol>
+</div>
+</div>
+</div>
 </section>
 <section id="does-spending-more-on-advertising-generate-more-revenue---you-try-1" class="slide level2">
 <h2>Does spending more on advertising generate more revenue - You try ✏️</h2>
-<ul>
-<li>Output table of coefficients</li>
-<li>Repeat what you did on slide 48</li>
-</ul>
+<!--
+- Output table of coefficients
+- Repeat what you did on slide 48
+-->
+<div class="delivery-regression-output">
+<table class="caption-top">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 15%">
+<col style="width: 17%">
+<col style="width: 8%">
+<col style="width: 13%">
+<col style="width: 11%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Coefficients</th>
+<th style="text-align: right;">Standard Error</th>
+<th style="text-align: right;">t Stat</th>
+<th style="text-align: right;">P-value</th>
+<th style="text-align: right;">Lower 95%</th>
+<th style="text-align: right;">Upper 95%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Intercept</td>
+<td style="text-align: right;">15.58</td>
+<td style="text-align: right;">3.70</td>
+<td style="text-align: right;">4.21</td>
+<td style="text-align: right;">2.1592E-04</td>
+<td style="text-align: right;">8.02</td>
+<td style="text-align: right;">23.15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Advertising Spend</td>
+<td style="text-align: right;">2.39</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: right;">5.05</td>
+<td style="text-align: right;">2.0077E-05</td>
+<td style="text-align: right;">1.43</td>
+<td style="text-align: right;">3.36</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="panel-tabset delivery-test-tabs advertising-worked">
+<ul id="tabset-5" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-5-1">Coefficients</a></li><li><a href="#tabset-5-2">t statistic</a></li><li><a href="#tabset-5-3">p-value</a></li><li><a href="#tabset-5-4">Confidence interval</a></li></ul>
+<div class="tab-content delivery-test-tabs advertising-worked">
+<div id="tabset-5-1">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:57%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/advertising-fitted-line-1.png" style="width:100.0%" alt="Scatterplot of 32 simulated campaigns. The fitted line rises as advertising spend increases."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:43%;">
+<p><span class="math display">
+\hat Y = 15.58 + 2.39X
+</span></p>
+<p>For each additional $1,000 in advertising spend, the model predicts about <strong>$2,390 more revenue</strong>, on average.</p>
+</div></div>
+</div>
+<div id="tabset-5-2">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:66%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/advertising-slope-test-1.png" style="width:100.0%" alt="Null t distribution with 30 degrees of freedom. The positive test statistic at 5.05 lies beyond the upper critical value of 2.04, in the right rejection region."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:34%;">
+<p>Test <span class="math inline">H_0: \beta_1 = 0</span> against <span class="math inline">H_1: \beta_1 \ne 0</span> at <span class="math inline">\alpha = 0.05</span>.</p>
+<p><span class="math display">
+t_{\text{obs}} = \frac{\hat\beta_1}{SE(\hat\beta_1)} = 5.05
+</span></p>
+<p>With <span class="math inline">df = 30</span>, the critical values are <span class="math inline">\pm 2.04</span>. The observed statistic is in the right rejection region. <strong>Reject <span class="math inline">H_0</span>.</strong></p>
+</div></div>
+</div>
+<div id="tabset-5-3">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:66%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/advertising-slope-p-value-1.png" style="width:100.0%" alt="The two red rejection tails have total area 0.05. An inset on the right magnifies the blue p-value tail beyond the observed t statistic."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:34%;">
+<p>The <strong>red tails</strong> have total area <span class="math inline">\alpha = 0.05</span>. The <strong>blue tails</strong> beyond <span class="math inline">\pm 5.05</span> give the two-tailed p-value.</p>
+<p><span class="math display">
+p = 2.01 \times 10^{-5} &lt; 0.05
+</span></p>
+<p><strong>Reject <span class="math inline">H_0</span>.</strong> There is evidence of a positive linear relationship between advertising spend and revenue.</p>
+</div></div>
+</div>
+<div id="tabset-5-4">
+<div class="columns delivery-regression-example">
+<div class="column" style="width:66%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/advertising-slope-confidence-interval-1.png" style="width:100.0%" alt="The slope estimate is 2.39. The 95% confidence interval extends from 1.43 to 3.36 and lies entirely to the right of zero."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:34%;">
+<p>The <strong>95% confidence interval</strong> for the population slope is</p>
+<p><span class="math display">
+\boxed{(1.43,\ 3.36)}.
+</span></p>
+<p>We are 95% confident that each additional $1,000 in advertising spend is associated with an increase of about <strong>$1,430 to $3,360</strong> in mean revenue.</p>
+</div></div>
+</div>
+</div>
+</div>
+<style>
+.reveal .slides section:has(> .advertising-instructions) > h2 {
+  font-size: 1.15em;
+}
+
+.reveal .slides section:has(> .advertising-worked) {
+  font-size: 0.72em;
+}
+
+.reveal .advertising-instructions .tab-content {
+  font-size: 0.72em;
+}
+
+.print-pdf .reveal .advertising-instructions > :is(.panel-tabset-tabby, .tab-content) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.print-pdf .reveal .advertising-instructions > .tab-content {
+  font-size: 0.55em;
+}
+</style>
 </section></section>
 <section id="making-predictions" class="title-slide slide level1 section-slide center">
 <h1>Making predictions</h1>
