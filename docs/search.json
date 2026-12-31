@@ -2874,7 +2874,7 @@
     "href": "week5/slides.html#is-there-evidence-of-a-linear-relationship",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Is there evidence of a linear relationship?",
-    "text": "Is there evidence of a linear relationship?\n\nOverbrace label b0 as intercept, underbrace b1 as slope \n\\hat Y_i=\\hat\\beta_0+\\hat\\beta_1X_i\n\n\nHypothesis testing of the slope \\beta_1\n\n\nH_0: \\beta_1=0\n\nSimplified scatter plot, flat line of best fit slope = 0\n\n\nH_1: \\beta_1\\neq0\n\nSimplified scatter plot, positive line of best fit, labeled as slope &gt; 0\n\nnegative line of best fit, labeled as slope &lt; 0"
+    "text": "Is there evidence of a linear relationship?\n\n\n\\hat Y_i=\\overbrace{\\hat\\beta_0}^{\\text{intercept}}\n+\\underbrace{\\hat\\beta_1}_{\\text{slope}}X_i\n\nHypothesis testing of the slope \\beta_1\n\n\nH_0: \\beta_1=0\nThere is no linear relationship\n\n\n\n\n\n\n\n\n\n\n\nH_1: \\beta_1\\neq0"
   },
   {
     "objectID": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1",

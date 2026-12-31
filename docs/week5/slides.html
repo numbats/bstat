@@ -1665,27 +1665,47 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 <p>Least-squares fit (minimum SSE = 25,951.07).</p>
 </div>
 </section>
-<section id="is-there-evidence-of-a-linear-relationship" class="slide level2">
+<section id="is-there-evidence-of-a-linear-relationship" class="slide level2 smaller">
 <h2>Is there evidence of a linear relationship?</h2>
-<ul>
-<li>Overbrace label b0 as intercept, underbrace b1 as slope <span class="math display">
-\hat Y_i=\hat\beta_0+\hat\beta_1X_i
-</span></li>
-</ul>
+<!--
+- Overbrace label b0 as intercept, underbrace b1 as slope
+-->
+<p><span class="math display">
+\hat Y_i=\overbrace{\hat\beta_0}^{\text{intercept}}
++\underbrace{\hat\beta_1}_{\text{slope}}X_i
+</span></p>
 <h4 id="hypothesis-testing-of-the-slope-beta_1">Hypothesis testing of the slope <span class="math inline">\beta_1</span></h4>
 <div class="columns">
-<div class="column">
+<div class="column" style="width: 33%; text-align: center;">
 <p><span class="math inline">H_0: \beta_1=0</span></p>
-<ul>
-<li>Simplified scatter plot, flat line of best fit slope = 0</li>
-</ul>
-</div><div class="column">
+<p>There is no linear relationship</p>
+<!--
+- Simplified scatter plot, flat line of best fit slope = 0 
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/slope-test-null-1.png" style="width:100.0%" alt="Illustrative scatterplot with a horizontal fitted line, labelled Slope = 0."></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width: 67%; text-align: center;">
 <p><span class="math inline">H_1: \beta_1\neq0</span></p>
-<ul>
-<li>Simplified scatter plot, positive line of best fit, labeled as slope &gt; 0<br>
-</li>
-<li>negative line of best fit, labeled as slope &lt; 0</li>
-</ul>
+<!--
+- Simplified scatter plot, positive line of best fit, labeled as slope > 0  
+- negative line of best fit, labeled as slope < 0  
+-->
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="slides_files/figure-revealjs/slope-test-alternative-1.png" style="width:100.0%" alt="Two illustrative scatterplots. The first has an upward fitted line labelled Slope > 0. The second has a downward fitted line labelled Slope < 0."></p>
+</figure>
+</div>
+</div>
+</div>
 </div></div>
 </section>
 <section id="is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1" class="slide level2">
