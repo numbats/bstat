@@ -223,11 +223,46 @@
 <h1>Evaluating a model</h1>
 
 </section>
+<section id="reg-source-page-037" class="slide level2">
+<h2>Evaluate the fitted model</h2>
+<p>After estimating and interpreting a line, examine how much variation it explains using <span class="math inline">R^2</span>, then test whether the population slope differs from zero.</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=37">Workshop6_Regression_Analysis_and_Correlation.pdf, page 37</a></em></p>
+</section>
 <section id="explained-and-unexplained" class="slide level2">
 <h2>Explained and unexplained</h2>
 </section>
 <section id="coefficient-of-determination-r2" class="slide level2">
 <h2>Coefficient of determination R^2</h2>
+</section>
+<section id="reg-source-page-039" class="slide level2">
+<h2>Coefficient of determination</h2>
+<p><span class="math inline">R^2</span> is the share of total variation in <span class="math inline">Y</span> explained by its fitted linear relationship with <span class="math inline">X</span>: <span class="math display">0\le R^2\le1.</span> A larger <span class="math inline">R^2</span> means a greater share of sample variation is accounted for by the fitted model.</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=39">Workshop6_Regression_Analysis_and_Correlation.pdf, page 39</a></em></p>
+</section>
+<section id="reg-source-page-040" class="slide level2">
+<h2>Partitioning variation</h2>
+<p>The total sum of squares splits into explained and unexplained variation: <span class="math display">SST=SSR+SSE,\qquad R^2=\frac{SSR}{SST}=1-\frac{SSE}{SST}.</span> Here <span class="math inline">SSR</span> is regression variation and <span class="math inline">SSE</span> is residual variation.</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=40">Workshop6_Regression_Analysis_and_Correlation.pdf, page 40</a></em></p>
+</section>
+<section id="reg-source-page-041" class="slide level2">
+<h2>What makes a good fit?</h2>
+<p>If <span class="math inline">SSR</span> is a large share of <span class="math inline">SST</span>, the line explains much of the observed variation. If <span class="math inline">SSE</span> is large, much remains unexplained. Use <span class="math display">R^2=SSR/SST</span> to express this share as a percentage.</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=41">Workshop6_Regression_Analysis_and_Correlation.pdf, page 41</a></em></p>
+</section>
+<section id="reg-source-page-038" class="slide level2">
+<h2>Real estate: model evaluation</h2>
+<p>For the RealEstate sheet, interpret the coefficient of determination <span class="math inline">R^2</span> and test whether the slope is statistically significant.</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=38">Workshop6_Regression_Analysis_and_Correlation.pdf, page 38</a></em></p>
+</section>
+<section id="reg-source-page-042" class="slide level2">
+<h2>Real estate: locate R²</h2>
+<p>Read <strong>R Square</strong> in the Excel output for the RealEstate model. What percentage of variation in observed prices is accounted for by area in the fitted line?</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=42">Workshop6_Regression_Analysis_and_Correlation.pdf, page 42</a></em></p>
+</section>
+<section id="reg-source-page-043" class="slide level2">
+<h2>Real estate: interpret R²</h2>
+<p>The model has <span class="math inline">R^2\approx0.3204</span>. About <strong>32%</strong> of the sample variation in property prices is explained by area through this linear model; about <strong>68%</strong> remains unexplained.</p>
+<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=43">Workshop6_Regression_Analysis_and_Correlation.pdf, page 43</a></em></p>
 </section></section>
 <section>
 <section id="break" class="title-slide slide level1 section-slide center">

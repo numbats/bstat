@@ -385,6 +385,13 @@
     "text": "Today’s roadmap\n\nRecap\n\n\n\n10 MIN BREAK\nSummary\nExercises"
   },
   {
+    "objectID": "week6/slides.html#reg-source-page-037",
+    "href": "week6/slides.html#reg-source-page-037",
+    "title": "Multiple regression and model evaluation",
+    "section": "Evaluate the fitted model",
+    "text": "Evaluate the fitted model\nAfter estimating and interpreting a line, examine how much variation it explains using R^2, then test whether the population slope differs from zero.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 37"
+  },
+  {
     "objectID": "week6/slides.html#explained-and-unexplained",
     "href": "week6/slides.html#explained-and-unexplained",
     "title": "Multiple regression and model evaluation",
@@ -397,6 +404,48 @@
     "title": "Multiple regression and model evaluation",
     "section": "Coefficient of determination R^2",
     "text": "Coefficient of determination R^2"
+  },
+  {
+    "objectID": "week6/slides.html#reg-source-page-039",
+    "href": "week6/slides.html#reg-source-page-039",
+    "title": "Multiple regression and model evaluation",
+    "section": "Coefficient of determination",
+    "text": "Coefficient of determination\nR^2 is the share of total variation in Y explained by its fitted linear relationship with X: 0\\le R^2\\le1. A larger R^2 means a greater share of sample variation is accounted for by the fitted model.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 39"
+  },
+  {
+    "objectID": "week6/slides.html#reg-source-page-040",
+    "href": "week6/slides.html#reg-source-page-040",
+    "title": "Multiple regression and model evaluation",
+    "section": "Partitioning variation",
+    "text": "Partitioning variation\nThe total sum of squares splits into explained and unexplained variation: SST=SSR+SSE,\\qquad R^2=\\frac{SSR}{SST}=1-\\frac{SSE}{SST}. Here SSR is regression variation and SSE is residual variation.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 40"
+  },
+  {
+    "objectID": "week6/slides.html#reg-source-page-041",
+    "href": "week6/slides.html#reg-source-page-041",
+    "title": "Multiple regression and model evaluation",
+    "section": "What makes a good fit?",
+    "text": "What makes a good fit?\nIf SSR is a large share of SST, the line explains much of the observed variation. If SSE is large, much remains unexplained. Use R^2=SSR/SST to express this share as a percentage.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 41"
+  },
+  {
+    "objectID": "week6/slides.html#reg-source-page-038",
+    "href": "week6/slides.html#reg-source-page-038",
+    "title": "Multiple regression and model evaluation",
+    "section": "Real estate: model evaluation",
+    "text": "Real estate: model evaluation\nFor the RealEstate sheet, interpret the coefficient of determination R^2 and test whether the slope is statistically significant.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 38"
+  },
+  {
+    "objectID": "week6/slides.html#reg-source-page-042",
+    "href": "week6/slides.html#reg-source-page-042",
+    "title": "Multiple regression and model evaluation",
+    "section": "Real estate: locate R²",
+    "text": "Real estate: locate R²\nRead R Square in the Excel output for the RealEstate model. What percentage of variation in observed prices is accounted for by area in the fitted line?\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 42"
+  },
+  {
+    "objectID": "week6/slides.html#reg-source-page-043",
+    "href": "week6/slides.html#reg-source-page-043",
+    "title": "Multiple regression and model evaluation",
+    "section": "Real estate: interpret R²",
+    "text": "Real estate: interpret R²\nThe model has R^2\\approx0.3204. About 32% of the sample variation in property prices is explained by area through this linear model; about 68% remains unexplained.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 43"
   },
   {
     "objectID": "week6/slides.html#sem-source-page-002",
@@ -2926,263 +2975,39 @@
     "text": "Does spending more on advertising generate more revenue - You try ✏️\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCoefficients\nStandard Error\nt Stat\nP-value\nLower 95%\nUpper 95%\n\n\n\n\nIntercept\n15.58\n3.70\n4.21\n2.1592E-04\n8.02\n23.15\n\n\nAdvertising Spend\n2.39\n0.47\n5.05\n2.0077E-05\n1.43\n3.36\n\n\n\n\n\nScatterplot and coefficientst statisticp-valueConfidence interval\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDescribe the relationship\nThe scatterplot shows there is a positive relationship between advertising spend and revenue\nWrite out the fitted regression equation\n\n\\begin{aligned}\n\\hat Y &= \\hat\\beta_0 + \\hat\\beta_1 X \\\\\n\\widehat{\\text{Revenue}} &= 15.58 + 2.39(\\text{Advertising spend})\n\\end{aligned}\n\nSlope interpretation\nFor each additional $1,000 in advertising spend, the model predicts about $2,390 more revenue, on average.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTest H_0: \\beta_1 = 0 against H_1: \\beta_1 \\ne 0 at \\alpha = 0.05.\n\nt_{\\text{obs}} = \\frac{\\hat\\beta_1}{SE(\\hat\\beta_1)} = 5.05\n\nWith df = 30, the critical values t^* are \\pm 2.04. The observed test statistic t_\\text{obs} is in the right rejection region. Reject H_0.\n\n\n\n\n\n\n\nWarning\n\n\n\nYou are not expected to calculate the test statistic or critical value for the slope.\nYou are expected to understand the critical value approach though and what the t Stat means in the output\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe red tails have total area \\alpha = 0.05. The blue tails beyond \\pm 5.05 give the two-tailed p-value.\n\np = 2.01 \\times 10^{-5} &lt; 0.05\n\nReject H_0. There is evidence of a positive linear relationship between advertising spend and revenue.\n\n\n\n\n\n\n\nWarning\n\n\n\nExcel by defaut performs a two-tailed test\nIf you are performing a one-tailed test H1: \\hat \\beta_1 &gt; 0 or H1: \\hat \\beta_1 &lt; 0, you must divide the p-value by 2!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe 95% confidence interval for the population slope is\n\n\\boxed{(1.43,\\ 3.36)}.\n\nWe are 95% confident that each additional $1,000 in advertising spend is associated with an increase of about $1,430 to $3,360 in mean revenue."
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-017",
-    "href": "week5/slides.html#reg-source-page-017",
+    "objectID": "week5/slides.html#from-modelling-to-predicting",
+    "href": "week5/slides.html#from-modelling-to-predicting",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: guided task",
-    "text": "Real estate: guided task\nUse the source workbook’s RealEstate sheet. Plot price (Y, AUD thousands) against area (X, sqm), fit a linear trend, and obtain Excel regression output. Interpret coefficients, correlation, predictions for 600 and 900 sqm, and the slope confidence interval.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 17"
+    "section": "From modelling to predicting",
+    "text": "From modelling to predicting\nOur fitted model\n\n\\hat Y_i=\\overbrace{\\hat\\beta_0}^{\\text{intercept}}\n+\\underbrace{\\hat\\beta_1}_{\\text{slope}}X_i\n\n\nSubstitute a value for (X).\nCalculate the predicted response (\\hat Y).\nInterpret the prediction in the business context."
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-018",
-    "href": "week5/slides.html#reg-source-page-018",
+    "objectID": "week5/slides.html#making-predictions---watch-me",
+    "href": "week5/slides.html#making-predictions---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate scatterplot",
-    "text": "Real estate scatterplot\nThe trendline is \\widehat{\\text{Price}}=539.36+1.0928(\\text{Area}), with R^2=0.3204. Price is in AUD thousands; the slope is positive.\n\nReal estate scatterplot and trendline from the source.Source: Workshop6_Regression_Analysis_and_Correlation.pdf, page 18"
+    "section": "Making predictions - Watch me 👀",
+    "text": "Making predictions - Watch me 👀"
   },
   {
-    "objectID": "week5/slides.html#reg-source-page-019",
-    "href": "week5/slides.html#reg-source-page-019",
+    "objectID": "week5/slides.html#making-predictions---you-try",
+    "href": "week5/slides.html#making-predictions---you-try",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Regression in Excel",
-    "text": "Regression in Excel\nIn Data → Data Analysis → Regression, set Y to Price and X to Area. Tick Labels if headings are included, then choose an output location.\n\nExcel regression setup from the source.Source: Workshop6_Regression_Analysis_and_Correlation.pdf, page 19"
+    "section": "Making predictions - You try ✏️",
+    "text": "Making predictions - You try ✏️"
+  },
+  {
+    "objectID": "week5/slides.html#extrapolation",
+    "href": "week5/slides.html#extrapolation",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Extrapolation",
+    "text": "Extrapolation"
   },
   {
     "objectID": "week5/slides.html#reg-source-page-020",
     "href": "week5/slides.html#reg-source-page-020",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Read the Excel output",
-    "text": "Read the Excel output\nThe source Excel output gives 329 observations (price in AUD thousands):\n\n\n\nMeasure\nEstimate\n\n\n\n\nMultiple R\n0.5660\n\n\nR Square\n0.3204\n\n\nIntercept coefficient\n539.3572\n\n\nArea coefficient\n1.092774\n\n\n\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 20"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-021",
-    "href": "week5/slides.html#reg-source-page-021",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: coefficients",
-    "text": "Real estate: coefficients\nFrom the Excel output, the intercept is about 539.357 and the Area coefficient is about 1.0928 (Price in AUD thousands). Thus \\widehat{\\text{Price}}=539.357+1.0928(\\text{Area}).\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 21"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-022",
-    "href": "week5/slides.html#reg-source-page-022",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Interpret the real estate coefficients",
-    "text": "Interpret the real estate coefficients\n\nIntercept: at area 0 sqm, the model predicts AUD $539,357. This is outside a sensible property context, so interpret cautiously.\nSlope: one additional sqm is associated with about AUD $1,093 higher predicted price, on average.\n\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 22"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-023",
-    "href": "week5/slides.html#reg-source-page-023",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Correlation coefficient",
-    "text": "Correlation coefficient\nThe sample correlation r measures the direction and strength of a linear relationship, with -1\\le r\\le1. A positive value indicates variables tend to rise together; a negative value indicates they tend to move oppositely. Values nearer \\pm1 indicate a stronger linear pattern.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 23"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-024",
-    "href": "week5/slides.html#reg-source-page-024",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: find correlation",
-    "text": "Real estate: find correlation\nRead Multiple R in the Excel output. In a one-predictor model, give it the sign of the slope to obtain the sample correlation r. You can also use Excel =CORREL(price_range, area_range).\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 24"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-025",
-    "href": "week5/slides.html#reg-source-page-025",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: interpret correlation",
-    "text": "Real estate: interpret correlation\nThe sample correlation is r=0.566: a moderate positive linear association between area and price. The positive sign agrees with the positive fitted slope.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 25"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-026",
-    "href": "week5/slides.html#reg-source-page-026",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Compare predicted property prices",
-    "text": "Compare predicted property prices\nUse the exact Excel coefficients for two predictions: \\widehat{Y}_{900}-\\widehat{Y}_{600}=b_1(900-600). The source output gives a difference of about AUD $327,832. The larger property has a higher fitted price because b_1&gt;0.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 26"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-027",
-    "href": "week5/slides.html#reg-source-page-027",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: slope interval",
-    "text": "Real estate: slope interval\nLocate the Lower 95% and Upper 95% values for the Area coefficient in Excel’s output. The interval estimates the population change in mean price for one additional sqm.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 27"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-028",
-    "href": "week5/slides.html#reg-source-page-028",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Interpret the slope interval",
-    "text": "Interpret the slope interval\nThe source interval corresponds to approximately \\boxed{(\\text{AUD }920,\\ \\text{AUD }1{,}266)} per additional sqm. We are 95% confident that the population mean price increase per additional sqm lies in this range.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 28"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-029",
-    "href": "week5/slides.html#reg-source-page-029",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: your turn",
-    "text": "Marketing: your turn\nUse the source workbook’s Marketing sheet. Predict spend (Y, dollars) from income (X, dollars). Draw the scatterplot, fit the model in Excel, interpret the coefficients and correlation, predict spend at $50,000 income, and interpret the slope interval.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 29"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-030",
-    "href": "week5/slides.html#reg-source-page-030",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: expected relationship",
-    "text": "Marketing: expected relationship\nBefore analysing the data, expect a positive association: a customer with higher income may spend more on non-essential items. Compare this expectation with the fitted scatterplot.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 30"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-031",
-    "href": "week5/slides.html#reg-source-page-031",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing scatterplot",
-    "text": "Marketing scatterplot\nThe chart shows a positive pattern. In dollars, \\widehat{\\text{Spend}}\\approx8254.6+0.2956(\\text{Income}) and R^2\\approx0.5508.\n\nSpend versus income scatterplot and fitted line from the source.Source: Workshop6_Regression_Analysis_and_Correlation.pdf, page 31"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-032",
-    "href": "week5/slides.html#reg-source-page-032",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: Excel regression",
-    "text": "Marketing: Excel regression\nUse Data → Data Analysis → Regression. Set Spend as Y and Income as X. The source page shows the resulting output; read the coefficients, Multiple R, R Square and confidence interval from it.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 32"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-033",
-    "href": "week5/slides.html#reg-source-page-033",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: coefficient interpretation",
-    "text": "Marketing: coefficient interpretation\n\nIntercept \\approx8254.575: predicted spend at income $0 is about $8,255; this may not be useful outside the observed income range.\nSlope \\approx0.296: each extra $1,000 of income is associated with about $296 more predicted spend, on average.\n\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 33"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-034",
-    "href": "week5/slides.html#reg-source-page-034",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: correlation",
-    "text": "Marketing: correlation\nThe sample correlation is r=0.742, a moderately strong positive linear association between income and spend. Its positive sign agrees with the fitted slope.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 34"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-035",
-    "href": "week5/slides.html#reg-source-page-035",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: prediction",
-    "text": "Marketing: prediction\nInsert income X=50{,}000 into the fitted equation: \\widehat{\\text{Spend}}=b_0+b_1(50{,}000)\\approx\\$23{,}035. Use the exact Excel coefficients when available.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 35"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-036",
-    "href": "week5/slides.html#reg-source-page-036",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: slope interval",
-    "text": "Marketing: slope interval\nThe source 95% interval for the income slope is approximately \\boxed{(0.277,\\ 0.314)} dollars of spend per income dollar. Equivalently, a $1,000 increase in income is associated with $277 to $314 higher mean spend.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 36"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-037",
-    "href": "week5/slides.html#reg-source-page-037",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Evaluate the fitted model",
-    "text": "Evaluate the fitted model\nAfter estimating and interpreting a line, examine how much variation it explains using R^2, then test whether the population slope differs from zero.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 37"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-038",
-    "href": "week5/slides.html#reg-source-page-038",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: model evaluation",
-    "text": "Real estate: model evaluation\nFor the RealEstate sheet, interpret the coefficient of determination R^2 and test whether the slope is statistically significant.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 38"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-039",
-    "href": "week5/slides.html#reg-source-page-039",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Coefficient of determination",
-    "text": "Coefficient of determination\nR^2 is the share of total variation in Y explained by its fitted linear relationship with X: 0\\le R^2\\le1. A larger R^2 means a greater share of sample variation is accounted for by the fitted model.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 39"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-040",
-    "href": "week5/slides.html#reg-source-page-040",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Partitioning variation",
-    "text": "Partitioning variation\nThe total sum of squares splits into explained and unexplained variation: SST=SSR+SSE,\\qquad R^2=\\frac{SSR}{SST}=1-\\frac{SSE}{SST}. Here SSR is regression variation and SSE is residual variation.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 40"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-041",
-    "href": "week5/slides.html#reg-source-page-041",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "What makes a good fit?",
-    "text": "What makes a good fit?\nIf SSR is a large share of SST, the line explains much of the observed variation. If SSE is large, much remains unexplained. Use R^2=SSR/SST to express this share as a percentage.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 41"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-042",
-    "href": "week5/slides.html#reg-source-page-042",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: locate R²",
-    "text": "Real estate: locate R²\nRead R Square in the Excel output for the RealEstate model. What percentage of variation in observed prices is accounted for by area in the fitted line?\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 42"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-043",
-    "href": "week5/slides.html#reg-source-page-043",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: interpret R²",
-    "text": "Real estate: interpret R²\nThe model has R^2\\approx0.3204. About 32% of the sample variation in property prices is explained by area through this linear model; about 68% remains unexplained.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 43"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-044",
-    "href": "week5/slides.html#reg-source-page-044",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Why test the slope?",
-    "text": "Why test the slope?\nLeast squares produces a fitted line even when the population relationship might have zero slope. Test the population coefficient \\beta_1 before claiming evidence of a linear relationship.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 44"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-045",
-    "href": "week5/slides.html#reg-source-page-045",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Slope test: hypotheses",
-    "text": "Slope test: hypotheses\n\nTwo-sided: H_0:\\beta_1=0 versus H_1:\\beta_1\\ne0.\nPositive relationship: H_0:\\beta_1=0 versus H_1:\\beta_1&gt;0.\nNegative relationship: H_0:\\beta_1=0 versus H_1:\\beta_1&lt;0.\n\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 45"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-046",
-    "href": "week5/slides.html#reg-source-page-046",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Slope test: statistic and p-value",
-    "text": "Slope test: statistic and p-value\nExcel reports t=\\frac{b_1-0}{SE(b_1)},\\qquad df=n-2. Its default regression output gives a two-sided p value. For a one-sided test in the direction of the estimated slope, halve that value.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 46"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-047",
-    "href": "week5/slides.html#reg-source-page-047",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Slope test: decision and conclusion",
-    "text": "Slope test: decision and conclusion\nAt significance level \\alpha, reject H_0 when p&lt;\\alpha; otherwise, do not reject it. State the conclusion in terms of the business variables and the population relationship.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 47"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-048",
-    "href": "week5/slides.html#reg-source-page-048",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: two-sided slope test",
-    "text": "Real estate: two-sided slope test\nTest H_0:\\beta_1=0 versus H_1:\\beta_1\\ne0 at \\alpha=0.05. Excel gives t=12.415 and two-sided p=2.9314\\times10^{-29}. Reject H_0: there is evidence of a linear relationship between area and price.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 48"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-049",
-    "href": "week5/slides.html#reg-source-page-049",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Real estate: positive slope test",
-    "text": "Real estate: positive slope test\nTest H_0:\\beta_1=0 versus H_1:\\beta_1&gt;0 at \\alpha=0.05. The slope is positive, so the one-sided p value is 2.9314\\times10^{-29}/2. Reject H_0: there is evidence of a positive linear relationship.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 49"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-050",
-    "href": "week5/slides.html#reg-source-page-050",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: evaluate the model",
-    "text": "Marketing: evaluate the model\nFor Spend versus Income, interpret R^2, then test at the 5% level whether the population slope is positive.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 50"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-051",
-    "href": "week5/slides.html#reg-source-page-051",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: Excel output reminder",
-    "text": "Marketing: Excel output reminder\nUse the Marketing regression output to locate R Square, the Income coefficient, its t statistic and its two-sided p value.\n\nSelected Marketing output from the source.Source: Workshop6_Regression_Analysis_and_Correlation.pdf, page 51"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-052",
-    "href": "week5/slides.html#reg-source-page-052",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: interpret R²",
-    "text": "Marketing: interpret R²\nThe fitted model has R^2=55.08\\%. It explains about 55.08% of observed variation in spend. The other 44.92% remains unexplained by this one-predictor line.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 52"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-053",
-    "href": "week5/slides.html#reg-source-page-053",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Marketing: positive slope test",
-    "text": "Marketing: positive slope test\nAt \\alpha=0.05, test H_0:\\beta_1=0 versus H_1:\\beta_1&gt;0. Excel gives t=31.377 and two-sided p=1.1097\\times10^{-141}. The one-sided p is half of this. Reject H_0: there is evidence of a positive linear relationship between income and spend.\nSource: Workshop6_Regression_Analysis_and_Correlation.pdf, page 53"
+    "text": "Read the Excel output\nThe source Excel output gives 329 observations (price in AUD thousands):\n\n\n\nMeasure\nEstimate\n\n\n\n\nMultiple R\n0.5660\n\n\nR Square\n0.3204\n\n\nIntercept coefficient\n539.3572\n\n\nArea coefficient\n1.092774"
   },
   {
     "objectID": "week5/slides.html#summary",

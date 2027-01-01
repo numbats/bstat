@@ -2351,22 +2351,27 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 <h1>Making predictions</h1>
 
 </section>
-<section id="reg-source-page-017" class="slide level2">
-<h2>Real estate: guided task</h2>
-<p>Use the source workbook’s <strong>RealEstate</strong> sheet. Plot price (<span class="math inline">Y</span>, AUD thousands) against area (<span class="math inline">X</span>, sqm), fit a linear trend, and obtain Excel regression output. Interpret coefficients, correlation, predictions for 600 and 900 sqm, and the slope confidence interval.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=17">Workshop6_Regression_Analysis_and_Correlation.pdf, page 17</a></em></p>
+<section id="from-modelling-to-predicting" class="slide level2">
+<h2>From modelling to predicting</h2>
+<h4 id="our-fitted-model">Our fitted model</h4>
+<p><span class="math display">
+\hat Y_i=\overbrace{\hat\beta_0}^{\text{intercept}}
++\underbrace{\hat\beta_1}_{\text{slope}}X_i
+</span></p>
+<ol type="1">
+<li>Substitute a value for (<span class="math inline">X</span>).</li>
+<li>Calculate the predicted response (<span class="math inline">\hat Y</span>).</li>
+<li>Interpret the prediction in the business context.</li>
+</ol>
 </section>
-<section id="reg-source-page-018" class="slide level2">
-<h2>Real estate scatterplot</h2>
-<p>The trendline is <span class="math inline">\widehat{\text{Price}}=539.36+1.0928(\text{Area})</span>, with <span class="math inline">R^2=0.3204</span>. Price is in AUD thousands; the slope is positive.</p>
-
-<img data-src="figures/regression-source/real-estate-scatter.png" style="width:43.0%" class="r-stretch quarto-figure-center"><p class="caption">Real estate scatterplot and trendline from the source.</p><p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=18">Workshop6_Regression_Analysis_and_Correlation.pdf, page 18</a></em></p>
+<section id="making-predictions---watch-me" class="slide level2">
+<h2>Making predictions - Watch me 👀</h2>
 </section>
-<section id="reg-source-page-019" class="slide level2">
-<h2>Regression in Excel</h2>
-<p>In <strong>Data → Data Analysis → Regression</strong>, set <span class="math inline">Y</span> to <strong>Price</strong> and <span class="math inline">X</span> to <strong>Area</strong>. Tick <strong>Labels</strong> if headings are included, then choose an output location.</p>
-
-<img data-src="figures/regression-source/image21.png" style="width:25.0%" class="r-stretch quarto-figure-center"><p class="caption">Excel regression setup from the source.</p><p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=19">Workshop6_Regression_Analysis_and_Correlation.pdf, page 19</a></em></p>
+<section id="making-predictions---you-try" class="slide level2">
+<h2>Making predictions - You try ✏️</h2>
+</section>
+<section id="extrapolation" class="slide level2">
+<h2>Extrapolation</h2>
 </section>
 <section id="reg-source-page-020" class="slide level2">
 <h2>Read the Excel output</h2>
@@ -2397,184 +2402,6 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 </tr>
 </tbody>
 </table>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=20">Workshop6_Regression_Analysis_and_Correlation.pdf, page 20</a></em></p>
-</section>
-<section id="reg-source-page-021" class="slide level2">
-<h2>Real estate: coefficients</h2>
-<p>From the Excel output, the intercept is about <span class="math inline">539.357</span> and the Area coefficient is about <span class="math inline">1.0928</span> (Price in AUD thousands). Thus <span class="math display">\widehat{\text{Price}}=539.357+1.0928(\text{Area}).</span></p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=21">Workshop6_Regression_Analysis_and_Correlation.pdf, page 21</a></em></p>
-</section>
-<section id="reg-source-page-022" class="slide level2">
-<h2>Interpret the real estate coefficients</h2>
-<ul>
-<li>Intercept: at area 0 sqm, the model predicts AUD $539,357. This is outside a sensible property context, so interpret cautiously.</li>
-<li>Slope: one additional sqm is associated with about AUD $1,093 higher predicted price, on average.</li>
-</ul>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=22">Workshop6_Regression_Analysis_and_Correlation.pdf, page 22</a></em></p>
-</section>
-<section id="reg-source-page-023" class="slide level2">
-<h2>Correlation coefficient</h2>
-<p>The sample correlation <span class="math inline">r</span> measures the <strong>direction and strength of a linear relationship</strong>, with <span class="math inline">-1\le r\le1</span>. A positive value indicates variables tend to rise together; a negative value indicates they tend to move oppositely. Values nearer <span class="math inline">\pm1</span> indicate a stronger linear pattern.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=23">Workshop6_Regression_Analysis_and_Correlation.pdf, page 23</a></em></p>
-</section>
-<section id="reg-source-page-024" class="slide level2">
-<h2>Real estate: find correlation</h2>
-<p>Read <strong>Multiple R</strong> in the Excel output. In a one-predictor model, give it the sign of the slope to obtain the sample correlation <span class="math inline">r</span>. You can also use Excel <code>=CORREL(price_range, area_range)</code>.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=24">Workshop6_Regression_Analysis_and_Correlation.pdf, page 24</a></em></p>
-</section>
-<section id="reg-source-page-025" class="slide level2">
-<h2>Real estate: interpret correlation</h2>
-<p>The sample correlation is <span class="math inline">r=0.566</span>: a <strong>moderate positive</strong> linear association between area and price. The positive sign agrees with the positive fitted slope.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=25">Workshop6_Regression_Analysis_and_Correlation.pdf, page 25</a></em></p>
-</section>
-<section id="reg-source-page-026" class="slide level2">
-<h2>Compare predicted property prices</h2>
-<p>Use the exact Excel coefficients for two predictions: <span class="math display">\widehat{Y}_{900}-\widehat{Y}_{600}=b_1(900-600).</span> The source output gives a difference of about <strong>AUD $327,832</strong>. The larger property has a higher fitted price because <span class="math inline">b_1&gt;0</span>.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=26">Workshop6_Regression_Analysis_and_Correlation.pdf, page 26</a></em></p>
-</section>
-<section id="reg-source-page-027" class="slide level2">
-<h2>Real estate: slope interval</h2>
-<p>Locate the <strong>Lower 95%</strong> and <strong>Upper 95%</strong> values for the Area coefficient in Excel’s output. The interval estimates the population change in mean price for one additional sqm.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=27">Workshop6_Regression_Analysis_and_Correlation.pdf, page 27</a></em></p>
-</section>
-<section id="reg-source-page-028" class="slide level2">
-<h2>Interpret the slope interval</h2>
-<p>The source interval corresponds to approximately <span class="math inline">\boxed{(\text{AUD }920,\ \text{AUD }1{,}266)}</span> per additional sqm. We are 95% confident that the population mean price increase per additional sqm lies in this range.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=28">Workshop6_Regression_Analysis_and_Correlation.pdf, page 28</a></em></p>
-</section>
-<section id="reg-source-page-029" class="slide level2">
-<h2>Marketing: your turn</h2>
-<p>Use the source workbook’s <strong>Marketing</strong> sheet. Predict spend (<span class="math inline">Y</span>, dollars) from income (<span class="math inline">X</span>, dollars). Draw the scatterplot, fit the model in Excel, interpret the coefficients and correlation, predict spend at $50,000 income, and interpret the slope interval.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=29">Workshop6_Regression_Analysis_and_Correlation.pdf, page 29</a></em></p>
-</section>
-<section id="reg-source-page-030" class="slide level2">
-<h2>Marketing: expected relationship</h2>
-<p>Before analysing the data, expect a positive association: a customer with higher income may spend more on non-essential items. Compare this expectation with the fitted scatterplot.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=30">Workshop6_Regression_Analysis_and_Correlation.pdf, page 30</a></em></p>
-</section>
-<section id="reg-source-page-031" class="slide level2">
-<h2>Marketing scatterplot</h2>
-<p>The chart shows a positive pattern. In dollars, <span class="math inline">\widehat{\text{Spend}}\approx8254.6+0.2956(\text{Income})</span> and <span class="math inline">R^2\approx0.5508</span>.</p>
-
-<img data-src="figures/regression-source/marketing-scatter.png" style="width:43.0%" class="r-stretch quarto-figure-center"><p class="caption">Spend versus income scatterplot and fitted line from the source.</p><p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=31">Workshop6_Regression_Analysis_and_Correlation.pdf, page 31</a></em></p>
-</section>
-<section id="reg-source-page-032" class="slide level2">
-<h2>Marketing: Excel regression</h2>
-<p>Use <strong>Data → Data Analysis → Regression</strong>. Set Spend as <span class="math inline">Y</span> and Income as <span class="math inline">X</span>. The source page shows the resulting output; read the coefficients, Multiple R, R Square and confidence interval from it.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=32">Workshop6_Regression_Analysis_and_Correlation.pdf, page 32</a></em></p>
-</section>
-<section id="reg-source-page-033" class="slide level2">
-<h2>Marketing: coefficient interpretation</h2>
-<ul>
-<li>Intercept <span class="math inline">\approx8254.575</span>: predicted spend at income $0 is about $8,255; this may not be useful outside the observed income range.</li>
-<li>Slope <span class="math inline">\approx0.296</span>: each extra <strong>$1,000</strong> of income is associated with about <strong>$296</strong> more predicted spend, on average.</li>
-</ul>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=33">Workshop6_Regression_Analysis_and_Correlation.pdf, page 33</a></em></p>
-</section>
-<section id="reg-source-page-034" class="slide level2">
-<h2>Marketing: correlation</h2>
-<p>The sample correlation is <span class="math inline">r=0.742</span>, a moderately strong positive linear association between income and spend. Its positive sign agrees with the fitted slope.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=34">Workshop6_Regression_Analysis_and_Correlation.pdf, page 34</a></em></p>
-</section>
-<section id="reg-source-page-035" class="slide level2">
-<h2>Marketing: prediction</h2>
-<p>Insert income <span class="math inline">X=50{,}000</span> into the fitted equation: <span class="math display">\widehat{\text{Spend}}=b_0+b_1(50{,}000)\approx\$23{,}035.</span> Use the exact Excel coefficients when available.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=35">Workshop6_Regression_Analysis_and_Correlation.pdf, page 35</a></em></p>
-</section>
-<section id="reg-source-page-036" class="slide level2">
-<h2>Marketing: slope interval</h2>
-<p>The source 95% interval for the income slope is approximately <span class="math inline">\boxed{(0.277,\ 0.314)}</span> dollars of spend per income dollar. Equivalently, a $1,000 increase in income is associated with <strong>$277 to $314</strong> higher mean spend.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=36">Workshop6_Regression_Analysis_and_Correlation.pdf, page 36</a></em></p>
-</section>
-<section id="reg-source-page-037" class="slide level2">
-<h2>Evaluate the fitted model</h2>
-<p>After estimating and interpreting a line, examine how much variation it explains using <span class="math inline">R^2</span>, then test whether the population slope differs from zero.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=37">Workshop6_Regression_Analysis_and_Correlation.pdf, page 37</a></em></p>
-</section>
-<section id="reg-source-page-038" class="slide level2">
-<h2>Real estate: model evaluation</h2>
-<p>For the RealEstate sheet, interpret the coefficient of determination <span class="math inline">R^2</span> and test whether the slope is statistically significant.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=38">Workshop6_Regression_Analysis_and_Correlation.pdf, page 38</a></em></p>
-</section>
-<section id="reg-source-page-039" class="slide level2">
-<h2>Coefficient of determination</h2>
-<p><span class="math inline">R^2</span> is the share of total variation in <span class="math inline">Y</span> explained by its fitted linear relationship with <span class="math inline">X</span>: <span class="math display">0\le R^2\le1.</span> A larger <span class="math inline">R^2</span> means a greater share of sample variation is accounted for by the fitted model.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=39">Workshop6_Regression_Analysis_and_Correlation.pdf, page 39</a></em></p>
-</section>
-<section id="reg-source-page-040" class="slide level2">
-<h2>Partitioning variation</h2>
-<p>The total sum of squares splits into explained and unexplained variation: <span class="math display">SST=SSR+SSE,\qquad R^2=\frac{SSR}{SST}=1-\frac{SSE}{SST}.</span> Here <span class="math inline">SSR</span> is regression variation and <span class="math inline">SSE</span> is residual variation.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=40">Workshop6_Regression_Analysis_and_Correlation.pdf, page 40</a></em></p>
-</section>
-<section id="reg-source-page-041" class="slide level2">
-<h2>What makes a good fit?</h2>
-<p>If <span class="math inline">SSR</span> is a large share of <span class="math inline">SST</span>, the line explains much of the observed variation. If <span class="math inline">SSE</span> is large, much remains unexplained. Use <span class="math display">R^2=SSR/SST</span> to express this share as a percentage.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=41">Workshop6_Regression_Analysis_and_Correlation.pdf, page 41</a></em></p>
-</section>
-<section id="reg-source-page-042" class="slide level2">
-<h2>Real estate: locate R²</h2>
-<p>Read <strong>R Square</strong> in the Excel output for the RealEstate model. What percentage of variation in observed prices is accounted for by area in the fitted line?</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=42">Workshop6_Regression_Analysis_and_Correlation.pdf, page 42</a></em></p>
-</section>
-<section id="reg-source-page-043" class="slide level2">
-<h2>Real estate: interpret R²</h2>
-<p>The model has <span class="math inline">R^2\approx0.3204</span>. About <strong>32%</strong> of the sample variation in property prices is explained by area through this linear model; about <strong>68%</strong> remains unexplained.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=43">Workshop6_Regression_Analysis_and_Correlation.pdf, page 43</a></em></p>
-</section>
-<section id="reg-source-page-044" class="slide level2">
-<h2>Why test the slope?</h2>
-<p>Least squares produces a fitted line even when the population relationship might have zero slope. Test the population coefficient <span class="math inline">\beta_1</span> before claiming evidence of a linear relationship.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=44">Workshop6_Regression_Analysis_and_Correlation.pdf, page 44</a></em></p>
-</section>
-<section id="reg-source-page-045" class="slide level2">
-<h2>Slope test: hypotheses</h2>
-<ul>
-<li>Two-sided: <span class="math inline">H_0:\beta_1=0</span> versus <span class="math inline">H_1:\beta_1\ne0</span>.</li>
-<li>Positive relationship: <span class="math inline">H_0:\beta_1=0</span> versus <span class="math inline">H_1:\beta_1&gt;0</span>.</li>
-<li>Negative relationship: <span class="math inline">H_0:\beta_1=0</span> versus <span class="math inline">H_1:\beta_1&lt;0</span>.</li>
-</ul>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=45">Workshop6_Regression_Analysis_and_Correlation.pdf, page 45</a></em></p>
-</section>
-<section id="reg-source-page-046" class="slide level2">
-<h2>Slope test: statistic and p-value</h2>
-<p>Excel reports <span class="math display">t=\frac{b_1-0}{SE(b_1)},\qquad df=n-2.</span> Its default regression output gives a <strong>two-sided</strong> <span class="math inline">p</span> value. For a one-sided test in the direction of the estimated slope, halve that value.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=46">Workshop6_Regression_Analysis_and_Correlation.pdf, page 46</a></em></p>
-</section>
-<section id="reg-source-page-047" class="slide level2">
-<h2>Slope test: decision and conclusion</h2>
-<p>At significance level <span class="math inline">\alpha</span>, reject <span class="math inline">H_0</span> when <span class="math inline">p&lt;\alpha</span>; otherwise, do not reject it. State the conclusion in terms of the business variables and the population relationship.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=47">Workshop6_Regression_Analysis_and_Correlation.pdf, page 47</a></em></p>
-</section>
-<section id="reg-source-page-048" class="slide level2">
-<h2>Real estate: two-sided slope test</h2>
-<p>Test <span class="math inline">H_0:\beta_1=0</span> versus <span class="math inline">H_1:\beta_1\ne0</span> at <span class="math inline">\alpha=0.05</span>. Excel gives <span class="math inline">t=12.415</span> and two-sided <span class="math inline">p=2.9314\times10^{-29}</span>. Reject <span class="math inline">H_0</span>: there is evidence of a linear relationship between area and price.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=48">Workshop6_Regression_Analysis_and_Correlation.pdf, page 48</a></em></p>
-</section>
-<section id="reg-source-page-049" class="slide level2">
-<h2>Real estate: positive slope test</h2>
-<p>Test <span class="math inline">H_0:\beta_1=0</span> versus <span class="math inline">H_1:\beta_1&gt;0</span> at <span class="math inline">\alpha=0.05</span>. The slope is positive, so the one-sided <span class="math inline">p</span> value is <span class="math inline">2.9314\times10^{-29}/2</span>. Reject <span class="math inline">H_0</span>: there is evidence of a <strong>positive</strong> linear relationship.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=49">Workshop6_Regression_Analysis_and_Correlation.pdf, page 49</a></em></p>
-</section>
-<section id="reg-source-page-050" class="slide level2">
-<h2>Marketing: evaluate the model</h2>
-<p>For Spend versus Income, interpret <span class="math inline">R^2</span>, then test at the 5% level whether the population slope is positive.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=50">Workshop6_Regression_Analysis_and_Correlation.pdf, page 50</a></em></p>
-</section>
-<section id="reg-source-page-051" class="slide level2">
-<h2>Marketing: Excel output reminder</h2>
-<p>Use the Marketing regression output to locate <strong>R Square</strong>, the Income coefficient, its <span class="math inline">t</span> statistic and its two-sided <span class="math inline">p</span> value.</p>
-
-<img data-src="figures/regression-source/image26.png" style="width:48.0%" class="r-stretch quarto-figure-center"><p class="caption">Selected Marketing output from the source.</p><p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=51">Workshop6_Regression_Analysis_and_Correlation.pdf, page 51</a></em></p>
-</section>
-<section id="reg-source-page-052" class="slide level2">
-<h2>Marketing: interpret R²</h2>
-<p>The fitted model has <span class="math inline">R^2=55.08\%</span>. It explains about <strong>55.08%</strong> of observed variation in spend. The other <strong>44.92%</strong> remains unexplained by this one-predictor line.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=52">Workshop6_Regression_Analysis_and_Correlation.pdf, page 52</a></em></p>
-</section>
-<section id="reg-source-page-053" class="slide level2">
-<h2>Marketing: positive slope test</h2>
-<p>At <span class="math inline">\alpha=0.05</span>, test <span class="math inline">H_0:\beta_1=0</span> versus <span class="math inline">H_1:\beta_1&gt;0</span>. Excel gives <span class="math inline">t=31.377</span> and two-sided <span class="math inline">p=1.1097\times10^{-141}</span>. The one-sided <span class="math inline">p</span> is half of this. Reject <span class="math inline">H_0</span>: there is evidence of a positive linear relationship between income and spend.</p>
-<p><em>Source: <a href="../resources/ETX5900-S2-2026/Workshop6_Regression_Analysis_and_Correlation.pdf#page=53">Workshop6_Regression_Analysis_and_Correlation.pdf, page 53</a></em></p>
 </section>
 <section id="summary" class="slide level2 smaller">
 <h2>Summary</h2>
