@@ -1296,8 +1296,11 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </figure>
 </div>
 </div><div class="column">
-<p><br>
-- The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong> - Both variables related to summer months in the Northern hemisphere</p>
+<ul>
+<li>The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong></li>
+<li>Both variables are related to summer months in the Northern hemisphere</li>
+<li>It does not mean one caused the other 🙅‍♀️</li>
+</ul>
 </div></div>
 <p><strong>How can we model relationships and make predictions?</strong> 🤔</p>
 </section></section>
@@ -1929,10 +1932,11 @@ $$
 - align and add intercept and slpoe from output rounded to two dp
 $$
 -->
+<h4 id="write-out-the-fitted-regression-equation">Write out the fitted regression equation</h4>
 <p><span class="math display">
 \begin{aligned}
 \hat Y &amp;= \hat\beta_0 + \hat\beta_1 X \\
-       &amp;= 90.63 - 3.69 X
+\widehat{\text{Customer satisfaction}} &amp;= 90.63 - 3.69(\text{Delivery days})
 \end{aligned}
 </span></p>
 <h4 id="slope-interpretation">Slope interpretation</h4>
@@ -1957,8 +1961,24 @@ $$
 t_{\text{obs}} = \frac{\hat\beta_1}{SE(\hat\beta_1)}
 = -10.59
 </span></p>
-<p><span class="math inline">t_{\text{obs}}</span> falls below <span class="math inline">-1.97</span>, the lower critical value. <strong>Reject <span class="math inline">H_0</span>.</strong></p>
+<p><span class="math inline">t_{\text{obs}}</span> falls below <span class="math inline">t^*</span> <span class="math inline">-1.97</span>, the lower critical value. <strong>Reject <span class="math inline">H_0</span>.</strong></p>
 </div></div>
+<div class="callout callout-warning callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Warning</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>You are not expected to calculate the test statistic or critical value for the slope.</li>
+<li>You are expected to understand the critical value approach though and what the <code>t Stat</code> means in the output</li>
+</ul>
+</div>
+</div>
+</div>
 </div>
 <div id="tabset-3-3">
 <div class="columns delivery-regression-example">
@@ -2087,23 +2107,23 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 - Write out excel instructions to make a scatter plot
 - Write out excel instructions to use Toolpak to do a simple linear regression
 -->
-<p>Open the <strong>Advertising campaign</strong> worksheet in <a href="week5-data.xlsx">Week 5 data</a>. Each row is a simulated campaign. Advertising spend and revenue are in thousands of Australian dollars.</p>
+<p>Create a scatterplot and run a simgple linear regession using <strong>Advertising campaign</strong> worksheet to answer the question.</p>
 <div class="panel-tabset delivery-test-tabs advertising-instructions">
 <ul id="tabset-4" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-4-1">Scatterplot</a></li><li><a href="#tabset-4-2">Simple linear regression</a></li></ul>
 <div class="tab-content delivery-test-tabs advertising-instructions">
 <div id="tabset-4-1">
 <ol type="1">
-<li>Select <code>A1:B33</code> and choose <strong>Insert &gt; Scatter (X, Y) &gt; Scatter</strong>.</li>
-<li>Label the horizontal axis <strong>Advertising Spend ($000s)</strong> and the vertical axis <strong>Revenue ($000s)</strong>.</li>
-<li>Describe the direction and form of the relationship.</li>
+<li>Select your variables of interest and choose <strong>Insert &gt; Scatter (X, Y) &gt; Scatter</strong>.</li>
+<li>Label the X axis <strong>Advertising Spend ($000s)</strong> and the Y axis <strong>Revenue ($000s)</strong>.</li>
+<li>Describe the direction of the relationship.</li>
 </ol>
 </div>
 <div id="tabset-4-2">
 <ol type="1">
 <li>Choose <strong>Data &gt; Data Analysis &gt; Regression</strong>.</li>
-<li>Set <strong>Input Y Range</strong> to <code>B1:B33</code> (Revenue) and <strong>Input X Range</strong> to <code>A1:A33</code> (Advertising Spend).</li>
-<li>Tick <strong>Labels</strong>, choose <strong>New Worksheet Ply</strong>, and select <strong>OK</strong>.</li>
-<li>At the 5% level, test whether the population slope differs from zero. Interpret the fitted slope and its 95% confidence interval.</li>
+<li>Set <strong>Input Y Range</strong> to Revenue and <strong>Input X Range</strong> to Advertising Spend.</li>
+<li>Select your output option and select <strong>OK</strong>.</li>
+<li>Test whether the population slope differs from zero. Interpret the fitted slope and its 95% confidence interval.</li>
 </ol>
 </div>
 </div>
@@ -2160,7 +2180,7 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 </table>
 </div>
 <div class="panel-tabset delivery-test-tabs advertising-worked">
-<ul id="tabset-5" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-5-1">Coefficients</a></li><li><a href="#tabset-5-2">t statistic</a></li><li><a href="#tabset-5-3">p-value</a></li><li><a href="#tabset-5-4">Confidence interval</a></li></ul>
+<ul id="tabset-5" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-5-1">Scatterplot and coefficients</a></li><li><a href="#tabset-5-2">t statistic</a></li><li><a href="#tabset-5-3">p-value</a></li><li><a href="#tabset-5-4">Confidence interval</a></li></ul>
 <div class="tab-content delivery-test-tabs advertising-worked">
 <div id="tabset-5-1">
 <div class="columns delivery-regression-example">
@@ -2175,9 +2195,16 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 </div>
 </div>
 </div><div class="column" style="width:43%;">
+<h4 id="describe-the-relationship">Describe the relationship</h4>
+<p>The scatterplot shows there is a <strong>positive</strong> relationship between advertising spend and revenue</p>
+<h4 id="write-out-the-fitted-regression-equation-1">Write out the fitted regression equation</h4>
 <p><span class="math display">
-\hat Y = 15.58 + 2.39X
+\begin{aligned}
+\hat Y &amp;= \hat\beta_0 + \hat\beta_1 X \\
+\widehat{\text{Revenue}} &amp;= 15.58 + 2.39(\text{Advertising spend})
+\end{aligned}
 </span></p>
+<h4 id="slope-interpretation-1">Slope interpretation</h4>
 <p>For each additional $1,000 in advertising spend, the model predicts about <strong>$2,390 more revenue</strong>, on average.</p>
 </div></div>
 </div>
