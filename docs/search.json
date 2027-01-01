@@ -2695,18 +2695,18 @@
     "text": "ed-ie.com 💡\n\nSign in to ed-ie.com on your device (phone or laptop)\n\n\n\nhttps://www.ed-ie.com/spaces/bstat/week5"
   },
   {
+    "objectID": "week5/slides.html#welcome-javad",
+    "href": "week5/slides.html#welcome-javad",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Welcome Javad 👋",
+    "text": "Welcome Javad 👋\n\n\n\nJavad Vahdat Atashgah\n\nOn ground team:\n\nLu Wang\nAditya Sharma\nJavad Vahdat Atashgah\nTina Rashid Jafari"
+  },
+  {
     "objectID": "week5/slides.html#we-hear-you",
     "href": "week5/slides.html#we-hear-you",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "We hear you 💜",
     "text": "We hear you 💜"
-  },
-  {
-    "objectID": "week5/slides.html#assignment",
-    "href": "week5/slides.html#assignment",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Assignment 🤳",
-    "text": "Assignment 🤳"
   },
   {
     "objectID": "week5/slides.html#todays-roadmap",
@@ -2748,7 +2748,7 @@
     "href": "week5/slides.html#how-are-business-variables-related",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "How are business variables related?",
-    "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nIs delivery time related to customer satisfaction scores? ⭐️\nDoes spending more on advertising generate more revenue? 📩\nCan Uber predict trip fares based on distance travelled? 🤑\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
+    "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nIs delivery time related to customer satisfaction scores? ⭐️\nDoes spending more on advertising generate more revenue? 📩\nCan Uber predict trip fares based on distance travelled? 🤑\n\n\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
     "objectID": "week5/slides.html#free-shipping-and-purchase-completion",
@@ -2867,7 +2867,7 @@
     "href": "week5/slides.html#how-are-business-variables-related-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "How are business variables related?",
-    "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nIs delivery time related to customer satisfaction scores? ⭐️\nDoes spending more on advertising generate more revenue? 📩\nCan Uber predict trip fares based on distance travelled? 🤑\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence ✅\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
+    "text": "How are business variables related?\n\nDoes free shipping encourage customers to buy? 📦\nIs delivery time related to customer satisfaction scores? ⭐️\nDoes spending more on advertising generate more revenue? 📩\nCan Uber predict trip fares based on distance travelled? 🤑\n\n\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence ✅\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
     "objectID": "week5/slides.html#can-we-see-a-relationship",
@@ -3007,7 +3007,7 @@
     "href": "week5/slides.html#summary",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Summary",
-    "text": "Summary"
+    "text": "Summary\n\n\n\n\n\n\n\n\n\n\nChi-square test of independence\nCorrelation\nSimple linear regression\n\n\n\n\nVariable types\nCategorical + categorical\nNumerical + numerical\nNumerical response + numerical predictor\n\n\nKey question\nAre they associated?\nHow strong is their linear relationship, and in which direction?\nHow does one variable change with another?\n\n\nBusiness purpose\nIdentify associations\nUnderstand relationships\nExplain and predict"
   },
   {
     "objectID": "week5/slides.html#exercise---you-try",

@@ -202,18 +202,29 @@
 </div>
 </div></div>
 </section>
+<section id="welcome-javad" class="slide level2">
+<h2>Welcome Javad 👋</h2>
+<!--
+- Insert teammember JVA circular card, name below circle photo Javad Vahdat Atashgah
+-->
+<div class="team-member" style="text-align: center;">
+<p><img data-src="../team/JVA.jpeg" class="team-photo" alt="Javad Vahdat Atashgah"></p>
+<p><strong>Javad Vahdat Atashgah</strong></p>
+</div>
+<p><strong>On ground team:</strong></p>
+<ul>
+<li>Lu Wang</li>
+<li>Aditya Sharma</li>
+<li>Javad Vahdat Atashgah</li>
+<li>Tina Rashid Jafari</li>
+</ul>
+</section>
 <section id="we-hear-you" class="slide level2">
 <h2>We hear you 💜</h2>
 <!-- - Address feedback
 - There is a balance of pacing the entire ship and finding time to explain deeply
 - Understand the formulae, please come to our consults. 
 - Ask during the break -->
-</section>
-<section id="assignment" class="slide level2">
-<h2>Assignment 🤳</h2>
-<p><!-- - Congratulation
- - Link to keynote
- - Aiming for 18 Jan marks back to you --></p>
 </section>
 <section id="todays-roadmap" class="slide level2 scrollable">
 <h2>Today’s roadmap</h2>
@@ -465,6 +476,13 @@ H_1: \mu \neq 12
 <li>Does spending more on advertising generate more revenue? 📩</li>
 <li>Can Uber predict trip fares based on distance travelled? 🤑</li>
 </ul>
+<!--
+Ok rather than the grey box on correlation and simple linear regression, lets use a yellow bow to emphasis&#x20;
+
+| **Chi-square test of independence instead on slide 13. Then on slide 32 use the same yellow box to emphasis correlation and simple regreession** |
+| :----------------------------------------------------------------------------------------------------------------------------------------------- |
+-->
+<div class="relationship-methods highlight-chi-square">
 <table class="caption-top">
 <colgroup>
 <col style="width: 25%">
@@ -501,6 +519,16 @@ H_1: \mu \neq 12
 </tr>
 </tbody>
 </table>
+<div class="fragment" aria-hidden="true"></div>
+</div>
+<style>
+  .reveal .highlight-chi-square:has(> .fragment.visible) tr > :nth-child(2),
+  .print-pdf .reveal .highlight-chi-square tr > :nth-child(2),
+  .reveal .highlight-numerical-methods tr > :nth-child(n+3) {
+    color: #000;
+    background-color: #FFD54F;
+  }
+</style>
 </section></section>
 <section>
 <section id="association-between-categorical-variables" class="title-slide slide level1 section-slide center">
@@ -1155,6 +1183,7 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <li>Does spending more on advertising generate more revenue? 📩</li>
 <li>Can Uber predict trip fares based on distance travelled? 🤑</li>
 </ul>
+<div class="relationship-methods highlight-numerical-methods">
 <table class="caption-top">
 <colgroup>
 <col style="width: 25%">
@@ -1191,6 +1220,7 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </tr>
 </tbody>
 </table>
+</div>
 </section>
 <section id="can-we-see-a-relationship" class="slide level2">
 <h2>Can we see a relationship?</h2>
@@ -2451,6 +2481,42 @@ Predicting <strong>outside the range</strong> of observed explanatory values.</p
 </section>
 <section id="summary" class="slide level2 smaller">
 <h2>Summary</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Chi-square test of independence</th>
+<th>Correlation</th>
+<th>Simple linear regression</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Variable types</strong></td>
+<td>Categorical + categorical</td>
+<td>Numerical + numerical</td>
+<td>Numerical response + numerical predictor</td>
+</tr>
+<tr class="even">
+<td><strong>Key question</strong></td>
+<td>Are they associated?</td>
+<td>How strong is their linear relationship, and in which direction?</td>
+<td>How does one variable change with another?</td>
+</tr>
+<tr class="odd">
+<td><strong>Business purpose</strong></td>
+<td>Identify associations</td>
+<td>Understand relationships</td>
+<td>Explain and predict</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="exercise---you-try" class="slide level2">
 <h2>Exercise: - You try ✏️</h2>
