@@ -2366,43 +2366,78 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 </section>
 <section id="making-predictions---watch-me" class="slide level2">
 <h2>Making predictions - Watch me 👀</h2>
+<h4 id="what-is-the-predicted-customer-rating-for-a-purchase-that-too-8-days-took-to-deliver">What is the <strong>predicted customer rating</strong> for a purchase that too <strong>8 days took to deliver</strong>?</h4>
+<p>Our fitted model:</p>
+<p><span class="math display">
+\widehat{\text{Customer satisfaction}} &amp;= 90.63 - 3.69(\text{Delivery days})
+</span></p>
+<h4 id="substitute-and-calculate">Substitute and calculate</h4>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+
+</div>
+</div>
+</div>
 </section>
 <section id="making-predictions---you-try" class="slide level2">
 <h2>Making predictions - You try ✏️</h2>
+<h4 id="what-is-the-predicted-revenue-for-our-business-if-we-spend-8500-on-advertising-next-year">What is the <strong>predicted revenue</strong> for our business if we spend <strong>$8500</strong> on advertising next year?</h4>
+<p>Our fitted model:</p>
+<p><span class="math display">
+\widehat{\text{Revenue}} &amp;= 15.58 + 2.39(\text{Advertising spend})
+</span></p>
+<h4 id="substitute-and-calculate-1">Substitute and calculate</h4>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+
+</div>
+</div>
+</div>
+<div class="callout callout-warning callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Warning</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>Check the scale for your variables!</li>
+<li>Both revenue and advertising expenditure are expressed in thousands of dollars ($’000).</li>
+</ul>
+</div>
+</div>
+</div>
 </section>
-<section id="extrapolation" class="slide level2">
-<h2>Extrapolation</h2>
-</section>
-<section id="reg-source-page-020" class="slide level2">
-<h2>Read the Excel output</h2>
-<p>The source Excel output gives 329 observations (price in AUD thousands):</p>
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th>Measure</th>
-<th style="text-align: right;">Estimate</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Multiple R</td>
-<td style="text-align: right;">0.5660</td>
-</tr>
-<tr class="even">
-<td>R Square</td>
-<td style="text-align: right;">0.3204</td>
-</tr>
-<tr class="odd">
-<td>Intercept coefficient</td>
-<td style="text-align: right;">539.3572</td>
-</tr>
-<tr class="even">
-<td>Area coefficient</td>
-<td style="text-align: right;">1.092774</td>
-</tr>
-</tbody>
-</table>
-</section>
+<section id="dangers-of-extrapolation" class="slide level2">
+<h2>Dangers of extrapolation</h2>
+<p>Interpolation</p>
+<p>Predicting within the range of observed explanatory values.</p>
+<!--
+- Simplied scatterplot positive relationship n = 10
+- Positive slope and line of best fit
+- Within observed range, shaded area light green, labelled as Observed range
+- Extend line of best fit, but with dashed trend line outside of observed range
+- Place one point in observed range on trendline, dashed vertical line from x axes, label as interpoloation
+- Place one point on the dashed trend line (outside of observed range), dashed vertical line from x axes, label as extrapoloation
+-->
+
+<img data-src="slides_files/figure-revealjs/interpolation-extrapolation-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:72.0%" alt="Ten observations with a positive relationship. The fitted line is solid in the light green observed range and dashed beyond it. Vertical guides connect the explanatory axis to interpolation inside the range and extrapolation outside it."></section>
 <section id="summary" class="slide level2 smaller">
 <h2>Summary</h2>
 </section>

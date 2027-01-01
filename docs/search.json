@@ -2986,28 +2986,21 @@
     "href": "week5/slides.html#making-predictions---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Making predictions - Watch me 👀",
-    "text": "Making predictions - Watch me 👀"
+    "text": "Making predictions - Watch me 👀\nWhat is the predicted customer rating for a purchase that too 8 days took to deliver?\nOur fitted model:\n\n\\widehat{\\text{Customer satisfaction}} &= 90.63 - 3.69(\\text{Delivery days})\n\nSubstitute and calculate\n\n\n\n\n\n\nSolution"
   },
   {
     "objectID": "week5/slides.html#making-predictions---you-try",
     "href": "week5/slides.html#making-predictions---you-try",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Making predictions - You try ✏️",
-    "text": "Making predictions - You try ✏️"
+    "text": "Making predictions - You try ✏️\nWhat is the predicted revenue for our business if we spend $8500 on advertising next year?\nOur fitted model:\n\n\\widehat{\\text{Revenue}} &= 15.58 + 2.39(\\text{Advertising spend})\n\nSubstitute and calculate\n\n\n\n\n\n\nSolution\n\n\n\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\nCheck the scale for your variables!\nBoth revenue and advertising expenditure are expressed in thousands of dollars ($’000)."
   },
   {
-    "objectID": "week5/slides.html#extrapolation",
-    "href": "week5/slides.html#extrapolation",
+    "objectID": "week5/slides.html#dangers-of-extrapolation",
+    "href": "week5/slides.html#dangers-of-extrapolation",
     "title": "Chi-square, correlation and simple linear regression",
-    "section": "Extrapolation",
-    "text": "Extrapolation"
-  },
-  {
-    "objectID": "week5/slides.html#reg-source-page-020",
-    "href": "week5/slides.html#reg-source-page-020",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Read the Excel output",
-    "text": "Read the Excel output\nThe source Excel output gives 329 observations (price in AUD thousands):\n\n\n\nMeasure\nEstimate\n\n\n\n\nMultiple R\n0.5660\n\n\nR Square\n0.3204\n\n\nIntercept coefficient\n539.3572\n\n\nArea coefficient\n1.092774"
+    "section": "Dangers of extrapolation",
+    "text": "Dangers of extrapolation\nInterpolation\nPredicting within the range of observed explanatory values."
   },
   {
     "objectID": "week5/slides.html#summary",
