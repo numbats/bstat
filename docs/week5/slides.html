@@ -1827,7 +1827,7 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 <section id="hypothesis-testing-for-the-slope" class="slide level2 smaller" style="font-size: 0.58em;">
 <h2>Hypothesis testing for the slope</h2>
 <div class="columns">
-<div class="column" style="width:40%;">
+<div class="column" style="width:50%;">
 <h4 id="test-statistic">Test statistic</h4>
 <p><span class="math display">
 \begin{aligned}
@@ -1836,7 +1836,21 @@ t_{\text{obs}} &amp;= \frac{\text{Sample value} - \text{hypothesised value}}{SE}
 \end{aligned}
 </span></p>
 <p>We can calculate this by hand but thankfully ToolPak does it for us 😇</p>
-</div><div class="column" style="width:60%;">
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Recall</strong></p>
+</div>
+<div class="callout-content">
+<p>A test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<h4 id="sampling-distribution-for-the-intercept-and-slope">Sampling distribution for the intercept and slope</h4>
 <p>For linear regression, use the <strong><span class="math inline">t</span> distribution</strong> because the population SD of the sampling distribution for the slope is <strong>unknown</strong><br>
 <span class="math display">
 \tau \sim t_{df}
@@ -1853,22 +1867,8 @@ t_{\text{obs}} &amp;= \frac{\text{Sample value} - \text{hypothesised value}}{SE}
 </div>
 </div>
 </div>
-<p>For simple linear regression, the <span class="math inline">df</span> is the number of observations minus 2</p>
-<p><span class="math inline">df = n - 2</span></p>
+<p>For a simple linear regression, <span class="math inline">df = n - 2</span></p>
 </div></div>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Recall</strong></p>
-</div>
-<div class="callout-content">
-<p>A test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.</p>
-</div>
-</div>
-</div>
 </section>
 <section id="is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1" class="slide level2">
 <h2>Is delivery time related to customer satisfaction scores? ⭐️ - Watch me 👀</h2>
@@ -2033,7 +2033,7 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 <div class="callout-content">
 <ul>
 <li>Excel by defaut performs a two-tailed test</li>
-<li>If you are a <strong>one-tailed test</strong> <span class="math inline">H1: \hat \beta_1 &gt; 0</span> or <span class="math inline">H1: \hat \beta_1 &lt; 0</span>, you must divide the p-value by 2!</li>
+<li>If you are performing a <strong>one-tailed test</strong> <span class="math inline">H1: \hat \beta_1 &gt; 0</span> or <span class="math inline">H1: \hat \beta_1 &lt; 0</span>, you must divide the p-value by 2!</li>
 </ul>
 </div>
 </div>
@@ -2247,7 +2247,7 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 <p><span class="math display">
 t_{\text{obs}} = \frac{\hat\beta_1}{SE(\hat\beta_1)} = 5.05
 </span></p>
-<p>With <span class="math inline">df = 30</span>, the critical values are <span class="math inline">\pm 2.04</span>. The observed statistic is in the right rejection region. <strong>Reject <span class="math inline">H_0</span>.</strong></p>
+<p>With <span class="math inline">df = 30</span>, the critical values <span class="math inline">t^*</span> are <span class="math inline">\pm 2.04</span>. The observed test statistic <span class="math inline">t_\text{obs}</span> is in the right rejection region. <strong>Reject <span class="math inline">H_0</span>.</strong></p>
 </div></div>
 <div class="callout callout-warning callout-titled callout-style-default">
 <div class="callout-body">
@@ -2285,6 +2285,22 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 </span></p>
 <p><strong>Reject <span class="math inline">H_0</span>.</strong> There is evidence of a positive linear relationship between advertising spend and revenue.</p>
 </div></div>
+<div class="callout callout-warning callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Warning</strong></p>
+</div>
+<div class="callout-content">
+<ul>
+<li>Excel by defaut performs a two-tailed test</li>
+<li>If you are performing a <strong>one-tailed test</strong> <span class="math inline">H1: \hat \beta_1 &gt; 0</span> or <span class="math inline">H1: \hat \beta_1 &lt; 0</span>, you must divide the p-value by 2!</li>
+</ul>
+</div>
+</div>
+</div>
 </div>
 <div id="tabset-5-4">
 <div class="columns delivery-regression-example">
