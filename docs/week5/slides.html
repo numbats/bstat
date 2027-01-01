@@ -1285,19 +1285,20 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </div>
 </div></div>
 </section>
-<section id="correlation-does-not-imply-causation" class="slide level2">
+<section id="correlation-does-not-imply-causation" class="slide level2 smaller">
 <h2>Correlation does not imply causation</h2>
 <p>Two variables can move together without one causing the other.</p>
 <div class="columns">
 <div class="column">
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="https://www.crews.bank/hubfs/Ice%20Cream%20vs%20Shark%20Attacks%2011.11.png" class="quarto-figure quarto-figure-center" style="width:60.0%"></p>
+<p><img data-src="https://www.crews.bank/hubfs/Ice%20Cream%20vs%20Shark%20Attacks%2011.11.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
 </figure>
 </div>
 </div><div class="column">
+<p>The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong><br>
+</p>
 <ul>
-<li>The relationship between icecream consumption and shark attack rates is a <strong>spurious correlation</strong></li>
 <li>Both variables are related to summer months in the Northern hemisphere</li>
 <li>It does not mean one caused the other 🙅‍♀️</li>
 </ul>
@@ -2366,10 +2367,10 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 </section>
 <section id="making-predictions---watch-me" class="slide level2">
 <h2>Making predictions - Watch me 👀</h2>
-<h4 id="what-is-the-predicted-customer-rating-for-a-purchase-that-too-8-days-took-to-deliver">What is the <strong>predicted customer rating</strong> for a purchase that too <strong>8 days took to deliver</strong>?</h4>
+<h4 id="what-is-the-predicted-customer-rating-for-a-purchase-that-took-8-days-took-to-deliver">What is the <strong>predicted customer rating</strong> for a purchase that took <strong>8 days took to deliver</strong>?</h4>
 <p>Our fitted model:</p>
 <p><span class="math display">
-\widehat{\text{Customer satisfaction}} &amp;= 90.63 - 3.69(\text{Delivery days})
+\widehat{\text{Customer satisfaction}} = 90.63 - 3.69(\text{Delivery days})
 </span></p>
 <h4 id="substitute-and-calculate">Substitute and calculate</h4>
 <div class="callout callout-tip callout-titled callout-style-default">
@@ -2381,17 +2382,18 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 <p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
-
+<p><span class="math inline">\hat Y = 90.63 - 3.69(8) = 61.11</span>.</p>
+<p>The predicted customer satisfaction score is <strong>61.11 out of 100</strong>.</p>
 </div>
 </div>
 </div>
 </section>
-<section id="making-predictions---you-try" class="slide level2">
+<section id="making-predictions---you-try" class="slide level2 smaller">
 <h2>Making predictions - You try ✏️</h2>
 <h4 id="what-is-the-predicted-revenue-for-our-business-if-we-spend-8500-on-advertising-next-year">What is the <strong>predicted revenue</strong> for our business if we spend <strong>$8500</strong> on advertising next year?</h4>
 <p>Our fitted model:</p>
 <p><span class="math display">
-\widehat{\text{Revenue}} &amp;= 15.58 + 2.39(\text{Advertising spend})
+\widehat{\text{Revenue}} = 15.58 + 2.39(\text{Advertising spend})
 </span></p>
 <h4 id="substitute-and-calculate-1">Substitute and calculate</h4>
 <div class="callout callout-tip callout-titled callout-style-default">
@@ -2403,7 +2405,8 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 <p><strong>Solution</strong></p>
 </div>
 <div class="callout-content">
-
+<p>$8,500 is <span class="math inline">8.5</span> thousand dollars, so <span class="math inline">\hat Y = 15.58 + 2.39(8.5) = 35.895</span>.</p>
+<p>The predicted revenue next year is <strong>$35,895</strong>.</p>
 </div>
 </div>
 </div>
@@ -2426,18 +2429,37 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 </section>
 <section id="dangers-of-extrapolation" class="slide level2">
 <h2>Dangers of extrapolation</h2>
-<p>Interpolation</p>
-<p>Predicting within the range of observed explanatory values.</p>
-<!--
-- Simplied scatterplot positive relationship n = 10
-- Positive slope and line of best fit
-- Within observed range, shaded area light green, labelled as Observed range
-- Extend line of best fit, but with dashed trend line outside of observed range
-- Place one point in observed range on trendline, dashed vertical line from x axes, label as interpoloation
-- Place one point on the dashed trend line (outside of observed range), dashed vertical line from x axes, label as extrapoloation
--->
-
-<img data-src="slides_files/figure-revealjs/interpolation-extrapolation-1.png" class="quarto-figure quarto-figure-center r-stretch" style="width:72.0%" alt="Ten observations with a positive relationship. The fitted line is solid in the light green observed range and dashed beyond it. Vertical guides connect the explanatory axis to interpolation inside the range and extrapolation outside it."></section>
+<div class="columns">
+<div class="column" style="width: 40%; font-size: 0.88em;">
+<p><span style="color: #226B37;"><strong>Interpolation</strong></span><br>
+Predicting <strong>within the range</strong> of observed explanatory values.</p>
+<p><span style="color: firebrick;"><strong>Extrapolation</strong></span><br>
+Predicting <strong>outside the range</strong> of observed explanatory values.</p>
+</div><div class="column" style="width:58%;">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/interpolation-extrapolation-1.png" class="quarto-figure quarto-figure-center" style="width:100.0%" alt="Ten observations with a positive relationship. The fitted line is solid in the light green observed range and dashed beyond it. Below the explanatory axis, the interpolation and extrapolation labels mark the input values for the two predictions."></p>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<p><span style="color: firebrick;"><strong>Extrapolation</strong></span> is riskier because we do not know whether the observed linear relationship continues beyond the range of our data.</p>
+</div>
+</div>
+</div>
+</section>
 <section id="summary" class="slide level2 smaller">
 <h2>Summary</h2>
 </section>

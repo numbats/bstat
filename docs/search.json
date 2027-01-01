@@ -2895,7 +2895,7 @@
     "href": "week5/slides.html#correlation-does-not-imply-causation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Correlation does not imply causation",
-    "text": "Correlation does not imply causation\nTwo variables can move together without one causing the other.\n\n\n\n\n\n\n\n\n\nThe relationship between icecream consumption and shark attack rates is a spurious correlation\nBoth variables are related to summer months in the Northern hemisphere\nIt does not mean one caused the other 🙅‍♀️\n\n\nHow can we model relationships and make predictions? 🤔"
+    "text": "Correlation does not imply causation\nTwo variables can move together without one causing the other.\n\n\n\n\n\n\n\n\nThe relationship between icecream consumption and shark attack rates is a spurious correlation\n\n\nBoth variables are related to summer months in the Northern hemisphere\nIt does not mean one caused the other 🙅‍♀️\n\n\nHow can we model relationships and make predictions? 🤔"
   },
   {
     "objectID": "week5/slides.html#identify-the-variables",
@@ -2986,21 +2986,21 @@
     "href": "week5/slides.html#making-predictions---watch-me",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Making predictions - Watch me 👀",
-    "text": "Making predictions - Watch me 👀\nWhat is the predicted customer rating for a purchase that too 8 days took to deliver?\nOur fitted model:\n\n\\widehat{\\text{Customer satisfaction}} &= 90.63 - 3.69(\\text{Delivery days})\n\nSubstitute and calculate\n\n\n\n\n\n\nSolution"
+    "text": "Making predictions - Watch me 👀\nWhat is the predicted customer rating for a purchase that took 8 days took to deliver?\nOur fitted model:\n\n\\widehat{\\text{Customer satisfaction}} = 90.63 - 3.69(\\text{Delivery days})\n\nSubstitute and calculate\n\n\n\n\n\n\nSolution\n\n\n\\hat Y = 90.63 - 3.69(8) = 61.11.\nThe predicted customer satisfaction score is 61.11 out of 100."
   },
   {
     "objectID": "week5/slides.html#making-predictions---you-try",
     "href": "week5/slides.html#making-predictions---you-try",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Making predictions - You try ✏️",
-    "text": "Making predictions - You try ✏️\nWhat is the predicted revenue for our business if we spend $8500 on advertising next year?\nOur fitted model:\n\n\\widehat{\\text{Revenue}} &= 15.58 + 2.39(\\text{Advertising spend})\n\nSubstitute and calculate\n\n\n\n\n\n\nSolution\n\n\n\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\nCheck the scale for your variables!\nBoth revenue and advertising expenditure are expressed in thousands of dollars ($’000)."
+    "text": "Making predictions - You try ✏️\nWhat is the predicted revenue for our business if we spend $8500 on advertising next year?\nOur fitted model:\n\n\\widehat{\\text{Revenue}} = 15.58 + 2.39(\\text{Advertising spend})\n\nSubstitute and calculate\n\n\n\n\n\n\nSolution\n\n\n$8,500 is 8.5 thousand dollars, so \\hat Y = 15.58 + 2.39(8.5) = 35.895.\nThe predicted revenue next year is $35,895.\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\nCheck the scale for your variables!\nBoth revenue and advertising expenditure are expressed in thousands of dollars ($’000)."
   },
   {
     "objectID": "week5/slides.html#dangers-of-extrapolation",
     "href": "week5/slides.html#dangers-of-extrapolation",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Dangers of extrapolation",
-    "text": "Dangers of extrapolation\nInterpolation\nPredicting within the range of observed explanatory values."
+    "text": "Dangers of extrapolation\n\n\nInterpolation\nPredicting within the range of observed explanatory values.\nExtrapolation\nPredicting outside the range of observed explanatory values.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nExtrapolation is riskier because we do not know whether the observed linear relationship continues beyond the range of our data."
   },
   {
     "objectID": "week5/slides.html#summary",
