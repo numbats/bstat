@@ -385,6 +385,20 @@
     "text": "Today’s roadmap\n\nRecap\n\n\n\n10 MIN BREAK\nSummary\nExercises"
   },
   {
+    "objectID": "week6/slides.html#explained-and-unexplained",
+    "href": "week6/slides.html#explained-and-unexplained",
+    "title": "Multiple regression and model evaluation",
+    "section": "Explained and unexplained",
+    "text": "Explained and unexplained"
+  },
+  {
+    "objectID": "week6/slides.html#coefficient-of-determination-r2",
+    "href": "week6/slides.html#coefficient-of-determination-r2",
+    "title": "Multiple regression and model evaluation",
+    "section": "Coefficient of determination R^2",
+    "text": "Coefficient of determination R^2"
+  },
+  {
     "objectID": "week6/slides.html#sem-source-page-002",
     "href": "week6/slides.html#sem-source-page-002",
     "title": "Multiple regression and model evaluation",
@@ -2881,7 +2895,7 @@
     "href": "week5/slides.html#hypothesis-testing-for-the-slope",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Hypothesis testing for the slope",
-    "text": "Hypothesis testing for the slope\nTest statistic\n\nt_{\\text{obs}}= \\frac{\\text{Sample value} - \\text{hypothesised value}}{SE} = \\frac{\\hat\\beta_1-0}{SE(\\hat\\beta_1)}\n\n\n\n\n\n\n\nRecall\n\n\n\nA test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error.\nFor linear regression, use the t distribution because we don’t know the population SD of the sampling distribution for the slope!\n\n\n\n\nWe can calculate this by hand but thankfully ToolPak does it for us 😇"
+    "text": "Hypothesis testing for the slope\n\n\nTest statistic\n\n\\begin{aligned}\nt_{\\text{obs}} &= \\frac{\\text{Sample value} - \\text{hypothesised value}}{SE} \\\\\n&= \\frac{\\hat\\beta_1-0}{SE(\\hat\\beta_1)}\n\\end{aligned}\n\nWe can calculate this by hand but thankfully ToolPak does it for us 😇\n\nFor linear regression, use the t distribution because the population SD of the sampling distribution for the slope is unknown\n\n\\tau \\sim t_{df}\n\n\n\n\n\n\n\n\n\n\n\nFor simple linear regression, the df is the number of observations minus 2\ndf = n - 2\n\n\n\n\n\n\n\nRecall\n\n\nA test statistic tells us how far our observed estimate is from the null benchmark, measured in units of standard error."
   },
   {
     "objectID": "week5/slides.html#is-delivery-time-related-to-customer-satisfaction-scores---watch-me-1",
@@ -2909,21 +2923,7 @@
     "href": "week5/slides.html#does-spending-more-on-advertising-generate-more-revenue---you-try-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Does spending more on advertising generate more revenue - You try ✏️",
-    "text": "Does spending more on advertising generate more revenue - You try ✏️\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCoefficients\nStandard Error\nt Stat\nP-value\nLower 95%\nUpper 95%\n\n\n\n\nIntercept\n15.58\n3.70\n4.21\n2.1592E-04\n8.02\n23.15\n\n\nAdvertising Spend\n2.39\n0.47\n5.05\n2.0077E-05\n1.43\n3.36\n\n\n\n\n\nScatterplot and coefficientst statisticp-valueConfidence interval\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDescribe the relationship\nThe scatterplot shows there is a positive relationship between advertising spend and revenue\nWrite out the fitted regression equation\n\n\\begin{aligned}\n\\hat Y &= \\hat\\beta_0 + \\hat\\beta_1 X \\\\\n\\widehat{\\text{Revenue}} &= 15.58 + 2.39(\\text{Advertising spend})\n\\end{aligned}\n\nSlope interpretation\nFor each additional $1,000 in advertising spend, the model predicts about $2,390 more revenue, on average.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTest H_0: \\beta_1 = 0 against H_1: \\beta_1 \\ne 0 at \\alpha = 0.05.\n\nt_{\\text{obs}} = \\frac{\\hat\\beta_1}{SE(\\hat\\beta_1)} = 5.05\n\nWith df = 30, the critical values are \\pm 2.04. The observed statistic is in the right rejection region. Reject H_0.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe red tails have total area \\alpha = 0.05. The blue tails beyond \\pm 5.05 give the two-tailed p-value.\n\np = 2.01 \\times 10^{-5} &lt; 0.05\n\nReject H_0. There is evidence of a positive linear relationship between advertising spend and revenue.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe 95% confidence interval for the population slope is\n\n\\boxed{(1.43,\\ 3.36)}.\n\nWe are 95% confident that each additional $1,000 in advertising spend is associated with an increase of about $1,430 to $3,360 in mean revenue."
-  },
-  {
-    "objectID": "week5/slides.html#explained-and-unexplained",
-    "href": "week5/slides.html#explained-and-unexplained",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Explained and unexplained",
-    "text": "Explained and unexplained"
-  },
-  {
-    "objectID": "week5/slides.html#coefficient-of-determination-r2",
-    "href": "week5/slides.html#coefficient-of-determination-r2",
-    "title": "Chi-square, correlation and simple linear regression",
-    "section": "Coefficient of determination R^2",
-    "text": "Coefficient of determination R^2"
+    "text": "Does spending more on advertising generate more revenue - You try ✏️\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCoefficients\nStandard Error\nt Stat\nP-value\nLower 95%\nUpper 95%\n\n\n\n\nIntercept\n15.58\n3.70\n4.21\n2.1592E-04\n8.02\n23.15\n\n\nAdvertising Spend\n2.39\n0.47\n5.05\n2.0077E-05\n1.43\n3.36\n\n\n\n\n\nScatterplot and coefficientst statisticp-valueConfidence interval\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDescribe the relationship\nThe scatterplot shows there is a positive relationship between advertising spend and revenue\nWrite out the fitted regression equation\n\n\\begin{aligned}\n\\hat Y &= \\hat\\beta_0 + \\hat\\beta_1 X \\\\\n\\widehat{\\text{Revenue}} &= 15.58 + 2.39(\\text{Advertising spend})\n\\end{aligned}\n\nSlope interpretation\nFor each additional $1,000 in advertising spend, the model predicts about $2,390 more revenue, on average.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTest H_0: \\beta_1 = 0 against H_1: \\beta_1 \\ne 0 at \\alpha = 0.05.\n\nt_{\\text{obs}} = \\frac{\\hat\\beta_1}{SE(\\hat\\beta_1)} = 5.05\n\nWith df = 30, the critical values are \\pm 2.04. The observed statistic is in the right rejection region. Reject H_0.\n\n\n\n\n\n\n\nWarning\n\n\n\nYou are not expected to calculate the test statistic or critical value for the slope.\nYou are expected to understand the critical value approach though and what the t Stat means in the output\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe red tails have total area \\alpha = 0.05. The blue tails beyond \\pm 5.05 give the two-tailed p-value.\n\np = 2.01 \\times 10^{-5} &lt; 0.05\n\nReject H_0. There is evidence of a positive linear relationship between advertising spend and revenue.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe 95% confidence interval for the population slope is\n\n\\boxed{(1.43,\\ 3.36)}.\n\nWe are 95% confident that each additional $1,000 in advertising spend is associated with an increase of about $1,430 to $3,360 in mean revenue."
   },
   {
     "objectID": "week5/slides.html#reg-source-page-017",
