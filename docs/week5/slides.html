@@ -1176,17 +1176,205 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 <section id="own-time" class="slide level2">
 <h2>Own time ⌚️</h2>
 <p><strong>Investigate whether there is an association between Uber’s surge pricing and a customer’s decision to book a ride.</strong></p>
-<ul>
-<li>Instructions for pivot table, chisq test following steps from previous slides</li>
-</ul>
+<!--
+- Instructions for pivot table, chisq test following steps from previous slides
+-->
+<div style="font-size: 0.8em;">
+<ol type="1">
+<li>Open <a href="week5-data.xlsx">Week 5 data</a>. On the <code>Uber</code> worksheet, select the data and choose <strong>Insert &gt; PivotTable</strong>.</li>
+<li>Put <code>Surge</code> in <strong>Rows</strong>, <code>Booked</code> in <strong>Columns</strong> and <strong>Count of Quote ID</strong> in <strong>Values</strong>. Use all quotes, including those with no booking.</li>
+<li>State <span class="math inline">H_0</span> and <span class="math inline">H_1</span>. Calculate the expected counts, check that each is at least 5, then calculate <span class="math inline">\chi^2_{\text{obs}}</span> and <span class="math inline">df</span>.</li>
+<li>At <span class="math inline">\alpha=0.05</span>, compare the statistic with <code>=CHISQ.INV.RT(0.05, df)</code> and the p-value from <code>=CHISQ.TEST(observed_range, expected_range)</code> with <span class="math inline">\alpha</span>. Exclude totals from both ranges.</li>
+<li>State your conclusion about surge pricing and the decision to book.</li>
+</ol>
+</div>
 </section>
 <section id="own-time-1" class="slide level2">
 <h2>Own time ⌚️</h2>
-<ul>
-<li>Solution call out</li>
-<li>Use a tabset of pivot table, test statistic, critical value approach and p value approach</li>
-<li>use formats, tables and formulates and plots from previous slides</li>
-</ul>
+<!--
+- Solution call out
+- Use a tabset of pivot table, test statistic,  critical value approach and p value approach 
+- use formats, tables and formulates and plots from previous slides
+-->
+<div class="uber-chi-square">
+<div class="panel-tabset uber-test-tabs">
+<ul id="tabset-1" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-1-1">PivotTable</a></li><li><a href="#tabset-1-2">Test statistic</a></li><li><a href="#tabset-1-3">Critical value</a></li><li><a href="#tabset-1-4">p-value</a></li></ul>
+<div class="tab-content uber-test-tabs">
+<div id="tabset-1-1">
+<p><span class="uber-print-heading"><strong>PivotTable</strong></span></p>
+<div class="columns uber-counts">
+<div class="column" style="width:49%;">
+<p><strong>Observed counts</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Surge</th>
+<th style="text-align: right;">Booked: No</th>
+<th style="text-align: right;">Booked: Yes</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">176</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yes</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">124</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Total</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">300</td>
+</tr>
+</tbody>
+</table>
+</div><div class="column" style="width:49%;">
+<p><strong>Expected counts</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Surge</th>
+<th style="text-align: right;">Booked: No</th>
+<th style="text-align: right;">Booked: Yes</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No</td>
+<td style="text-align: right;">65.12</td>
+<td style="text-align: right;">110.88</td>
+<td style="text-align: right;">176</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yes</td>
+<td style="text-align: right;">45.88</td>
+<td style="text-align: right;">78.12</td>
+<td style="text-align: right;">124</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Total</td>
+<td style="text-align: right;">111.00</td>
+<td style="text-align: right;">189.00</td>
+<td style="text-align: right;">300</td>
+</tr>
+</tbody>
+</table>
+</div></div>
+</div>
+<div id="tabset-1-2">
+<p><span class="uber-print-heading"><strong>Test statistic</strong></span></p>
+<p><span class="math inline">H_0</span>: Surge and booking are independent. <span class="math inline">H_1</span>: They are associated.</p>
+<p>Expected counts are at least 5. For example, <span class="math inline">E_{\text{No, No}}=176(111)/300=65.12</span>.</p>
+<p><strong>Cell contributions</strong> <span class="math inline">\frac{(O_{ij}-E_{ij})^2}{E_{ij}}</span></p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 44%">
+<col style="width: 48%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Surge</th>
+<th style="text-align: right;">Booked: No</th>
+<th style="text-align: right;">Booked: Yes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No</td>
+<td style="text-align: right;"><span class="math inline">\frac{(48-65.12)^2}{65.12}=4.50</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{(128-110.88)^2}{110.88}=2.64</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yes</td>
+<td style="text-align: right;"><span class="math inline">\frac{(63-45.88)^2}{45.88}=6.39</span></td>
+<td style="text-align: right;"><span class="math inline">\frac{(61-78.12)^2}{78.12}=3.75</span></td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\chi^2_{\text{obs}}=4.50 + 2.64 + 6.39 + 3.75=17.28</span>, and <span class="math inline">df=(2-1)(2-1)=1</span>.</p>
+</div>
+<div id="tabset-1-3">
+<p><span class="uber-print-heading"><strong>Critical value</strong></span></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/uber-chi-square-critical-value-1.png" class="quarto-figure quarto-figure-center" style="width:78.0%" alt="The chi-square null distribution with one degree of freedom. The red rejection region begins at 3.84, and the observed statistic of 17.28 lies inside this region."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><code>=CHISQ.INV.RT(0.05, 1)</code> gives <span class="math inline">3.84</span>. Since <span class="math inline">17.28&gt;3.84</span>, reject <span class="math inline">H_0</span>.</p>
+</div>
+<div id="tabset-1-4">
+<p><span class="uber-print-heading"><strong>p-value</strong></span></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slides_files/figure-revealjs/uber-chi-square-p-value-1.png" class="quarto-figure quarto-figure-center" style="width:78.0%" alt="The p-value is the right-tail area beyond the observed chi-square statistic of 17.28. The magnified inset shows the shaded tail."></p>
+</figure>
+</div>
+</div>
+</div>
+<p><code>=CHISQ.TEST(observed, expected)</code> gives <span class="math inline">p=3.22 \times 10^{-5}</span>. Since <span class="math inline">p&lt;0.05</span>, reject <span class="math inline">H_0</span>.</p>
+</div>
+</div>
+</div>
+<div class="fragment">
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Solution</strong></p>
+</div>
+<div class="callout-content">
+<p>At the 5% level, there is sufficient evidence of an association between surge pricing and booking in the simulated quotes. The booking rate was lower with surge pricing (<span class="math inline">61/124=49.2\%</span>) than without it (<span class="math inline">128/176=72.7\%</span>).</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<style>
+  .reveal .uber-chi-square { font-size: 0.8em; }
+  .reveal .uber-chi-square :is(p, figure) { margin-block: 0.25em; }
+  .reveal .uber-test-tabs .quarto-figure { margin-block: 0; }
+  .reveal .uber-test-tabs img {
+    display: block;
+    margin: 0 auto;
+    max-height: 185px;
+    width: auto !important;
+  }
+  .reveal .uber-chi-square table { margin-inline: auto; }
+  .reveal .uber-test-tabs > .tab-content > :nth-child(2) { font-size: 0.9em; }
+  .reveal .uber-print-heading { display: none; }
+  .print-pdf .reveal .uber-chi-square { font-size: 0.7em; }
+  .print-pdf .reveal .uber-chi-square .callout { margin-block: 0.35em; }
+  .print-pdf .reveal .uber-test-tabs > .panel-tabset-tabby { display: none; }
+  .print-pdf .reveal .uber-test-tabs > .tab-content {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 0.5em;
+    font-size: 0.72em;
+  }
+  .print-pdf .reveal .uber-test-tabs > .tab-content > div { display: block !important; }
+  .print-pdf .reveal .uber-counts table { font-size: 0.85em; }
+  .print-pdf .reveal .uber-counts :is(th, td) { padding-inline: 0.2em; }
+  .print-pdf .reveal .uber-print-heading { display: inline; }
+  .print-pdf .reveal .uber-test-tabs :is(th, td) { padding-block: 0.1em; line-height: 1.15; }
+  .print-pdf .reveal .uber-test-tabs img { max-height: 100px; }
+</style>
 </section></section>
 <section>
 <section id="relationship-between-numerical-variables" class="title-slide slide level1 section-slide center">
@@ -1549,9 +1737,9 @@ A <strong>positive</strong> slope, as <span class="math inline">X</span> increas
 <section id="how-far-off-is-our-line-of-best-fit" class="slide level2 smaller">
 <h2><span style="font-size: 0.75em;">How far off is our line of best fit?</span></h2>
 <div class="panel-tabset residual-tabset">
-<ul id="tabset-1" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-1-1">Residual <span class="math inline">e_i</span></a></li><li><a href="#tabset-1-2">Example</a></li><li><a href="#tabset-1-3">Squared residual <span class="math inline">e_i^2</span></a></li><li><a href="#tabset-1-4">Sum of Squared Errors (SSE)</a></li></ul>
+<ul id="tabset-2" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-2-1">Residual <span class="math inline">e_i</span></a></li><li><a href="#tabset-2-2">Example</a></li><li><a href="#tabset-2-3">Squared residual <span class="math inline">e_i^2</span></a></li><li><a href="#tabset-2-4">Sum of Squared Errors (SSE)</a></li></ul>
 <div class="tab-content residual-tabset">
-<div id="tabset-1-1">
+<div id="tabset-2-1">
 <div class="columns">
 <div class="column">
 <div class="cell" data-layout-align="center">
@@ -1573,7 +1761,7 @@ e_i = Y_i-\hat Y_i
 <p>It tells us how far off our predicted value is from what we observed</p>
 </div></div>
 </div>
-<div id="tabset-1-2">
+<div id="tabset-2-2">
 <div class="columns">
 <div class="column">
 <div class="cell" data-layout-align="center">
@@ -1595,7 +1783,7 @@ e_i = Y_i-\hat Y_i
 <p>It tells us how far off our predicted value is from what we observed</p>
 </div></div>
 </div>
-<div id="tabset-1-3">
+<div id="tabset-2-3">
 <div class="columns">
 <div class="column">
 <div class="cell" data-layout-align="center">
@@ -1617,7 +1805,7 @@ e_i^2 = (Y_i-\hat Y_i)^2
 </ol>
 </div></div>
 </div>
-<div id="tabset-1-4">
+<div id="tabset-2-4">
 <div class="columns">
 <div class="column">
 <div class="cell" data-layout-align="center">
@@ -1746,9 +1934,9 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 - negative line of best fit, labeled as slope < 0  
 -->
 <div class="panel-tabset slope-test-tabs">
-<ul id="tabset-2" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-2-1">Two-tailed test</a></li><li><a href="#tabset-2-2">One-tailed positive</a></li><li><a href="#tabset-2-3">One-tailed negative</a></li></ul>
+<ul id="tabset-3" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-3-1">Two-tailed test</a></li><li><a href="#tabset-3-2">One-tailed positive</a></li><li><a href="#tabset-3-3">One-tailed negative</a></li></ul>
 <div class="tab-content slope-test-tabs">
-<div id="tabset-2-1">
+<div id="tabset-3-1">
 <p><span class="math inline">H_1: \beta_1\neq0</span></p>
 <p>There <strong>is</strong> a linear relationship (can be positive or negative)</p>
 <div class="cell">
@@ -1761,7 +1949,7 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 </div>
 </div>
 </div>
-<div id="tabset-2-2">
+<div id="tabset-3-2">
 <p><span class="math inline">H_1: \beta_1&gt;0</span></p>
 <p>There <strong>is a positive</strong> linear relationship</p>
 <div class="cell" data-layout-align="center">
@@ -1774,7 +1962,7 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 </div>
 </div>
 </div>
-<div id="tabset-2-3">
+<div id="tabset-3-3">
 <p><span class="math inline">H_1: \beta_1&lt;0</span></p>
 <p>There <strong>is a negative</strong> linear relationship</p>
 <div class="cell" data-layout-align="center">
@@ -1868,7 +2056,7 @@ SSE=\sum_{i=1}^{n}(e_i)^2 \qquad e_i = Y_i-\hat Y_i
 <h2>Hypothesis testing for the slope</h2>
 <div class="columns">
 <div class="column" style="width:50%;">
-<h4 id="test-statistic">Test statistic</h4>
+<h4 id="test-statistic-1">Test statistic</h4>
 <p><span class="math display">
 \begin{aligned}
 t_{\text{obs}} &amp;= \frac{\text{Sample value} - \text{hypothesised value}}{SE} \\
@@ -1973,9 +2161,9 @@ t_{\text{obs}} &amp;= \frac{\text{Sample value} - \text{hypothesised value}}{SE}
 - Scatterplot from the left column on slide 41
 -->
 <div class="panel-tabset delivery-test-tabs">
-<ul id="tabset-3" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-3-1">Coefficients</a></li><li><a href="#tabset-3-2">t statistic</a></li><li><a href="#tabset-3-3">p-value</a></li><li><a href="#tabset-3-4">Confidence interval</a></li></ul>
+<ul id="tabset-4" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-4-1">Coefficients</a></li><li><a href="#tabset-4-2">t statistic</a></li><li><a href="#tabset-4-3">p-value</a></li><li><a href="#tabset-4-4">Confidence interval</a></li></ul>
 <div class="tab-content delivery-test-tabs">
-<div id="tabset-3-1">
+<div id="tabset-4-1">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:52%;">
 <div class="cell" data-layout-align="center">
@@ -2005,7 +2193,7 @@ $$
 <p>For each additional day of delivery time, the model predicts an average <strong>decrease</strong> of <strong>3.69 points</strong> in customer satisfaction score</p>
 </div></div>
 </div>
-<div id="tabset-3-2">
+<div id="tabset-4-2">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:66%;">
 <div class="cell" data-layout-align="center">
@@ -2042,7 +2230,7 @@ t_{\text{obs}} = \frac{\hat\beta_1}{SE(\hat\beta_1)}
 </div>
 </div>
 </div>
-<div id="tabset-3-3">
+<div id="tabset-4-3">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:66%;">
 <div class="cell" data-layout-align="center">
@@ -2079,7 +2267,7 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 </div>
 </div>
 </div>
-<div id="tabset-3-4">
+<div id="tabset-4-4">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:66%;">
 <div class="cell" data-layout-align="center">
@@ -2171,16 +2359,16 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 -->
 <p>Create a scatterplot and run a simgple linear regession using <strong>Advertising campaign</strong> worksheet to answer the question.</p>
 <div class="panel-tabset delivery-test-tabs advertising-instructions">
-<ul id="tabset-4" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-4-1">Scatterplot</a></li><li><a href="#tabset-4-2">Simple linear regression</a></li></ul>
+<ul id="tabset-5" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-5-1">Scatterplot</a></li><li><a href="#tabset-5-2">Simple linear regression</a></li></ul>
 <div class="tab-content delivery-test-tabs advertising-instructions">
-<div id="tabset-4-1">
+<div id="tabset-5-1">
 <ol type="1">
 <li>Select your variables of interest and choose <strong>Insert &gt; Scatter (X, Y) &gt; Scatter</strong>.</li>
 <li>Label the X axis <strong>Advertising Spend ($000s)</strong> and the Y axis <strong>Revenue ($000s)</strong>.</li>
 <li>Describe the direction of the relationship.</li>
 </ol>
 </div>
-<div id="tabset-4-2">
+<div id="tabset-5-2">
 <ol type="1">
 <li>Choose <strong>Data &gt; Data Analysis &gt; Regression</strong>.</li>
 <li>Set <strong>Input Y Range</strong> to Revenue and <strong>Input X Range</strong> to Advertising Spend.</li>
@@ -2242,9 +2430,9 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 </table>
 </div>
 <div class="panel-tabset delivery-test-tabs advertising-worked">
-<ul id="tabset-5" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-5-1">Scatterplot and coefficients</a></li><li><a href="#tabset-5-2">t statistic</a></li><li><a href="#tabset-5-3">p-value</a></li><li><a href="#tabset-5-4">Confidence interval</a></li></ul>
+<ul id="tabset-6" class="panel-tabset-tabby"><li><a data-tabby-default="" href="#tabset-6-1">Scatterplot and coefficients</a></li><li><a href="#tabset-6-2">t statistic</a></li><li><a href="#tabset-6-3">p-value</a></li><li><a href="#tabset-6-4">Confidence interval</a></li></ul>
 <div class="tab-content delivery-test-tabs advertising-worked">
-<div id="tabset-5-1">
+<div id="tabset-6-1">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:57%;">
 <div class="cell">
@@ -2270,7 +2458,7 @@ p = 1.00 \times 10^{-21} &lt; 0.05
 <p>For each additional $1,000 in advertising spend, the model predicts about <strong>$2,390 more revenue</strong>, on average.</p>
 </div></div>
 </div>
-<div id="tabset-5-2">
+<div id="tabset-6-2">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:66%;">
 <div class="cell">
@@ -2306,7 +2494,7 @@ t_{\text{obs}} = \frac{\hat\beta_1}{SE(\hat\beta_1)} = 5.05
 </div>
 </div>
 </div>
-<div id="tabset-5-3">
+<div id="tabset-6-3">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:66%;">
 <div class="cell">
@@ -2342,7 +2530,7 @@ p = 2.01 \times 10^{-5} &lt; 0.05
 </div>
 </div>
 </div>
-<div id="tabset-5-4">
+<div id="tabset-6-4">
 <div class="columns delivery-regression-example">
 <div class="column" style="width:66%;">
 <div class="cell">

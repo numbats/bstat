@@ -2853,14 +2853,14 @@
     "href": "week5/slides.html#own-time",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Own time ⌚️",
-    "text": "Own time ⌚️\nInvestigate whether there is an association between Uber’s surge pricing and a customer’s decision to book a ride.\n\nInstructions for pivot table, chisq test following steps from previous slides"
+    "text": "Own time ⌚️\nInvestigate whether there is an association between Uber’s surge pricing and a customer’s decision to book a ride.\n\n\n\nOpen Week 5 data. On the Uber worksheet, select the data and choose Insert &gt; PivotTable.\nPut Surge in Rows, Booked in Columns and Count of Quote ID in Values. Use all quotes, including those with no booking.\nState H_0 and H_1. Calculate the expected counts, check that each is at least 5, then calculate \\chi^2_{\\text{obs}} and df.\nAt \\alpha=0.05, compare the statistic with =CHISQ.INV.RT(0.05, df) and the p-value from =CHISQ.TEST(observed_range, expected_range) with \\alpha. Exclude totals from both ranges.\nState your conclusion about surge pricing and the decision to book."
   },
   {
     "objectID": "week5/slides.html#own-time-1",
     "href": "week5/slides.html#own-time-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Own time ⌚️",
-    "text": "Own time ⌚️\n\nSolution call out\nUse a tabset of pivot table, test statistic, critical value approach and p value approach\nuse formats, tables and formulates and plots from previous slides"
+    "text": "Own time ⌚️\n\n\n\nPivotTableTest statisticCritical valuep-value\n\n\nPivotTable\n\n\nObserved counts\n\n\n\nSurge\nBooked: No\nBooked: Yes\nTotal\n\n\n\n\nNo\n48\n128\n176\n\n\nYes\n63\n61\n124\n\n\nTotal\n111\n189\n300\n\n\n\n\nExpected counts\n\n\n\nSurge\nBooked: No\nBooked: Yes\nTotal\n\n\n\n\nNo\n65.12\n110.88\n176\n\n\nYes\n45.88\n78.12\n124\n\n\nTotal\n111.00\n189.00\n300\n\n\n\n\n\n\nTest statistic\nH_0: Surge and booking are independent. H_1: They are associated.\nExpected counts are at least 5. For example, E_{\\text{No, No}}=176(111)/300=65.12.\nCell contributions \\frac{(O_{ij}-E_{ij})^2}{E_{ij}}\n\n\n\n\n\n\n\n\nSurge\nBooked: No\nBooked: Yes\n\n\n\n\nNo\n\\frac{(48-65.12)^2}{65.12}=4.50\n\\frac{(128-110.88)^2}{110.88}=2.64\n\n\nYes\n\\frac{(63-45.88)^2}{45.88}=6.39\n\\frac{(61-78.12)^2}{78.12}=3.75\n\n\n\n\\chi^2_{\\text{obs}}=4.50 + 2.64 + 6.39 + 3.75=17.28, and df=(2-1)(2-1)=1.\n\n\nCritical value\n\n\n\n\n\n\n\n\n\n=CHISQ.INV.RT(0.05, 1) gives 3.84. Since 17.28&gt;3.84, reject H_0.\n\n\np-value\n\n\n\n\n\n\n\n\n\n=CHISQ.TEST(observed, expected) gives p=3.22 \\times 10^{-5}. Since p&lt;0.05, reject H_0.\n\n\n\n\n\n\n\n\n\n\nSolution\n\n\nAt the 5% level, there is sufficient evidence of an association between surge pricing and booking in the simulated quotes. The booking rate was lower with surge pricing (61/124=49.2\\%) than without it (128/176=72.7\\%)."
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",
