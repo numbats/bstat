@@ -212,12 +212,20 @@
 <p><strong>Javad Vahdat Atashgah</strong></p>
 </div>
 <p><strong>On ground team:</strong></p>
-<ul>
-<li>Lu Wang</li>
-<li>Aditya Sharma</li>
-<li>Javad Vahdat Atashgah</li>
-<li>Tina Rashid Jafari</li>
-</ul>
+<!--
+- Insert teammember JVA circular card, name below circle photo, three columns one per person
+-->
+<div class="columns" style="text-align: center;">
+<div class="column team-member" style="width:32%;">
+<p><img data-src="../team/LW.jpg" class="team-photo" alt="Lu Wang"></p>
+<p><strong>Lu Wang</strong></p>
+</div><div class="column team-member" style="width:32%;">
+<p><img data-src="../team/ANS.jpg" class="team-photo" alt="Aditya Sharma"></p>
+<p><strong>Aditya Sharma</strong></p>
+</div><div class="column team-member" style="width:32%;">
+<p><img data-src="../team/TJR.jpg" class="team-photo" alt="Tina Rashid Jafari"></p>
+<p><strong>Tina Rashid Jafari</strong></p>
+</div></div>
 </section>
 <section id="we-hear-you" class="slide level2">
 <h2>We hear you 💜</h2>
@@ -524,9 +532,10 @@ Ok rather than the grey box on correlation and simple linear regression, lets us
 <style>
   .reveal .highlight-chi-square:has(> .fragment.visible) tr > :nth-child(2),
   .print-pdf .reveal .highlight-chi-square tr > :nth-child(2),
-  .reveal .highlight-numerical-methods tr > :nth-child(n+3) {
+  .reveal .highlight-numerical-methods:has(> .fragment.visible) tr > :nth-child(n+3),
+  .print-pdf .reveal .highlight-numerical-methods tr > :nth-child(n+3) {
     color: #000;
-    background-color: #FFD54F;
+    background-color: #FFF9E6;
   }
 </style>
 </section></section>
@@ -1220,6 +1229,8 @@ There is <strong>sufficient statistical evidence of an association</strong> betw
 </tr>
 </tbody>
 </table>
+<!-- Slide 32 yellow box needs to be fragmented too pls -->
+<div class="fragment" aria-hidden="true"></div>
 </div>
 </section>
 <section id="can-we-see-a-relationship" class="slide level2">
