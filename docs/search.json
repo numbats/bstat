@@ -2853,14 +2853,14 @@
     "href": "week5/slides.html#own-time",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Own time ⌚️",
-    "text": "Own time ⌚️"
+    "text": "Own time ⌚️\nInvestigate whether there is an association between Uber’s surge pricing and a customer’s decision to book a ride.\n\nInstructions for pivot table, chisq test following steps from previous slides"
   },
   {
     "objectID": "week5/slides.html#own-time-1",
     "href": "week5/slides.html#own-time-1",
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Own time ⌚️",
-    "text": "Own time ⌚️"
+    "text": "Own time ⌚️\n\nSolution call out\nUse a tabset of pivot table, test statistic, critical value approach and p value approach\nuse formats, tables and formulates and plots from previous slides"
   },
   {
     "objectID": "week5/slides.html#how-are-business-variables-related-1",
@@ -3001,6 +3001,13 @@
     "title": "Chi-square, correlation and simple linear regression",
     "section": "Dangers of extrapolation",
     "text": "Dangers of extrapolation\n\n\nInterpolation\nPredicting within the range of observed explanatory values.\nExtrapolation\nPredicting outside the range of observed explanatory values.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\nExtrapolation is riskier because we do not know whether the observed linear relationship continues beyond the range of our data."
+  },
+  {
+    "objectID": "week5/slides.html#own-time-2",
+    "href": "week5/slides.html#own-time-2",
+    "title": "Chi-square, correlation and simple linear regression",
+    "section": "Own time ⌚️",
+    "text": "Own time ⌚️"
   },
   {
     "objectID": "week5/slides.html#summary",
